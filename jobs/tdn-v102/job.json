@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV102",
+ "durationInFrames": 1940,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v102",
+ "output": "tdn-102-425-months-mangione-not-life.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 150, 450, 750, 1100, 1500, 1800, 1925], "scale": 0.4},
+ "video": "TDN #102 — 425 MONTHS — Mangione not life (20 Dec 2026)",
+ "width": 720
+}
