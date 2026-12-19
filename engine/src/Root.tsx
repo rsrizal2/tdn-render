@@ -76,6 +76,7 @@ import { MwV100 } from "./videos/MwV100";
 import { MwV101 } from "./videos/MwV101";
 import { MwV102 } from "./videos/MwV102";
 import { MwV104 } from "./videos/MwV104";
+import { MwV107 } from "./videos/MwV107";
 import { BedahV2P1, BedahV2P2, BedahV2P3, BedahV2P4 } from "./videos/BedahV2";
 import { BedahQP1, BedahQP2, BedahQP3, BedahQP4 } from "./videos/BedahQ";
 import { BedahCZP1, BedahCZP2, BedahCZP3, BedahCZP4 } from "./videos/BedahCZ";
@@ -157,6 +158,7 @@ export const Root: React.FC = () => <>
       <Composition id="MwV101" component={MwV101} width={720} height={1280} fps={30} durationInFrames={766} />
       <Composition id="MwV102" component={MwV102} width={720} height={1280} fps={30} durationInFrames={948} />
       <Composition id="MwV104" component={MwV104} width={720} height={1280} fps={30} durationInFrames={913} />
+      <Composition id="MwV107" component={MwV107} width={720} height={1280} fps={30} durationInFrames={967} />
   <Composition id="BedahV2P1" component={BedahV2P1} width={1280} height={720} fps={30} durationInFrames={4041} />
   <Composition id="BedahV2P2" component={BedahV2P2} width={1280} height={720} fps={30} durationInFrames={4167} />
   <Composition id="BedahV2P3" component={BedahV2P3} width={1280} height={720} fps={30} durationInFrames={3492} />

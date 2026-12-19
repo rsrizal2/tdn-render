@@ -1,0 +1,472 @@
+[
+ {
+  "word": "Micron",
+  "start": 0.07,
+  "end": 0.48
+ },
+ {
+  "word": "posted",
+  "start": 0.48,
+  "end": 0.75
+ },
+ {
+  "word": "a",
+  "start": 0.75,
+  "end": 0.78
+ },
+ {
+  "word": "record",
+  "start": 0.78,
+  "end": 1.26
+ },
+ {
+  "word": "sixty",
+  "start": 1.26,
+  "end": 1.61
+ },
+ {
+  "word": "three",
+  "start": 1.61,
+  "end": 1.79
+ },
+ {
+  "word": "point",
+  "start": 1.79,
+  "end": 2.02
+ },
+ {
+  "word": "six",
+  "start": 2.02,
+  "end": 2.23
+ },
+ {
+  "word": "one",
+  "start": 2.23,
+  "end": 2.46
+ },
+ {
+  "word": "billion",
+  "start": 2.46,
+  "end": 2.85
+ },
+ {
+  "word": "dollars",
+  "start": 2.85,
+  "end": 3.33
+ },
+ {
+  "word": "and",
+  "start": 3.33,
+  "end": 3.59
+ },
+ {
+  "word": "its",
+  "start": 3.59,
+  "end": 3.78
+ },
+ {
+  "word": "stock",
+  "start": 3.78,
+  "end": 4.08
+ },
+ {
+  "word": "crashed",
+  "start": 4.08,
+  "end": 4.53
+ },
+ {
+  "word": "six",
+  "start": 4.53,
+  "end": 4.77
+ },
+ {
+  "word": "point",
+  "start": 4.77,
+  "end": 5.0
+ },
+ {
+  "word": "two",
+  "start": 5.0,
+  "end": 5.15
+ },
+ {
+  "word": "two",
+  "start": 5.15,
+  "end": 5.29
+ },
+ {
+  "word": "percent",
+  "start": 5.29,
+  "end": 5.6
+ },
+ {
+  "word": "Friday",
+  "start": 5.6,
+  "end": 5.91
+ },
+ {
+  "word": "Revenue",
+  "start": 6.17,
+  "end": 6.53
+ },
+ {
+  "word": "jumped",
+  "start": 6.53,
+  "end": 6.88
+ },
+ {
+  "word": "three",
+  "start": 6.88,
+  "end": 7.17
+ },
+ {
+  "word": "hundred",
+  "start": 7.17,
+  "end": 7.43
+ },
+ {
+  "word": "sixty",
+  "start": 7.43,
+  "end": 7.81
+ },
+ {
+  "word": "six",
+  "start": 7.81,
+  "end": 8.04
+ },
+ {
+  "word": "percent",
+  "start": 8.04,
+  "end": 8.43
+ },
+ {
+  "word": "year",
+  "start": 8.43,
+  "end": 8.63
+ },
+ {
+  "word": "on",
+  "start": 8.63,
+  "end": 8.74
+ },
+ {
+  "word": "year",
+  "start": 8.74,
+  "end": 8.98
+ },
+ {
+  "word": "adjusted",
+  "start": 9.14,
+  "end": 9.52
+ },
+ {
+  "word": "earnings",
+  "start": 9.52,
+  "end": 9.85
+ },
+ {
+  "word": "hit",
+  "start": 9.85,
+  "end": 10.06
+ },
+ {
+  "word": "thirty",
+  "start": 10.06,
+  "end": 10.37
+ },
+ {
+  "word": "nine",
+  "start": 10.37,
+  "end": 10.56
+ },
+ {
+  "word": "dollars",
+  "start": 10.56,
+  "end": 10.93
+ },
+ {
+  "word": "ninety",
+  "start": 10.93,
+  "end": 11.2
+ },
+ {
+  "word": "three",
+  "start": 11.2,
+  "end": 11.37
+ },
+ {
+  "word": "cents",
+  "start": 11.37,
+  "end": 11.78
+ },
+ {
+  "word": "both",
+  "start": 11.78,
+  "end": 12.11
+ },
+ {
+  "word": "beating",
+  "start": 12.11,
+  "end": 12.42
+ },
+ {
+  "word": "estimates",
+  "start": 12.42,
+  "end": 12.85
+ },
+ {
+  "word": "Shares",
+  "start": 13.03,
+  "end": 13.34
+ },
+ {
+  "word": "closed",
+  "start": 13.34,
+  "end": 13.63
+ },
+ {
+  "word": "at",
+  "start": 13.63,
+  "end": 13.87
+ },
+ {
+  "word": "eight",
+  "start": 13.87,
+  "end": 14.01
+ },
+ {
+  "word": "hundred",
+  "start": 14.01,
+  "end": 14.23
+ },
+ {
+  "word": "six",
+  "start": 14.23,
+  "end": 14.44
+ },
+ {
+  "word": "dollars",
+  "start": 14.44,
+  "end": 14.81
+ },
+ {
+  "word": "thirty",
+  "start": 14.81,
+  "end": 15.0
+ },
+ {
+  "word": "seven",
+  "start": 15.0,
+  "end": 15.24
+ },
+ {
+  "word": "cents",
+  "start": 15.24,
+  "end": 15.62
+ },
+ {
+  "word": "down",
+  "start": 15.8,
+  "end": 16.09
+ },
+ {
+  "word": "fifty",
+  "start": 16.09,
+  "end": 16.41
+ },
+ {
+  "word": "three",
+  "start": 16.41,
+  "end": 16.62
+ },
+ {
+  "word": "forty",
+  "start": 16.62,
+  "end": 16.88
+ },
+ {
+  "word": "four",
+  "start": 16.88,
+  "end": 17.27
+ },
+ {
+  "word": "after",
+  "start": 17.27,
+  "end": 17.77
+ },
+ {
+  "word": "intraday",
+  "start": 17.77,
+  "end": 18.16
+ },
+ {
+  "word": "plunge",
+  "start": 18.16,
+  "end": 18.54
+ },
+ {
+  "word": "over",
+  "start": 18.54,
+  "end": 18.68
+ },
+ {
+  "word": "eleven",
+  "start": 18.68,
+  "end": 19.16
+ },
+ {
+  "word": "percent",
+  "start": 19.16,
+  "end": 19.61
+ },
+ {
+  "word": "Guidance",
+  "start": 19.77,
+  "end": 20.19
+ },
+ {
+  "word": "near",
+  "start": 20.19,
+  "end": 20.37
+ },
+ {
+  "word": "sixty",
+  "start": 20.37,
+  "end": 20.75
+ },
+ {
+  "word": "eight",
+  "start": 20.75,
+  "end": 20.88
+ },
+ {
+  "word": "billion",
+  "start": 20.88,
+  "end": 21.29
+ },
+ {
+  "word": "barely",
+  "start": 21.29,
+  "end": 21.72
+ },
+ {
+  "word": "beat",
+  "start": 21.72,
+  "end": 21.91
+ },
+ {
+  "word": "consensus",
+  "start": 21.91,
+  "end": 22.49
+ },
+ {
+  "word": "below",
+  "start": 22.49,
+  "end": 22.99
+ },
+ {
+  "word": "hopes",
+  "start": 22.99,
+  "end": 23.27
+ },
+ {
+  "word": "above",
+  "start": 23.27,
+  "end": 23.53
+ },
+ {
+  "word": "seventy",
+  "start": 23.53,
+  "end": 23.98
+ },
+ {
+  "word": "billion",
+  "start": 23.98,
+  "end": 24.48
+ },
+ {
+  "word": "as",
+  "start": 24.48,
+  "end": 24.8
+ },
+ {
+  "word": "export",
+  "start": 24.8,
+  "end": 25.16
+ },
+ {
+  "word": "controls",
+  "start": 25.16,
+  "end": 25.62
+ },
+ {
+  "word": "and",
+  "start": 25.62,
+  "end": 25.87
+ },
+ {
+  "word": "weak",
+  "start": 25.87,
+  "end": 26.02
+ },
+ {
+  "word": "China",
+  "start": 26.02,
+  "end": 26.33
+ },
+ {
+  "word": "demand",
+  "start": 26.33,
+  "end": 26.65
+ },
+ {
+  "word": "bite",
+  "start": 26.65,
+  "end": 26.97
+ },
+ {
+  "word": "Boom",
+  "start": 27.15,
+  "end": 27.44
+ },
+ {
+  "word": "over",
+  "start": 27.44,
+  "end": 27.81
+ },
+ {
+  "word": "or",
+  "start": 27.81,
+  "end": 28.24
+ },
+ {
+  "word": "expectations",
+  "start": 28.24,
+  "end": 28.81
+ },
+ {
+  "word": "too",
+  "start": 28.81,
+  "end": 28.98
+ },
+ {
+  "word": "high",
+  "start": 28.98,
+  "end": 29.19
+ },
+ {
+  "word": "Not",
+  "start": 29.37,
+  "end": 29.65
+ },
+ {
+  "word": "financial",
+  "start": 29.65,
+  "end": 30.07
+ },
+ {
+  "word": "advice",
+  "start": 30.07,
+  "end": 30.53
+ }
+]
