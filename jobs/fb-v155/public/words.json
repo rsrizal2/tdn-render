@@ -1,0 +1,442 @@
+[
+ {
+  "word": "Trump",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "just",
+  "start": 0.29,
+  "end": 0.44
+ },
+ {
+  "word": "put",
+  "start": 0.44,
+  "end": 0.69
+ },
+ {
+  "word": "28500",
+  "start": 0.69,
+  "end": 2.18
+ },
+ {
+  "word": "US",
+  "start": 2.18,
+  "end": 2.42
+ },
+ {
+  "word": "troops",
+  "start": 2.42,
+  "end": 2.76
+ },
+ {
+  "word": "in",
+  "start": 2.76,
+  "end": 2.86
+ },
+ {
+  "word": "South",
+  "start": 2.86,
+  "end": 3.12
+ },
+ {
+  "word": "Korea",
+  "start": 3.12,
+  "end": 3.42
+ },
+ {
+  "word": "on",
+  "start": 3.42,
+  "end": 3.57
+ },
+ {
+  "word": "the",
+  "start": 3.57,
+  "end": 3.63
+ },
+ {
+  "word": "table",
+  "start": 3.63,
+  "end": 4.01
+ },
+ {
+  "word": "At",
+  "start": 4.17,
+  "end": 4.44
+ },
+ {
+  "word": "Mar-a-Lago",
+  "start": 4.44,
+  "end": 5.15
+ },
+ {
+  "word": "with",
+  "start": 5.15,
+  "end": 5.35
+ },
+ {
+  "word": "President",
+  "start": 5.35,
+  "end": 5.84
+ },
+ {
+  "word": "Lee",
+  "start": 5.84,
+  "end": 6.11
+ },
+ {
+  "word": "Jae",
+  "start": 6.11,
+  "end": 6.33
+ },
+ {
+  "word": "Myung",
+  "start": 6.33,
+  "end": 6.86
+ },
+ {
+  "word": "he",
+  "start": 6.86,
+  "end": 6.94
+ },
+ {
+  "word": "warned",
+  "start": 6.94,
+  "end": 7.28
+ },
+ {
+  "word": "no",
+  "start": 7.44,
+  "end": 7.76
+ },
+ {
+  "word": "trade",
+  "start": 7.76,
+  "end": 8.11
+ },
+ {
+  "word": "and",
+  "start": 8.11,
+  "end": 8.21
+ },
+ {
+  "word": "defense",
+  "start": 8.21,
+  "end": 8.54
+ },
+ {
+  "word": "deal",
+  "start": 8.54,
+  "end": 8.83
+ },
+ {
+  "word": "and",
+  "start": 8.95,
+  "end": 9.3
+ },
+ {
+  "word": "American",
+  "start": 9.3,
+  "end": 9.67
+ },
+ {
+  "word": "troops",
+  "start": 9.67,
+  "end": 9.96
+ },
+ {
+  "word": "may",
+  "start": 9.96,
+  "end": 10.2
+ },
+ {
+  "word": "have",
+  "start": 10.2,
+  "end": 10.38
+ },
+ {
+  "word": "to",
+  "start": 10.38,
+  "end": 10.46
+ },
+ {
+  "word": "leave",
+  "start": 10.46,
+  "end": 10.88
+ },
+ {
+  "word": "Trump",
+  "start": 11.02,
+  "end": 11.26
+ },
+ {
+  "word": "claimed",
+  "start": 11.26,
+  "end": 11.54
+ },
+ {
+  "word": "a",
+  "start": 11.54,
+  "end": 11.68
+ },
+ {
+  "word": "90",
+  "start": 11.68,
+  "end": 12.13
+ },
+ {
+  "word": "billion",
+  "start": 12.13,
+  "end": 12.5
+ },
+ {
+  "word": "deficit",
+  "start": 12.77,
+  "end": 13.32
+ },
+ {
+  "word": "and",
+  "start": 13.32,
+  "end": 13.49
+ },
+ {
+  "word": "45000",
+  "start": 13.49,
+  "end": 14.35
+ },
+ {
+  "word": "troops",
+  "start": 14.35,
+  "end": 14.63
+ },
+ {
+  "word": "getting",
+  "start": 14.63,
+  "end": 14.89
+ },
+ {
+  "word": "nothing",
+  "start": 14.89,
+  "end": 15.33
+ },
+ {
+  "word": "The",
+  "start": 15.48,
+  "end": 15.54
+ },
+ {
+  "word": "real",
+  "start": 15.54,
+  "end": 15.73
+ },
+ {
+  "word": "numbers",
+  "start": 15.73,
+  "end": 16.19
+ },
+ {
+  "word": "about",
+  "start": 16.31,
+  "end": 16.63
+ },
+ {
+  "word": "28500",
+  "start": 16.63,
+  "end": 17.91
+ },
+ {
+  "word": "troops",
+  "start": 17.91,
+  "end": 18.3
+ },
+ {
+  "word": "an",
+  "start": 18.3,
+  "end": 18.67
+ },
+ {
+  "word": "81.7",
+  "start": 18.67,
+  "end": 19.88
+ },
+ {
+  "word": "billion",
+  "start": 19.88,
+  "end": 20.25
+ },
+ {
+  "word": "goods",
+  "start": 20.25,
+  "end": 20.81
+ },
+ {
+  "word": "deficit",
+  "start": 20.81,
+  "end": 21.33
+ },
+ {
+  "word": "and",
+  "start": 21.33,
+  "end": 21.74
+ },
+ {
+  "word": "Seoul",
+  "start": 21.74,
+  "end": 22.15
+ },
+ {
+  "word": "already",
+  "start": 22.15,
+  "end": 22.42
+ },
+ {
+  "word": "pays",
+  "start": 22.42,
+  "end": 22.67
+ },
+ {
+  "word": "about",
+  "start": 22.67,
+  "end": 22.94
+ },
+ {
+  "word": "1.13",
+  "start": 22.94,
+  "end": 24.01
+ },
+ {
+  "word": "billion",
+  "start": 24.01,
+  "end": 24.42
+ },
+ {
+  "word": "He",
+  "start": 25.0,
+  "end": 25.07
+ },
+ {
+  "word": "wants",
+  "start": 25.07,
+  "end": 25.27
+ },
+ {
+  "word": "closer",
+  "start": 25.27,
+  "end": 25.54
+ },
+ {
+  "word": "to",
+  "start": 25.54,
+  "end": 25.66
+ },
+ {
+  "word": "3",
+  "start": 25.66,
+  "end": 26.1
+ },
+ {
+  "word": "billion",
+  "start": 26.1,
+  "end": 26.44
+ },
+ {
+  "word": "a",
+  "start": 26.44,
+  "end": 26.74
+ },
+ {
+  "word": "year",
+  "start": 26.74,
+  "end": 27.17
+ },
+ {
+  "word": "and",
+  "start": 27.17,
+  "end": 27.68
+ },
+ {
+  "word": "hopes",
+  "start": 27.68,
+  "end": 27.87
+ },
+ {
+  "word": "to",
+  "start": 27.87,
+  "end": 27.95
+ },
+ {
+  "word": "meet",
+  "start": 27.95,
+  "end": 28.14
+ },
+ {
+  "word": "Kim",
+  "start": 28.14,
+  "end": 28.38
+ },
+ {
+  "word": "Jong",
+  "start": 28.38,
+  "end": 28.66
+ },
+ {
+  "word": "Un",
+  "start": 28.66,
+  "end": 28.89
+ },
+ {
+  "word": "next",
+  "start": 28.89,
+  "end": 29.16
+ },
+ {
+  "word": "year",
+  "start": 29.16,
+  "end": 29.39
+ },
+ {
+  "word": "No",
+  "start": 29.54,
+  "end": 29.75
+ },
+ {
+  "word": "withdrawal",
+  "start": 29.75,
+  "end": 30.21
+ },
+ {
+  "word": "order",
+  "start": 30.21,
+  "end": 30.47
+ },
+ {
+  "word": "yet",
+  "start": 30.47,
+  "end": 30.83
+ },
+ {
+  "word": "Pay",
+  "start": 30.83,
+  "end": 31.07
+ },
+ {
+  "word": "more",
+  "start": 31.07,
+  "end": 31.53
+ },
+ {
+  "word": "or",
+  "start": 31.53,
+  "end": 31.8
+ },
+ {
+  "word": "troops",
+  "start": 31.8,
+  "end": 32.15
+ },
+ {
+  "word": "leave",
+  "start": 32.15,
+  "end": 32.55
+ }
+]
