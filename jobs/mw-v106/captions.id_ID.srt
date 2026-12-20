@@ -1,0 +1,27 @@
+1
+00:00:00,060 --> 00:00:06,430
+JPMorgan menetapkan tenggat quantum, dan Rigetti meledak 17,42% Jumat ke $13,21.
+
+2
+00:00:06,430 --> 00:00:11,400
+Quantinuum melonjak 16,24%, dan IonQ naik 11,10%.
+
+3
+00:00:11,400 --> 00:00:16,890
+Reuters menyebut JPMorgan menargetkan enkripsi post-quantum untuk sebagian bisnisnya pada 1 Juli 2027.
+
+4
+00:00:16,890 --> 00:00:23,340
+Microsoft juga memajukan kriptografi hybrid produk kritis ke akhir 2027, dari 2029, setelah peringatan NSA.
+
+5
+00:00:23,340 --> 00:00:26,060
+Tapi tidak ada kontrak ke nama-nama quantum ini yang diumumkan.
+
+6
+00:00:26,060 --> 00:00:28,850
+Revolusi quantum, atau rally tanpa kontrak?
+
+7
+00:00:28,850 --> 00:00:31,730
+Bukan nasihat finansial.

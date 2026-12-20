@@ -1,0 +1,27 @@
+1
+00:00:00,060 --> 00:00:06,430
+JPMorgan set a quantum deadline, and Rigetti exploded 17.42% Friday to $13.21.
+
+2
+00:00:06,430 --> 00:00:11,400
+Quantinuum jumped 16.24%, and IonQ rose 11.10%.
+
+3
+00:00:11,400 --> 00:00:16,890
+Reuters says JPMorgan targets post-quantum encryption for parts of its business by July 1, 2027.
+
+4
+00:00:16,890 --> 00:00:23,340
+Microsoft also pulled hybrid cryptography for critical products to late 2027, from 2029, after an NSA warning.
+
+5
+00:00:23,340 --> 00:00:26,060
+But no contract to these quantum names was announced.
+
+6
+00:00:26,060 --> 00:00:28,850
+Quantum revolution, or rally without a contract?
+
+7
+00:00:28,850 --> 00:00:31,730
+Not financial advice.
