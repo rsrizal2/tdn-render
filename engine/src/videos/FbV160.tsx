@@ -41,7 +41,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   }} />
 );
 const B = ({ k, frame, lines, y = 10.9 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.9} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
@@ -85,7 +85,7 @@ const Clock = ({t}:{t:number}) => {
 };
 
 const S1 = ({ t, f }: Ctx) => (<>
-  <Cam t={t} keys={[{t:0,pos:[-1.6,4.8,12.2],look:[0,4.4,-6],fov:60},{t:6.14,pos:[1.4,4.1,10.0],look:[0,4.4,-6],fov:57}]} impacts={[[0.1,0.12],[3.0,0.1],[5.0,0.09]]} /><Lights warm="#ffe9c4" />
+  <Cam t={t} keys={[{t:0,pos:[-0.72,4.8,12.2],look:[0,4.4,-6],fov:60},{t:6.14,pos:[0.63,4.1,10.0],look:[0,4.4,-6],fov:57}]} impacts={[[0.1,0.12],[3.0,0.1],[5.0,0.09]]} /><Lights warm="#ffe9c4" />
   <Arena t={t} /><Clock t={t} />
   <Person p={[-2.2,0,-1.0]} h={5.6} look={kham} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.4 }} />
   <Person p={[2.1,0,-1.4]} h={5.3} look={rash} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
@@ -98,7 +98,7 @@ const S2 = ({ t, f }: Ctx) => {
   const rashX = t < 11.9 ? 2.1 : 2.1 + roll*1.15;
   const rashY = t < 11.9 ? 0 : Math.abs(Math.cos(Math.max(0,t-11.9)*3.4))*0.55;
   return (<>
-    <Cam t={t} keys={[{t:6.14,pos:[2.2,4.6,11.4],look:[0,4.2,-6],fov:59},{t:14.51,pos:[-1.8,3.9,9.8],look:[0,4.2,-6],fov:56}]} impacts={[[7.7,0.12],[11.9,0.11],[13.0,0.09]]} /><Lights warm="#e8eef7" />
+    <Cam t={t} keys={[{t:6.14,pos:[0.99,4.6,11.4],look:[0,4.2,-6],fov:59},{t:14.51,pos:[-0.81,3.9,9.8],look:[0,4.2,-6],fov:56}]} impacts={[[7.7,0.12],[11.9,0.11],[13.0,0.09]]} /><Lights warm="#e8eef7" />
     <Arena t={t} />
     <Person p={[-1.9,0,-1.0]} h={5.6} look={kham} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, lookX: 0.55 }} />
     <Person p={[rashX,rashY,-1.6]} h={5.3} look={rash} f={f} pose={{ mood: t<11.9?"worry":"shock", arms: t<11.9?"down":"up", lookX: -0.4 }} />
@@ -108,7 +108,7 @@ const S2 = ({ t, f }: Ctx) => {
   </>);
 };
 const S3 = ({ t, f }: Ctx) => (<>
-  <Cam t={t} keys={[{t:14.51,pos:[-2.0,4.9,12.0],look:[0,4.5,-6],fov:60},{t:20.61,pos:[0.6,4.0,9.6],look:[0,4.5,-6],fov:55}]} impacts={[[14.5,0.13],[16.0,0.11],[19.3,0.1]]} /><Lights warm="#ffe9c4" />
+  <Cam t={t} keys={[{t:14.51,pos:[-0.90,4.9,12.0],look:[0,4.5,-6],fov:60},{t:20.61,pos:[0.27,4.0,9.6],look:[0,4.5,-6],fov:55}]} impacts={[[14.5,0.13],[16.0,0.11],[19.3,0.1]]} /><Lights warm="#ffe9c4" />
   <Arena t={t} /><Clock t={t} />
   <Person p={[-2.2,0,-1.0]} h={5.7} look={kham} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.3 }} />
   <Person p={[2.3,0,-1.8]} h={5.2} look={rash} f={f} pose={{ mood: "shock", arms: "shrug", lookX: -0.4 }} />
@@ -117,7 +117,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   {t >= 18.76 ? <B k={pop(t,18.76)} frame="#8fd0f2" lines={[{ t: "REPORTEDLY 42 SECONDS", s: 70, c: "#f5f7fa" }, { t: "UNDER A MINUTE", s: 100, c: "#8fd0f2" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
-  <Cam t={t} keys={[{t:20.61,pos:[2.4,4.7,11.6],look:[0,4.4,-6],fov:59},{t:27.25,pos:[-0.8,4.1,10.0],look:[0.4,4.4,-6],fov:56}]} impacts={[[21.6,0.09],[25.7,0.11]]} /><Lights warm="#e8eef7" />
+  <Cam t={t} keys={[{t:20.61,pos:[1.08,4.7,11.6],look:[0,4.4,-6],fov:59},{t:27.25,pos:[-0.36,4.1,10.0],look:[0.4,4.4,-6],fov:56}]} impacts={[[21.6,0.09],[25.7,0.11]]} /><Lights warm="#e8eef7" />
   <Arena t={t} /><Stars p={[0,12.5,-12]} s={[26,8]} t={t} />
   <Person p={[-2.4,0,-1.0]} h={5.6} look={kham} f={f} pose={{ mood: "grin", arms: t<24.9?"up":"point", armK: 0.95, lookX: 0.55 }} />
   <Person p={[3.1,0.9,-5.6]} h={5.0} look={gsp} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
@@ -127,7 +127,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   {t >= 25.77 ? <B k={pop(t,25.77)} frame="#8fd0f2" lines={[{ t: "HE SPOTTED GSP", s: 104, c: "#8fd0f2" }, { t: "GEORGES ST-PIERRE", s: 82, c: "#f5f7fa" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
-  <Cam t={t} keys={[{t:27.25,pos:[-1.8,4.8,12.0],look:[0,4.5,-6],fov:60},{t:33.18,pos:[0.8,4.2,10.2],look:[0,4.5,-6],fov:57}]} impacts={[[27.3,0.12],[30.3,0.1]]} /><Lights warm="#ffe9c4" />
+  <Cam t={t} keys={[{t:27.25,pos:[-0.81,4.8,12.0],look:[0,4.5,-6],fov:60},{t:33.18,pos:[0.36,4.2,10.2],look:[0,4.5,-6],fov:57}]} impacts={[[27.3,0.12],[30.3,0.1]]} /><Lights warm="#ffe9c4" />
   <Arena t={t} /><Stars p={[0,12.5,-12]} s={[26,8]} t={t} />
   <Person p={[-2.3,0,-1.0]} h={5.7} look={kham} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, lookX: 0.55 }} />
   <Person p={[2.7,0.7,-5.2]} h={5.1} look={gsp} f={f} pose={{ mood: "worry", arms: "shrug", lookX: -0.4 }} />
