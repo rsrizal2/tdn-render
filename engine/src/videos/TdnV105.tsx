@@ -162,7 +162,7 @@ const Factory: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) =>
     <Box p={[4.0, 4.15, 0]} s={[2.2, 1.9, 2.8]} color="#4a5568" />
     <Cyl p={[-4.3, 5.6, -0.6]} rt={0.55} h={4.4} color="#8a4a3a" />
     <Cyl p={[-4.3, 7.95, -0.6]} rt={0.72} h={0.5} color="#e5233a" line={2} />
-    {[0, 1, 2].map((i) => <Ball key={i} p={[-4.3 + Math.sin(t * 1.4 + i * 2) * 0.35, 8.7 + i * 0.95 + ((t * 0.7 + i * 0.33) % 1) * 0.5, -0.6]} r={0.55 + i * 0.22} color="#e8eef7" s={[1.35, 0.75, 1]} ink={0.03} />)}
+    {[0, 1, 2].map((i) => <Ball key={i} p={[-4.3 + Math.sin(t * 1.4 + i * 2) * 0.35, 8.7 + i * 0.95 + ((t * 0.7 + i * 0.33) % 1) * 0.5, -0.6]} r={0.4 + i * 0.16} color="#e8eef7" s={[1.35, 0.75, 1]} ink={0.03} />)}
     {[-3.6, -1.8, 0, 1.8, 3.6].map((x) => <Box key={x} p={[x, 2.0, 1.54]} s={[1.25, 1.15, 0.08]} color="#ffd36a" line={1} />)}
     <Box p={[0, 0.62, 1.54]} s={[3.4, 1.24, 0.1]} color="#232e3d" line={1} />
     <Sign p={[0.6, 5.55, 1.2]} s={[5.6, 0.95]} text="FACTORY" bg="#101828" fg="#ffd36a" size={112} frame="#ffd36a" />
@@ -196,7 +196,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[-4.2, 0, -1.7]} h={3.9} look={takaichi} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.9, 0.55], lookX: 0.5 }} />
     <Person p={[4.2, 0, -1.7]} h={3.9} look={official} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: -0.5 }} />
     <group position={[0, 13.7, -11]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}>
-      <Board p={[0, 0, 0]} w={13.8} bg="#1a050a" frame="#e5233a" lines={[{ t: "$410 BILLION JAPAN", s: 112, c: "#ffd36a" }, { t: "BIGGEST BUILDUP SINCE WWII", s: 64, c: "#ffffff" }]} />
+      <Board p={[0, 0, 0]} w={12.6} bg="#1a050a" frame="#e5233a" lines={[{ t: "$410 BILLION JAPAN", s: 96, c: "#ffd36a" }, { t: "BIGGEST BUILDUP SINCE WWII", s: 56, c: "#ffffff" }]} />
     </group>
     {t >= 4.45 ? <Stamp p={[0, 10.6, -8.6]} w={11.2} text="CHINA IS PROTESTING" /> : null}
   </>);
@@ -232,9 +232,9 @@ const S2 = ({ t, f }: Ctx) => {
     </group>
     <YenCoin p={[-4.6, 8.6 + Math.sin(t * 2.2) * 0.2, -5.4]} r={1.55} label="66.3" />
     <Person p={[-4.3, 0, -1.7]} h={4.0} look={takaichi} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: 0.5 }} />
-    <Sign p={[-4.3, 5.0, -2.4]} s={[3.6, 0.8]} text="TAKAICHI" bg="#101828" fg="#ffffff" size={96} frame="#e5233a" />
+    <Sign p={[-3.9, 5.0, -2.4]} s={[3.4, 0.8]} text="TAKAICHI" bg="#101828" fg="#ffffff" size={96} frame="#e5233a" />
     {t < 11.4 ? <Board p={[0, 13.6, -11]} w={13.2} bg="#0b1430" frame="#25f4ee" lines={[{ t: "DECEMBER 18", s: 96, c: "#8ae8ff" }, { t: "CABINET APPROVED", s: 78, c: "#ffffff" }]} /> : null}
-    {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.8} bg="#0b1430" frame="#ffd36a" lines={[{ t: "RECORD ¥66.3 TRILLION", s: 88, c: "#ffd36a" }, { t: "ABOUT $410B OVER 5 YEARS", s: 64, c: "#ffffff" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#0b1430" frame="#ffd36a" lines={[{ t: "RECORD ¥66.3 TRILLION", s: 80, c: "#ffd36a" }, { t: "ABOUT $410B OVER 5 YEARS", s: 64, c: "#ffffff" }]} /></group> : null}
   </>);
 };
 /* S3 15.71-27.66 +54% vs ¥43T 2022; China greatest strategic challenge */
@@ -253,11 +253,11 @@ const S3 = ({ t, f }: Ctx) => {
     <Sign p={[3.0, 0.7 + 6.65 * grow + 0.95, -5.2]} s={[4.4, 1.05]} text="NEW: ¥66.3T" bg="#101828" fg="#ffd36a" size={104} frame="#ffd36a" />
     <YenCoin p={[3.0, 9.9 + Math.sin(t * 2.4) * 0.18, -5.6]} r={1.25} />
     <Missile p={[-4.6, 8.9 + Math.sin(t * 1.8) * 0.2, -5.8]} s={0.78} rotZ={-0.25} />
-    <Person p={[-4.4, 0, -1.7]} h={3.9} look={takaichi} f={f} pose={{ mood: "grin", arms: "up", armK: 0.9, lookX: 0.5 }} />
-    <Person p={[4.4, 0, -1.7]} h={3.9} look={official} f={f} pose={{ mood: "worry", arms: "chest", armK: 0.8, lookX: -0.5 }} />
+    <Person p={[-3.9, 0, -1.7]} h={3.9} look={takaichi} f={f} pose={{ mood: "grin", arms: "up", armK: 0.9, lookX: 0.5 }} />
+    <Person p={[3.9, 0, -1.7]} h={3.9} look={official} f={f} pose={{ mood: "worry", arms: "chest", armK: 0.8, lookX: -0.5 }} />
     {t < 21.0 ? <Board p={[0, 13.6, -11]} w={13.4} bg="#141f0a" frame="#ffd36a" lines={[{ t: "54% MORE THAN", s: 96, c: "#ffd36a" }, { t: "THE 2022 PLAN", s: 84, c: "#ffffff" }]} /> : null}
-    {bK > 0.02 && t < 24.6 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.8} bg="#141f0a" frame="#e5233a" lines={[{ t: "TOKYO: CHINA IS THE", s: 72, c: "#ffffff" }, { t: "GREATEST STRATEGIC CHALLENGE", s: 56, c: "#ff8a9a" }]} /></group> : null}
-    {t >= 24.6 ? <Stamp p={[0, 12.8, -10.4]} w={12.4} text="REWRITE A YEAR EARLY" color="#ffb03a" /> : null}
+    {bK > 0.02 && t < 24.6 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#141f0a" frame="#e5233a" lines={[{ t: "TOKYO: CHINA IS THE", s: 72, c: "#ffffff" }, { t: "GREATEST STRATEGIC CHALLENGE", s: 56, c: "#ff8a9a" }]} /></group> : null}
+    {t >= 24.6 ? <Stamp p={[0, 12.8, -10.4]} w={11.6} text="REWRITE A YEAR EARLY" color="#ffb03a" /> : null}
   </>);
 };
 /* S4 27.66-39.43 not just weapons: factories, stockpiles, drones */
@@ -271,13 +271,13 @@ const S4 = ({ t, f }: Ctx) => {
     <Crate p={[-4.5, 0.95, -4.6]} s={1.12} label="AMMO" />
     <Crate p={[-4.3, 2.85, -4.9]} s={1.05} label="STOCKPILE" />
     <Crate p={[4.6, 0.95, -4.6]} s={1.12} label="DRONES" />
-    <Drone p={[lerp(-3.8, 3.6, fly), 7.6 + Math.sin(t * 3.1) * 0.32, -4.6]} s={1.25} t={t} />
+    <Drone p={[lerp(-3.8, 3.6, fly), 7.0 + Math.sin(t * 3.1) * 0.32, -4.6]} s={1.25} t={t} />
     <Drone p={[lerp(4.4, -3.2, fly), 9.6 + Math.cos(t * 2.6) * 0.3, -5.6]} s={0.95} t={t + 2} />
-    <Drone p={[Math.sin(t * 0.9) * 2.6, 11.3, -6.4]} s={0.8} t={t + 4} />
+    <Drone p={[Math.sin(t * 0.9) * 2.6, 10.6, -6.4]} s={0.7} t={t + 4} />
     <Person p={[-4.3, 0, -1.6]} h={3.9} look={worker} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.85, 0.7], lookX: 0.5 }} />
     <Person p={[4.3, 0, -1.6]} h={3.9} look={official} f={f} pose={{ mood: "shock", arms: "up", armK: 0.85, lookX: -0.5 }} />
     {t < 31.5 ? <Board p={[0, 13.7, -11]} w={13.2} bg="#081c2e" frame="#25c8ee" lines={[{ t: "NOT JUST BUYING WEAPONS", s: 72, c: "#ffffff" }, { t: "FACTORIES SWITCH TO WAR", s: 68, c: "#8ae8ff" }]} /> : null}
-    {t >= 31.5 && t < 35.8 ? <Board p={[0, 13.7, -11]} w={13.4} bg="#081c2e" frame="#ffd36a" lines={[{ t: "MUNITIONS STOCKPILED", s: 76, c: "#ffd36a" }, { t: "DRONES MASS-PRODUCED", s: 76, c: "#ffffff" }]} /> : null}
+    {t >= 31.5 && t < 35.8 ? <Board p={[0, 13.7, -11]} w={13.4} bg="#081c2e" frame="#ffd36a" lines={[{ t: "MUNITIONS STOCKPILED", s: 68, c: "#ffd36a" }, { t: "DRONES MASS-PRODUCED", s: 68, c: "#ffffff" }]} /> : null}
     {t >= 35.8 ? <Stamp p={[0, 12.9, -10.4]} w={12.8} text="LESSON FROM UKRAINE WAR" color="#ffb03a" /> : null}
   </>);
 };
@@ -322,11 +322,11 @@ const S6 = ({ t, f }: Ctx) => {
       }} />
     </group>
     <Person p={[-4.2, 0, -1.7]} h={4.0} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [-0.9, 0.62], lookX: 0.5 }} />
-    <Sign p={[-4.2, 5.0, -2.4]} s={[3.4, 0.8]} text="CHINA" bg="#101828" fg="#ffffff" size={104} frame="#e5233a" />
+    <Sign p={[-3.8, 5.0, -2.4]} s={[3.2, 0.8]} text="CHINA" bg="#101828" fg="#ffffff" size={104} frame="#e5233a" />
     <Person p={[4.2, 0, -1.7]} h={4.0} look={takaichi} f={f} pose={{ mood: "worry", arms: "chest", armK: 0.85, lookX: -0.5 }} />
-    {t < 49.9 ? <Board p={[0, 13.7, -11]} w={13.8} bg="#2e0d18" frame="#e5233a" lines={[{ t: "CHINA: THIS BREAKS JAPAN'S", s: 64, c: "#ffffff" }, { t: "DEFENSE-ONLY POLICY", s: 80, c: "#ff8a9a" }]} /> : null}
+    {t < 49.9 ? <Board p={[0, 13.7, -11]} w={12.8} bg="#2e0d18" frame="#e5233a" lines={[{ t: "CHINA: THIS BREAKS JAPAN'S", s: 58, c: "#ffffff" }, { t: "DEFENSE-ONLY POLICY", s: 80, c: "#ff8a9a" }]} /> : null}
     {pK > 0.02 && t < 52.4 ? <group position={[0, 12.9, -10.4]} scale={[pK, pK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="FORMAL PROTEST LODGED" /></group> : null}
-    {t >= 52.4 ? <Board p={[0, 13.7, -11]} w={13.8} bg="#2e0d18" frame="#ffb03a" lines={[{ t: "BEIJING WARNS THE WORLD:", s: 64, c: "#ffffff" }, { t: "THWART REMILITARIZATION", s: 72, c: "#ffb03a" }]} /> : null}
+    {t >= 52.4 ? <Board p={[0, 13.7, -11]} w={12.8} bg="#2e0d18" frame="#ffb03a" lines={[{ t: "BEIJING WARNS THE WORLD:", s: 64, c: "#ffffff" }, { t: "THWART REMILITARIZATION", s: 72, c: "#ffb03a" }]} /> : null}
   </>);
 };
 /* S7 54.07-62.75 the catch: a plan, not spent; starts Apr 2027, 1.9% GDP */
@@ -355,8 +355,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Sign p={[3.6, 8.6, -5.2]} s={[4.6, 1.0]} text="1.9% OF GDP / YEAR" bg="#101828" fg="#ffd36a" size={88} frame="#ffd36a" />
     <Person p={[-4.3, 0, -1.7]} h={3.9} look={takaichi} f={f} pose={{ mood: "grin", arms: "shrug", armK: 0.85, lookX: 0.4 }} />
     <Person p={[4.3, 0, -1.7]} h={3.9} look={official} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: -0.5 }} />
-    {t < 57.9 ? <Board p={[0, 13.8, -11]} w={13.8} bg="#0b1430" frame="#e5233a" lines={[{ t: "THE CATCH: IT IS A PLAN,", s: 72, c: "#ffffff" }, { t: "NOT MONEY ALREADY SPENT", s: 72, c: "#ffd36a" }]} /> : null}
-    {bK > 0.02 ? <group position={[0, 13.8, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.8} bg="#0b1430" frame="#ffd36a" lines={[{ t: "STARTS APRIL 2027", s: 92, c: "#ffd36a" }, { t: "AVERAGE 1.9% OF GDP A YEAR", s: 60, c: "#ffffff" }]} /></group> : null}
+    {t < 57.9 ? <Board p={[0, 13.8, -11]} w={12.8} bg="#0b1430" frame="#e5233a" lines={[{ t: "THE CATCH: IT IS A PLAN,", s: 64, c: "#ffffff" }, { t: "NOT MONEY ALREADY SPENT", s: 64, c: "#ffd36a" }]} /> : null}
+    {bK > 0.02 ? <group position={[0, 13.8, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#0b1430" frame="#ffd36a" lines={[{ t: "STARTS APRIL 2027", s: 88, c: "#ffd36a" }, { t: "AVERAGE 1.9% OF GDP A YEAR", s: 60, c: "#ffffff" }]} /></group> : null}
   </>);
 };
 /* S8 62.75-66.21 A/B question, brand */
@@ -372,7 +372,7 @@ const S8 = ({ t, f }: Ctx) => {
     <YenCoin p={[-5.0, 9.8, -6.4]} r={1.3} />
     <Person p={[-4.2, 0, -1.7]} h={4.0} look={takaichi} f={f} pose={{ mood: "grin", arms: "up", armK: 0.9, lookX: 0.5 }} />
     <Person p={[4.2, 0, -1.7]} h={4.0} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.5 }} />
-    {qK > 0.02 && t < 65.15 ? <group position={[0, 13.8, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={13.8} bg="#0b1430" frame="#ffd36a" lines={[{ t: "A: DEFENSE?", s: 92, c: "#8affc1" }, { t: "B: REMILITARIZATION?", s: 80, c: "#ffb03a" }]} /></group> : null}
+    {qK > 0.02 && t < 65.15 ? <group position={[0, 13.8, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0b1430" frame="#ffd36a" lines={[{ t: "A: DEFENSE?", s: 88, c: "#8affc1" }, { t: "B: REMILITARIZATION?", s: 72, c: "#ffb03a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 13.7, -10.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 1.25]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
