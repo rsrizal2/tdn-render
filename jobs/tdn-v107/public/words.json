@@ -1,0 +1,947 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "hundred",
+  "start": 0.28,
+  "end": 0.55
+ },
+ {
+  "word": "people",
+  "start": 0.55,
+  "end": 0.87
+ },
+ {
+  "word": "escorted",
+  "start": 0.87,
+  "end": 1.27
+ },
+ {
+  "word": "out",
+  "start": 1.27,
+  "end": 1.57
+ },
+ {
+  "word": "Vice",
+  "start": 1.57,
+  "end": 1.77
+ },
+ {
+  "word": "President",
+  "start": 1.77,
+  "end": 2.17
+ },
+ {
+  "word": "JD",
+  "start": 2.17,
+  "end": 2.46
+ },
+ {
+  "word": "Vance",
+  "start": 2.46,
+  "end": 2.79
+ },
+ {
+  "word": "was",
+  "start": 2.79,
+  "end": 2.98
+ },
+ {
+  "word": "booed",
+  "start": 2.98,
+  "end": 3.38
+ },
+ {
+  "word": "again",
+  "start": 3.38,
+  "end": 3.81
+ },
+ {
+  "word": "and",
+  "start": 3.81,
+  "end": 3.9
+ },
+ {
+  "word": "again",
+  "start": 3.9,
+  "end": 4.3
+ },
+ {
+  "word": "at",
+  "start": 4.3,
+  "end": 4.54
+ },
+ {
+  "word": "AmericaFest",
+  "start": 4.54,
+  "end": 5.25
+ },
+ {
+  "word": "in",
+  "start": 5.25,
+  "end": 5.34
+ },
+ {
+  "word": "Phoenix",
+  "start": 5.34,
+  "end": 5.78
+ },
+ {
+  "word": "the",
+  "start": 5.78,
+  "end": 6.06
+ },
+ {
+  "word": "Turning",
+  "start": 6.06,
+  "end": 6.33
+ },
+ {
+  "word": "Point",
+  "start": 6.33,
+  "end": 6.52
+ },
+ {
+  "word": "USA",
+  "start": 6.52,
+  "end": 6.86
+ },
+ {
+  "word": "gathering",
+  "start": 6.86,
+  "end": 7.25
+ },
+ {
+  "word": "meant",
+  "start": 7.25,
+  "end": 7.44
+ },
+ {
+  "word": "to",
+  "start": 7.44,
+  "end": 7.59
+ },
+ {
+  "word": "welcome",
+  "start": 7.59,
+  "end": 7.91
+ },
+ {
+  "word": "him",
+  "start": 7.91,
+  "end": 8.01
+ },
+ {
+  "word": "home",
+  "start": 8.01,
+  "end": 8.31
+ },
+ {
+  "word": "On",
+  "start": 8.45,
+  "end": 8.74
+ },
+ {
+  "word": "Saturday",
+  "start": 8.74,
+  "end": 9.18
+ },
+ {
+  "word": "December",
+  "start": 9.18,
+  "end": 9.47
+ },
+ {
+  "word": "nineteenth",
+  "start": 9.47,
+  "end": 10.01
+ },
+ {
+  "word": "coordinated",
+  "start": 10.01,
+  "end": 10.61
+ },
+ {
+  "word": "hecklers",
+  "start": 10.61,
+  "end": 11.07
+ },
+ {
+  "word": "interrupted",
+  "start": 11.07,
+  "end": 11.62
+ },
+ {
+  "word": "his",
+  "start": 11.62,
+  "end": 11.8
+ },
+ {
+  "word": "forty-five-minute",
+  "start": 11.8,
+  "end": 12.54
+ },
+ {
+  "word": "speech",
+  "start": 12.54,
+  "end": 12.87
+ },
+ {
+  "word": "before",
+  "start": 12.87,
+  "end": 13.14
+ },
+ {
+  "word": "a",
+  "start": 13.14,
+  "end": 13.17
+ },
+ {
+  "word": "crowd",
+  "start": 13.17,
+  "end": 13.64
+ },
+ {
+  "word": "reported",
+  "start": 13.64,
+  "end": 14.04
+ },
+ {
+  "word": "at",
+  "start": 14.04,
+  "end": 14.1
+ },
+ {
+  "word": "about",
+  "start": 14.1,
+  "end": 14.42
+ },
+ {
+  "word": "twenty",
+  "start": 14.42,
+  "end": 14.77
+ },
+ {
+  "word": "thousand",
+  "start": 14.77,
+  "end": 15.41
+ },
+ {
+  "word": "Some",
+  "start": 15.41,
+  "end": 15.6
+ },
+ {
+  "word": "chanted",
+  "start": 15.6,
+  "end": 16.01
+ },
+ {
+  "word": "quote",
+  "start": 16.01,
+  "end": 16.35
+ },
+ {
+  "word": "Never",
+  "start": 16.35,
+  "end": 16.81
+ },
+ {
+  "word": "Vance",
+  "start": 16.81,
+  "end": 17.42
+ },
+ {
+  "word": "Others",
+  "start": 17.42,
+  "end": 17.67
+ },
+ {
+  "word": "booed",
+  "start": 17.67,
+  "end": 18.21
+ },
+ {
+  "word": "while",
+  "start": 18.21,
+  "end": 18.47
+ },
+ {
+  "word": "supporters",
+  "start": 18.47,
+  "end": 18.94
+ },
+ {
+  "word": "answered",
+  "start": 18.94,
+  "end": 19.27
+ },
+ {
+  "word": "with",
+  "start": 19.27,
+  "end": 19.42
+ },
+ {
+  "word": "chants",
+  "start": 19.42,
+  "end": 19.75
+ },
+ {
+  "word": "of",
+  "start": 19.75,
+  "end": 19.91
+ },
+ {
+  "word": "U",
+  "start": 19.91,
+  "end": 20.23
+ },
+ {
+  "word": "S",
+  "start": 20.23,
+  "end": 20.41
+ },
+ {
+  "word": "A",
+  "start": 20.41,
+  "end": 20.66
+ },
+ {
+  "word": "Reports",
+  "start": 20.87,
+  "end": 21.17
+ },
+ {
+  "word": "say",
+  "start": 21.17,
+  "end": 21.43
+ },
+ {
+  "word": "much",
+  "start": 21.43,
+  "end": 21.84
+ },
+ {
+  "word": "of",
+  "start": 21.84,
+  "end": 21.93
+ },
+ {
+  "word": "the",
+  "start": 21.93,
+  "end": 21.99
+ },
+ {
+  "word": "disruption",
+  "start": 21.99,
+  "end": 22.48
+ },
+ {
+  "word": "was",
+  "start": 22.48,
+  "end": 22.59
+ },
+ {
+  "word": "organized",
+  "start": 22.59,
+  "end": 23.07
+ },
+ {
+  "word": "by",
+  "start": 23.07,
+  "end": 23.25
+ },
+ {
+  "word": "supporters",
+  "start": 23.25,
+  "end": 23.77
+ },
+ {
+  "word": "of",
+  "start": 23.77,
+  "end": 23.88
+ },
+ {
+  "word": "far-right",
+  "start": 23.88,
+  "end": 24.5
+ },
+ {
+  "word": "streamer",
+  "start": 24.5,
+  "end": 24.86
+ },
+ {
+  "word": "Nick",
+  "start": 24.86,
+  "end": 25.16
+ },
+ {
+  "word": "Fuentes",
+  "start": 25.16,
+  "end": 25.81
+ },
+ {
+  "word": "who",
+  "start": 25.81,
+  "end": 25.92
+ },
+ {
+  "word": "had",
+  "start": 25.92,
+  "end": 26.1
+ },
+ {
+  "word": "told",
+  "start": 26.1,
+  "end": 26.31
+ },
+ {
+  "word": "followers",
+  "start": 26.31,
+  "end": 26.74
+ },
+ {
+  "word": "days",
+  "start": 26.74,
+  "end": 27.12
+ },
+ {
+  "word": "earlier",
+  "start": 27.12,
+  "end": 27.48
+ },
+ {
+  "word": "to",
+  "start": 27.48,
+  "end": 27.63
+ },
+ {
+  "word": "attend",
+  "start": 27.63,
+  "end": 28.07
+ },
+ {
+  "word": "and",
+  "start": 28.07,
+  "end": 28.26
+ },
+ {
+  "word": "quote",
+  "start": 28.26,
+  "end": 28.56
+ },
+ {
+  "word": "boo",
+  "start": 28.56,
+  "end": 28.98
+ },
+ {
+  "word": "the",
+  "start": 28.98,
+  "end": 29.06
+ },
+ {
+  "word": "vice",
+  "start": 29.06,
+  "end": 29.3
+ },
+ {
+  "word": "president",
+  "start": 29.3,
+  "end": 29.96
+ },
+ {
+  "word": "Vance",
+  "start": 29.96,
+  "end": 30.23
+ },
+ {
+  "word": "called",
+  "start": 30.23,
+  "end": 30.43
+ },
+ {
+  "word": "the",
+  "start": 30.43,
+  "end": 30.49
+ },
+ {
+  "word": "hecklers",
+  "start": 30.49,
+  "end": 30.89
+ },
+ {
+  "word": "quote",
+  "start": 30.89,
+  "end": 31.24
+ },
+ {
+  "word": "ankle",
+  "start": 31.24,
+  "end": 31.57
+ },
+ {
+  "word": "biters",
+  "start": 31.57,
+  "end": 32.07
+ },
+ {
+  "word": "and",
+  "start": 32.07,
+  "end": 32.4
+ },
+ {
+  "word": "challenged",
+  "start": 32.4,
+  "end": 32.82
+ },
+ {
+  "word": "them",
+  "start": 32.82,
+  "end": 32.93
+ },
+ {
+  "word": "directly",
+  "start": 32.93,
+  "end": 33.48
+ },
+ {
+  "word": "come",
+  "start": 33.48,
+  "end": 33.69
+ },
+ {
+  "word": "on",
+  "start": 33.69,
+  "end": 33.81
+ },
+ {
+  "word": "stage",
+  "start": 33.81,
+  "end": 34.19
+ },
+ {
+  "word": "and",
+  "start": 34.19,
+  "end": 34.31
+ },
+ {
+  "word": "speak",
+  "start": 34.31,
+  "end": 34.65
+ },
+ {
+  "word": "for",
+  "start": 34.65,
+  "end": 34.76
+ },
+ {
+  "word": "yourself",
+  "start": 34.76,
+  "end": 35.21
+ },
+ {
+  "word": "Security",
+  "start": 35.38,
+  "end": 35.84
+ },
+ {
+  "word": "removed",
+  "start": 35.84,
+  "end": 36.3
+ },
+ {
+  "word": "disruptors",
+  "start": 36.3,
+  "end": 37.19
+ },
+ {
+  "word": "some",
+  "start": 37.19,
+  "end": 37.36
+ },
+ {
+  "word": "wearing",
+  "start": 37.36,
+  "end": 37.66
+ },
+ {
+  "word": "blue",
+  "start": 37.66,
+  "end": 38.1
+ },
+ {
+  "word": "America",
+  "start": 38.1,
+  "end": 38.51
+ },
+ {
+  "word": "First",
+  "start": 38.51,
+  "end": 38.85
+ },
+ {
+  "word": "caps",
+  "start": 38.85,
+  "end": 39.22
+ },
+ {
+  "word": "linked",
+  "start": 39.32,
+  "end": 39.61
+ },
+ {
+  "word": "to",
+  "start": 39.61,
+  "end": 39.82
+ },
+ {
+  "word": "Fuentes",
+  "start": 39.82,
+  "end": 40.24
+ },
+ {
+  "word": "supporters",
+  "start": 40.24,
+  "end": 40.73
+ },
+ {
+  "word": "The",
+  "start": 40.73,
+  "end": 40.94
+ },
+ {
+  "word": "Times",
+  "start": 40.94,
+  "end": 41.23
+ },
+ {
+  "word": "reported",
+  "start": 41.23,
+  "end": 41.61
+ },
+ {
+  "word": "at",
+  "start": 41.61,
+  "end": 41.75
+ },
+ {
+  "word": "least",
+  "start": 41.75,
+  "end": 41.97
+ },
+ {
+  "word": "one",
+  "start": 41.97,
+  "end": 42.33
+ },
+ {
+  "word": "hundred",
+  "start": 42.33,
+  "end": 42.72
+ },
+ {
+  "word": "people",
+  "start": 42.72,
+  "end": 43.06
+ },
+ {
+  "word": "escorted",
+  "start": 43.06,
+  "end": 43.45
+ },
+ {
+  "word": "out",
+  "start": 43.45,
+  "end": 43.77
+ },
+ {
+  "word": "One",
+  "start": 43.77,
+  "end": 44.05
+ },
+ {
+  "word": "attendee",
+  "start": 44.05,
+  "end": 44.43
+ },
+ {
+  "word": "separately",
+  "start": 44.43,
+  "end": 44.92
+ },
+ {
+  "word": "estimated",
+  "start": 44.92,
+  "end": 45.34
+ },
+ {
+  "word": "about",
+  "start": 45.34,
+  "end": 45.58
+ },
+ {
+  "word": "fifty",
+  "start": 45.58,
+  "end": 46.03
+ },
+ {
+  "word": "people",
+  "start": 46.03,
+  "end": 46.31
+ },
+ {
+  "word": "booed",
+  "start": 46.31,
+  "end": 47.06
+ },
+ {
+  "word": "Those",
+  "start": 47.06,
+  "end": 47.23
+ },
+ {
+  "word": "are",
+  "start": 47.23,
+  "end": 47.31
+ },
+ {
+  "word": "different",
+  "start": 47.31,
+  "end": 47.69
+ },
+ {
+  "word": "figures",
+  "start": 47.69,
+  "end": 48.11
+ },
+ {
+  "word": "so",
+  "start": 48.11,
+  "end": 48.3
+ },
+ {
+  "word": "they",
+  "start": 48.3,
+  "end": 48.45
+ },
+ {
+  "word": "should",
+  "start": 48.45,
+  "end": 48.66
+ },
+ {
+  "word": "not",
+  "start": 48.66,
+  "end": 48.98
+ },
+ {
+  "word": "be",
+  "start": 48.98,
+  "end": 49.09
+ },
+ {
+  "word": "merged",
+  "start": 49.09,
+  "end": 49.75
+ },
+ {
+  "word": "Vance",
+  "start": 49.75,
+  "end": 50.05
+ },
+ {
+  "word": "finished",
+  "start": 50.05,
+  "end": 50.38
+ },
+ {
+  "word": "the",
+  "start": 50.38,
+  "end": 50.46
+ },
+ {
+  "word": "speech",
+  "start": 50.46,
+  "end": 50.88
+ },
+ {
+  "word": "and",
+  "start": 50.88,
+  "end": 51.23
+ },
+ {
+  "word": "no",
+  "start": 51.23,
+  "end": 51.57
+ },
+ {
+  "word": "heckler",
+  "start": 51.57,
+  "end": 51.92
+ },
+ {
+  "word": "accepted",
+  "start": 51.92,
+  "end": 52.28
+ },
+ {
+  "word": "his",
+  "start": 52.28,
+  "end": 52.44
+ },
+ {
+  "word": "invitation",
+  "start": 52.44,
+  "end": 52.95
+ },
+ {
+  "word": "to",
+  "start": 52.95,
+  "end": 53.14
+ },
+ {
+  "word": "debate",
+  "start": 53.14,
+  "end": 53.57
+ },
+ {
+  "word": "on",
+  "start": 53.57,
+  "end": 53.69
+ },
+ {
+  "word": "stage",
+  "start": 53.69,
+  "end": 54.12
+ },
+ {
+  "word": "The",
+  "start": 54.3,
+  "end": 54.38
+ },
+ {
+  "word": "question",
+  "start": 54.38,
+  "end": 54.72
+ },
+ {
+  "word": "now",
+  "start": 54.72,
+  "end": 54.98
+ },
+ {
+  "word": "is",
+  "start": 54.98,
+  "end": 55.16
+ },
+ {
+  "word": "bigger",
+  "start": 55.16,
+  "end": 55.61
+ },
+ {
+  "word": "than",
+  "start": 55.61,
+  "end": 55.83
+ },
+ {
+  "word": "one",
+  "start": 55.83,
+  "end": 56.05
+ },
+ {
+  "word": "noisy",
+  "start": 56.05,
+  "end": 56.51
+ },
+ {
+  "word": "hall",
+  "start": 56.51,
+  "end": 57.0
+ },
+ {
+  "word": "was",
+  "start": 57.0,
+  "end": 57.12
+ },
+ {
+  "word": "this",
+  "start": 57.12,
+  "end": 57.28
+ },
+ {
+  "word": "a",
+  "start": 57.28,
+  "end": 57.53
+ },
+ {
+  "word": "small",
+  "start": 57.53,
+  "end": 57.96
+ },
+ {
+  "word": "coordinated",
+  "start": 57.96,
+  "end": 58.48
+ },
+ {
+  "word": "protest",
+  "start": 58.48,
+  "end": 59.02
+ },
+ {
+  "word": "or",
+  "start": 59.02,
+  "end": 59.34
+ },
+ {
+  "word": "a",
+  "start": 59.44,
+  "end": 59.49
+ },
+ {
+  "word": "warning",
+  "start": 59.49,
+  "end": 59.98
+ },
+ {
+  "word": "sign",
+  "start": 59.98,
+  "end": 60.27
+ },
+ {
+  "word": "for",
+  "start": 60.27,
+  "end": 60.38
+ },
+ {
+  "word": "Vance",
+  "start": 60.38,
+  "end": 60.73
+ },
+ {
+  "word": "ahead",
+  "start": 60.73,
+  "end": 60.91
+ },
+ {
+  "word": "of",
+  "start": 60.91,
+  "end": 61.09
+ },
+ {
+  "word": "twenty",
+  "start": 61.09,
+  "end": 61.36
+ },
+ {
+  "word": "twenty-eight",
+  "start": 61.36,
+  "end": 61.93
+ }
+]
