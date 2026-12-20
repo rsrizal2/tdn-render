@@ -1,0 +1,1 @@
+MW112 Bitcoin Fear 13 / ETF week -$902.4M, 78 words, 860 frames 28.66s, HQ-30 scale2 jpeg100 stills scale1, bull host, NFA uncovered final. Refresh 21 Dec ~01:05 WITA: BTC ~$46,700, fear 12->13 extreme.

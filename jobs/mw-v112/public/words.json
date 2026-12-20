@@ -1,0 +1,392 @@
+[
+ {
+  "word": "Fear",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "word": "thirteen",
+  "start": 0.38,
+  "end": 1.2
+ },
+ {
+  "word": "Bitcoin",
+  "start": 1.2,
+  "end": 1.61
+ },
+ {
+  "word": "near",
+  "start": 1.61,
+  "end": 2.0
+ },
+ {
+  "word": "forty-six",
+  "start": 2.0,
+  "end": 2.57
+ },
+ {
+  "word": "thousand",
+  "start": 2.57,
+  "end": 2.92
+ },
+ {
+  "word": "seven",
+  "start": 2.92,
+  "end": 3.19
+ },
+ {
+  "word": "hundred",
+  "start": 3.19,
+  "end": 3.41
+ },
+ {
+  "word": "dollars",
+  "start": 3.41,
+  "end": 3.81
+ },
+ {
+  "word": "and",
+  "start": 3.81,
+  "end": 4.03
+ },
+ {
+  "word": "investors",
+  "start": 4.03,
+  "end": 4.47
+ },
+ {
+  "word": "just",
+  "start": 4.47,
+  "end": 4.63
+ },
+ {
+  "word": "pulled",
+  "start": 4.63,
+  "end": 5.06
+ },
+ {
+  "word": "nine",
+  "start": 5.06,
+  "end": 5.36
+ },
+ {
+  "word": "hundred",
+  "start": 5.36,
+  "end": 5.66
+ },
+ {
+  "word": "two",
+  "start": 5.66,
+  "end": 5.88
+ },
+ {
+  "word": "point",
+  "start": 5.88,
+  "end": 6.14
+ },
+ {
+  "word": "four",
+  "start": 6.14,
+  "end": 6.36
+ },
+ {
+  "word": "million",
+  "start": 6.36,
+  "end": 6.89
+ },
+ {
+  "word": "dollars",
+  "start": 6.89,
+  "end": 7.28
+ },
+ {
+  "word": "from",
+  "start": 7.28,
+  "end": 7.48
+ },
+ {
+  "word": "US",
+  "start": 7.48,
+  "end": 7.8
+ },
+ {
+  "word": "Bitcoin",
+  "start": 7.8,
+  "end": 8.22
+ },
+ {
+  "word": "ETFs",
+  "start": 8.22,
+  "end": 8.68
+ },
+ {
+  "word": "in",
+  "start": 8.68,
+  "end": 8.83
+ },
+ {
+  "word": "one",
+  "start": 8.83,
+  "end": 9.08
+ },
+ {
+  "word": "week",
+  "start": 9.08,
+  "end": 9.58
+ },
+ {
+  "word": "Friday",
+  "start": 9.58,
+  "end": 9.91
+ },
+ {
+  "word": "finally",
+  "start": 9.91,
+  "end": 10.42
+ },
+ {
+  "word": "brought",
+  "start": 10.42,
+  "end": 10.63
+ },
+ {
+  "word": "a",
+  "start": 10.63,
+  "end": 10.72
+ },
+ {
+  "word": "twelve",
+  "start": 10.72,
+  "end": 11.11
+ },
+ {
+  "word": "point",
+  "start": 11.11,
+  "end": 11.35
+ },
+ {
+  "word": "six",
+  "start": 11.35,
+  "end": 11.6
+ },
+ {
+  "word": "million",
+  "start": 11.6,
+  "end": 11.96
+ },
+ {
+  "word": "dollar",
+  "start": 11.96,
+  "end": 12.23
+ },
+ {
+  "word": "inflow",
+  "start": 12.23,
+  "end": 12.68
+ },
+ {
+  "word": "ending",
+  "start": 12.82,
+  "end": 13.1
+ },
+ {
+  "word": "six",
+  "start": 13.1,
+  "end": 13.46
+ },
+ {
+  "word": "straight",
+  "start": 13.46,
+  "end": 13.8
+ },
+ {
+  "word": "outflow",
+  "start": 13.8,
+  "end": 14.14
+ },
+ {
+  "word": "days",
+  "start": 14.14,
+  "end": 14.42
+ },
+ {
+  "word": "But",
+  "start": 14.42,
+  "end": 14.74
+ },
+ {
+  "word": "that",
+  "start": 14.74,
+  "end": 14.97
+ },
+ {
+  "word": "tiny",
+  "start": 14.97,
+  "end": 15.36
+ },
+ {
+  "word": "green",
+  "start": 15.36,
+  "end": 15.68
+ },
+ {
+  "word": "day",
+  "start": 15.68,
+  "end": 15.9
+ },
+ {
+  "word": "barely",
+  "start": 15.9,
+  "end": 16.48
+ },
+ {
+  "word": "dented",
+  "start": 16.48,
+  "end": 16.8
+ },
+ {
+  "word": "the",
+  "start": 16.8,
+  "end": 16.86
+ },
+ {
+  "word": "weekly",
+  "start": 16.86,
+  "end": 17.2
+ },
+ {
+  "word": "exodus",
+  "start": 17.2,
+  "end": 17.63
+ },
+ {
+  "word": "The",
+  "start": 17.77,
+  "end": 17.85
+ },
+ {
+  "word": "Fear",
+  "start": 17.85,
+  "end": 18.04
+ },
+ {
+  "word": "and",
+  "start": 18.04,
+  "end": 18.15
+ },
+ {
+  "word": "Greed",
+  "start": 18.15,
+  "end": 18.35
+ },
+ {
+  "word": "Index",
+  "start": 18.35,
+  "end": 18.65
+ },
+ {
+  "word": "climbed",
+  "start": 18.65,
+  "end": 18.96
+ },
+ {
+  "word": "from",
+  "start": 18.96,
+  "end": 19.22
+ },
+ {
+  "word": "twelve",
+  "start": 19.22,
+  "end": 19.6
+ },
+ {
+  "word": "to",
+  "start": 19.6,
+  "end": 19.7
+ },
+ {
+  "word": "thirteen",
+  "start": 19.7,
+  "end": 20.39
+ },
+ {
+  "word": "still",
+  "start": 20.39,
+  "end": 20.63
+ },
+ {
+  "word": "extreme",
+  "start": 20.63,
+  "end": 21.29
+ },
+ {
+  "word": "fear",
+  "start": 21.29,
+  "end": 21.62
+ },
+ {
+  "word": "after",
+  "start": 21.62,
+  "end": 21.83
+ },
+ {
+  "word": "fourteen",
+  "start": 21.83,
+  "end": 22.45
+ },
+ {
+  "word": "straight",
+  "start": 22.45,
+  "end": 22.76
+ },
+ {
+  "word": "single-digit",
+  "start": 22.76,
+  "end": 23.31
+ },
+ {
+  "word": "days",
+  "start": 23.31,
+  "end": 23.76
+ },
+ {
+  "word": "Bottom",
+  "start": 23.76,
+  "end": 24.09
+ },
+ {
+  "word": "signal",
+  "start": 24.09,
+  "end": 24.51
+ },
+ {
+  "word": "or",
+  "start": 24.51,
+  "end": 24.84
+ },
+ {
+  "word": "falling",
+  "start": 24.84,
+  "end": 25.22
+ },
+ {
+  "word": "knife",
+  "start": 25.22,
+  "end": 25.54
+ },
+ {
+  "word": "Not",
+  "start": 25.68,
+  "end": 26.04
+ },
+ {
+  "word": "financial",
+  "start": 26.04,
+  "end": 26.47
+ },
+ {
+  "word": "advice",
+  "start": 26.47,
+  "end": 26.95
+ }
+]
