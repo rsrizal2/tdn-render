@@ -128,7 +128,7 @@ const S3=({t,f}:Ctx)=>{const bK=seg(t,13.7,14.25,Easing.out(Easing.back(1.7)));c
       <Cyl p={[0,2.6,0]} rt={0.55} h={5.4} color="#8ae8ff"/></group>:null}</group>
   <Crowd f={f}/><Cones/>
   {t<20.9?<group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={11.4} bg="#2e1808" frame="#ffb36a" lines={[{t:"AYALON HIGHWAY BLOCKED",s:74,c:"#ffb36a"},{t:"STONES • PYROTECHNICS • BONFIRES",s:50,c:"#ffffff"}]}/></group>:null}
+    <Board p={[0,0,0]} w={11.4} bg="#2e1808" frame="#ffb36a" lines={[{t:"AYALON HIGHWAY BLOCKED",s:60,c:"#ffb36a"},{t:"STONES • PYROTECHNICS • BONFIRES",s:50,c:"#ffffff"}]}/></group>:null}
   {sK>0.02?<group position={[0,12.9,-9]} scale={[sK,sK,1]}>
     <Board p={[0,0,0]} w={11.2} bg="#0d2a3e" frame="#8ae8ff" lines={[{t:"WATER CANNON + TEAR GAS",s:72,c:"#8ae8ff"},{t:"CROWDS PUSHED BACK",s:60,c:"#ffffff"}]}/></group>:null}
 </>);};
@@ -180,7 +180,7 @@ const S6=({t,f}:Ctx)=>{const bK=seg(t,45.0,45.55,Easing.out(Easing.back(1.7)));r
   <Person p={[5.4,0,-1.6]} h={3.95} look={neta} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5,nerv:0.25}}/>
   <Cones/>
   <group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={11.6} bg="#2e0d18" frame="#e5233a" lines={[{t:"GOLAN ACCUSES NETANYAHU",s:70,c:"#ff8a9a"},{t:"INCITING VIOLENCE — SUPPORTERS DISPUTE IT",s:44,c:"#ffffff"}]}/></group>
+    <Board p={[0,0,0]} w={11.6} bg="#2e0d18" frame="#e5233a" lines={[{t:"GOLAN ACCUSES NETANYAHU",s:56,c:"#ff8a9a"},{t:"INCITING VIOLENCE — SUPPORTERS DISPUTE IT",s:38,c:"#ffffff"}]}/></group>
 </>);};
 /* S7 52.08-60.03 Eisenkot podium hero + quote payoff */
 const S7=({t,f}:Ctx)=>{const bK=seg(t,54.3,54.85,Easing.out(Easing.back(1.7)));return(<>
