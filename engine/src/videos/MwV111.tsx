@@ -154,7 +154,7 @@ const S1=({t}:Ctx)=>{const aK=seg(t,3.04,3.49,Easing.out(Easing.back(1.7)));retu
 <Glow p={[0,11,-11]} r={7} color="#2fd46a" o={0.12}/>
 <Tile p={[-3.4,5.6,-8.6]} label="ORACLE" value="+24%" pct="5 SESSIONS" up={true}/>
 <Tile p={[3.4,5.6,-8.6]} label="FRIDAY CLOSE" value="$120.46" pct="+0.38% FRI" up={true}/>
-<Bars up={true}/><Rack x={2.2} t={t}/><Bull p={[-4.55,0,-3.4]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
+<Rack x={0.4} t={t} s={0.88}/><Bull p={[-4.55,0,-3.4]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 why: revenue +38% then cloud +146% (payoff middle) 5.18-13.38 */
 const K2: Key[] = [{t:5.18,pos:[0.8,4.4,17.4],look:[0,4.2,-6],fov:60},{t:13.38,pos:[-0.6,4.1,15.2],look:[0,4.2,-6],fov:57}];
@@ -168,7 +168,7 @@ const S2=({t}:Ctx)=>{const aK=seg(t,5.62,6.07,Easing.out(Easing.back(1.7)));cons
 <Glow p={[0,11,-11]} r={7} color="#38b6d9" o={0.11}/>
 <Tile p={[-3.4,5.6,-8.6]} label="REVENUE" value="+38%" pct="$22.1B" up={true}/>
 <Tile p={[3.4,5.6,-8.6]} label="CLOUD INFRA" value="+146%" pct="$10B" up={true}/>
-<Rack x={-2.0} t={t} s={1.12}/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<Rack x={-0.4} t={t} s={0.95}/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 twist FCF -$24.4B 13.38-20.33 */
 const K3: Key[] = [{t:13.38,pos:[0,4.4,17.4],look:[0,4.2,-6],fov:60},{t:20.33,pos:[0.7,4.2,15.3],look:[0,4.2,-6],fov:57}];
@@ -182,7 +182,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,13.98,14.43,Easing.out(Easing.back(1.7)));co
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Tile p={[-3.4,5.6,-8.6]} label="FREE CASH FLOW" value="-$24.4B" pct="ONE QUARTER" up={false}/>
 <Tile p={[3.4,5.6,-8.6]} label="STOCK" value="+24%" pct="5 SESSIONS" up={true}/>
-<Bars up={false}/><Rack x={2.2} t={t} hot={true}/><Bull p={[-4.5,0,-3.4]} t={t} pose="down" s={0.8} headTilt={-0.12}/><Plant p={[6.6,0,-4.5]}/></>);};
+<Rack x={0.4} t={t} hot={true} s={0.88}/><Bull p={[-4.5,0,-3.4]} t={t} pose="down" s={0.8} headTilt={-0.12}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 backlog bet 20.33-22.48 */
 const K4: Key[] = [{t:20.33,pos:[0,4.4,17.2],look:[0,4.2,-6],fov:60},{t:22.48,pos:[0,4.2,15.6],look:[0,4.2,-6],fov:57}];
@@ -194,7 +194,7 @@ const S4=({t}:Ctx)=>{const aK=seg(t,20.33,20.78,Easing.out(Easing.back(1.7)));re
 {aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"INVESTORS BET THE",s:80,c:"#f5f7fa"},{t:"BACKLOG PAYS IT BACK",s:72,c:"#ffd36a"}]}/></group>:null}
 <Tile p={[-3.4,5.6,-8.6]} label="CLOUD" value="+146%" pct="$10B" up={true}/>
 <Tile p={[3.4,5.6,-8.6]} label="CASH FLOW" value="-$24.4B" pct="1 QUARTER" up={false}/>
-<Rack x={-2.0} t={t}/><Bull p={[4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<Rack x={-0.4} t={t} s={0.88}/><Bull p={[4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 question/NFA 22.48-27.30 — bull small left, NFA board big uncovered */
 const K5: Key[] = [{t:22.48,pos:[0,4.4,17.6],look:[0,4.3,-6],fov:60},{t:27.3,pos:[0,4.2,15.6],look:[0,4.3,-6],fov:57}];
@@ -204,7 +204,7 @@ const S5=({t}:Ctx)=>{const qK=seg(t,22.48,22.93,Easing.out(Easing.back(1.7)));co
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 {qK>0.02&&t<24.47?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={14.5} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"CLOUD ROCKET,",s:96,c:"#2fd46a"},{t:"OR CASH FURNACE?",s:84,c:"#ff9a8a"}]}/></group>:null}
 {(qK>0.02&&t<24.47)?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.3,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02?<group position={[0,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={13.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,5.18,13.38,20.33,22.48,27.3];
