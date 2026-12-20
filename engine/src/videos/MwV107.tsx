@@ -177,7 +177,7 @@ const ChipHero=({x=1.6,z=-4.2,t=0,s=1,accent="#2fd46a"}:{x?:number;z?:number;t?:
  }}/>
  <CanvasPlane p={[0,-1.28,0.52]} s={[3.3,0.55]} px={[900,150]} draw={(c,W,H)=>{
    c.clearRect(0,0,W,H);c.fillStyle="#ffd36a";c.textAlign="center";c.textBaseline="middle";
-   c.font="900 82px Inter, Arial";c.fillText("MU  •  $63.61B RECORD",W/2,H/2);
+   c.font="900 66px Inter, Arial";c.fillText("MU - RECORD $63.61B",W/2,H/2);
  }}/>
  {/* corner screws */}
  {[[-2.35,1.95],[2.35,1.95],[-2.35,-1.95],[2.35,-1.95]].map(([cx,cy],i)=>(
