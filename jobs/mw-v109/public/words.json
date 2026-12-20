@@ -1,0 +1,407 @@
+[
+ {
+  "word": "Nike",
+  "start": 0.05,
+  "end": 0.38
+ },
+ {
+  "word": "just",
+  "start": 0.38,
+  "end": 0.57
+ },
+ {
+  "word": "crashed",
+  "start": 0.57,
+  "end": 0.94
+ },
+ {
+  "word": "six",
+  "start": 0.94,
+  "end": 1.29
+ },
+ {
+  "word": "point",
+  "start": 1.29,
+  "end": 1.54
+ },
+ {
+  "word": "six",
+  "start": 1.54,
+  "end": 1.82
+ },
+ {
+  "word": "five",
+  "start": 1.82,
+  "end": 2.05
+ },
+ {
+  "word": "percent",
+  "start": 2.05,
+  "end": 2.41
+ },
+ {
+  "word": "Friday",
+  "start": 2.41,
+  "end": 2.81
+ },
+ {
+  "word": "to",
+  "start": 2.81,
+  "end": 3.25
+ },
+ {
+  "word": "thirty",
+  "start": 3.25,
+  "end": 3.55
+ },
+ {
+  "word": "one",
+  "start": 3.55,
+  "end": 3.74
+ },
+ {
+  "word": "dollars",
+  "start": 3.74,
+  "end": 4.04
+ },
+ {
+  "word": "seventy",
+  "start": 4.04,
+  "end": 4.34
+ },
+ {
+  "word": "five",
+  "start": 4.34,
+  "end": 4.58
+ },
+ {
+  "word": "cents",
+  "start": 4.58,
+  "end": 5.04
+ },
+ {
+  "word": "its",
+  "start": 5.04,
+  "end": 5.14
+ },
+ {
+  "word": "lowest",
+  "start": 5.14,
+  "end": 5.58
+ },
+ {
+  "word": "close",
+  "start": 5.58,
+  "end": 5.92
+ },
+ {
+  "word": "since",
+  "start": 5.92,
+  "end": 6.23
+ },
+ {
+  "word": "August",
+  "start": 6.23,
+  "end": 6.66
+ },
+ {
+  "word": "twenty",
+  "start": 6.66,
+  "end": 6.95
+ },
+ {
+  "word": "thirteen",
+  "start": 6.95,
+  "end": 7.45
+ },
+ {
+  "word": "The",
+  "start": 7.61,
+  "end": 7.67
+ },
+ {
+  "word": "payoff",
+  "start": 7.67,
+  "end": 7.98
+ },
+ {
+  "word": "is",
+  "start": 7.98,
+  "end": 8.1
+ },
+ {
+  "word": "brutal",
+  "start": 8.1,
+  "end": 8.58
+ },
+ {
+  "word": "Greater",
+  "start": 8.58,
+  "end": 9.03
+ },
+ {
+  "word": "China",
+  "start": 9.03,
+  "end": 9.35
+ },
+ {
+  "word": "sales",
+  "start": 9.35,
+  "end": 9.75
+ },
+ {
+  "word": "plunged",
+  "start": 9.75,
+  "end": 10.25
+ },
+ {
+  "word": "twenty",
+  "start": 10.25,
+  "end": 10.62
+ },
+ {
+  "word": "nine",
+  "start": 10.62,
+  "end": 10.93
+ },
+ {
+  "word": "percent",
+  "start": 10.93,
+  "end": 11.39
+ },
+ {
+  "word": "to",
+  "start": 11.39,
+  "end": 11.58
+ },
+ {
+  "word": "one",
+  "start": 11.72,
+  "end": 11.99
+ },
+ {
+  "word": "point",
+  "start": 11.99,
+  "end": 12.22
+ },
+ {
+  "word": "zero",
+  "start": 12.22,
+  "end": 12.49
+ },
+ {
+  "word": "one",
+  "start": 12.49,
+  "end": 12.72
+ },
+ {
+  "word": "billion",
+  "start": 12.72,
+  "end": 13.13
+ },
+ {
+  "word": "dollars",
+  "start": 13.13,
+  "end": 13.58
+ },
+ {
+  "word": "while",
+  "start": 13.58,
+  "end": 13.91
+ },
+ {
+  "word": "total",
+  "start": 13.91,
+  "end": 14.17
+ },
+ {
+  "word": "revenue",
+  "start": 14.17,
+  "end": 14.53
+ },
+ {
+  "word": "fell",
+  "start": 14.53,
+  "end": 14.79
+ },
+ {
+  "word": "eleven",
+  "start": 14.79,
+  "end": 15.23
+ },
+ {
+  "word": "percent",
+  "start": 15.23,
+  "end": 15.62
+ },
+ {
+  "word": "to",
+  "start": 15.62,
+  "end": 15.78
+ },
+ {
+  "word": "eleven",
+  "start": 15.78,
+  "end": 16.22
+ },
+ {
+  "word": "point",
+  "start": 16.22,
+  "end": 16.46
+ },
+ {
+  "word": "zero",
+  "start": 16.46,
+  "end": 16.69
+ },
+ {
+  "word": "two",
+  "start": 16.69,
+  "end": 16.92
+ },
+ {
+  "word": "billion",
+  "start": 16.92,
+  "end": 17.43
+ },
+ {
+  "word": "Net",
+  "start": 17.43,
+  "end": 17.62
+ },
+ {
+  "word": "income",
+  "start": 17.62,
+  "end": 17.96
+ },
+ {
+  "word": "dropped",
+  "start": 17.96,
+  "end": 18.27
+ },
+ {
+  "word": "thirty",
+  "start": 18.27,
+  "end": 18.65
+ },
+ {
+  "word": "one",
+  "start": 18.65,
+  "end": 19.01
+ },
+ {
+  "word": "percent",
+  "start": 19.01,
+  "end": 19.58
+ },
+ {
+  "word": "and",
+  "start": 19.58,
+  "end": 19.71
+ },
+ {
+  "word": "Nike",
+  "start": 19.71,
+  "end": 19.97
+ },
+ {
+  "word": "froze",
+  "start": 19.97,
+  "end": 20.37
+ },
+ {
+  "word": "hiring",
+  "start": 20.37,
+  "end": 20.86
+ },
+ {
+  "word": "and",
+  "start": 20.86,
+  "end": 21.0
+ },
+ {
+  "word": "cut",
+  "start": 21.0,
+  "end": 21.22
+ },
+ {
+  "word": "travel",
+  "start": 21.22,
+  "end": 21.66
+ },
+ {
+  "word": "Down",
+  "start": 21.83,
+  "end": 22.0
+ },
+ {
+  "word": "about",
+  "start": 22.0,
+  "end": 22.19
+ },
+ {
+  "word": "half",
+  "start": 22.19,
+  "end": 22.56
+ },
+ {
+  "word": "this",
+  "start": 22.56,
+  "end": 22.74
+ },
+ {
+  "word": "year",
+  "start": 22.74,
+  "end": 22.99
+ },
+ {
+  "word": "is",
+  "start": 23.13,
+  "end": 23.23
+ },
+ {
+  "word": "the",
+  "start": 23.23,
+  "end": 23.29
+ },
+ {
+  "word": "giant",
+  "start": 23.29,
+  "end": 23.63
+ },
+ {
+  "word": "broken",
+  "start": 23.63,
+  "end": 24.24
+ },
+ {
+  "word": "or",
+  "start": 24.24,
+  "end": 24.61
+ },
+ {
+  "word": "finally",
+  "start": 24.61,
+  "end": 25.07
+ },
+ {
+  "word": "resetting",
+  "start": 25.07,
+  "end": 25.63
+ },
+ {
+  "word": "Not",
+  "start": 25.77,
+  "end": 25.91
+ },
+ {
+  "word": "financial",
+  "start": 25.91,
+  "end": 26.33
+ },
+ {
+  "word": "advice",
+  "start": 26.33,
+  "end": 26.76
+ }
+]
