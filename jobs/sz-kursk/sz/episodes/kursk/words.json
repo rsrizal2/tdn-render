@@ -1,0 +1,747 @@
+[
+ {
+  "word": "Eight",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "thousand",
+  "start": 0.22,
+  "end": 0.51
+ },
+ {
+  "word": "tanks",
+  "start": 0.51,
+  "end": 0.84
+ },
+ {
+  "word": "One",
+  "start": 0.84,
+  "end": 1.13
+ },
+ {
+  "word": "trap",
+  "start": 1.13,
+  "end": 1.47
+ },
+ {
+  "word": "July",
+  "start": 1.47,
+  "end": 1.7
+ },
+ {
+  "word": "fifth",
+  "start": 1.7,
+  "end": 1.96
+ },
+ {
+  "word": "nineteen",
+  "start": 1.96,
+  "end": 2.31
+ },
+ {
+  "word": "forty",
+  "start": 2.31,
+  "end": 2.5
+ },
+ {
+  "word": "three",
+  "start": 2.5,
+  "end": 2.73
+ },
+ {
+  "word": "Operation",
+  "start": 2.84,
+  "end": 3.21
+ },
+ {
+  "word": "Citadel",
+  "start": 3.21,
+  "end": 3.61
+ },
+ {
+  "word": "began",
+  "start": 3.61,
+  "end": 4.09
+ },
+ {
+  "word": "A",
+  "start": 4.09,
+  "end": 4.15
+ },
+ {
+  "word": "huge",
+  "start": 4.15,
+  "end": 4.45
+ },
+ {
+  "word": "salient",
+  "start": 4.45,
+  "end": 4.83
+ },
+ {
+  "word": "invited",
+  "start": 4.83,
+  "end": 5.13
+ },
+ {
+  "word": "two",
+  "start": 5.13,
+  "end": 5.33
+ },
+ {
+  "word": "closing",
+  "start": 5.33,
+  "end": 5.63
+ },
+ {
+  "word": "pincers",
+  "start": 5.63,
+  "end": 6.1
+ },
+ {
+  "word": "North",
+  "start": 6.1,
+  "end": 6.34
+ },
+ {
+  "word": "and",
+  "start": 6.34,
+  "end": 6.43
+ },
+ {
+  "word": "south",
+  "start": 6.43,
+  "end": 6.76
+ },
+ {
+  "word": "nearly",
+  "start": 6.76,
+  "end": 7.02
+ },
+ {
+  "word": "eight",
+  "start": 7.18,
+  "end": 7.32
+ },
+ {
+  "word": "hundred",
+  "start": 7.32,
+  "end": 7.59
+ },
+ {
+  "word": "thousand",
+  "start": 7.59,
+  "end": 7.96
+ },
+ {
+  "word": "Germans",
+  "start": 7.96,
+  "end": 8.23
+ },
+ {
+  "word": "attacked",
+  "start": 8.23,
+  "end": 8.63
+ },
+ {
+  "word": "But",
+  "start": 8.63,
+  "end": 8.83
+ },
+ {
+  "word": "Soviet",
+  "start": 8.83,
+  "end": 9.08
+ },
+ {
+  "word": "commanders",
+  "start": 9.08,
+  "end": 9.36
+ },
+ {
+  "word": "knew",
+  "start": 9.36,
+  "end": 9.64
+ },
+ {
+  "word": "and",
+  "start": 9.64,
+  "end": 9.82
+ },
+ {
+  "word": "used",
+  "start": 9.82,
+  "end": 10.08
+ },
+ {
+  "word": "deception",
+  "start": 10.08,
+  "end": 10.54
+ },
+ {
+  "word": "They",
+  "start": 10.54,
+  "end": 10.71
+ },
+ {
+  "word": "built",
+  "start": 10.71,
+  "end": 10.88
+ },
+ {
+  "word": "trenches",
+  "start": 10.88,
+  "end": 11.36
+ },
+ {
+  "word": "mine",
+  "start": 11.36,
+  "end": 11.65
+ },
+ {
+  "word": "belts",
+  "start": 11.65,
+  "end": 11.99
+ },
+ {
+  "word": "defense",
+  "start": 11.99,
+  "end": 12.33
+ },
+ {
+  "word": "in",
+  "start": 12.33,
+  "end": 12.41
+ },
+ {
+  "word": "depth",
+  "start": 12.41,
+  "end": 12.81
+ },
+ {
+  "word": "Over",
+  "start": 12.81,
+  "end": 12.99
+ },
+ {
+  "word": "one",
+  "start": 12.99,
+  "end": 13.22
+ },
+ {
+  "word": "point",
+  "start": 13.22,
+  "end": 13.46
+ },
+ {
+  "word": "nine",
+  "start": 13.46,
+  "end": 13.7
+ },
+ {
+  "word": "million",
+  "start": 13.7,
+  "end": 14.15
+ },
+ {
+  "word": "men",
+  "start": 14.15,
+  "end": 14.36
+ },
+ {
+  "word": "waited",
+  "start": 14.36,
+  "end": 14.65
+ },
+ {
+  "word": "behind",
+  "start": 14.65,
+  "end": 14.89
+ },
+ {
+  "word": "guns",
+  "start": 14.89,
+  "end": 15.21
+ },
+ {
+  "word": "At",
+  "start": 15.32,
+  "end": 15.44
+ },
+ {
+  "word": "dawn",
+  "start": 15.44,
+  "end": 15.71
+ },
+ {
+  "word": "two",
+  "start": 15.71,
+  "end": 15.99
+ },
+ {
+  "word": "thousand",
+  "start": 15.99,
+  "end": 16.3
+ },
+ {
+  "word": "nine",
+  "start": 16.3,
+  "end": 16.49
+ },
+ {
+  "word": "hundred",
+  "start": 16.49,
+  "end": 16.67
+ },
+ {
+  "word": "twenty",
+  "start": 16.67,
+  "end": 16.95
+ },
+ {
+  "word": "eight",
+  "start": 16.95,
+  "end": 17.07
+ },
+ {
+  "word": "tanks",
+  "start": 17.07,
+  "end": 17.31
+ },
+ {
+  "word": "advanced",
+  "start": 17.31,
+  "end": 17.7
+ },
+ {
+  "word": "Against",
+  "start": 17.7,
+  "end": 18.03
+ },
+ {
+  "word": "five",
+  "start": 18.03,
+  "end": 18.32
+ },
+ {
+  "word": "thousand",
+  "start": 18.32,
+  "end": 18.57
+ },
+ {
+  "word": "one",
+  "start": 18.57,
+  "end": 18.76
+ },
+ {
+  "word": "hundred",
+  "start": 18.76,
+  "end": 18.92
+ },
+ {
+  "word": "twenty",
+  "start": 18.92,
+  "end": 19.18
+ },
+ {
+  "word": "eight",
+  "start": 19.18,
+  "end": 19.34
+ },
+ {
+  "word": "Soviet",
+  "start": 19.34,
+  "end": 19.64
+ },
+ {
+  "word": "tanks",
+  "start": 19.64,
+  "end": 19.93
+ },
+ {
+  "word": "Soviet",
+  "start": 20.08,
+  "end": 20.32
+ },
+ {
+  "word": "tanks",
+  "start": 20.32,
+  "end": 20.49
+ },
+ {
+  "word": "waited",
+  "start": 20.49,
+  "end": 20.76
+ },
+ {
+  "word": "hidden",
+  "start": 20.76,
+  "end": 21.09
+ },
+ {
+  "word": "ready",
+  "start": 21.09,
+  "end": 21.42
+ },
+ {
+  "word": "in",
+  "start": 21.42,
+  "end": 21.51
+ },
+ {
+  "word": "ambush",
+  "start": 21.51,
+  "end": 21.92
+ },
+ {
+  "word": "For",
+  "start": 22.03,
+  "end": 22.11
+ },
+ {
+  "word": "days",
+  "start": 22.11,
+  "end": 22.45
+ },
+ {
+  "word": "armor",
+  "start": 22.61,
+  "end": 22.83
+ },
+ {
+  "word": "pushed",
+  "start": 22.83,
+  "end": 23.15
+ },
+ {
+  "word": "through",
+  "start": 23.15,
+  "end": 23.27
+ },
+ {
+  "word": "layered",
+  "start": 23.27,
+  "end": 23.57
+ },
+ {
+  "word": "defenses",
+  "start": 23.57,
+  "end": 24.13
+ },
+ {
+  "word": "July",
+  "start": 24.13,
+  "end": 24.33
+ },
+ {
+  "word": "twelfth",
+  "start": 24.33,
+  "end": 24.7
+ },
+ {
+  "word": "tanks",
+  "start": 24.7,
+  "end": 24.96
+ },
+ {
+  "word": "clashed",
+  "start": 24.96,
+  "end": 25.41
+ },
+ {
+  "word": "at",
+  "start": 25.41,
+  "end": 25.49
+ },
+ {
+  "word": "Prokhorovka",
+  "start": 25.49,
+  "end": 26.02
+ },
+ {
+  "word": "The",
+  "start": 26.17,
+  "end": 26.23
+ },
+ {
+  "word": "southern",
+  "start": 26.23,
+  "end": 26.5
+ },
+ {
+  "word": "push",
+  "start": 26.5,
+  "end": 26.7
+ },
+ {
+  "word": "finally",
+  "start": 26.7,
+  "end": 27.11
+ },
+ {
+  "word": "ground",
+  "start": 27.11,
+  "end": 27.34
+ },
+ {
+  "word": "to",
+  "start": 27.34,
+  "end": 27.43
+ },
+ {
+  "word": "a",
+  "start": 27.43,
+  "end": 27.46
+ },
+ {
+  "word": "halt",
+  "start": 27.46,
+  "end": 27.84
+ },
+ {
+  "word": "Behind",
+  "start": 27.84,
+  "end": 28.1
+ },
+ {
+  "word": "every",
+  "start": 28.1,
+  "end": 28.37
+ },
+ {
+  "word": "line",
+  "start": 28.37,
+  "end": 28.65
+ },
+ {
+  "word": "another",
+  "start": 28.65,
+  "end": 29.05
+ },
+ {
+  "word": "line",
+  "start": 29.05,
+  "end": 29.27
+ },
+ {
+  "word": "still",
+  "start": 29.27,
+  "end": 29.59
+ },
+ {
+  "word": "waited",
+  "start": 29.59,
+  "end": 29.99
+ },
+ {
+  "word": "German",
+  "start": 29.99,
+  "end": 30.21
+ },
+ {
+  "word": "spearheads",
+  "start": 30.21,
+  "end": 30.62
+ },
+ {
+  "word": "slowed",
+  "start": 30.62,
+  "end": 31.03
+ },
+ {
+  "word": "then",
+  "start": 31.03,
+  "end": 31.21
+ },
+ {
+  "word": "stopped",
+  "start": 31.21,
+  "end": 31.6
+ },
+ {
+  "word": "completely",
+  "start": 31.6,
+  "end": 32.11
+ },
+ {
+  "word": "The",
+  "start": 32.11,
+  "end": 32.29
+ },
+ {
+  "word": "pincers",
+  "start": 32.29,
+  "end": 32.56
+ },
+ {
+  "word": "never",
+  "start": 32.56,
+  "end": 32.9
+ },
+ {
+  "word": "closed",
+  "start": 32.9,
+  "end": 33.17
+ },
+ {
+  "word": "around",
+  "start": 33.17,
+  "end": 33.34
+ },
+ {
+  "word": "Kursk",
+  "start": 33.34,
+  "end": 33.68
+ },
+ {
+  "word": "Then",
+  "start": 33.68,
+  "end": 34.03
+ },
+ {
+  "word": "Soviet",
+  "start": 34.17,
+  "end": 34.49
+ },
+ {
+  "word": "counteroffensives",
+  "start": 34.49,
+  "end": 35.05
+ },
+ {
+  "word": "rolled",
+  "start": 35.05,
+  "end": 35.3
+ },
+ {
+  "word": "west",
+  "start": 35.3,
+  "end": 35.65
+ },
+ {
+  "word": "in",
+  "start": 35.65,
+  "end": 35.73
+ },
+ {
+  "word": "force",
+  "start": 35.73,
+  "end": 36.11
+ },
+ {
+  "word": "Germany",
+  "start": 36.26,
+  "end": 36.51
+ },
+ {
+  "word": "called",
+  "start": 36.51,
+  "end": 36.8
+ },
+ {
+  "word": "off",
+  "start": 36.8,
+  "end": 36.96
+ },
+ {
+  "word": "its",
+  "start": 36.96,
+  "end": 37.05
+ },
+ {
+  "word": "great",
+  "start": 37.05,
+  "end": 37.29
+ },
+ {
+  "word": "offensive",
+  "start": 37.29,
+  "end": 37.65
+ },
+ {
+  "word": "Germany",
+  "start": 37.78,
+  "end": 38.0
+ },
+ {
+  "word": "never",
+  "start": 38.0,
+  "end": 38.38
+ },
+ {
+  "word": "regained",
+  "start": 38.38,
+  "end": 38.73
+ },
+ {
+  "word": "the",
+  "start": 38.73,
+  "end": 38.81
+ },
+ {
+  "word": "initiative",
+  "start": 38.81,
+  "end": 39.13
+ },
+ {
+  "word": "in",
+  "start": 39.13,
+  "end": 39.19
+ },
+ {
+  "word": "the",
+  "start": 39.19,
+  "end": 39.37
+ },
+ {
+  "word": "east",
+  "start": 39.37,
+  "end": 39.55
+ },
+ {
+  "word": "Kursk",
+  "start": 39.55,
+  "end": 39.92
+ },
+ {
+  "word": "was",
+  "start": 39.92,
+  "end": 40.01
+ },
+ {
+  "word": "not",
+  "start": 40.01,
+  "end": 40.26
+ },
+ {
+  "word": "a",
+  "start": 40.26,
+  "end": 40.3
+ },
+ {
+  "word": "breakthrough",
+  "start": 40.3,
+  "end": 40.8
+ },
+ {
+  "word": "It",
+  "start": 40.8,
+  "end": 40.86
+ },
+ {
+  "word": "was",
+  "start": 40.86,
+  "end": 40.95
+ },
+ {
+  "word": "a",
+  "start": 40.95,
+  "end": 41.0
+ },
+ {
+  "word": "trap",
+  "start": 41.0,
+  "end": 41.49
+ }
+]
