@@ -144,7 +144,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Football p={[0, 0.45 + Math.abs(Math.sin(t * 3.2)) * 0.4, -0.6]} />
   {t < 22.94 ? <B k={pop(t, 21.06)} frame="#e0483e" lines={[{ t: "ARSENAL TOP", s: 108, c: "#f5f7fa" }, { t: "6 POINTS CLEAR", s: 96, c: "#ffd36a" }]} /> : null}
   {t >= 22.94 && t < 25.85 ? <B k={pop(t, 22.94)} frame="#ffd36a" lines={[{ t: "ROCK BOTTOM?", s: 104, c: "#ffd36a" }, { t: "OR GOING DOWN?", s: 96, c: "#ff6a4a" }]} /> : null}
-  {t >= 25.9 ? <group position={[0, 6.3, -5.2]} scale={[pop(t, 25.9), pop(t, 25.9), 1]}><Sign p={[0, 0, 0]} s={[9.4, 1.9]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
+  {t >= 25.9 ? <group position={[0, 6.3, -5.2]} scale={[Math.min(pop(t, 25.9), 1), Math.min(pop(t, 25.9), 1), 1]}><Sign p={[0, 0, 0]} s={[8.8, 1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
 
 const CUTS = [0, 4.75, 11.48, 16.2, 20.99, 26.77];
