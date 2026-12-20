@@ -167,9 +167,12 @@ const ShoeHero=({x=1.6,z=-4.2,t=0,s=1,accent="#e5233a"}:{x?:number;z?:number;t?:
  <Box p={[2.45,-0.42,0]} s={[1.7,0.72,1.75]} color="#f5f7fa" line={4} rot={[0,0,-0.08]}/>
  {/* collar + tongue */}
  <Box p={[-2.45,1.02,0]} s={[1.35,0.55,1.6]} color={accent} line={3}/>
+ <Ball p={[-2.5,1.28,0]} r={0.62} color="#0b0d1a" s={[1.15,0.42,1.25]} ink={0.03}/>
+ <Ball p={[3.05,-0.5,0]} r={0.62} color="#f5f7fa" s={[1.15,0.72,1.35]} ink={0.04}/>
+ <Ball p={[-2.95,0.25,0]} r={0.78} color="#16233a" s={[0.62,1.25,1.2]} ink={0.04}/>
  <Box p={[-1.35,1.05,0]} s={[1.15,0.85,1.25]} color="#101828" line={3} rot={[0,0,0.35]}/>
  {/* laces: white bars down the slope */}
- {[-1.15,-0.55,0.05,0.65,1.25].map((lx,i)=>(<Box key={i} p={[lx,0.98-i*0.17,0.98]} s={[0.62,0.16,0.1]} color="#ffffff" line={1} rot={[0,0,-0.28]}/>))}
+ {[-1.15,-0.55,0.05,0.65,1.25].map((lx,i)=>(<Box key={i} p={[lx,0.98-i*0.17,0.98]} s={[0.62,0.16,0.1]} color="#ffffff" line={1} rot={[0,0,-0.12]}/>))}
  {/* side swoosh-like speed stripe (generic) */}
  <CanvasPlane p={[0.1,-0.18,1.0]} s={[4.6,1.15]} px={[920,230]} draw={(c,W,H)=>{
    c.clearRect(0,0,W,H);c.fillStyle=accent;c.beginPath();
@@ -208,7 +211,7 @@ const S1=({t}:Ctx)=>{const bK=seg(t,5.04,5.49,Easing.out(Easing.back(1.7)));retu
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Tile p={[-3.4,6.35,-8.6]} label="NIKE FRI" value="$31.75" pct="-6.65%" up={false}/>
 <Tile p={[3.4,6.35,-8.6]} label="SINCE" value="2013" pct="13-YR LOW" up={false}/>
-<ShoeHero x={1.7} t={t} accent="#e5233a"/><Bull p={[-4.7,0,-3.4]} t={t} pose="down" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
+<ShoeHero x={1.7} t={t} s={1.22} accent="#e5233a"/><Bull p={[-4.7,0,-3.4]} t={t} pose="down" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 China + revenue payoff 7.61-17.43 */
 const K2: Key[] = [{t:7.61,pos:[2.2,4.8,17.6],look:[-0.3,4.3,-6],fov:60},{t:10.6,pos:[-2.4,3.9,15.4],look:[0.3,4.2,-6],fov:57},{t:13.6,pos:[1.8,5.5,14.8],look:[-0.2,4.5,-6],fov:56},{t:17.43,pos:[-1.4,4.3,15.8],look:[0,4.3,-6],fov:57}];
@@ -222,7 +225,7 @@ const S2=({t}:Ctx)=>{const aK=seg(t,7.61,8.06,Easing.out(Easing.back(1.7)));cons
 <Glow p={[0,11,-11]} r={7} color="#ffd36a" o={0.1}/>
 <Tile p={[-3.4,6.35,-8.6]} label="CHINA" value="$1.01B" pct="-29%" up={false}/>
 <Tile p={[3.4,6.35,-8.6]} label="REVENUE" value="$11.02B" pct="-11%" up={false}/>
-<ShoeHero x={-1.7} t={t} accent="#ff7a1a"/><Bull p={[4.7,0,-3.4]} t={t} pose="point" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<ShoeHero x={-1.7} t={t} s={1.22} accent="#ff7a1a"/><Bull p={[4.7,0,-3.4]} t={t} pose="point" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 net income + freeze 17.43-21.83 */
 const K3: Key[] = [{t:17.43,pos:[-2.2,4.7,17.6],look:[0.3,4.3,-6],fov:60},{t:19.4,pos:[2.5,5.3,15.6],look:[-0.3,4.4,-6],fov:57},{t:21.83,pos:[1.5,4.6,15.6],look:[0,4.3,-6],fov:57}];
@@ -235,7 +238,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,17.43,17.88,Easing.out(Easing.back(1.7)));co
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"HIRING FROZEN",s:92,c:"#8ae8ff"},{t:"TRAVEL CUT",s:92,c:"#f5f7fa"}]}/></group>:null}
 <Tile p={[-3.4,6.35,-8.6]} label="NET INCOME" value="-31%" pct="DROPPED" up={false}/>
 <Tile p={[3.4,6.35,-8.6]} label="NIKE" value="FREEZE" pct="HIRING" up={false}/>
-<ShoeHero x={1.7} t={t} accent="#38b6d9"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
+<ShoeHero x={1.7} t={t} s={1.22} accent="#38b6d9"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 question/NFA 21.83-28.46 — bull small left, NFA board big uncovered */
 const K4: Key[] = [{t:21.83,pos:[-1.8,4.7,17.8],look:[0.4,4.5,-6],fov:60},{t:25.77,pos:[0.6,4.4,16.2],look:[0.3,4.6,-6],fov:58},{t:28.46,pos:[0,4.3,15.2],look:[0.3,4.6,-6],fov:57}];
