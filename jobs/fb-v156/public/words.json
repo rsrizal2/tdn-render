@@ -1,0 +1,427 @@
+[
+ {
+  "word": "Lazio",
+  "start": 0.0,
+  "end": 0.55
+ },
+ {
+  "word": "just",
+  "start": 0.55,
+  "end": 0.73
+ },
+ {
+  "word": "scored",
+  "start": 0.73,
+  "end": 0.99
+ },
+ {
+  "word": "6",
+  "start": 0.99,
+  "end": 1.56
+ },
+ {
+  "word": "and",
+  "start": 1.56,
+  "end": 1.75
+ },
+ {
+  "word": "the",
+  "start": 1.75,
+  "end": 1.91
+ },
+ {
+  "word": "only",
+  "start": 1.91,
+  "end": 2.28
+ },
+ {
+  "word": "unbeaten",
+  "start": 2.28,
+  "end": 2.73
+ },
+ {
+  "word": "team",
+  "start": 2.73,
+  "end": 3.01
+ },
+ {
+  "word": "in",
+  "start": 3.01,
+  "end": 3.11
+ },
+ {
+  "word": "Europe's",
+  "start": 3.11,
+  "end": 3.43
+ },
+ {
+  "word": "top",
+  "start": 3.43,
+  "end": 3.76
+ },
+ {
+  "word": "five",
+  "start": 3.76,
+  "end": 4.06
+ },
+ {
+  "word": "leagues",
+  "start": 4.06,
+  "end": 4.44
+ },
+ {
+  "word": "still",
+  "start": 4.44,
+  "end": 4.93
+ },
+ {
+  "word": "will",
+  "start": 4.93,
+  "end": 5.14
+ },
+ {
+  "word": "not",
+  "start": 5.14,
+  "end": 5.5
+ },
+ {
+  "word": "lose",
+  "start": 5.5,
+  "end": 5.99
+ },
+ {
+  "word": "On",
+  "start": 5.99,
+  "end": 6.12
+ },
+ {
+  "word": "Friday",
+  "start": 6.12,
+  "end": 6.56
+ },
+ {
+  "word": "Lazio",
+  "start": 6.56,
+  "end": 6.96
+ },
+ {
+  "word": "beat",
+  "start": 6.96,
+  "end": 7.24
+ },
+ {
+  "word": "Frosinone",
+  "start": 7.24,
+  "end": 7.86
+ },
+ {
+  "word": "6-2",
+  "start": 7.86,
+  "end": 8.68
+ },
+ {
+  "word": "away",
+  "start": 8.68,
+  "end": 9.06
+ },
+ {
+  "word": "reaching",
+  "start": 9.18,
+  "end": 9.48
+ },
+ {
+  "word": "42",
+  "start": 9.48,
+  "end": 10.07
+ },
+ {
+  "word": "points",
+  "start": 10.07,
+  "end": 10.36
+ },
+ {
+  "word": "from",
+  "start": 10.36,
+  "end": 10.49
+ },
+ {
+  "word": "16",
+  "start": 10.49,
+  "end": 11.1
+ },
+ {
+  "word": "Serie",
+  "start": 11.1,
+  "end": 11.4
+ },
+ {
+  "word": "A",
+  "start": 11.4,
+  "end": 11.67
+ },
+ {
+  "word": "games",
+  "start": 11.67,
+  "end": 12.14
+ },
+ {
+  "word": "Fisayo",
+  "start": 12.14,
+  "end": 12.58
+ },
+ {
+  "word": "Dele-Bashiru",
+  "start": 12.58,
+  "end": 13.45
+ },
+ {
+  "word": "and",
+  "start": 13.45,
+  "end": 13.7
+ },
+ {
+  "word": "Gustav",
+  "start": 13.7,
+  "end": 14.05
+ },
+ {
+  "word": "Isaksen",
+  "start": 14.05,
+  "end": 14.6
+ },
+ {
+  "word": "struck",
+  "start": 14.6,
+  "end": 14.89
+ },
+ {
+  "word": "before",
+  "start": 14.89,
+  "end": 15.13
+ },
+ {
+  "word": "half-time",
+  "start": 15.13,
+  "end": 15.67
+ },
+ {
+  "word": "Then",
+  "start": 15.82,
+  "end": 16.13
+ },
+ {
+  "word": "Nicolo",
+  "start": 16.13,
+  "end": 16.47
+ },
+ {
+  "word": "Rovella",
+  "start": 16.47,
+  "end": 16.98
+ },
+ {
+  "word": "without",
+  "start": 17.16,
+  "end": 17.53
+ },
+ {
+  "word": "a",
+  "start": 17.53,
+  "end": 17.57
+ },
+ {
+  "word": "Lazio",
+  "start": 17.57,
+  "end": 18.0
+ },
+ {
+  "word": "goal",
+  "start": 18.0,
+  "end": 18.24
+ },
+ {
+  "word": "in",
+  "start": 18.24,
+  "end": 18.4
+ },
+ {
+  "word": "nearly",
+  "start": 18.4,
+  "end": 18.77
+ },
+ {
+  "word": "100",
+  "start": 18.77,
+  "end": 19.33
+ },
+ {
+  "word": "appearances",
+  "start": 19.33,
+  "end": 20.0
+ },
+ {
+  "word": "scored",
+  "start": 20.0,
+  "end": 20.31
+ },
+ {
+  "word": "twice",
+  "start": 20.31,
+  "end": 20.83
+ },
+ {
+  "word": "in",
+  "start": 20.83,
+  "end": 20.99
+ },
+ {
+  "word": "10",
+  "start": 20.99,
+  "end": 21.3
+ },
+ {
+  "word": "minutes",
+  "start": 21.3,
+  "end": 21.76
+ },
+ {
+  "word": "including",
+  "start": 21.76,
+  "end": 22.05
+ },
+ {
+  "word": "a",
+  "start": 22.05,
+  "end": 22.11
+ },
+ {
+  "word": "30-yard",
+  "start": 22.11,
+  "end": 22.85
+ },
+ {
+  "word": "thunderbolt",
+  "start": 22.85,
+  "end": 23.6
+ },
+ {
+  "word": "Mattia",
+  "start": 23.8,
+  "end": 24.13
+ },
+ {
+  "word": "Zaccagni",
+  "start": 24.13,
+  "end": 24.79
+ },
+ {
+  "word": "and",
+  "start": 24.79,
+  "end": 25.05
+ },
+ {
+  "word": "Davide",
+  "start": 25.05,
+  "end": 25.37
+ },
+ {
+  "word": "Frattesi",
+  "start": 25.37,
+  "end": 25.89
+ },
+ {
+  "word": "made",
+  "start": 25.89,
+  "end": 26.05
+ },
+ {
+  "word": "it",
+  "start": 26.05,
+  "end": 26.15
+ },
+ {
+  "word": "6",
+  "start": 26.15,
+  "end": 26.6
+ },
+ {
+  "word": "before",
+  "start": 26.6,
+  "end": 26.96
+ },
+ {
+  "word": "two",
+  "start": 26.96,
+  "end": 27.25
+ },
+ {
+  "word": "late",
+  "start": 27.25,
+  "end": 27.48
+ },
+ {
+  "word": "replies",
+  "start": 27.48,
+  "end": 28.08
+ },
+ {
+  "word": "13",
+  "start": 28.08,
+  "end": 28.55
+ },
+ {
+  "word": "wins",
+  "start": 28.55,
+  "end": 28.95
+ },
+ {
+  "word": "3",
+  "start": 28.95,
+  "end": 29.27
+ },
+ {
+  "word": "draws",
+  "start": 29.27,
+  "end": 29.73
+ },
+ {
+  "word": "zero",
+  "start": 29.73,
+  "end": 30.32
+ },
+ {
+  "word": "defeats",
+  "start": 30.32,
+  "end": 30.82
+ },
+ {
+  "word": "Are",
+  "start": 31.01,
+  "end": 31.11
+ },
+ {
+  "word": "Lazio",
+  "start": 31.11,
+  "end": 31.59
+ },
+ {
+  "word": "really",
+  "start": 31.59,
+  "end": 32.05
+ },
+ {
+  "word": "winning",
+  "start": 32.05,
+  "end": 32.46
+ },
+ {
+  "word": "Serie",
+  "start": 32.46,
+  "end": 32.75
+ },
+ {
+  "word": "A",
+  "start": 32.75,
+  "end": 33.19
+ }
+]
