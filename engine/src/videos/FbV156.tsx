@@ -20,6 +20,26 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   }} />
 );
 
+const Scene: React.FC<{ start: number; end: number; first?: boolean; trans?: Trans; bg: string; children: (c: Ctx) => React.ReactNode }> = ({ start, end, first, trans = "ghost", bg, children }) => {
+  const from = Math.round(start * FPS) - (first ? 0 : LEAD), dur = Math.round(end * FPS) - from + TAIL;
+  return <Sequence from={from} durationInFrames={dur} layout="none"><Inner from={from} first={first} trans={trans} bg={bg} children={children} /></Sequence>;
+};
+const Inner: React.FC<{ from: number; first?: boolean; trans: Trans; bg: string; children: (c: Ctx) => React.ReactNode }> = ({ from, first, trans, bg, children }) => {
+  const f = useCurrentFrame(), t = (f + from) / FPS;
+  const k = first ? 1 : clamp(f / (LEAD + 2)), ke = Easing.out(Easing.cubic)(k);
+  const sc = !first && trans === "zoom" ? lerp(1.35, 1, ke) : 1;
+  const tx = !first && trans === "whip" ? (1 - ke) * 720 : 0, blur = !first && trans === "whip" ? (1 - ke) * 14 : 0;
+  return (
+    <AbsoluteFill style={{ opacity: first || trans === "flash" || trans === "whip" ? 1 : k, transform: `translateX(${tx}px) scale(${sc})`, background: bg, filter: `saturate(1.18) contrast(1.07) brightness(1.02)${blur > 0.2 ? ` blur(${blur.toFixed(1)}px)` : ""}` }}>
+      <ThreeCanvas width={720} height={1280} camera={{ fov: 60, position: [0, 2, 8], near: 0.1, far: 200 }} gl={{ antialias: true }}>
+        <color attach="background" args={[bg]} />{children({ t, f })}
+      </ThreeCanvas>
+      {!first && trans === "flash" ? <AbsoluteFill style={{ background: "#fff", opacity: 1 - clamp(f / 7) }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+
 const lazio: Look = { skin: "#c98f5f", body: "#7ec8e8", outfit: "shirt", shirt: "#9fd8f2", hair: "short", hairColor: "#1c1c22", shoe: "#f5f7fa" };
 const lazio2: Look = { skin: "#e8b88a", body: "#7ec8e8", outfit: "shirt", shirt: "#9fd8f2", hair: "short", hairColor: "#3a2a1a", shoe: "#f5f7fa" };
 const frosi: Look = { skin: "#b97f4e", body: "#e8c832", outfit: "shirt", shirt: "#f2d84a", hair: "short", hairColor: "#14100c", shoe: "#24304f" };
