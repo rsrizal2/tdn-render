@@ -1,0 +1,977 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "legends",
+  "start": 0.22,
+  "end": 0.73
+ },
+ {
+  "word": "Four",
+  "start": 0.73,
+  "end": 1.1
+ },
+ {
+  "word": "minutes",
+  "start": 1.1,
+  "end": 1.49
+ },
+ {
+  "word": "Stephen",
+  "start": 1.64,
+  "end": 1.99
+ },
+ {
+  "word": "Curry",
+  "start": 1.99,
+  "end": 2.28
+ },
+ {
+  "word": "passed",
+  "start": 2.28,
+  "end": 2.57
+ },
+ {
+  "word": "them",
+  "start": 2.57,
+  "end": 2.71
+ },
+ {
+  "word": "both",
+  "start": 2.71,
+  "end": 3.06
+ },
+ {
+  "word": "in",
+  "start": 3.06,
+  "end": 3.17
+ },
+ {
+  "word": "one",
+  "start": 3.17,
+  "end": 3.48
+ },
+ {
+  "word": "night",
+  "start": 3.48,
+  "end": 3.79
+ },
+ {
+  "word": "Curry",
+  "start": 3.79,
+  "end": 4.19
+ },
+ {
+  "word": "returned",
+  "start": 4.19,
+  "end": 4.63
+ },
+ {
+  "word": "in",
+  "start": 4.63,
+  "end": 4.73
+ },
+ {
+  "word": "Toronto",
+  "start": 4.73,
+  "end": 5.29
+ },
+ {
+  "word": "after",
+  "start": 5.29,
+  "end": 5.52
+ },
+ {
+  "word": "missing",
+  "start": 5.52,
+  "end": 5.79
+ },
+ {
+  "word": "a",
+  "start": 5.79,
+  "end": 5.83
+ },
+ {
+  "word": "game",
+  "start": 5.83,
+  "end": 6.14
+ },
+ {
+  "word": "with",
+  "start": 6.14,
+  "end": 6.26
+ },
+ {
+  "word": "an",
+  "start": 6.26,
+  "end": 6.34
+ },
+ {
+  "word": "inflamed",
+  "start": 6.34,
+  "end": 6.84
+ },
+ {
+  "word": "right",
+  "start": 6.84,
+  "end": 7.06
+ },
+ {
+  "word": "elbow",
+  "start": 7.06,
+  "end": 7.46
+ },
+ {
+  "word": "and",
+  "start": 7.46,
+  "end": 7.89
+ },
+ {
+  "word": "for",
+  "start": 7.89,
+  "end": 8.0
+ },
+ {
+  "word": "the",
+  "start": 8.0,
+  "end": 8.06
+ },
+ {
+  "word": "first",
+  "start": 8.06,
+  "end": 8.33
+ },
+ {
+  "word": "half",
+  "start": 8.33,
+  "end": 8.62
+ },
+ {
+  "word": "he",
+  "start": 8.75,
+  "end": 8.85
+ },
+ {
+  "word": "did",
+  "start": 8.85,
+  "end": 9.01
+ },
+ {
+  "word": "not",
+  "start": 9.01,
+  "end": 9.32
+ },
+ {
+  "word": "score",
+  "start": 9.32,
+  "end": 9.65
+ },
+ {
+  "word": "one",
+  "start": 9.65,
+  "end": 10.15
+ },
+ {
+  "word": "point",
+  "start": 10.15,
+  "end": 10.7
+ },
+ {
+  "word": "Golden",
+  "start": 10.7,
+  "end": 10.98
+ },
+ {
+  "word": "State",
+  "start": 10.98,
+  "end": 11.25
+ },
+ {
+  "word": "fell",
+  "start": 11.25,
+  "end": 11.44
+ },
+ {
+  "word": "behind",
+  "start": 11.44,
+  "end": 11.79
+ },
+ {
+  "word": "thirteen",
+  "start": 11.79,
+  "end": 12.35
+ },
+ {
+  "word": "nothing",
+  "start": 12.35,
+  "end": 12.72
+ },
+ {
+  "word": "then",
+  "start": 12.72,
+  "end": 13.11
+ },
+ {
+  "word": "fought",
+  "start": 13.11,
+  "end": 13.4
+ },
+ {
+  "word": "back",
+  "start": 13.4,
+  "end": 13.63
+ },
+ {
+  "word": "without",
+  "start": 13.63,
+  "end": 13.95
+ },
+ {
+  "word": "him",
+  "start": 13.95,
+  "end": 14.16
+ },
+ {
+  "word": "But",
+  "start": 14.16,
+  "end": 14.42
+ },
+ {
+  "word": "history",
+  "start": 14.42,
+  "end": 14.94
+ },
+ {
+  "word": "was",
+  "start": 14.94,
+  "end": 15.09
+ },
+ {
+  "word": "waiting",
+  "start": 15.09,
+  "end": 15.49
+ },
+ {
+  "word": "thirteen",
+  "start": 15.49,
+  "end": 16.15
+ },
+ {
+  "word": "points",
+  "start": 16.15,
+  "end": 16.44
+ },
+ {
+  "word": "away",
+  "start": 16.44,
+  "end": 16.78
+ },
+ {
+  "word": "Curry",
+  "start": 17.05,
+  "end": 17.35
+ },
+ {
+  "word": "entered",
+  "start": 17.35,
+  "end": 17.65
+ },
+ {
+  "word": "with",
+  "start": 17.65,
+  "end": 17.86
+ },
+ {
+  "word": "twenty",
+  "start": 17.86,
+  "end": 18.25
+ },
+ {
+  "word": "six",
+  "start": 18.25,
+  "end": 18.51
+ },
+ {
+  "word": "thousand",
+  "start": 18.51,
+  "end": 18.95
+ },
+ {
+  "word": "nine",
+  "start": 18.95,
+  "end": 19.26
+ },
+ {
+  "word": "hundred",
+  "start": 19.26,
+  "end": 19.52
+ },
+ {
+  "word": "forty",
+  "start": 19.52,
+  "end": 19.89
+ },
+ {
+  "word": "career",
+  "start": 19.89,
+  "end": 20.24
+ },
+ {
+  "word": "points",
+  "start": 20.24,
+  "end": 20.77
+ },
+ {
+  "word": "six",
+  "start": 20.77,
+  "end": 21.14
+ },
+ {
+  "word": "behind",
+  "start": 21.14,
+  "end": 21.49
+ },
+ {
+  "word": "Hakeem",
+  "start": 21.49,
+  "end": 21.79
+ },
+ {
+  "word": "Olajuwon",
+  "start": 21.79,
+  "end": 22.39
+ },
+ {
+  "word": "and",
+  "start": 22.39,
+  "end": 22.76
+ },
+ {
+  "word": "twelve",
+  "start": 22.76,
+  "end": 23.23
+ },
+ {
+  "word": "behind",
+  "start": 23.23,
+  "end": 23.59
+ },
+ {
+  "word": "DeMar",
+  "start": 23.59,
+  "end": 23.89
+ },
+ {
+  "word": "DeRozan",
+  "start": 23.89,
+  "end": 24.57
+ },
+ {
+  "word": "DeRozan",
+  "start": 24.57,
+  "end": 25.08
+ },
+ {
+  "word": "had",
+  "start": 25.08,
+  "end": 25.29
+ },
+ {
+  "word": "passed",
+  "start": 25.29,
+  "end": 25.67
+ },
+ {
+  "word": "Olajuwon",
+  "start": 25.67,
+  "end": 26.22
+ },
+ {
+  "word": "one",
+  "start": 26.22,
+  "end": 26.57
+ },
+ {
+  "word": "day",
+  "start": 26.57,
+  "end": 26.77
+ },
+ {
+  "word": "earlier",
+  "start": 26.77,
+  "end": 27.33
+ },
+ {
+  "word": "His",
+  "start": 27.33,
+  "end": 27.47
+ },
+ {
+  "word": "stay",
+  "start": 27.47,
+  "end": 27.79
+ },
+ {
+  "word": "at",
+  "start": 27.79,
+  "end": 27.87
+ },
+ {
+  "word": "number",
+  "start": 27.87,
+  "end": 28.09
+ },
+ {
+  "word": "fifteen",
+  "start": 28.09,
+  "end": 28.63
+ },
+ {
+  "word": "lasted",
+  "start": 28.63,
+  "end": 29.01
+ },
+ {
+  "word": "less",
+  "start": 29.01,
+  "end": 29.4
+ },
+ {
+  "word": "than",
+  "start": 29.4,
+  "end": 29.53
+ },
+ {
+  "word": "twenty",
+  "start": 29.53,
+  "end": 29.85
+ },
+ {
+  "word": "four",
+  "start": 29.85,
+  "end": 30.08
+ },
+ {
+  "word": "hours",
+  "start": 30.08,
+  "end": 30.42
+ },
+ {
+  "word": "In",
+  "start": 30.6,
+  "end": 30.7
+ },
+ {
+  "word": "the",
+  "start": 30.7,
+  "end": 30.77
+ },
+ {
+  "word": "third",
+  "start": 30.77,
+  "end": 31.04
+ },
+ {
+  "word": "quarter",
+  "start": 31.04,
+  "end": 31.35
+ },
+ {
+  "word": "Curry",
+  "start": 31.35,
+  "end": 31.79
+ },
+ {
+  "word": "erupted",
+  "start": 31.79,
+  "end": 32.43
+ },
+ {
+  "word": "for",
+  "start": 32.43,
+  "end": 32.55
+ },
+ {
+  "word": "fourteen",
+  "start": 32.55,
+  "end": 33.13
+ },
+ {
+  "word": "points",
+  "start": 33.13,
+  "end": 33.53
+ },
+ {
+  "word": "A",
+  "start": 33.68,
+  "end": 33.75
+ },
+ {
+  "word": "twenty",
+  "start": 33.75,
+  "end": 34.1
+ },
+ {
+  "word": "five",
+  "start": 34.1,
+  "end": 34.35
+ },
+ {
+  "word": "foot",
+  "start": 34.35,
+  "end": 34.52
+ },
+ {
+  "word": "jumper",
+  "start": 34.52,
+  "end": 34.88
+ },
+ {
+  "word": "took",
+  "start": 34.88,
+  "end": 35.07
+ },
+ {
+  "word": "him",
+  "start": 35.07,
+  "end": 35.18
+ },
+ {
+  "word": "past",
+  "start": 35.18,
+  "end": 35.57
+ },
+ {
+  "word": "Olajuwon",
+  "start": 35.57,
+  "end": 36.19
+ },
+ {
+  "word": "About",
+  "start": 36.48,
+  "end": 36.67
+ },
+ {
+  "word": "four",
+  "start": 36.67,
+  "end": 36.95
+ },
+ {
+  "word": "minutes",
+  "start": 36.95,
+  "end": 37.19
+ },
+ {
+  "word": "later",
+  "start": 37.19,
+  "end": 37.64
+ },
+ {
+  "word": "a",
+  "start": 37.64,
+  "end": 37.73
+ },
+ {
+  "word": "thirty",
+  "start": 37.73,
+  "end": 38.11
+ },
+ {
+  "word": "two",
+  "start": 38.11,
+  "end": 38.28
+ },
+ {
+  "word": "footer",
+  "start": 38.28,
+  "end": 38.59
+ },
+ {
+  "word": "took",
+  "start": 38.59,
+  "end": 38.77
+ },
+ {
+  "word": "him",
+  "start": 38.77,
+  "end": 38.88
+ },
+ {
+  "word": "past",
+  "start": 38.88,
+  "end": 39.26
+ },
+ {
+  "word": "DeRozan",
+  "start": 39.26,
+  "end": 39.78
+ },
+ {
+  "word": "Two",
+  "start": 39.89,
+  "end": 40.14
+ },
+ {
+  "word": "icons",
+  "start": 40.14,
+  "end": 40.67
+ },
+ {
+  "word": "gone",
+  "start": 40.81,
+  "end": 41.18
+ },
+ {
+  "word": "in",
+  "start": 41.18,
+  "end": 41.33
+ },
+ {
+  "word": "one",
+  "start": 41.33,
+  "end": 41.77
+ },
+ {
+  "word": "quarter",
+  "start": 41.77,
+  "end": 42.2
+ },
+ {
+  "word": "Curry",
+  "start": 42.45,
+  "end": 42.71
+ },
+ {
+  "word": "finished",
+  "start": 42.71,
+  "end": 43.01
+ },
+ {
+  "word": "with",
+  "start": 43.01,
+  "end": 43.12
+ },
+ {
+  "word": "nineteen",
+  "start": 43.12,
+  "end": 43.76
+ },
+ {
+  "word": "points",
+  "start": 43.76,
+  "end": 44.12
+ },
+ {
+  "word": "all",
+  "start": 44.22,
+  "end": 44.53
+ },
+ {
+  "word": "after",
+  "start": 44.53,
+  "end": 44.81
+ },
+ {
+  "word": "halftime",
+  "start": 44.81,
+  "end": 45.32
+ },
+ {
+  "word": "and",
+  "start": 45.32,
+  "end": 45.77
+ },
+ {
+  "word": "twenty",
+  "start": 45.77,
+  "end": 46.15
+ },
+ {
+  "word": "six",
+  "start": 46.15,
+  "end": 46.43
+ },
+ {
+  "word": "thousand",
+  "start": 46.43,
+  "end": 46.89
+ },
+ {
+  "word": "nine",
+  "start": 46.89,
+  "end": 47.15
+ },
+ {
+  "word": "hundred",
+  "start": 47.15,
+  "end": 47.39
+ },
+ {
+  "word": "fifty",
+  "start": 47.39,
+  "end": 47.75
+ },
+ {
+  "word": "nine",
+  "start": 47.75,
+  "end": 48.12
+ },
+ {
+  "word": "career",
+  "start": 48.12,
+  "end": 48.46
+ },
+ {
+  "word": "points",
+  "start": 48.46,
+  "end": 48.92
+ },
+ {
+  "word": "fifteenth",
+  "start": 48.92,
+  "end": 49.53
+ },
+ {
+  "word": "in",
+  "start": 49.53,
+  "end": 49.64
+ },
+ {
+  "word": "NBA",
+  "start": 49.64,
+  "end": 50.04
+ },
+ {
+  "word": "history",
+  "start": 50.04,
+  "end": 50.47
+ },
+ {
+  "word": "Next",
+  "start": 50.62,
+  "end": 50.82
+ },
+ {
+  "word": "target",
+  "start": 50.82,
+  "end": 51.26
+ },
+ {
+  "word": "Russell",
+  "start": 51.26,
+  "end": 51.63
+ },
+ {
+  "word": "Westbrook",
+  "start": 51.63,
+  "end": 52.21
+ },
+ {
+  "word": "at",
+  "start": 52.21,
+  "end": 52.44
+ },
+ {
+  "word": "twenty",
+  "start": 52.44,
+  "end": 52.78
+ },
+ {
+  "word": "seven",
+  "start": 52.78,
+  "end": 53.09
+ },
+ {
+  "word": "thousand",
+  "start": 53.09,
+  "end": 53.49
+ },
+ {
+  "word": "one",
+  "start": 53.49,
+  "end": 53.73
+ },
+ {
+  "word": "hundred",
+  "start": 53.73,
+  "end": 53.97
+ },
+ {
+  "word": "seventy",
+  "start": 53.97,
+  "end": 54.31
+ },
+ {
+  "word": "six",
+  "start": 54.31,
+  "end": 54.64
+ },
+ {
+  "word": "But",
+  "start": 54.64,
+  "end": 55.07
+ },
+ {
+  "word": "Toronto",
+  "start": 55.07,
+  "end": 55.56
+ },
+ {
+  "word": "spoiled",
+  "start": 55.56,
+  "end": 56.01
+ },
+ {
+  "word": "the",
+  "start": 56.01,
+  "end": 56.07
+ },
+ {
+  "word": "party",
+  "start": 56.07,
+  "end": 56.5
+ },
+ {
+  "word": "winning",
+  "start": 56.5,
+  "end": 56.94
+ },
+ {
+  "word": "one",
+  "start": 56.94,
+  "end": 57.19
+ },
+ {
+  "word": "fifteen",
+  "start": 57.19,
+  "end": 57.73
+ },
+ {
+  "word": "to",
+  "start": 57.73,
+  "end": 57.82
+ },
+ {
+  "word": "one",
+  "start": 57.82,
+  "end": 58.15
+ },
+ {
+  "word": "twelve",
+  "start": 58.15,
+  "end": 58.59
+ },
+ {
+  "word": "Golden",
+  "start": 58.59,
+  "end": 58.96
+ },
+ {
+  "word": "State's",
+  "start": 58.96,
+  "end": 59.27
+ },
+ {
+  "word": "third",
+  "start": 59.27,
+  "end": 59.66
+ },
+ {
+  "word": "straight",
+  "start": 59.66,
+  "end": 59.97
+ },
+ {
+  "word": "loss",
+  "start": 59.97,
+  "end": 60.35
+ },
+ {
+  "word": "So",
+  "start": 60.51,
+  "end": 60.87
+ },
+ {
+  "word": "is",
+  "start": 60.87,
+  "end": 61.01
+ },
+ {
+  "word": "Curry",
+  "start": 61.01,
+  "end": 61.28
+ },
+ {
+  "word": "still",
+  "start": 61.28,
+  "end": 61.54
+ },
+ {
+  "word": "climbing",
+  "start": 61.54,
+  "end": 62.05
+ },
+ {
+  "word": "toward",
+  "start": 62.05,
+  "end": 62.23
+ },
+ {
+  "word": "the",
+  "start": 62.23,
+  "end": 62.29
+ },
+ {
+  "word": "top",
+  "start": 62.29,
+  "end": 62.54
+ },
+ {
+  "word": "ten",
+  "start": 62.54,
+  "end": 62.92
+ },
+ {
+  "word": "or",
+  "start": 62.92,
+  "end": 63.41
+ },
+ {
+  "word": "is",
+  "start": 63.41,
+  "end": 63.53
+ },
+ {
+  "word": "the",
+  "start": 63.53,
+  "end": 63.59
+ },
+ {
+  "word": "Warriors'",
+  "start": 63.59,
+  "end": 64.08
+ },
+ {
+  "word": "window",
+  "start": 64.08,
+  "end": 64.5
+ },
+ {
+  "word": "closing",
+  "start": 64.5,
+  "end": 64.99
+ },
+ {
+  "word": "around",
+  "start": 64.99,
+  "end": 65.32
+ },
+ {
+  "word": "him",
+  "start": 65.32,
+  "end": 65.54
+ }
+]

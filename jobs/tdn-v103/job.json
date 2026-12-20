@@ -1,0 +1,28 @@
+{
+ "composition": "TdnV103",
+ "durationInFrames": 1990,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v103",
+ "output": "tdn-103-26959-curry-passes-hakeem-and-derozan.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   270,
+   600,
+   900,
+   1080,
+   1410,
+   1800,
+   1975
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #103 \u2014 26,959: Curry Passes Hakeem and DeRozan in One Night (20 Dec 2026)",
+ "width": 720
+}
