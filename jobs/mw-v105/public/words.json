@@ -1,0 +1,407 @@
+[
+ {
+  "word": "Anthropic",
+  "start": 0.0,
+  "end": 0.52
+ },
+ {
+  "word": "just",
+  "start": 0.52,
+  "end": 0.7
+ },
+ {
+  "word": "jumped",
+  "start": 0.7,
+  "end": 1.01
+ },
+ {
+  "word": "twelve",
+  "start": 1.01,
+  "end": 1.41
+ },
+ {
+  "word": "point",
+  "start": 1.41,
+  "end": 1.65
+ },
+ {
+  "word": "seven",
+  "start": 1.65,
+  "end": 1.96
+ },
+ {
+  "word": "eight",
+  "start": 1.96,
+  "end": 2.15
+ },
+ {
+  "word": "percent",
+  "start": 2.15,
+  "end": 2.48
+ },
+ {
+  "word": "Friday",
+  "start": 2.48,
+  "end": 2.82
+ },
+ {
+  "word": "to",
+  "start": 2.82,
+  "end": 2.99
+ },
+ {
+  "word": "a",
+  "start": 2.99,
+  "end": 3.03
+ },
+ {
+  "word": "record",
+  "start": 3.03,
+  "end": 3.47
+ },
+ {
+  "word": "close",
+  "start": 3.47,
+  "end": 3.75
+ },
+ {
+  "word": "of",
+  "start": 3.75,
+  "end": 3.86
+ },
+ {
+  "word": "one",
+  "start": 3.86,
+  "end": 4.09
+ },
+ {
+  "word": "hundred",
+  "start": 4.09,
+  "end": 4.3
+ },
+ {
+  "word": "fifty",
+  "start": 4.3,
+  "end": 4.53
+ },
+ {
+  "word": "five",
+  "start": 4.53,
+  "end": 4.73
+ },
+ {
+  "word": "dollars",
+  "start": 4.73,
+  "end": 5.03
+ },
+ {
+  "word": "seven",
+  "start": 5.03,
+  "end": 5.34
+ },
+ {
+  "word": "cents",
+  "start": 5.34,
+  "end": 5.68
+ },
+ {
+  "word": "That",
+  "start": 5.83,
+  "end": 5.98
+ },
+ {
+  "word": "pushed",
+  "start": 5.98,
+  "end": 6.19
+ },
+ {
+  "word": "its",
+  "start": 6.19,
+  "end": 6.3
+ },
+ {
+  "word": "market",
+  "start": 6.3,
+  "end": 6.59
+ },
+ {
+  "word": "value",
+  "start": 6.59,
+  "end": 6.87
+ },
+ {
+  "word": "to",
+  "start": 6.87,
+  "end": 6.97
+ },
+ {
+  "word": "about",
+  "start": 6.97,
+  "end": 7.27
+ },
+ {
+  "word": "two",
+  "start": 7.27,
+  "end": 7.57
+ },
+ {
+  "word": "point",
+  "start": 7.57,
+  "end": 7.87
+ },
+ {
+  "word": "zero",
+  "start": 7.87,
+  "end": 8.22
+ },
+ {
+  "word": "seven",
+  "start": 8.22,
+  "end": 8.56
+ },
+ {
+  "word": "trillion",
+  "start": 8.56,
+  "end": 9.19
+ },
+ {
+  "word": "dollars",
+  "start": 9.19,
+  "end": 9.7
+ },
+ {
+  "word": "its",
+  "start": 9.7,
+  "end": 9.85
+ },
+ {
+  "word": "first",
+  "start": 9.85,
+  "end": 10.15
+ },
+ {
+  "word": "close",
+  "start": 10.15,
+  "end": 10.41
+ },
+ {
+  "word": "above",
+  "start": 10.41,
+  "end": 10.78
+ },
+ {
+  "word": "two",
+  "start": 10.78,
+  "end": 11.01
+ },
+ {
+  "word": "trillion",
+  "start": 11.01,
+  "end": 11.42
+ },
+ {
+  "word": "On",
+  "start": 11.59,
+  "end": 11.7
+ },
+ {
+  "word": "Monday",
+  "start": 11.7,
+  "end": 12.22
+ },
+ {
+  "word": "Anthropic",
+  "start": 12.22,
+  "end": 12.59
+ },
+ {
+  "word": "joins",
+  "start": 12.59,
+  "end": 12.86
+ },
+ {
+  "word": "the",
+  "start": 12.86,
+  "end": 13.04
+ },
+ {
+  "word": "Nasdaq",
+  "start": 13.04,
+  "end": 13.49
+ },
+ {
+  "word": "one",
+  "start": 13.49,
+  "end": 13.64
+ },
+ {
+  "word": "hundred",
+  "start": 13.64,
+  "end": 13.95
+ },
+ {
+  "word": "before",
+  "start": 13.95,
+  "end": 14.16
+ },
+ {
+  "word": "the",
+  "start": 14.16,
+  "end": 14.26
+ },
+ {
+  "word": "open",
+  "start": 14.26,
+  "end": 14.55
+ },
+ {
+  "word": "so",
+  "start": 14.55,
+  "end": 14.78
+ },
+ {
+  "word": "index",
+  "start": 14.91,
+  "end": 15.24
+ },
+ {
+  "word": "funds",
+  "start": 15.24,
+  "end": 15.46
+ },
+ {
+  "word": "tracking",
+  "start": 15.46,
+  "end": 15.85
+ },
+ {
+  "word": "it",
+  "start": 15.85,
+  "end": 15.96
+ },
+ {
+  "word": "must",
+  "start": 15.96,
+  "end": 16.4
+ },
+ {
+  "word": "add",
+  "start": 16.4,
+  "end": 16.57
+ },
+ {
+  "word": "the",
+  "start": 16.57,
+  "end": 16.64
+ },
+ {
+  "word": "stock",
+  "start": 16.64,
+  "end": 16.98
+ },
+ {
+  "word": "It",
+  "start": 16.98,
+  "end": 17.18
+ },
+ {
+  "word": "is",
+  "start": 17.18,
+  "end": 17.39
+ },
+ {
+  "word": "already",
+  "start": 17.39,
+  "end": 17.85
+ },
+ {
+  "word": "up",
+  "start": 17.85,
+  "end": 17.98
+ },
+ {
+  "word": "about",
+  "start": 17.98,
+  "end": 18.31
+ },
+ {
+  "word": "eighty",
+  "start": 18.31,
+  "end": 18.59
+ },
+ {
+  "word": "seven",
+  "start": 18.59,
+  "end": 18.93
+ },
+ {
+  "word": "percent",
+  "start": 18.93,
+  "end": 19.31
+ },
+ {
+  "word": "from",
+  "start": 19.31,
+  "end": 19.44
+ },
+ {
+  "word": "its",
+  "start": 19.44,
+  "end": 19.58
+ },
+ {
+  "word": "November",
+  "start": 19.58,
+  "end": 20.0
+ },
+ {
+  "word": "offering",
+  "start": 20.0,
+  "end": 20.32
+ },
+ {
+  "word": "price",
+  "start": 20.32,
+  "end": 20.69
+ },
+ {
+  "word": "AI",
+  "start": 20.87,
+  "end": 21.16
+ },
+ {
+  "word": "empire",
+  "start": 21.16,
+  "end": 21.75
+ },
+ {
+  "word": "or",
+  "start": 21.75,
+  "end": 22.15
+ },
+ {
+  "word": "index",
+  "start": 22.32,
+  "end": 22.67
+ },
+ {
+  "word": "squeeze",
+  "start": 22.67,
+  "end": 23.08
+ },
+ {
+  "word": "Not",
+  "start": 23.24,
+  "end": 23.59
+ },
+ {
+  "word": "financial",
+  "start": 23.59,
+  "end": 24.03
+ },
+ {
+  "word": "advice",
+  "start": 24.03,
+  "end": 24.54
+ }
+]
