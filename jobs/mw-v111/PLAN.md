@@ -1,0 +1,2 @@
+# MW #111 Oracle +24% five sessions vs -$24.4B FCF
+Bull host, hero AI server rack detailed panels/blinking lights, fg bars, mg bull/rack, bg boards, camera moves every scene, no board-only scene. S1 hook ORACLE +24%/IN FIVE SESSIONS then $120.46. S2 revenue +38% $22.1B then cloud infra +146% $10B (payoff middle). S3 twist FCF -$24.4B one quarter. S4 backlog bet. S5 cloud rocket or cash furnace, NFA board big uncovered bull small left. 819 frames 27.30s HQ-30 scale2 jpeg100 -> local Lanczos crf17.

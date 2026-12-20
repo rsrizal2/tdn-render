@@ -1,0 +1,422 @@
+[
+ {
+  "word": "Oracle",
+  "start": 0.0,
+  "end": 0.41
+ },
+ {
+  "word": "just",
+  "start": 0.41,
+  "end": 0.59
+ },
+ {
+  "word": "ripped",
+  "start": 0.59,
+  "end": 0.88
+ },
+ {
+  "word": "twenty",
+  "start": 0.88,
+  "end": 1.31
+ },
+ {
+  "word": "four",
+  "start": 1.31,
+  "end": 1.51
+ },
+ {
+  "word": "percent",
+  "start": 1.51,
+  "end": 1.94
+ },
+ {
+  "word": "in",
+  "start": 1.94,
+  "end": 2.04
+ },
+ {
+  "word": "five",
+  "start": 2.04,
+  "end": 2.39
+ },
+ {
+  "word": "sessions",
+  "start": 2.39,
+  "end": 2.84
+ },
+ {
+  "word": "to",
+  "start": 2.84,
+  "end": 3.04
+ },
+ {
+  "word": "one",
+  "start": 3.04,
+  "end": 3.27
+ },
+ {
+  "word": "hundred",
+  "start": 3.27,
+  "end": 3.48
+ },
+ {
+  "word": "twenty",
+  "start": 3.48,
+  "end": 3.72
+ },
+ {
+  "word": "dollars",
+  "start": 3.72,
+  "end": 4.02
+ },
+ {
+  "word": "forty",
+  "start": 4.02,
+  "end": 4.23
+ },
+ {
+  "word": "six",
+  "start": 4.23,
+  "end": 4.45
+ },
+ {
+  "word": "cents",
+  "start": 4.45,
+  "end": 4.68
+ },
+ {
+  "word": "Friday",
+  "start": 4.68,
+  "end": 4.92
+ },
+ {
+  "word": "Why",
+  "start": 5.18,
+  "end": 5.43
+ },
+ {
+  "word": "Revenue",
+  "start": 5.62,
+  "end": 5.9
+ },
+ {
+  "word": "jumped",
+  "start": 5.9,
+  "end": 6.15
+ },
+ {
+  "word": "thirty",
+  "start": 6.15,
+  "end": 6.59
+ },
+ {
+  "word": "eight",
+  "start": 6.59,
+  "end": 6.73
+ },
+ {
+  "word": "percent",
+  "start": 6.73,
+  "end": 7.18
+ },
+ {
+  "word": "to",
+  "start": 7.18,
+  "end": 7.39
+ },
+ {
+  "word": "twenty",
+  "start": 7.39,
+  "end": 7.74
+ },
+ {
+  "word": "two",
+  "start": 7.74,
+  "end": 7.93
+ },
+ {
+  "word": "point",
+  "start": 7.93,
+  "end": 8.17
+ },
+ {
+  "word": "one",
+  "start": 8.17,
+  "end": 8.38
+ },
+ {
+  "word": "billion",
+  "start": 8.38,
+  "end": 8.81
+ },
+ {
+  "word": "dollars",
+  "start": 8.81,
+  "end": 9.3
+ },
+ {
+  "word": "and",
+  "start": 9.3,
+  "end": 9.43
+ },
+ {
+  "word": "cloud",
+  "start": 9.43,
+  "end": 9.71
+ },
+ {
+  "word": "infrastructure",
+  "start": 9.71,
+  "end": 10.25
+ },
+ {
+  "word": "exploded",
+  "start": 10.25,
+  "end": 11.07
+ },
+ {
+  "word": "one",
+  "start": 11.07,
+  "end": 11.3
+ },
+ {
+  "word": "hundred",
+  "start": 11.3,
+  "end": 11.53
+ },
+ {
+  "word": "forty",
+  "start": 11.53,
+  "end": 11.86
+ },
+ {
+  "word": "six",
+  "start": 11.86,
+  "end": 12.06
+ },
+ {
+  "word": "percent",
+  "start": 12.06,
+  "end": 12.45
+ },
+ {
+  "word": "to",
+  "start": 12.45,
+  "end": 12.53
+ },
+ {
+  "word": "ten",
+  "start": 12.53,
+  "end": 12.94
+ },
+ {
+  "word": "billion",
+  "start": 12.94,
+  "end": 13.38
+ },
+ {
+  "word": "But",
+  "start": 13.38,
+  "end": 13.64
+ },
+ {
+  "word": "here",
+  "start": 13.64,
+  "end": 13.84
+ },
+ {
+  "word": "is",
+  "start": 13.84,
+  "end": 13.92
+ },
+ {
+  "word": "the",
+  "start": 13.92,
+  "end": 13.98
+ },
+ {
+  "word": "twist",
+  "start": 13.98,
+  "end": 14.41
+ },
+ {
+  "word": "building",
+  "start": 14.41,
+  "end": 14.84
+ },
+ {
+  "word": "those",
+  "start": 14.84,
+  "end": 15.05
+ },
+ {
+  "word": "AI",
+  "start": 15.05,
+  "end": 15.35
+ },
+ {
+  "word": "data",
+  "start": 15.35,
+  "end": 15.59
+ },
+ {
+  "word": "centers",
+  "start": 15.59,
+  "end": 15.93
+ },
+ {
+  "word": "burned",
+  "start": 15.93,
+  "end": 16.23
+ },
+ {
+  "word": "twenty",
+  "start": 16.23,
+  "end": 16.7
+ },
+ {
+  "word": "four",
+  "start": 16.7,
+  "end": 16.92
+ },
+ {
+  "word": "point",
+  "start": 16.92,
+  "end": 17.14
+ },
+ {
+  "word": "four",
+  "start": 17.14,
+  "end": 17.33
+ },
+ {
+  "word": "billion",
+  "start": 17.33,
+  "end": 17.84
+ },
+ {
+  "word": "dollars",
+  "start": 17.84,
+  "end": 18.19
+ },
+ {
+  "word": "in",
+  "start": 18.19,
+  "end": 18.28
+ },
+ {
+  "word": "free",
+  "start": 18.28,
+  "end": 18.51
+ },
+ {
+  "word": "cash",
+  "start": 18.51,
+  "end": 18.79
+ },
+ {
+  "word": "flow",
+  "start": 18.79,
+  "end": 19.02
+ },
+ {
+  "word": "in",
+  "start": 19.02,
+  "end": 19.19
+ },
+ {
+  "word": "one",
+  "start": 19.19,
+  "end": 19.53
+ },
+ {
+  "word": "quarter",
+  "start": 19.53,
+  "end": 19.84
+ },
+ {
+  "word": "alone",
+  "start": 19.84,
+  "end": 20.16
+ },
+ {
+  "word": "Investors",
+  "start": 20.33,
+  "end": 20.72
+ },
+ {
+  "word": "are",
+  "start": 20.72,
+  "end": 20.78
+ },
+ {
+  "word": "betting",
+  "start": 20.78,
+  "end": 21.07
+ },
+ {
+  "word": "the",
+  "start": 21.07,
+  "end": 21.18
+ },
+ {
+  "word": "backlog",
+  "start": 21.18,
+  "end": 21.74
+ },
+ {
+  "word": "pays",
+  "start": 21.74,
+  "end": 21.95
+ },
+ {
+  "word": "it",
+  "start": 21.95,
+  "end": 22.01
+ },
+ {
+  "word": "back",
+  "start": 22.01,
+  "end": 22.48
+ },
+ {
+  "word": "Cloud",
+  "start": 22.48,
+  "end": 22.74
+ },
+ {
+  "word": "rocket",
+  "start": 22.74,
+  "end": 23.16
+ },
+ {
+  "word": "or",
+  "start": 23.16,
+  "end": 23.52
+ },
+ {
+  "word": "cash",
+  "start": 23.52,
+  "end": 23.91
+ },
+ {
+  "word": "furnace",
+  "start": 23.91,
+  "end": 24.29
+ },
+ {
+  "word": "Not",
+  "start": 24.47,
+  "end": 24.73
+ },
+ {
+  "word": "financial",
+  "start": 24.73,
+  "end": 25.14
+ },
+ {
+  "word": "advice",
+  "start": 25.14,
+  "end": 25.57
+ }
+]
