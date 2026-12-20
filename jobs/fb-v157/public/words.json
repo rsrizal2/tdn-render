@@ -1,0 +1,402 @@
+[
+ {
+  "word": "47",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "word": "years",
+  "start": 0.54,
+  "end": 0.74
+ },
+ {
+  "word": "old",
+  "start": 0.74,
+  "end": 1.01
+ },
+ {
+  "word": "and",
+  "start": 1.01,
+  "end": 1.41
+ },
+ {
+  "word": "Andrei",
+  "start": 1.41,
+  "end": 1.78
+ },
+ {
+  "word": "Arlovski",
+  "start": 1.78,
+  "end": 2.38
+ },
+ {
+  "word": "may",
+  "start": 2.38,
+  "end": 2.66
+ },
+ {
+  "word": "have",
+  "start": 2.66,
+  "end": 2.8
+ },
+ {
+  "word": "been",
+  "start": 2.8,
+  "end": 2.94
+ },
+ {
+  "word": "robbed",
+  "start": 2.94,
+  "end": 3.37
+ },
+ {
+  "word": "by",
+  "start": 3.37,
+  "end": 3.49
+ },
+ {
+  "word": "one",
+  "start": 3.49,
+  "end": 3.8
+ },
+ {
+  "word": "point",
+  "start": 3.8,
+  "end": 4.28
+ },
+ {
+  "word": "In",
+  "start": 4.28,
+  "end": 4.4
+ },
+ {
+  "word": "Nashville",
+  "start": 4.4,
+  "end": 4.86
+ },
+ {
+  "word": "the",
+  "start": 4.86,
+  "end": 4.92
+ },
+ {
+  "word": "former",
+  "start": 4.92,
+  "end": 5.22
+ },
+ {
+  "word": "UFC",
+  "start": 5.22,
+  "end": 5.68
+ },
+ {
+  "word": "heavyweight",
+  "start": 5.68,
+  "end": 6.05
+ },
+ {
+  "word": "champion",
+  "start": 6.05,
+  "end": 6.47
+ },
+ {
+  "word": "lost",
+  "start": 6.47,
+  "end": 6.84
+ },
+ {
+  "word": "a",
+  "start": 6.84,
+  "end": 6.99
+ },
+ {
+  "word": "split",
+  "start": 6.99,
+  "end": 7.45
+ },
+ {
+  "word": "decision",
+  "start": 7.45,
+  "end": 7.91
+ },
+ {
+  "word": "to",
+  "start": 7.91,
+  "end": 8.01
+ },
+ {
+  "word": "Chase",
+  "start": 8.01,
+  "end": 8.33
+ },
+ {
+  "word": "DeMoor",
+  "start": 8.33,
+  "end": 8.72
+ },
+ {
+  "word": "76-74",
+  "start": 8.88,
+  "end": 10.23
+ },
+ {
+  "word": "76-74",
+  "start": 10.23,
+  "end": 11.57
+ },
+ {
+  "word": "74-76",
+  "start": 11.57,
+  "end": 12.72
+ },
+ {
+  "word": "In",
+  "start": 12.88,
+  "end": 12.99
+ },
+ {
+  "word": "round",
+  "start": 12.99,
+  "end": 13.22
+ },
+ {
+  "word": "two",
+  "start": 13.22,
+  "end": 13.59
+ },
+ {
+  "word": "Arlovski",
+  "start": 13.59,
+  "end": 14.06
+ },
+ {
+  "word": "rocked",
+  "start": 14.06,
+  "end": 14.56
+ },
+ {
+  "word": "DeMoor",
+  "start": 14.56,
+  "end": 14.9
+ },
+ {
+  "word": "into",
+  "start": 14.9,
+  "end": 15.06
+ },
+ {
+  "word": "the",
+  "start": 15.06,
+  "end": 15.13
+ },
+ {
+  "word": "ropes",
+  "start": 15.13,
+  "end": 15.54
+ },
+ {
+  "word": "where",
+  "start": 15.54,
+  "end": 15.78
+ },
+ {
+  "word": "the",
+  "start": 15.78,
+  "end": 15.88
+ },
+ {
+  "word": "ropes",
+  "start": 15.88,
+  "end": 16.12
+ },
+ {
+  "word": "held",
+  "start": 16.12,
+  "end": 16.31
+ },
+ {
+  "word": "him",
+  "start": 16.31,
+  "end": 16.43
+ },
+ {
+  "word": "up",
+  "start": 16.43,
+  "end": 16.76
+ },
+ {
+  "word": "No",
+  "start": 16.76,
+  "end": 16.96
+ },
+ {
+  "word": "knockdown",
+  "start": 16.96,
+  "end": 17.46
+ },
+ {
+  "word": "was",
+  "start": 17.46,
+  "end": 17.59
+ },
+ {
+  "word": "called",
+  "start": 17.59,
+  "end": 18.02
+ },
+ {
+  "word": "Instead",
+  "start": 18.02,
+  "end": 18.48
+ },
+ {
+  "word": "Arlovski",
+  "start": 18.48,
+  "end": 18.97
+ },
+ {
+  "word": "was",
+  "start": 18.97,
+  "end": 19.14
+ },
+ {
+  "word": "docked",
+  "start": 19.14,
+  "end": 19.54
+ },
+ {
+  "word": "a",
+  "start": 19.54,
+  "end": 19.59
+ },
+ {
+  "word": "point",
+  "start": 19.59,
+  "end": 20.02
+ },
+ {
+  "word": "for",
+  "start": 20.02,
+  "end": 20.11
+ },
+ {
+  "word": "punching",
+  "start": 20.11,
+  "end": 20.62
+ },
+ {
+  "word": "after",
+  "start": 20.62,
+  "end": 20.84
+ },
+ {
+  "word": "the",
+  "start": 20.84,
+  "end": 20.9
+ },
+ {
+  "word": "referee",
+  "start": 20.9,
+  "end": 21.3
+ },
+ {
+  "word": "stepped",
+  "start": 21.3,
+  "end": 21.6
+ },
+ {
+  "word": "in",
+  "start": 21.6,
+  "end": 21.94
+ },
+ {
+  "word": "DeMoor",
+  "start": 21.94,
+  "end": 22.25
+ },
+ {
+  "word": "kept",
+  "start": 22.25,
+  "end": 22.58
+ },
+ {
+  "word": "his",
+  "start": 22.58,
+  "end": 22.72
+ },
+ {
+  "word": "Misfits",
+  "start": 22.72,
+  "end": 23.16
+ },
+ {
+  "word": "belt",
+  "start": 23.16,
+  "end": 23.54
+ },
+ {
+  "word": "then",
+  "start": 23.54,
+  "end": 23.91
+ },
+ {
+  "word": "said",
+  "start": 23.91,
+  "end": 24.1
+ },
+ {
+  "word": "he",
+  "start": 24.1,
+  "end": 24.18
+ },
+ {
+  "word": "will",
+  "start": 24.18,
+  "end": 24.3
+ },
+ {
+  "word": "vacate",
+  "start": 24.3,
+  "end": 24.79
+ },
+ {
+  "word": "it",
+  "start": 24.79,
+  "end": 24.95
+ },
+ {
+  "word": "and",
+  "start": 24.95,
+  "end": 25.15
+ },
+ {
+  "word": "turn",
+  "start": 25.15,
+  "end": 25.36
+ },
+ {
+  "word": "pro",
+  "start": 25.36,
+  "end": 25.9
+ },
+ {
+  "word": "Robbed",
+  "start": 25.9,
+  "end": 26.28
+ },
+ {
+  "word": "or",
+  "start": 26.28,
+  "end": 26.52
+ },
+ {
+  "word": "beaten",
+  "start": 26.52,
+  "end": 26.91
+ },
+ {
+  "word": "fair",
+  "start": 26.91,
+  "end": 27.35
+ }
+]
