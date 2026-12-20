@@ -113,7 +113,7 @@ const S1 = ({ t, f }: Ctx) => {
     <IdleBall x={1.5} />
     {t < 3.9 ? <group position={[0, 13.6, -11]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}><Board p={[0, 0, 0]} w={13.4} bg="#0b1430" frame="#ffc72c" lines={[{ t: "26,959 CURRY", s: 112, c: "#ffc72c" }, { t: "2 LEGENDS IN 4 MINUTES", s: 66, c: "#ffffff" }]} /></group> : null}
     {t >= 3.9 && t < 8.4 ? <Board p={[0, 13.2, -11]} w={12.6} bg="#101828" frame="#25f4ee" lines={[{ t: "TORONTO RETURN", s: 84, c: "#8ae8ff" }, { t: "SORE RIGHT ELBOW", s: 72, c: "#ffffff" }]} /> : null}
-    {sK > 0.02 ? <group position={[0, 11.4, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="SCORELESS FIRST HALF" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 11.2, -9.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="SCORELESS FIRST HALF" /></group> : null}
   </>);
 };
 /* S2 10.7-23.89 13-0 hole, history 13 away, entered 26,940 */
@@ -145,7 +145,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[5.0, 0, -2.6]} h={3.9} look={curry} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [-0.9, 0.4], lookX: -0.5 }} />
     {Array.from({ length: 12 }).map((_, i) => { const a = (i / 12) * Math.PI * 2; return <Ball key={i} p={[Math.cos(a) * 1.7, 9.6 + Math.sin(a) * 1.7, -8.8]} r={0.22} color="#ffd36a" ink={0.02} />; })}
     {bK > 0.02 && t < 27.6 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#1a0d2e" frame="#b18cff" lines={[{ t: "DeROZAN PASSED HAKEEM", s: 68, c: "#d8c9ff" }, { t: "ONE DAY EARLIER", s: 78, c: "#ffffff" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.8]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.8} text="No. 15 FOR UNDER 24 HOURS" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 11.2, -9.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.8} text="No. 15 FOR UNDER 24 HOURS" /></group> : null}
   </>);
 };
 /* S4 30.6-42.45 third-quarter eruption: 25ft past Hakeem, 32ft past DeRozan */
@@ -163,7 +163,7 @@ const S4 = ({ t, f }: Ctx) => {
     {bK > 0.02 && t < 33.7 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0b1430" frame="#ffc72c" lines={[{ t: "3RD QUARTER", s: 84, c: "#8ae8ff" }, { t: "CURRY ERUPTS: 14 PTS", s: 72, c: "#ffc72c" }]} /></group> : null}
     {t >= 33.7 && t < 36.6 ? <Board p={[0, 13.4, -11]} w={12.8} bg="#0b1430" frame="#ffc72c" lines={[{ t: "25-FOOTER", s: 100, c: "#ffc72c" }, { t: "PAST HAKEEM!", s: 80, c: "#ffffff" }]} /> : null}
     {t >= 36.6 && t < 39.9 ? <Board p={[0, 13.4, -11]} w={12.8} bg="#0b1430" frame="#ffc72c" lines={[{ t: "32-FOOTER", s: 100, c: "#ffc72c" }, { t: "PAST DeROZAN!", s: 80, c: "#ffffff" }]} /> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.4} text="TWO ICONS, GONE" color="#ffc72c" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 11.2, -9.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.4} text="TWO ICONS, GONE" color="#ffc72c" /></group> : null}
   </>);
 };
 /* S5 42.45-54.64 payoff 19 / 26,959 15th / next Westbrook */
