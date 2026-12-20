@@ -138,11 +138,67 @@ const Shares=({x=1.4,z=-4.6,s=1}:{x?:number;z?:number;s?:number})=>(<group posit
 
 
 
+
+/* HQ hero: giant detailed Micron memory chip on PCB, gold pins/traces, slow yaw+bob */
+const ChipHero=({x=1.6,z=-4.2,t=0,s=1,accent="#2fd46a"}:{x?:number;z?:number;t?:number;s?:number;accent?:string})=>{
+ const yaw=Math.sin(t*0.55)*0.34, bob=Math.sin(t*1.6)*0.14;
+ const pins=[-1.8,-1.2,-0.6,0,0.6,1.2,1.8];
+ return(<group position={[x,2.75+bob,z]} rotation={[0.06,yaw,Math.sin(t*0.8)*0.03]} scale={[s,s,s]}>
+ {/* contact shadow + glow ring */}
+ <Cyl p={[0,-2.62,0.3]} rt={2.9} h={0.06} color="#000000" line={0}/>
+ <Glow p={[0,0,-0.9]} r={3.6} color={accent} o={0.16}/>
+ {/* PCB substrate with procedural traces */}
+ <Box p={[0,0,-0.32]} s={[5.3,4.5,0.28]} color="#0d4d33" line={3}/>
+ <CanvasPlane p={[0,0,-0.16]} s={[5.1,4.3]} px={[1024,864]} draw={(c,W,H)=>{
+   c.fillStyle="#0d5c3d";c.fillRect(0,0,W,H);
+   c.strokeStyle="#d8b84a";c.lineWidth=7;
+   for(let i=0;i<26;i++){const y=40+i*32;c.beginPath();c.moveTo(0,y);c.lineTo(W*0.28,y);c.lineTo(W*0.42,y+((i%3)-1)*46);c.lineTo(W,y+((i%3)-1)*46);c.stroke();}
+   c.fillStyle="#f2d06b";for(let i=0;i<70;i++){c.beginPath();c.arc((i*149)%W,(i*211)%H,9,0,7);c.fill();}
+   c.strokeStyle="rgba(255,255,255,.55)";c.lineWidth=4;c.strokeRect(26,26,W-52,H-52);
+ }}/>
+ {/* gold edge pins */}
+ {pins.map((v,i)=>(<React.Fragment key={i}>
+   <Box p={[v,2.42,-0.2]} s={[0.34,0.5,0.18]} color="#e8c85a" line={1}/>
+   <Box p={[v,-2.42,-0.2]} s={[0.34,0.5,0.18]} color="#e8c85a" line={1}/>
+   <Box p={[-2.82,v*0.92,-0.2]} s={[0.5,0.34,0.18]} color="#e8c85a" line={1}/>
+   <Box p={[2.82,v*0.92,-0.2]} s={[0.5,0.34,0.18]} color="#e8c85a" line={1}/>
+ </React.Fragment>))}
+ {/* chip package + die window + markings */}
+ <Box p={[0,0,0.18]} s={[3.7,3.1,0.62]} color="#141a26" line={4}/>
+ <Box p={[0,0.18,0.52]} s={[2.5,1.9,0.1]} color="#1d2a44" line={2}/>
+ <CanvasPlane p={[0,0.18,0.6]} s={[2.4,1.8]} px={[720,540]} draw={(c,W,H)=>{
+   const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#274b8f");g.addColorStop(0.5,"#101c38");g.addColorStop(1,"#3a2a7a");
+   c.fillStyle=g;c.fillRect(0,0,W,H);
+   c.strokeStyle="rgba(138,232,255,.8)";c.lineWidth=5;
+   for(let i=0;i<9;i++){c.beginPath();c.moveTo(40+i*80,30);c.lineTo(40+i*80,H-30);c.stroke();c.beginPath();c.moveTo(30,40+i*58);c.lineTo(W-30,40+i*58);c.stroke();}
+   c.fillStyle="#ffffff";c.textAlign="center";c.textBaseline="middle";
+   c.font="900 118px Inter, Arial";c.fillText("MICRON",W/2,H/2-58);
+   c.fillStyle="#8ae8ff";c.font="900 64px Inter, Arial";c.fillText("HBM MEMORY",W/2,H/2+52);
+ }}/>
+ <CanvasPlane p={[0,-1.28,0.52]} s={[3.3,0.55]} px={[900,150]} draw={(c,W,H)=>{
+   c.clearRect(0,0,W,H);c.fillStyle="#ffd36a";c.textAlign="center";c.textBaseline="middle";
+   c.font="900 82px Inter, Arial";c.fillText("MU  •  $63.61B RECORD",W/2,H/2);
+ }}/>
+ {/* corner screws */}
+ {[[-2.35,1.95],[2.35,1.95],[-2.35,-1.95],[2.35,-1.95]].map(([cx,cy],i)=>(
+   <Cyl key={i} p={[cx,cy,-0.05]} rt={0.17} h={0.16} color="#c9d4e8" line={1} rot={[Math.PI/2,0,0]}/>))}
+ </group>);};
+/* background circuit wall panels for depth */
+const CircuitWall=({accent="#38b6d9"}:{accent?:string})=>(<>
+ {[-8.6,8.6].map((x,i)=>(<CanvasPlane key={i} p={[x,6.4,-11.6]} s={[5.6,10.5]} px={[448,840]} draw={(c,W,H)=>{
+   c.fillStyle="#0c1626";c.fillRect(0,0,W,H);c.strokeStyle=accent;c.globalAlpha=0.55;c.lineWidth=6;
+   for(let j=0;j<14;j++){const y=50+j*58;c.beginPath();c.moveTo(20,y);c.lineTo(W*0.45,y);c.lineTo(W*0.62,y+((j%3)-1)*70);c.lineTo(W-20,y+((j%3)-1)*70);c.stroke();}
+   c.globalAlpha=1;c.fillStyle="#ffd36a";for(let j=0;j<36;j++){c.beginPath();c.arc((j*173)%W,(j*257)%H,8,0,7);c.fill();}
+ }}/>))}
+ <Box p={[-6.1,6.4,-11.4]} s={[0.16,11.5,0.16]} color={accent} line={0}/>
+ <Box p={[6.1,6.4,-11.4]} s={[0.16,11.5,0.16]} color={accent} line={0}/>
+</>);
+
 /* S1 hook+record+EPS 0-13.03 */
-const K1: Key[] = [{t:0,pos:[0,4.4,17.6],look:[0,4.2,-6],fov:60},{t:13.03,pos:[0,4.2,15.8],look:[0,4.2,-6],fov:57}];
+const K1: Key[] = [{t:0,pos:[0,4.6,18.2],look:[0,4.4,-6],fov:60},{t:3.2,pos:[-2.6,5.2,16.4],look:[0.4,4.4,-6],fov:58},{t:6.4,pos:[2.4,4.0,15.2],look:[-0.3,4.3,-6],fov:57},{t:9.6,pos:[-2.0,5.4,14.6],look:[0.3,4.5,-6],fov:56},{t:13.03,pos:[1.6,4.3,15.4],look:[0,4.3,-6],fov:57}];
 const S1=({t}:Ctx)=>{const aK=seg(t,6.17,6.62,Easing.out(Easing.back(1.7)));const bK=seg(t,9.14,9.59,Easing.out(Easing.back(1.7)));return(<>
 <Cam t={t} keys={K1} impacts={[[0.15,0.1],[6.3,0.09],[9.3,0.1]]}/><Lights warm="#d8e6ff"/>
-<Floor kind="tile" a="#1c1410" b="#140e0a" unit={2.4} w={60} d={56}/>
+<Floor kind="tile" a="#2c2016" b="#1e150e" unit={2.4} w={60} d={56}/><CircuitWall accent="#e5233a"/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#2a1a12" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — MICRON" bg="#101828" fg="#ffd36a" size={160} frame="#c9a227"/>
 {t<6.17?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"MICRON RECORD $63.61B",s:80,c:"#2fd46a"},{t:"STOCK -6.22%",s:96,c:"#ff5a4c"}]}/>:null}
@@ -151,13 +207,13 @@ const S1=({t}:Ctx)=>{const aK=seg(t,6.17,6.62,Easing.out(Easing.back(1.7)));cons
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Tile p={[-3.4,5.6,-8.6]} label="RECORD Q1" value="$63.61B" pct="+366% YOY" up={true}/>
 <Tile p={[3.4,5.6,-8.6]} label="FRIDAY CLOSE" value="-6.22%" pct="$806.37" up={false}/>
-<Shares x={1.4}/><Bull p={[-4.55,0,-3.6]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
+<ChipHero x={1.7} t={t} accent="#2fd46a"/><Bull p={[-4.7,0,-3.4]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 close/intraday 13.03-19.77 */
-const K2: Key[] = [{t:13.03,pos:[0,4.4,17.4],look:[0,4.2,-6],fov:60},{t:19.77,pos:[0,4.2,15.6],look:[0,4.2,-6],fov:57}];
+const K2: Key[] = [{t:13.03,pos:[2.2,4.8,17.6],look:[-0.3,4.3,-6],fov:60},{t:15.6,pos:[-2.4,3.9,15.4],look:[0.3,4.2,-6],fov:57},{t:17.9,pos:[1.8,5.5,14.8],look:[-0.2,4.5,-6],fov:56},{t:19.77,pos:[-1.4,4.3,15.8],look:[0,4.3,-6],fov:57}];
 const S2=({t}:Ctx)=>{const aK=seg(t,13.03,13.48,Easing.out(Easing.back(1.7)));const bK=seg(t,17.77,18.22,Easing.out(Easing.back(1.7)));return(<>
 <Cam t={t} keys={K2} impacts={[[13.2,0.1],[17.9,0.1]]}/><Lights warm="#ffe9c4"/>
-<Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
+<Floor kind="tile" a="#33241a" b="#241a10" unit={2.4} w={60} d={52}/><CircuitWall accent="#c9a227"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="RECORD, THEN RED" bg="#101828" fg="#ffd36a" size={190} frame="#c9a227"/>
 {aK>0.02&&t<17.77?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"CLOSED $806.37",s:96,c:"#ffd36a"},{t:"DOWN $53.44 FRIDAY",s:80,c:"#ff5a4c"}]}/></group>:null}
@@ -165,13 +221,13 @@ const S2=({t}:Ctx)=>{const aK=seg(t,13.03,13.48,Easing.out(Easing.back(1.7)));co
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Tile p={[-3.4,5.6,-8.6]} label="CLOSE" value="$806.37" pct="-$53.44" up={false}/>
 <Tile p={[3.4,5.6,-8.6]} label="INTRADAY" value="-11%+" pct="PLUNGE" up={false}/>
-<Shares x={-1.4} s={1.15}/><Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<ChipHero x={-1.7} t={t} accent="#e5233a"/><Bull p={[4.7,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 guidance/export-China 19.77-27.15 */
-const K3: Key[] = [{t:19.77,pos:[0,4.4,17.4],look:[0,4.2,-6],fov:60},{t:27.15,pos:[0,4.2,15.4],look:[0,4.2,-6],fov:57}];
+const K3: Key[] = [{t:19.77,pos:[-2.2,4.7,17.6],look:[0.3,4.3,-6],fov:60},{t:22.5,pos:[2.5,5.3,15.6],look:[-0.3,4.4,-6],fov:57},{t:24.6,pos:[-2.0,3.9,14.9],look:[0.2,4.2,-6],fov:56},{t:27.15,pos:[1.5,4.6,15.6],look:[0,4.3,-6],fov:57}];
 const S3=({t}:Ctx)=>{const aK=seg(t,19.77,20.22,Easing.out(Easing.back(1.7)));const bK=seg(t,22.49,22.94,Easing.out(Easing.back(1.7)));const cK=seg(t,24.48,24.93,Easing.out(Easing.back(1.7)));return(<>
 <Cam t={t} keys={K3} impacts={[[19.9,0.09],[22.6,0.1],[24.6,0.09]]}/><Lights warm="#cfd8ff"/>
-<Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
+<Floor kind="tile" a="#1a2740" b="#121e33" unit={2.4} w={60} d={52}/><CircuitWall accent="#38b6d9"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="NOT ENOUGH?" bg="#101828" fg="#8ae8ff" size={210} frame="#38b6d9"/>
 {aK>0.02&&t<22.49?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"GUIDANCE ~$68B",s:96,c:"#f5f7fa"},{t:"BARELY BEAT CONSENSUS",s:68,c:"#ffd36a"}]}/></group>:null}
@@ -179,13 +235,13 @@ const S3=({t}:Ctx)=>{const aK=seg(t,19.77,20.22,Easing.out(Easing.back(1.7)));co
 {cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"EXPORT CONTROLS +",s:80,c:"#f5f7fa"},{t:"WEAK CHINA DEMAND",s:80,c:"#ff5a4c"}]}/></group>:null}
 <Tile p={[-3.4,5.6,-8.6]} label="GUIDANCE" value="~$68B" pct="VS $67.64B" up={true}/>
 <Tile p={[3.4,5.6,-8.6]} label="HOPES" value=">$70B" pct="MISSED" up={false}/>
-<Shares x={1.4}/><Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
+<ChipHero x={1.7} t={t} accent="#38b6d9"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 question/NFA 27.15-32.23 — bull small left, NFA board big uncovered */
-const K4: Key[] = [{t:27.15,pos:[0,4.4,17.6],look:[0,4.3,-6],fov:60},{t:32.23,pos:[0,4.2,15.6],look:[0,4.3,-6],fov:57}];
+const K4: Key[] = [{t:27.15,pos:[-1.8,4.7,17.8],look:[0.4,4.5,-6],fov:60},{t:29.4,pos:[0.6,4.4,16.2],look:[0.3,4.6,-6],fov:58},{t:32.23,pos:[0,4.3,15.2],look:[0.3,4.6,-6],fov:57}];
 const S4=({t}:Ctx)=>{const qK=seg(t,27.15,27.6,Easing.out(Easing.back(1.7)));const nK=seg(t,29.37,29.77,Easing.out(Easing.back(1.7)));return(<>
 <Cam t={t} keys={K4} impacts={[[27.3,0.08],[29.5,0.09]]}/><Lights warm="#ffe9c4"/>
-<Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
+<Floor kind="tile" a="#1a2740" b="#121e33" unit={2.4} w={60} d={52}/><CircuitWall accent="#c9a227"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 {qK>0.02&&t<29.37?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={14.5} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"BOOM OVER,",s:96,c:"#ff5a4c"},{t:"OR EXPECTATIONS",s:80,c:"#ffd36a"},{t:"TOO HIGH?",s:96,c:"#2fd46a"}]}/></group>:null}
 {(qK>0.02&&t<29.37)?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
