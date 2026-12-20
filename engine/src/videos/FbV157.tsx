@@ -64,7 +64,7 @@ const Ring = ({ sag = 0 }: { sag?: number }) => (<>
   <Floor kind="plank" a="#241a38" b="#1c142c" unit={2.2} w={58} d={48} />
   <Box p={[0, 0.35, -2.6]} s={[15.5, 0.7, 11]} color="#3a4a72" line={1} />
   <Box p={[0, 0.72, -2.6]} s={[14.6, 0.06, 10.1]} color="#8fa3c8" line={0} />
-  <Ball p={[0, 0.78, -2.6]} r={2.6} color="#c0392b" s={[1, 0.04, 1]} />
+  <Ball p={[0, 0.78, -2.6]} r={1.9} color="#c0392b" s={[1, 0.04, 1]} />
   {[[-7.2,-7.4],[7.2,-7.4],[-7.2,2.2],[7.2,2.2]].map(([x,z],i) => <group key={i}>
     <Cyl p={[x, 2.6, z]} rt={0.22} h={3.8} color={i%2 ? "#24304f" : "#c0392b"} line={1} />
     <Box p={[x, 3.9, z]} s={[0.85, 1.5, 0.85]} color={i%2 ? "#2a3a5e" : "#e0483e"} line={1} />
@@ -93,8 +93,8 @@ const Glove = ({ p, c = "#e0483e", bob = 0 }: { p: V3; c?: string; bob?: number 
     <Box p={[0, -1.15, 0]} s={[1.15, 0.65, 1.15]} color="#f5f7fa" line={1} />
   </group>
 );
-const B = ({ k, frame, lines, y = 10.9 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.9} bg="#160f26" frame={frame} lines={lines} /></group> : null;
+const B = ({ k, frame, lines, y = 10.35 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.0} bg="#160f26" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number, x0 = 0, x1 = 0): Key[] => [{ t: a, pos: [x0, 4.8, 11.8], look: [0, 4.4, -6], fov: 60 }, { t: b, pos: [x1, 4.3, 10.0], look: [0, 4.4, -6], fov: 57 }];
 
@@ -110,7 +110,7 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(4.28, 12.72, 1.8, -0.8)} impacts={[[4.4, 0.09], [8.85, 0.1]]} /><Lights warm="#e8f2ff" />
   <Ring /><Arena />
-  <Belt p={[3.9, 1.9, 1.4]} spin={Math.sin(t * 1.4) * 0.35} />
+  <Belt p={[3.1, 1.7, 0.8]} spin={Math.sin(t * 1.4) * 0.35} />
   <Person p={[-2.0, 0.75, -2.2]} h={5.4} look={arlov} f={f} pose={{ mood: "nerv", arms: "down", lookX: 0.4 }} />
   <Person p={[1.5, 0.75, -2.6]} h={5.0} look={demoor} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.4 }} />
   {t < 8.85 ? <B k={pop(t, 4.35)} frame="#3a6ad8" lines={[{ t: "NASHVILLE", s: 96, c: "#9fd8f2" }, { t: "SPLIT DECISION LOSS", s: 72, c: "#f5f7fa" }]} /> : null}
@@ -121,7 +121,7 @@ const S3 = ({ t, f }: Ctx) => {
   return (<>
   <Cam t={t} keys={K(12.72, 18.02, -2.0, 1.2)} impacts={[[12.85, 0.1], [14.05, 0.13], [17.55, 0.1]]} /><Lights warm="#fff2c4" />
   <Ring sag={lean * 0.45} /><Arena />
-  <Glove p={[lerp(-4.2, -0.6, lean), 3.1, 0.6]} bob={Math.sin(t * 4) * 0.12} />
+  <Glove p={[lerp(-4.6, -2.2, lean), 3.4, -0.4]} bob={Math.sin(t * 4) * 0.12} />
   <Person p={[-2.7, 0.75, -2.4]} h={5.4} look={arlov} f={f} pose={{ mood: "grin", arms: "point", armK: 1, lookX: 0.4 }} />
   <group position={[lerp(1.6, 3.4, lean), 0.75, -4.6]} rotation={[lean * -0.28, 0, lean * 0.18]}>
     <Person p={[0, 0, 0]} h={5.0} look={demoor} f={f} pose={{ mood: "nerv", arms: "down", lookX: -0.4 }} />
@@ -140,7 +140,7 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.94, 25.9, -1.6, 0.8)} impacts={[[22.05, 0.09], [24.4, 0.1]]} /><Lights warm="#e8f2ff" />
   <Ring /><Arena />
-  <Belt p={[0, 6.4, -4.4]} spin={Math.sin(t * 1.2) * 0.3} />
+  <Belt p={[0, 6.0, -3.6]} spin={Math.sin(t * 1.2) * 0.3} />
   <Person p={[-2.6, 0.75, -2.4]} h={5.4} look={arlov} f={f} pose={{ mood: "nerv", arms: "down", lookX: 0.3 }} />
   <Person p={[2.2, 0.75, -2.4]} h={5.1} look={demoor} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.3 }} />
   {t < 24.4 ? <B k={pop(t, 22.0)} frame="#ffd36a" lines={[{ t: "DEMOOR KEPT", s: 88, c: "#f5f7fa" }, { t: "THE MISFITS BELT", s: 80, c: "#ffd36a" }]} /> : null}
