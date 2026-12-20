@@ -16,4 +16,4 @@ const cands = (() => {
   return list;
 })();
 const found = cands.find((p) => p && fs.existsSync(p)); if (found) Config.setBrowserExecutable(found);
-Config.setVideoImageFormat("jpeg"); Config.setJpegQuality(92);
+Config.setVideoImageFormat("jpeg"); Config.setJpegQuality(100) // HQ-30: intermediate frames near-lossless (was 92);
