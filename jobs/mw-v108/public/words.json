@@ -1,0 +1,467 @@
+[
+ {
+  "word": "Ether",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "rocketed",
+  "start": 0.33,
+  "end": 0.98
+ },
+ {
+  "word": "eight",
+  "start": 0.98,
+  "end": 1.14
+ },
+ {
+  "word": "point",
+  "start": 1.14,
+  "end": 1.4
+ },
+ {
+  "word": "five",
+  "start": 1.4,
+  "end": 1.68
+ },
+ {
+  "word": "percent",
+  "start": 1.68,
+  "end": 2.04
+ },
+ {
+  "word": "Saturday",
+  "start": 2.04,
+  "end": 2.48
+ },
+ {
+  "word": "to",
+  "start": 2.48,
+  "end": 2.74
+ },
+ {
+  "word": "one",
+  "start": 2.74,
+  "end": 2.98
+ },
+ {
+  "word": "thousand",
+  "start": 2.98,
+  "end": 3.31
+ },
+ {
+  "word": "five",
+  "start": 3.31,
+  "end": 3.52
+ },
+ {
+  "word": "hundred",
+  "start": 3.52,
+  "end": 3.71
+ },
+ {
+  "word": "sixty",
+  "start": 3.71,
+  "end": 3.95
+ },
+ {
+  "word": "five",
+  "start": 3.95,
+  "end": 4.16
+ },
+ {
+  "word": "dollars",
+  "start": 4.16,
+  "end": 4.62
+ },
+ {
+  "word": "as",
+  "start": 4.62,
+  "end": 5.01
+ },
+ {
+  "word": "three",
+  "start": 5.01,
+  "end": 5.25
+ },
+ {
+  "word": "hundred",
+  "start": 5.25,
+  "end": 5.46
+ },
+ {
+  "word": "thirteen",
+  "start": 5.46,
+  "end": 5.95
+ },
+ {
+  "word": "million",
+  "start": 5.95,
+  "end": 6.37
+ },
+ {
+  "word": "dollars",
+  "start": 6.37,
+  "end": 6.74
+ },
+ {
+  "word": "in",
+  "start": 6.74,
+  "end": 6.83
+ },
+ {
+  "word": "Bitcoin",
+  "start": 6.83,
+  "end": 7.33
+ },
+ {
+  "word": "and",
+  "start": 7.33,
+  "end": 7.42
+ },
+ {
+  "word": "Ether",
+  "start": 7.42,
+  "end": 7.7
+ },
+ {
+  "word": "shorts",
+  "start": 7.7,
+  "end": 8.01
+ },
+ {
+  "word": "got",
+  "start": 8.01,
+  "end": 8.23
+ },
+ {
+  "word": "wiped",
+  "start": 8.23,
+  "end": 8.65
+ },
+ {
+  "word": "out",
+  "start": 8.65,
+  "end": 8.98
+ },
+ {
+  "word": "Ether",
+  "start": 8.98,
+  "end": 9.21
+ },
+ {
+  "word": "shorts",
+  "start": 9.21,
+  "end": 9.49
+ },
+ {
+  "word": "alone",
+  "start": 9.49,
+  "end": 9.94
+ },
+ {
+  "word": "lost",
+  "start": 9.94,
+  "end": 10.33
+ },
+ {
+  "word": "one",
+  "start": 10.33,
+  "end": 10.62
+ },
+ {
+  "word": "hundred",
+  "start": 10.62,
+  "end": 10.86
+ },
+ {
+  "word": "forty",
+  "start": 10.86,
+  "end": 11.15
+ },
+ {
+  "word": "one",
+  "start": 11.15,
+  "end": 11.35
+ },
+ {
+  "word": "point",
+  "start": 11.35,
+  "end": 11.66
+ },
+ {
+  "word": "eight",
+  "start": 11.66,
+  "end": 11.85
+ },
+ {
+  "word": "million",
+  "start": 11.85,
+  "end": 12.34
+ },
+ {
+  "word": "eighty",
+  "start": 12.34,
+  "end": 12.72
+ },
+ {
+  "word": "five",
+  "start": 12.72,
+  "end": 12.99
+ },
+ {
+  "word": "percent",
+  "start": 12.99,
+  "end": 13.36
+ },
+ {
+  "word": "of",
+  "start": 13.36,
+  "end": 13.44
+ },
+ {
+  "word": "its",
+  "start": 13.44,
+  "end": 13.54
+ },
+ {
+  "word": "liquidations",
+  "start": 13.54,
+  "end": 14.14
+ },
+ {
+  "word": "Solana",
+  "start": 14.28,
+  "end": 14.66
+ },
+ {
+  "word": "climbed",
+  "start": 14.66,
+  "end": 15.08
+ },
+ {
+  "word": "nine",
+  "start": 15.08,
+  "end": 15.42
+ },
+ {
+  "word": "point",
+  "start": 15.42,
+  "end": 15.7
+ },
+ {
+  "word": "four",
+  "start": 15.7,
+  "end": 15.93
+ },
+ {
+  "word": "eight",
+  "start": 15.93,
+  "end": 16.12
+ },
+ {
+  "word": "percent",
+  "start": 16.12,
+  "end": 16.52
+ },
+ {
+  "word": "to",
+  "start": 16.52,
+  "end": 16.71
+ },
+ {
+  "word": "sixty",
+  "start": 16.71,
+  "end": 17.04
+ },
+ {
+  "word": "dollars",
+  "start": 17.04,
+  "end": 17.35
+ },
+ {
+  "word": "ten",
+  "start": 17.35,
+  "end": 17.54
+ },
+ {
+  "word": "cents",
+  "start": 17.54,
+  "end": 17.89
+ },
+ {
+  "word": "Dogecoin",
+  "start": 17.89,
+  "end": 18.63
+ },
+ {
+  "word": "jumped",
+  "start": 18.63,
+  "end": 18.91
+ },
+ {
+  "word": "nine",
+  "start": 18.91,
+  "end": 19.23
+ },
+ {
+  "word": "point",
+  "start": 19.23,
+  "end": 19.47
+ },
+ {
+  "word": "nine",
+  "start": 19.47,
+  "end": 19.81
+ },
+ {
+  "word": "percent",
+  "start": 19.81,
+  "end": 20.16
+ },
+ {
+  "word": "past",
+  "start": 20.16,
+  "end": 20.42
+ },
+ {
+  "word": "five",
+  "start": 20.42,
+  "end": 20.7
+ },
+ {
+  "word": "cents",
+  "start": 20.7,
+  "end": 21.06
+ },
+ {
+  "word": "But",
+  "start": 21.06,
+  "end": 21.51
+ },
+ {
+  "word": "Sunday",
+  "start": 21.51,
+  "end": 21.83
+ },
+ {
+  "word": "cooled",
+  "start": 21.83,
+  "end": 22.32
+ },
+ {
+  "word": "Ether",
+  "start": 22.32,
+  "end": 22.61
+ },
+ {
+  "word": "eased",
+  "start": 22.61,
+  "end": 22.99
+ },
+ {
+  "word": "near",
+  "start": 22.99,
+  "end": 23.31
+ },
+ {
+  "word": "one",
+  "start": 23.31,
+  "end": 23.58
+ },
+ {
+  "word": "thousand",
+  "start": 23.58,
+  "end": 23.91
+ },
+ {
+  "word": "five",
+  "start": 23.91,
+  "end": 24.1
+ },
+ {
+  "word": "hundred",
+  "start": 24.1,
+  "end": 24.3
+ },
+ {
+  "word": "fifty",
+  "start": 24.3,
+  "end": 24.53
+ },
+ {
+  "word": "dollars",
+  "start": 24.53,
+  "end": 25.09
+ },
+ {
+  "word": "Solana",
+  "start": 25.09,
+  "end": 25.49
+ },
+ {
+  "word": "slipped",
+  "start": 25.49,
+  "end": 25.86
+ },
+ {
+  "word": "below",
+  "start": 25.86,
+  "end": 26.11
+ },
+ {
+  "word": "sixty",
+  "start": 26.11,
+  "end": 26.6
+ },
+ {
+  "word": "Altcoin",
+  "start": 26.78,
+  "end": 27.16
+ },
+ {
+  "word": "season",
+  "start": 27.16,
+  "end": 27.45
+ },
+ {
+  "word": "starting",
+  "start": 27.45,
+  "end": 27.91
+ },
+ {
+  "word": "or",
+  "start": 27.91,
+  "end": 28.18
+ },
+ {
+  "word": "dead",
+  "start": 28.18,
+  "end": 28.53
+ },
+ {
+  "word": "cat",
+  "start": 28.53,
+  "end": 28.75
+ },
+ {
+  "word": "bounce",
+  "start": 28.75,
+  "end": 29.13
+ },
+ {
+  "word": "Not",
+  "start": 29.26,
+  "end": 29.46
+ },
+ {
+  "word": "financial",
+  "start": 29.46,
+  "end": 29.87
+ },
+ {
+  "word": "advice",
+  "start": 29.87,
+  "end": 30.33
+ }
+]
