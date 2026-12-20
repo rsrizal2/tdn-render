@@ -201,15 +201,15 @@ const S1 = ({ t, f }: Ctx) => {
     {[-5.4, -2.7, 2.7, 5.4].map((x, i) => <Bomb key={x} p={[x, 1.15, -7.6]} s={0.62} rotZ={-0.12 + (i % 2) * 0.1} color="#333f24" />)}
     <Shadow p={[0, 0.02, -4.6]} r={3.4} />
     <Bomb p={[-0.7, 5.6 + bob, -4.6]} s={1.18} rotZ={-0.52 + Math.sin(t * 1.3) * 0.05} label="2,000 LB" />
-    {wK > 0.02 ? <group position={[3.9, 8.6, -5.2]} scale={[wK, wK, 1]}><Warhead p={[0, 0, 0]} s={0.85} rotZ={-0.95} /></group> : null}
-    <ClockHero p={[-4.6, 9.3, -6.2]} t={t} r={1.55} />
-    <Person p={[-4.9, 0, -2.2]} h={3.7} look={official} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: 0.5 }} />
-    <Person p={[4.9, 0, -2.2]} h={3.7} look={meeks} f={f} pose={{ mood: "worry", arms: "up", armK: 0.8, lookX: -0.5 }} />
+    {wK > 0.02 ? <group position={[4.1, 8.2, -5.2]} scale={[wK, wK, 1]}><Warhead p={[0, 0, 0]} s={0.85} rotZ={-0.95} /></group> : null}
+    <ClockHero p={[-4.9, 8.7, -6.2]} t={t} r={1.35} />
+    <Person p={[-4.2, 0, -1.7]} h={3.9} look={official} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: 0.5 }} />
+    <Person p={[4.2, 0, -1.7]} h={3.9} look={meeks} f={f} pose={{ mood: "worry", arms: "up", armK: 0.8, lookX: -0.5 }} />
     <group position={[0, 13.7, -11]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}>
       <Board p={[0, 0, 0]} w={13.6} bg="#1a050a" frame="#e5233a" lines={[{ t: "40,000 BOMBS", s: 128, c: "#ffd36a" }, { t: "15-DAY CLOCK", s: 92, c: "#ffffff" }]} />
     </group>
-    {t >= 1.17 && t < 3.62 ? <Stamp p={[0, 10.9, -9.4]} w={10.6} text="20,000 WARHEADS" color="#ffb03a" /> : null}
-    {t >= 3.62 ? <Stamp p={[0, 10.9, -9.4]} w={11.2} text="CONGRESS: 15 DAYS" /> : null}
+    {t >= 1.17 && t < 3.62 ? <Stamp p={[0, 10.05, -9.4]} w={10.2} text="20,000 WARHEADS" color="#ffb03a" /> : null}
+    {t >= 3.62 ? <Stamp p={[0, 10.05, -9.4]} w={10.8} text="CONGRESS: 15 DAYS" /> : null}
   </>);
 };
 /* S2 5.95-12.45 Dec 18 notified, nearly $7B for Israel */
@@ -231,8 +231,8 @@ const S2 = ({ t, f }: Ctx) => {
         c.fillStyle = "#e5233a"; c.font = "900 72px Inter, Arial"; c.fillText("DEC 18", W / 2, H - 112);
       }} />
     </group>
-    <Person p={[-5.1, 0, -2.2]} h={3.8} look={official} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.9, 0.55], lookX: 0.5 }} />
-    <Person p={[5.3, 0, -2.4]} h={3.7} look={shaheen} f={f} pose={{ mood: "worry", arms: "chest", armK: 0.8, lookX: -0.5 }} />
+    <Person p={[-4.3, 0, -1.7]} h={4.0} look={official} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.9, 0.55], lookX: 0.5 }} />
+    <Person p={[4.3, 0, -1.9]} h={3.9} look={shaheen} f={f} pose={{ mood: "worry", arms: "chest", armK: 0.8, lookX: -0.5 }} />
     {t < 9.2 ? <Board p={[0, 13.6, -11]} w={13.0} bg="#0b1430" frame="#25f4ee" lines={[{ t: "DECEMBER 18", s: 96, c: "#8ae8ff" }, { t: "CONGRESS NOTIFIED", s: 72, c: "#ffffff" }]} /> : null}
     {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.4} bg="#0b1430" frame="#ffd36a" lines={[{ t: "NEARLY $7 BILLION", s: 92, c: "#ffd36a" }, { t: "OFFENSIVE WEAPONS FOR ISRAEL", s: 54, c: "#ffffff" }]} /></group> : null}
   </>);
@@ -257,7 +257,7 @@ const S3 = ({ t, f }: Ctx) => {
       <Sign p={[0, 4.35, 0.62]} s={[3.3, 0.85]} text="BUNKER" bg="#101828" fg="#ffb03a" size={110} frame="#ffb03a" />
       {crack > 0.05 ? <Glow p={[0, 2.4, 0.9]} r={1.7} color="#ffb03a" o={0.55 * crack} /> : null}
     </group>
-    <Warhead p={[lerp(0.6, 3.3, seg(t, 18.2, 19.35, Easing.in(Easing.cubic))), lerp(7.6, 3.1, seg(t, 18.2, 19.35, Easing.in(Easing.cubic))), -4.9]} s={0.95} rotZ={-0.72} />
+    {t >= 18.1 ? <Warhead p={[lerp(0.6, 3.3, seg(t, 18.2, 19.35, Easing.in(Easing.cubic))), lerp(7.6, 3.1, seg(t, 18.2, 19.35, Easing.in(Easing.cubic))), -4.9]} s={0.95} rotZ={-0.72} /> : null}
     <Person p={[0.2, 0, -2.1]} h={3.8} look={official} f={f} pose={{ mood: t < 19.1 ? "grin" : "shock", arms: t < 19.1 ? "up" : "head", armK: 0.9 }} />
     {t < 16.6 ? <Board p={[0, 13.6, -11]} w={13.2} bg="#141f0a" frame="#ffd36a" lines={[{ t: "BIGGEST PACKAGE", s: 80, c: "#ffffff" }, { t: "$2.8 BILLION", s: 104, c: "#ffd36a" }]} /> : null}
     {sK > 0.02 && t < 18.35 ? <group position={[0, 12.9, -10.4]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="2,000-POUND BOMBS" color="#ffb03a" /></group> : null}
@@ -278,7 +278,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[4.9, 0.55, -5.4]} s={[2.0, 1.1, 2.0]} color="#333842" />
     <Interceptor p={[4.9, lerp(3.6, 9.8, launch), -5.4]} s={0.92} flame={t > 25.0 ? 1 : 0.25} />
     {launch > 0.05 ? [0, 1, 2, 3].map((i) => <Ball key={i} p={[4.9 + Math.sin(i * 2.2) * 0.4, lerp(3.6, 9.8, launch) - 3.4 - i * 1.05, -5.6]} r={0.55 + i * 0.16} color="#c9d4e2" ink={0.03} />) : null}
-    <Person p={[-5.0, 0, -2.2]} h={3.8} look={official} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.85, 0.7], lookX: 0.5 }} />
+    <Person p={[-4.2, 0, -1.7]} h={4.0} look={official} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.85, 0.7], lookX: 0.5 }} />
     {t < 24.75 ? <Board p={[0, 13.6, -11]} w={13.2} bg="#081c2e" frame="#25c8ee" lines={[{ t: "BOEING GUIDED MUNITIONS", s: 62, c: "#8ae8ff" }, { t: "$3.2 BILLION", s: 104, c: "#ffd36a" }]} /> : null}
     {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.2} bg="#081c2e" frame="#e5233a" lines={[{ t: "INTERCEPTOR MISSILES", s: 68, c: "#ffffff" }, { t: "ABOUT $1 BILLION", s: 88, c: "#ffd36a" }]} /></group> : null}
   </>);
@@ -297,8 +297,8 @@ const S5 = ({ t, f }: Ctx) => {
     <group position={[-1.8, 3.05, -6.0]} scale={[pop(28.5), pop(28.5), 1]}><Crate p={[0, 0, 0]} s={1.1} label="EL SALV." /></group>
     <group position={[2.0, 3.05, -6.3]} scale={[pop(28.9), pop(28.9), 1]}><Crate p={[0, 0, 0]} s={1.1} label="+ MORE" /></group>
     <Bomb p={[0.1, 5.6 + Math.sin(t * 2) * 0.18, -5.6]} s={0.92} rotZ={-0.4} label="13 SALES" />
-    <Person p={[-5.2, 0, -2.2]} h={3.8} look={official} f={f} pose={{ mood: "grin", arms: "up", armK: 0.9, lookX: 0.5 }} />
-    <Person p={[5.2, 0, -2.2]} h={3.7} look={shaheen} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: -0.5 }} />
+    <Person p={[-4.3, 0, -1.7]} h={4.0} look={official} f={f} pose={{ mood: "grin", arms: "up", armK: 0.9, lookX: 0.5 }} />
+    <Person p={[4.3, 0, -1.7]} h={3.9} look={shaheen} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: -0.5 }} />
     {t < 29.3 ? <Board p={[0, 13.6, -11]} w={13.0} bg="#1a0d2e" frame="#b18cff" lines={[{ t: "PART OF", s: 72, c: "#d8c9ff" }, { t: "13 PROPOSED SALES", s: 84, c: "#ffffff" }]} /> : null}
     {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.4} bg="#1a0d2e" frame="#ffd36a" lines={[{ t: "NEARLY $7.8 BILLION", s: 86, c: "#ffd36a" }, { t: "ACROSS 4 COUNTRIES", s: 72, c: "#ffffff" }]} /></group> : null}
   </>);
@@ -314,16 +314,16 @@ const S6 = ({ t, f }: Ctx) => {
     <Backdrop wall="#3a1020" floorA="#5c2c3a" floorB="#4a222e" glow="#e5233a" />
     <Capitol p={[0, 0.1, -8.6]} s={0.72} />
     <group position={[shake, 0, 0]}>
-      <Bomb p={[0, 5.9 + Math.sin(t * 1.7) * 0.14, -5.0]} s={1.05} rotZ={-0.3} label="$2.8B" />
+      <Bomb p={[0, 7.3 + Math.sin(t * 1.7) * 0.14, -5.0]} s={1.05} rotZ={-0.3} label="$2.8B" />
       {/* chain across the bomb */}
-      {Array.from({ length: 9 }).map((_, i) => <Ball key={i} p={[-3.6 + i * 0.9, 6.55 - Math.sin((i / 8) * Math.PI) * 0.55, -4.05]} r={0.21} color="#c9d1e2" ink={0.03} />)}
-      <Box p={[0, 5.35, -3.95]} s={[0.95, 1.15, 0.34]} color="#ffd36a" />
-      <Cyl p={[0, 6.15, -3.95]} rt={0.34} h={0.18} color="#8a96b8" rot={[Math.PI / 2, 0, 0]} line={2} />
+      {Array.from({ length: 9 }).map((_, i) => <Ball key={i} p={[-3.6 + i * 0.9, 7.95 - Math.sin((i / 8) * Math.PI) * 0.55, -4.05]} r={0.21} color="#c9d1e2" ink={0.03} />)}
+      <Box p={[0, 6.75, -3.95]} s={[0.95, 1.15, 0.34]} color="#ffd36a" />
+      <Cyl p={[0, 7.55, -3.95]} rt={0.34} h={0.18} color="#8a96b8" rot={[Math.PI / 2, 0, 0]} line={2} />
     </group>
-    <Person p={[-4.6, 0, -2.3]} h={4.0} look={shaheen} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [-0.9, 0.62], lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.3]} h={4.0} look={meeks} f={f} pose={{ mood: "angry", arms: "chest", armK: 0.9, lookX: -0.5 }} />
-    <Sign p={[-4.6, 4.85, -2.6]} s={[3.6, 0.8]} text="SHAHEEN" bg="#101828" fg="#ffffff" size={104} frame="#e5233a" />
-    <Sign p={[4.6, 4.85, -2.6]} s={[3.6, 0.8]} text="MEEKS" bg="#101828" fg="#ffffff" size={104} frame="#e5233a" />
+    <Person p={[-4.1, 0, -1.8]} h={4.1} look={shaheen} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [-0.9, 0.62], lookX: 0.5 }} />
+    <Person p={[4.1, 0, -1.8]} h={4.1} look={meeks} f={f} pose={{ mood: "angry", arms: "chest", armK: 0.9, lookX: -0.5 }} />
+    <Sign p={[-4.1, 5.0, -2.4]} s={[3.3, 0.8]} text="SHAHEEN" bg="#101828" fg="#ffffff" size={104} frame="#e5233a" />
+    <Sign p={[4.1, 5.0, -2.4]} s={[3.3, 0.8]} text="MEEKS" bg="#101828" fg="#ffffff" size={104} frame="#e5233a" />
     {t < 38.55 ? <Board p={[0, 13.6, -11]} w={13.4} bg="#2e0d18" frame="#e5233a" lines={[{ t: "TWO TOP DEMOCRATS", s: 76, c: "#ffffff" }, { t: "HELD THE BOMB PACKAGE", s: 68, c: "#ff8a9a" }]} /> : null}
     {hK > 0.02 && t < 40.2 ? <group position={[0, 12.7, -10.2]} scale={[hK, hK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="HOLD SINCE SEPTEMBER" /></group> : null}
     {pK > 0.02 && t < 43.4 ? <group position={[0, 13.6, -11]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={13.2} bg="#2e0d18" frame="#ffb03a" lines={[{ t: "\"PREMATURE\"", s: 104, c: "#ffb03a" }, { t: "BLOWS THROUGH THEIR HOLDS", s: 56, c: "#ffffff" }]} /></group> : null}
@@ -341,7 +341,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Backdrop wall="#14265c" floorA="#2c3a5c" floorB="#22304e" glow="#ffd36a" />
     <CalendarHero p={[0, 6.1, -6.4]} daysLeft={daysLeft} markDay={markDay} />
-    <ClockHero p={[-5.2, 10.6, -6.8]} t={t} r={1.25} />
+    <ClockHero p={[-5.7, 8.9, -6.8]} t={t} r={1.1} />
     <Person p={[lerp(-4.7, -7.6, walk), 0, -2.3]} h={3.8} look={official} f={f} pose={{ mood: "grin", arms: "shrug", armK: 0.85, lookX: 0.4, speed: walk > 0.02 && walk < 0.98 ? 0.8 : 0, walk: t * 3.4 }} />
     <Person p={[lerp(4.7, 7.6, walk), 0, -2.3]} h={3.7} look={meeks} f={f} pose={{ mood: "worry", arms: "shrug", armK: 0.85, lookX: -0.4, flip: true, speed: walk > 0.02 && walk < 0.98 ? 0.8 : 0, walk: t * 3.4 }} />
     <Box p={[lerp(-3.7, -6.6, walk), 0.55, -2.0]} s={[1.05, 1.1, 0.42]} color="#7a4a2a" />
@@ -367,12 +367,12 @@ const S8 = ({ t, f }: Ctx) => {
     <Box p={[5.6, 4.6, -6.6]} s={[0.55, 8.6, 0.5]} color="#333842" />
     {[2.5, 3.3, 4.1, 4.9].map((x) => <Box key={x} p={[x, lerp(10.6, 4.6, gate), -6.55]} s={[0.34, 7.8, 0.34]} color="#8a96b8" />)}
     <Sign p={[3.6, 9.65, -6.4]} s={[4.4, 0.95]} text="JAN 3" bg="#101828" fg="#ffd36a" size={120} frame="#ffd36a" />
-    <Bomb p={[3.6, 2.2 + Math.sin(t * 2.2) * 0.14, -5.2]} s={0.78} rotZ={-0.35} label="$7B" />
-    <Person p={[-5.0, 0, -2.2]} h={3.8} look={shaheen} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: 0.5 }} />
-    <Person p={[5.2, 0, -2.2]} h={3.8} look={official} f={f} pose={{ mood: "grin", arms: "shrug", armK: 0.85, lookX: -0.5 }} />
+    <Bomb p={[3.5, 2.9 + Math.sin(t * 2.2) * 0.14, -5.2]} s={0.78} rotZ={-0.35} label="$7B" />
+    <Person p={[-4.2, 0, -1.7]} h={4.0} look={shaheen} f={f} pose={{ mood: "shock", arms: "head", armK: 0.85, lookX: 0.5 }} />
+    <Person p={[4.2, 0, -1.7]} h={4.0} look={official} f={f} pose={{ mood: "grin", arms: "shrug", armK: 0.85, lookX: -0.5 }} />
     {t < 60.55 ? <Board p={[0, 13.9, -11]} w={13.4} bg="#1a050a" frame="#e5233a" lines={[{ t: "WINDOW CLOSES", s: 92, c: "#ffffff" }, { t: "BEFORE JANUARY 3", s: 92, c: "#ffd36a" }]} /> : null}
     {qK > 0.02 && t < 64.55 ? <group position={[0, 13.9, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={13.6} bg="#0b1430" frame="#ffd36a" lines={[{ t: "A: NORMAL CONSULTATION?", s: 66, c: "#8affc1" }, { t: "B: 15-DAY RACE PAST CONGRESS?", s: 58, c: "#ffd36a" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 11.6, -9.8]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 13.7, -10.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 const CUTS = [0, 5.95, 12.45, 20.2, 27.1, 32.85, 45.85, 56.7, 65.87];
