@@ -48,9 +48,9 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 /* night Tel Aviv skyline: lit towers bg, highway mid, cones/barriers fg */
 const Skyline = ({ glow }: { glow: string }) => (<>
   <Floor kind="tile" a="#232338" b="#1a1a2c" unit={2.6} w={60} d={52} />
-  {[-11,-7.5,-4,0,4,7.5,11].map((x,i)=>{const h=[9,12,8,13,9.5,11,8.5][i];return <group key={x}>
-    <Box p={[x,h/2,-11]} s={[3.1,h,0.6]} color={i%2?"#2c3550":"#242e48"} line={1}/>
-    {[0.25,0.45,0.65,0.85].map(k=><Box key={k} p={[x,h*k,-10.65]} s={[2.2,0.28,0.06]} color="#ffd36a" line={0}/>)}
+  {[-11,-7.5,-4,0,4,7.5,11].map((x,i)=>{const h=[7,9,6.5,10,7.5,8.5,6.5][i];return <group key={x}>
+    <Box p={[x,h/2,-13]} s={[3.1,h,0.6]} color={i%2?"#2c3550":"#242e48"} line={1}/>
+    {[0.25,0.45,0.65,0.85].map(k=><Box key={k} p={[x,h*k,-12.65]} s={[2.2,0.28,0.06]} color="#ffd36a" line={0}/>)}
   </group>;})}
   <Glow p={[0,9,-9.5]} r={4.6} color={glow} o={0.3} />
   <Box p={[0,0.06,-3]} s={[30,0.12,5.5]} color="#33334a" line={0}/>
@@ -69,8 +69,7 @@ const Shield = ({ p, s = 1 }: { p: V3; s?: number }) => (<group position={p} sca
   <Box p={[0,2.6,0]} s={[4.6,5.2,0.35]} color="#1d3a8c" line={3}/>
   <Box p={[0,2.6,0.22]} s={[3.9,4.5,0.08]} color="#2a55c4" line={2}/>
   <Box p={[0,4.35,0.3]} s={[3.9,0.7,0.06]} color="#ffd36a" line={0}/>
-  <Ball p={[0,2.9,0.42]} r={0.85} color="#f5f7fa"/>
-  <Sign p={[0,2.9,0.55]} s={[1.4,1.0]} text="★" bg="#f5f7fa" fg="#1d3a8c" size={170} frame="#f5f7fa"/>
+  <Sign p={[0,2.9,0.45]} s={[2.6,1.4]} text="POLICE" bg="#f5f7fa" fg="#1d3a8c" size={120} frame="#f5f7fa"/>
   {[1.55,1.05].map(y=><Box key={y} p={[0,y,0.3]} s={[3.2,0.3,0.06]} color="#8ae8ff" line={0}/>)}
 </group>);
 const neta: Look = { skin:"#e8b98d", body:"#23232e", outfit:"suit", tie:"#2a55c4", hair:"short", hairColor:"#c9c9c9", shoe:"#0c0c12" };
@@ -96,10 +95,10 @@ const S1=({t,f}:Ctx)=>{const bK=seg(t,0,0.35,Easing.out(Easing.back(1.7)));const
   <Skyline glow="#e5233a"/><Shield p={[0,0,-4.6]} s={1.15}/>
   <Person p={[-4.6,0,-1.6]} h={3.95} look={cop} f={f} pose={{mood:"worry",arms:"down",lookX:0.5,nerv:0.3}}/>
   <Person p={[4.6,0,-1.6]} h={3.95} look={neta} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[-0.9,0.5],lookX:-0.5}}/>
-  <Barriers/><Cones/>
-  <group position={[0,13.6,-11]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={13.6} bg="#0b0b18" frame="#e5233a" lines={[{t:"43 POLICE HURT",s:118,c:"#ff8a9a"},{t:"45 ARRESTED — NETANYAHU",s:66,c:"#ffffff"}]}/></group>
-  {sK>0.02?<group position={[0,10.1,-10.2]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[12.2,0.95]} text="FIGHT MOVES TO TEL AVIV STREETS" bg="#0b0b18" fg="#ffd36a" size={58} frame="#ffd36a"/></group>:null}
+  <Cones/>
+  <group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+    <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#e5233a" lines={[{t:"43 POLICE HURT",s:118,c:"#ff8a9a"},{t:"45 ARRESTED — NETANYAHU",s:66,c:"#ffffff"}]}/></group>
+  {sK>0.02?<group position={[0,9.8,-8.6]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[11.2,0.95]} text="FIGHT MOVES TO TEL AVIV STREETS" bg="#0b0b18" fg="#ffd36a" size={58} frame="#ffd36a"/></group>:null}
 </>);};
 /* S2 7.21-13.51 rally vs 10-day gov, giant calendar hero */
 const S2=({t,f}:Ctx)=>{const bK=seg(t,7.4,7.95,Easing.out(Easing.back(1.7)));return(<>
@@ -109,9 +108,9 @@ const S2=({t,f}:Ctx)=>{const bK=seg(t,7.4,7.95,Easing.out(Easing.back(1.7)));ret
     <Box p={[0,6.1,0.26]} s={[6.4,1.3,0.1]} color="#e5233a" line={0}/>
     <Sign p={[0,3.2,0.35]} s={[5.6,2.4]} text="10 DAYS" bg="#ffffff" fg="#101828" size={150} frame="#ffffff"/>
     {[ -2.4,-1.2,0,1.2,2.4].map(x=><Box key={x} p={[x,1.15,0.26]} s={[0.85,0.85,0.06]} color="#d8e2f2" line={1}/>)}</group>
-  <Crowd f={f}/><Barriers/>
-  <group position={[0,13.6,-11]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={13.4} bg="#0d1b3e" frame="#8ae8ff" lines={[{t:"THOUSANDS RALLY",s:92,c:"#8ae8ff"},{t:"VS EISENKOT — 10-DAY GOVERNMENT",s:52,c:"#ffffff"}]}/></group>
+  <Crowd f={f}/>
+  <group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+    <Board p={[0,0,0]} w={11.4} bg="#0d1b3e" frame="#8ae8ff" lines={[{t:"THOUSANDS RALLY",s:92,c:"#8ae8ff"},{t:"VS EISENKOT — 10-DAY GOVERNMENT",s:52,c:"#ffffff"}]}/></group>
 </>);};
 /* S3 13.51-24.55 highway blocked, water-cannon truck hero */
 const S3=({t,f}:Ctx)=>{const bK=seg(t,13.7,14.25,Easing.out(Easing.back(1.7)));const sK=seg(t,20.9,21.45,Easing.out(Easing.back(1.7)));
@@ -127,11 +126,11 @@ const S3=({t,f}:Ctx)=>{const bK=seg(t,13.7,14.25,Easing.out(Easing.back(1.7)));c
     <Sign p={[-1.4,2.6,1.38]} s={[5.2,1.0]} text="POLICE" bg="#ffffff" fg="#1d3a8c" size={110} frame="#ffffff"/>
     {spray>0.02?<group position={[4.6,6.2,0.8]} rotation={[0,0,0.85]} scale={[spray,spray,1]}>
       <Cyl p={[0,2.6,0]} rt={0.55} h={5.4} color="#8ae8ff"/></group>:null}</group>
-  <Crowd f={f}/><Barriers/><Cones/>
-  {t<20.9?<group position={[0,13.6,-11]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={13.4} bg="#2e1808" frame="#ffb36a" lines={[{t:"AYALON HIGHWAY BLOCKED",s:74,c:"#ffb36a"},{t:"STONES • PYROTECHNICS • BONFIRES",s:50,c:"#ffffff"}]}/></group>:null}
-  {sK>0.02?<group position={[0,13.6,-11]} scale={[sK,sK,1]}>
-    <Board p={[0,0,0]} w={13.2} bg="#0d2a3e" frame="#8ae8ff" lines={[{t:"WATER CANNON + TEAR GAS",s:72,c:"#8ae8ff"},{t:"CROWDS PUSHED BACK",s:60,c:"#ffffff"}]}/></group>:null}
+  <Crowd f={f}/><Cones/>
+  {t<20.9?<group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+    <Board p={[0,0,0]} w={11.4} bg="#2e1808" frame="#ffb36a" lines={[{t:"AYALON HIGHWAY BLOCKED",s:74,c:"#ffb36a"},{t:"STONES • PYROTECHNICS • BONFIRES",s:50,c:"#ffffff"}]}/></group>:null}
+  {sK>0.02?<group position={[0,12.9,-9]} scale={[sK,sK,1]}>
+    <Board p={[0,0,0]} w={11.2} bg="#0d2a3e" frame="#8ae8ff" lines={[{t:"WATER CANNON + TEAR GAS",s:72,c:"#8ae8ff"},{t:"CROWDS PUSHED BACK",s:60,c:"#ffffff"}]}/></group>:null}
 </>);};
 /* S4 24.55-32.64 ambulance hero, tallies attributed */
 const S4=({t,f}:Ctx)=>{const bK=seg(t,24.75,25.3,Easing.out(Easing.back(1.7)));const sK=seg(t,28.5,29.05,Easing.out(Easing.back(1.7)));return(<>
@@ -146,11 +145,11 @@ const S4=({t,f}:Ctx)=>{const bK=seg(t,24.75,25.3,Easing.out(Easing.back(1.7)));c
     <Ball p={[-3.6,5.25,0.9]} r={0.34} color="#e5233a"/><Ball p={[1.8,5.25,0.9]} r={0.34} color="#2a55c4"/></group>
   <Person p={[-5.6,0,-1.4]} h={3.9} look={medic} f={f} pose={{mood:"worry",arms:"point",armK:0.8,armR:[0.9,0.4],lookX:0.5}}/>
   <Person p={[5.6,0,-1.4]} h={3.9} look={cop} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5,nerv:0.3}}/>
-  <Barriers/>
-  {t<28.5?<group position={[0,13.6,-11]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={13.4} bg="#0b2a30" frame="#25f4ee" lines={[{t:"MEDICS: 34 EVACUATED",s:80,c:"#8ae8ff"},{t:"INCLUDING 9 OFFICERS",s:60,c:"#ffffff"}]}/></group>:null}
-  {sK>0.02?<group position={[0,13.6,-11]} scale={[sK,sK,1]}>
-    <Board p={[0,0,0]} w={13.4} bg="#2e0d18" frame="#e5233a" lines={[{t:"POLICE: 43 OFFICERS HURT",s:74,c:"#ff8a9a"},{t:"13 TAKEN TO HOSPITAL",s:62,c:"#ffffff"}]}/></group>:null}
+  
+  {t<28.5?<group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+    <Board p={[0,0,0]} w={11.4} bg="#0b2a30" frame="#25f4ee" lines={[{t:"MEDICS: 34 EVACUATED",s:80,c:"#8ae8ff"},{t:"INCLUDING 9 OFFICERS",s:60,c:"#ffffff"}]}/></group>:null}
+  {sK>0.02?<group position={[0,12.9,-9]} scale={[sK,sK,1]}>
+    <Board p={[0,0,0]} w={11.4} bg="#2e0d18" frame="#e5233a" lines={[{t:"POLICE: 43 OFFICERS HURT",s:74,c:"#ff8a9a"},{t:"13 TAKEN TO HOSPITAL",s:62,c:"#ffffff"}]}/></group>:null}
 </>);};
 /* S5 32.64-44.77 parliament hero, Dec 10, video call */
 const S5=({t,f}:Ctx)=>{const bK=seg(t,32.85,33.4,Easing.out(Easing.back(1.7)));const sK=seg(t,40.0,40.55,Easing.out(Easing.back(1.7)));return(<>
@@ -163,26 +162,25 @@ const S5=({t,f}:Ctx)=>{const bK=seg(t,32.85,33.4,Easing.out(Easing.back(1.7)));c
     <Sign p={[0,6.15,0.4]} s={[7.6,1.0]} text="KNESSET" bg="#101828" fg="#ffd36a" size={105} frame="#ffd36a"/></group>
   <Person p={[-5.2,0,-1.8]} h={3.95} look={neta} f={f} pose={{mood:"deadpan",arms:"down",lookX:0.5}}/>
   <Person p={[5.2,0,-1.8]} h={3.95} look={eisen} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[-0.9,0.4],lookX:-0.5}}/>
-  <Barriers/>
-  {t<40?<group position={[0,13.6,-11]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={13.4} bg="#2e2408" frame="#ffd36a" lines={[{t:"DEC 10: NETANYAHU OUT",s:80,c:"#ffd36a"},{t:"EISENKOT COALITION TAKES OFFICE",s:52,c:"#ffffff"}]}/></group>:null}
-  {sK>0.02?<group position={[0,13.6,-11]} scale={[sK,sK,1]}>
-    <Board p={[0,0,0]} w={13.4} bg="#0b0b18" frame="#e5233a" lines={[{t:"BY VIDEO: KEEP PROTESTING",s:72,c:"#ff8a9a"},{t:"UNTIL THIS GOVERNMENT FALLS",s:56,c:"#ffffff"}]}/></group>:null}
+  
+  {t<40?<group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+    <Board p={[0,0,0]} w={11.4} bg="#2e2408" frame="#ffd36a" lines={[{t:"DEC 10: NETANYAHU OUT",s:80,c:"#ffd36a"},{t:"EISENKOT COALITION TAKES OFFICE",s:52,c:"#ffffff"}]}/></group>:null}
+  {sK>0.02?<group position={[0,12.9,-9]} scale={[sK,sK,1]}>
+    <Board p={[0,0,0]} w={11.4} bg="#0b0b18" frame="#e5233a" lines={[{t:"BY VIDEO: KEEP PROTESTING",s:72,c:"#ff8a9a"},{t:"UNTIL THIS GOVERNMENT FALLS",s:56,c:"#ffffff"}]}/></group>:null}
 </>);};
 /* S6 44.77-52.08 accusation, giant megaphone hero */
 const S6=({t,f}:Ctx)=>{const bK=seg(t,45.0,45.55,Easing.out(Easing.back(1.7)));return(<>
   <Cam t={t} keys={camMove(44.77,52.08,2.2,-2.2)} impacts={[[45.1,0.09]]}/><Lights warm="#ffd9d9"/>
   <Skyline glow="#e5233a"/>
-  <group position={[0,4.4,-5.2]} rotation={[0,0,-0.35]}>
-    <Cyl p={[0,0,0]} rt={2.5} h={5.2} color="#e5233a"/>
-    <Cyl p={[0,2.75,0]} rt={2.75} h={0.5} color="#ffd36a"/>
-    <Cyl p={[0,-3.1,0]} rt={0.55} h={1.6} color="#8a96b8"/>
-    <Sign p={[0,0.4,2.35]} s={[3.4,1.1]} text="ACCUSED" bg="#ffffff" fg="#e5233a" size={105} frame="#ffffff"/></group>
+  <group position={[0,4.6,-5.2]}><Box p={[0,0,0]} s={[8.6,4.6,0.5]} color="#e5233a" line={3}/>
+    <Box p={[-2.2,-2.9,0]} s={[1.4,1.6,0.4]} color="#e5233a" line={2}/>
+    <Sign p={[0,0.5,0.35]} s={[7.6,1.6]} text="ACCUSED!" bg="#e5233a" fg="#ffffff" size={170} frame="#e5233a"/>
+    <Sign p={[0,-1.2,0.35]} s={[7.6,1.0]} text="INCITEMENT?" bg="#e5233a" fg="#ffd36a" size={110} frame="#e5233a"/></group>
   <Person p={[-5.4,0,-1.6]} h={3.95} look={cop} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.5}}/>
   <Person p={[5.4,0,-1.6]} h={3.95} look={neta} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5,nerv:0.25}}/>
-  <Barriers/><Cones/>
-  <group position={[0,13.6,-11]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={13.6} bg="#2e0d18" frame="#e5233a" lines={[{t:"GOLAN ACCUSES NETANYAHU",s:70,c:"#ff8a9a"},{t:"INCITING VIOLENCE — SUPPORTERS DISPUTE IT",s:44,c:"#ffffff"}]}/></group>
+  <Cones/>
+  <group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+    <Board p={[0,0,0]} w={11.6} bg="#2e0d18" frame="#e5233a" lines={[{t:"GOLAN ACCUSES NETANYAHU",s:70,c:"#ff8a9a"},{t:"INCITING VIOLENCE — SUPPORTERS DISPUTE IT",s:44,c:"#ffffff"}]}/></group>
 </>);};
 /* S7 52.08-60.03 Eisenkot podium hero + quote payoff */
 const S7=({t,f}:Ctx)=>{const bK=seg(t,54.3,54.85,Easing.out(Easing.back(1.7)));return(<>
@@ -195,26 +193,26 @@ const S7=({t,f}:Ctx)=>{const bK=seg(t,54.3,54.85,Easing.out(Easing.back(1.7)));r
   <Person p={[0,3.1,-5.6]} h={4.1} look={eisen} f={f} pose={{mood:"deadpan",arms:"point",armK:0.85,armR:[0.9,0.35]}}/>
   <Person p={[-5.6,0,-1.8]} h={3.85} look={cop} f={f} pose={{mood:"deadpan",arms:"down",lookX:0.5}}/>
   <Person p={[5.6,0,-1.8]} h={3.85} look={cop} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.5}}/>
-  <Barriers/>
-  {t<54.3?<Sign p={[0,13.5,-11]} s={[12.4,0.95]} text="SUNDAY: EISENKOT ANSWERS" bg="#0b0b18" fg="#8ae8ff" size={62} frame="#25f4ee"/>:null}
-  {bK>0.02?<group position={[0,13.6,-11]} scale={[bK,bK,1]}>
-    <Board p={[0,0,0]} w={13.6} bg="#0d1b3e" frame="#ffd36a" lines={[{t:"“WE WILL NOT SURRENDER",s:76,c:"#ffd36a"},{t:"TO VIOLENCE” — EISENKOT",s:72,c:"#ffffff"}]}/></group>:null}
+  
+  {t<54.3?<Sign p={[0,12.9,-9]} s={[11.2,0.95]} text="SUNDAY: EISENKOT ANSWERS" bg="#0b0b18" fg="#8ae8ff" size={62} frame="#25f4ee"/>:null}
+  {bK>0.02?<group position={[0,12.9,-9]} scale={[bK,bK,1]}>
+    <Board p={[0,0,0]} w={11.6} bg="#0d1b3e" frame="#ffd36a" lines={[{t:"“WE WILL NOT SURRENDER",s:76,c:"#ffd36a"},{t:"TO VIOLENCE” — EISENKOT",s:72,c:"#ffffff"}]}/></group>:null}
 </>);};
 /* S8 60.03-68.61 payoff split street + A/B + brand */
 const S8=({t,f}:Ctx)=>{const bK=seg(t,60.25,60.8,Easing.out(Easing.back(1.7)));const qK=seg(t,63.3,63.85,Easing.out(Easing.back(1.7)));const brandK=seg(t,67.2,67.75,Easing.out(Easing.back(1.7)));return(<>
   <Cam t={t} keys={camMove(60.03,68.61,2.2,-2.2)} impacts={[[60.4,0.1],[63.5,0.09]]}/><Lights warm="#ffe9c9"/>
-  <Skyline glow="#ffd36a"/><Shield p={[-4.4,0,-5]} s={0.92}/>
-  <group position={[4.4,0,-5]}><Box p={[0,3.3,0]} s={[5.6,6.6,0.4]} color="#f5f7fa" line={3}/>
+  <Skyline glow="#ffd36a"/><Shield p={[-3.1,0,-5]} s={0.85}/>
+  <group position={[3.1,0,-5]}><Box p={[0,3.3,0]} s={[5.6,6.6,0.4]} color="#f5f7fa" line={3}/>
     <Box p={[0,5.9,0.26]} s={[5.6,1.2,0.1]} color="#e5233a" line={0}/>
     <Sign p={[0,3.1,0.35]} s={[4.8,2.2]} text="DAY 10" bg="#ffffff" fg="#101828" size={145} frame="#ffffff"/></group>
   <Person p={[-4.8,0,-1.6]} h={3.95} look={neta} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.5}}/>
   <Person p={[4.8,0,-1.6]} h={3.95} look={eisen} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[-0.9,0.5],lookX:-0.5}}/>
-  <Barriers/><Cones/>
-  {t<63.3?<group position={[0,13.6,-11]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
-    <Board p={[0,0,0]} w={13.6} bg="#0b0b18" frame="#ffd36a" lines={[{t:"NOT JUST AN ELECTION LOSS",s:70,c:"#ffd36a"},{t:"WHO REALLY GOVERNS ISRAEL?",s:66,c:"#ffffff"}]}/></group>:null}
-  {qK>0.02&&t<67.2?<group position={[0,13.6,-11]} scale={[qK,qK,1]}>
-    <Board p={[0,0,0]} w={13.6} bg="#0b0b18" frame="#e5233a" lines={[{t:"CALL SUPPORTERS HOME,",s:74,c:"#8affc1"},{t:"OR PROTEST UNTIL HE FALLS?",s:66,c:"#ffd36a"}]}/></group>:null}
-  {brandK>0.02?<group position={[0,10.6,-9.4]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c"/></group>:null}
+  <Cones/>
+  {t<63.3?<group position={[0,12.9,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+    <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#ffd36a" lines={[{t:"NOT JUST AN ELECTION LOSS",s:70,c:"#ffd36a"},{t:"WHO REALLY GOVERNS ISRAEL?",s:66,c:"#ffffff"}]}/></group>:null}
+  {qK>0.02&&t<67.2?<group position={[0,12.9,-9]} scale={[qK,qK,1]}>
+    <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#e5233a" lines={[{t:"CALL SUPPORTERS HOME,",s:74,c:"#8affc1"},{t:"OR PROTEST UNTIL HE FALLS?",s:66,c:"#ffd36a"}]}/></group>:null}
+  {brandK>0.02?<group position={[0,10.4,-8.6]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c"/></group>:null}
 </>);};
 const CUTS=[0,7.21,13.51,24.55,32.64,44.77,52.08,60.03,68.61];
 export const TdnV108: React.FC = () => {
