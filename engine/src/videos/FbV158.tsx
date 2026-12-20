@@ -95,8 +95,8 @@ const Contract = ({ p, tilt = 0, stamp = false }: { p: V3; tilt?: number; stamp?
   <group position={p} rotation={[0.1, tilt, -0.06]}>
     <Box p={[0, 0, 0]} s={[2.5, 3.3, 0.14]} color="#f7f2e2" line={1} />
     {[1.0, 0.6, 0.2, -0.2, -0.6].map((y, i) => <Box key={y} p={[0, y, 0.1]} s={[2.0 - (i % 2) * 0.4, 0.16, 0.05]} color="#8a93a8" line={0} />)}
-    <Sign p={[0, 1.42, 0.12]} s={[2.3, 0.5]} text="$64M DEAL" bg="#0a4d2e" fg="#ffd36a" size={120} frame="#0a4d2e" />
-    {stamp ? <Sign p={[0, -1.1, 0.16]} s={[2.3, 0.75]} text="VOIDED" bg="#c0392b" fg="#ffffff" size={150} frame="#7a1a10" /> : null}
+    <Sign p={[0, 1.42, 0.12]} s={[2.3, 0.5]} text="$64M" bg="#0a4d2e" fg="#ffd36a" size={120} frame="#0a4d2e" />
+    {stamp ? <Sign p={[0, -1.1, 0.16]} s={[2.3, 0.75]} text="VOID" bg="#c0392b" fg="#ffffff" size={150} frame="#7a1a10" /> : null}
   </group>
 );
 const B = ({ k, frame, lines, y = 10.35 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
@@ -108,7 +108,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 4.66, -1.6, 0.6)} impacts={[[0.1, 0.12], [2.96, 0.11]]} /><Lights warm="#fff2c4" />
   <Court /><Arena />
   <Bball p={[-3.2, 2.3, 1.2]} spin={t * 0.8} bob={Math.abs(Math.sin(t * 3.2)) * 0.5} />
-  <Pick p={[3.2, 2.6, 0.2]} year="2031" spin={Math.sin(t * 1.6) * 0.4} />
+  <Pick p={[2.7, 2.6, -0.4]} year="2031" spin={Math.sin(t * 1.6) * 0.4} />
   <Person p={[0.2, 0, -2.2]} h={5.4} look={trent} f={f} pose={{ mood: "nerv", arms: "down", lookX: 0.2 }} />
   <Person p={[3.4, 0, -3.4]} h={5.0} look={official} f={f} pose={{ mood: "nerv", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 2.96 ? <B k={1} frame="#e0483e" lines={[{ t: "$15 MILLION", s: 118, c: "#ffd36a" }, { t: "2 PICKS GONE", s: 92, c: "#f5f7fa" }]} /> : null}
@@ -117,7 +117,7 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(4.66, 10.85, 1.8, -0.8)} impacts={[[4.8, 0.09], [7.6, 0.11]]} /><Lights warm="#e8f2ff" />
   <Court /><Arena />
-  <Contract p={[3.1, 3.4, -2.0]} tilt={Math.sin(t * 1.3) * 0.22} />
+  <Contract p={[2.8, 3.4, -2.2]} tilt={Math.sin(t * 1.3) * 0.22} />
   <Bball p={[-3.4, 1.6, 0.8]} spin={t * 0.6} bob={Math.abs(Math.sin(t * 2.8)) * 0.4} />
   <Person p={[-1.9, 0, -2.2]} h={5.4} look={trent} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.4 }} />
   <Person p={[0.7, 0, -3.2]} h={5.0} look={gm} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.3 }} />
@@ -127,9 +127,9 @@ const S2 = ({ t, f }: Ctx) => (<>
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(10.85, 18.96, -2.0, 1.2)} impacts={[[11.3, 0.13], [13.5, 0.1], [16.65, 0.12]]} /><Lights warm="#fff2c4" />
   <Court /><Arena />
-  <Contract p={[-3.2, 3.5, -1.8]} tilt={Math.sin(t * 1.2) * 0.18} stamp={t >= 11.3} />
-  <Pick p={[2.9, 3.2, -0.6]} year="2031" spin={Math.sin(t * 1.8) * 0.45} />
-  <Pick p={[3.6, 1.4, 0.6]} year="2032" spin={Math.cos(t * 1.8) * 0.45} />
+  <Contract p={[-2.9, 3.5, -2.0]} tilt={Math.sin(t * 1.2) * 0.18} stamp={t >= 11.3} />
+  <Pick p={[2.6, 3.2, -1.0]} year="2031" spin={Math.sin(t * 1.8) * 0.45} />
+  <Pick p={[3.0, 1.4, 0.2]} year="2032" spin={Math.cos(t * 1.8) * 0.45} />
   <Person p={[-0.6, 0, -2.4]} h={5.4} look={trent} f={f} pose={{ mood: "nerv", arms: "down", lookX: 0.3 }} />
   <Person p={[1.9, 0, -3.2]} h={5.0} look={gm} f={f} pose={{ mood: "nerv", arms: "down", lookX: -0.3 }} />
   {t < 13.5 ? <B k={pop(t, 10.95)} frame="#e0483e" lines={[{ t: "FINAL 3 YEARS", s: 92, c: "#f5f7fa" }, { t: "VOIDED!", s: 118, c: "#e0483e" }]} /> : null}
@@ -139,7 +139,7 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.14, 23.7, 0.8, -1.2)} impacts={[[19.3, 0.1], [21.7, 0.09]]} /><Lights warm="#ffe9c4" />
   <Court /><Arena />
-  <Contract p={[3.1, 3.4, -2.0]} tilt={Math.sin(t * 1.2) * 0.2} stamp />
+  <Contract p={[2.8, 3.4, -2.2]} tilt={Math.sin(t * 1.2) * 0.2} stamp />
   <Bball p={[-3.3, 1.7, 1.0]} spin={t * 0.5} bob={Math.abs(Math.sin(t * 2.6)) * 0.35} />
   <Person p={[-1.8, 0, -2.4]} h={5.4} look={trent} f={f} pose={{ mood: "nerv", arms: "down", lookX: 0.3 }} />
   <Person p={[0.9, 0, -3.0]} h={5.0} look={gm} f={f} pose={{ mood: "nerv", arms: "down", lookX: -0.3 }} />
@@ -150,7 +150,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(23.7, 27.53, -1.4, 0)} impacts={[[23.8, 0.11], [25.64, 0.1]]} /><Lights warm="#fff2c4" />
   <Court /><Arena /><Stars p={[0, 13.5, -12]} s={[26, 7]} t={t} />
   <Bball p={[-3.2, 2.2, 1.2]} spin={t * 0.8} bob={Math.abs(Math.sin(t * 3.2)) * 0.45} />
-  <Pick p={[3.2, 2.5, 0.4]} year="2032" spin={Math.sin(t * 1.7) * 0.4} />
+  <Pick p={[2.7, 2.5, -0.2]} year="2032" spin={Math.sin(t * 1.7) * 0.4} />
   <Person p={[-1.3, 0, -2.4]} h={5.4} look={trent} f={f} pose={{ mood: "nerv", arms: "point", armK: 0.9, lookX: 0.3 }} />
   <Person p={[1.7, 0, -3.0]} h={5.0} look={official} f={f} pose={{ mood: "nerv", arms: "point", armK: 0.9, lookX: -0.3 }} />
   {t < 25.64 ? <B k={pop(t, 23.8)} frame="#ffd36a" lines={[{ t: "FAIR PUNISHMENT?", s: 92, c: "#ffd36a" }, { t: "$15M + 2 PICKS", s: 88, c: "#f5f7fa" }]} /> : null}
