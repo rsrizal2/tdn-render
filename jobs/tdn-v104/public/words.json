@@ -1,0 +1,947 @@
+[
+ {
+  "word": "Forty",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "thousand",
+  "start": 0.34,
+  "end": 0.73
+ },
+ {
+  "word": "bombs",
+  "start": 0.73,
+  "end": 1.17
+ },
+ {
+  "word": "Twenty",
+  "start": 1.17,
+  "end": 1.69
+ },
+ {
+  "word": "thousand",
+  "start": 1.69,
+  "end": 2.17
+ },
+ {
+  "word": "bunker-penetrating",
+  "start": 2.17,
+  "end": 3.11
+ },
+ {
+  "word": "warheads",
+  "start": 3.11,
+  "end": 3.62
+ },
+ {
+  "word": "And",
+  "start": 3.62,
+  "end": 3.87
+ },
+ {
+  "word": "Congress",
+  "start": 3.87,
+  "end": 4.25
+ },
+ {
+  "word": "has",
+  "start": 4.25,
+  "end": 4.46
+ },
+ {
+  "word": "fifteen",
+  "start": 4.46,
+  "end": 5.06
+ },
+ {
+  "word": "days",
+  "start": 5.06,
+  "end": 5.34
+ },
+ {
+  "word": "to",
+  "start": 5.34,
+  "end": 5.43
+ },
+ {
+  "word": "stop",
+  "start": 5.43,
+  "end": 5.7
+ },
+ {
+  "word": "them",
+  "start": 5.7,
+  "end": 5.87
+ },
+ {
+  "word": "On",
+  "start": 6.08,
+  "end": 6.18
+ },
+ {
+  "word": "December",
+  "start": 6.18,
+  "end": 6.49
+ },
+ {
+  "word": "eighteenth",
+  "start": 6.49,
+  "end": 7.0
+ },
+ {
+  "word": "the",
+  "start": 7.0,
+  "end": 7.13
+ },
+ {
+  "word": "State",
+  "start": 7.13,
+  "end": 7.32
+ },
+ {
+  "word": "Department",
+  "start": 7.32,
+  "end": 7.68
+ },
+ {
+  "word": "formally",
+  "start": 7.68,
+  "end": 8.2
+ },
+ {
+  "word": "notified",
+  "start": 8.2,
+  "end": 8.63
+ },
+ {
+  "word": "Congress",
+  "start": 8.63,
+  "end": 9.06
+ },
+ {
+  "word": "of",
+  "start": 9.06,
+  "end": 9.19
+ },
+ {
+  "word": "nearly",
+  "start": 9.19,
+  "end": 9.47
+ },
+ {
+  "word": "seven",
+  "start": 9.47,
+  "end": 9.99
+ },
+ {
+  "word": "billion",
+  "start": 9.99,
+  "end": 10.53
+ },
+ {
+  "word": "dollars",
+  "start": 10.53,
+  "end": 10.96
+ },
+ {
+  "word": "in",
+  "start": 10.96,
+  "end": 11.08
+ },
+ {
+  "word": "offensive",
+  "start": 11.08,
+  "end": 11.57
+ },
+ {
+  "word": "weapons",
+  "start": 11.57,
+  "end": 11.88
+ },
+ {
+  "word": "for",
+  "start": 11.88,
+  "end": 12.0
+ },
+ {
+  "word": "Israel",
+  "start": 12.0,
+  "end": 12.36
+ },
+ {
+  "word": "The",
+  "start": 12.36,
+  "end": 12.62
+ },
+ {
+  "word": "biggest",
+  "start": 12.62,
+  "end": 12.97
+ },
+ {
+  "word": "package",
+  "start": 12.97,
+  "end": 13.25
+ },
+ {
+  "word": "alone",
+  "start": 13.25,
+  "end": 13.65
+ },
+ {
+  "word": "is",
+  "start": 13.65,
+  "end": 13.9
+ },
+ {
+  "word": "two",
+  "start": 13.9,
+  "end": 14.13
+ },
+ {
+  "word": "point",
+  "start": 14.13,
+  "end": 14.45
+ },
+ {
+  "word": "eight",
+  "start": 14.45,
+  "end": 14.63
+ },
+ {
+  "word": "billion",
+  "start": 14.63,
+  "end": 14.99
+ },
+ {
+  "word": "dollars",
+  "start": 14.99,
+  "end": 15.41
+ },
+ {
+  "word": "those",
+  "start": 15.41,
+  "end": 15.7
+ },
+ {
+  "word": "forty",
+  "start": 15.7,
+  "end": 16.09
+ },
+ {
+  "word": "thousand",
+  "start": 16.09,
+  "end": 16.67
+ },
+ {
+  "word": "two-thousand-pound",
+  "start": 16.67,
+  "end": 17.4
+ },
+ {
+  "word": "bombs",
+  "start": 17.4,
+  "end": 17.79
+ },
+ {
+  "word": "plus",
+  "start": 17.79,
+  "end": 18.13
+ },
+ {
+  "word": "the",
+  "start": 18.13,
+  "end": 18.35
+ },
+ {
+  "word": "warheads",
+  "start": 18.35,
+  "end": 18.87
+ },
+ {
+  "word": "built",
+  "start": 18.87,
+  "end": 19.06
+ },
+ {
+  "word": "to",
+  "start": 19.06,
+  "end": 19.13
+ },
+ {
+  "word": "punch",
+  "start": 19.13,
+  "end": 19.47
+ },
+ {
+  "word": "through",
+  "start": 19.47,
+  "end": 19.59
+ },
+ {
+  "word": "bunkers",
+  "start": 19.59,
+  "end": 20.09
+ },
+ {
+  "word": "Add",
+  "start": 20.25,
+  "end": 20.5
+ },
+ {
+  "word": "three",
+  "start": 20.5,
+  "end": 20.78
+ },
+ {
+  "word": "point",
+  "start": 20.78,
+  "end": 21.01
+ },
+ {
+  "word": "two",
+  "start": 21.01,
+  "end": 21.34
+ },
+ {
+  "word": "billion",
+  "start": 21.34,
+  "end": 21.75
+ },
+ {
+  "word": "in",
+  "start": 21.75,
+  "end": 21.98
+ },
+ {
+  "word": "Boeing",
+  "start": 21.98,
+  "end": 22.43
+ },
+ {
+  "word": "guided",
+  "start": 22.43,
+  "end": 22.77
+ },
+ {
+  "word": "munitions",
+  "start": 22.77,
+  "end": 23.34
+ },
+ {
+  "word": "for",
+  "start": 23.34,
+  "end": 23.55
+ },
+ {
+  "word": "Israeli",
+  "start": 23.55,
+  "end": 23.91
+ },
+ {
+  "word": "fighter",
+  "start": 23.91,
+  "end": 24.21
+ },
+ {
+  "word": "jets",
+  "start": 24.21,
+  "end": 24.54
+ },
+ {
+  "word": "and",
+  "start": 24.54,
+  "end": 24.8
+ },
+ {
+  "word": "about",
+  "start": 24.8,
+  "end": 25.03
+ },
+ {
+  "word": "one",
+  "start": 25.03,
+  "end": 25.43
+ },
+ {
+  "word": "billion",
+  "start": 25.43,
+  "end": 25.83
+ },
+ {
+  "word": "in",
+  "start": 25.83,
+  "end": 26.03
+ },
+ {
+  "word": "interceptor",
+  "start": 26.03,
+  "end": 26.56
+ },
+ {
+  "word": "missiles",
+  "start": 26.56,
+  "end": 27.0
+ },
+ {
+  "word": "It",
+  "start": 27.18,
+  "end": 27.26
+ },
+ {
+  "word": "was",
+  "start": 27.26,
+  "end": 27.36
+ },
+ {
+  "word": "part",
+  "start": 27.36,
+  "end": 27.55
+ },
+ {
+  "word": "of",
+  "start": 27.55,
+  "end": 27.63
+ },
+ {
+  "word": "thirteen",
+  "start": 27.63,
+  "end": 28.36
+ },
+ {
+  "word": "proposed",
+  "start": 28.36,
+  "end": 28.78
+ },
+ {
+  "word": "sales",
+  "start": 28.78,
+  "end": 29.18
+ },
+ {
+  "word": "worth",
+  "start": 29.18,
+  "end": 29.43
+ },
+ {
+  "word": "nearly",
+  "start": 29.43,
+  "end": 29.74
+ },
+ {
+  "word": "seven",
+  "start": 29.74,
+  "end": 30.24
+ },
+ {
+  "word": "point",
+  "start": 30.24,
+  "end": 30.59
+ },
+ {
+  "word": "eight",
+  "start": 30.59,
+  "end": 30.79
+ },
+ {
+  "word": "billion",
+  "start": 30.79,
+  "end": 31.24
+ },
+ {
+  "word": "dollars",
+  "start": 31.24,
+  "end": 31.61
+ },
+ {
+  "word": "across",
+  "start": 31.61,
+  "end": 31.9
+ },
+ {
+  "word": "four",
+  "start": 31.9,
+  "end": 32.21
+ },
+ {
+  "word": "countries",
+  "start": 32.21,
+  "end": 32.79
+ },
+ {
+  "word": "But",
+  "start": 32.79,
+  "end": 33.08
+ },
+ {
+  "word": "two",
+  "start": 33.08,
+  "end": 33.33
+ },
+ {
+  "word": "top",
+  "start": 33.33,
+  "end": 33.6
+ },
+ {
+  "word": "Democrats",
+  "start": 33.6,
+  "end": 34.36
+ },
+ {
+  "word": "Senator",
+  "start": 34.36,
+  "end": 34.74
+ },
+ {
+  "word": "Jeanne",
+  "start": 34.74,
+  "end": 34.98
+ },
+ {
+  "word": "Shaheen",
+  "start": 34.98,
+  "end": 35.51
+ },
+ {
+  "word": "and",
+  "start": 35.51,
+  "end": 35.77
+ },
+ {
+  "word": "Representative",
+  "start": 35.77,
+  "end": 36.22
+ },
+ {
+  "word": "Gregory",
+  "start": 36.22,
+  "end": 36.58
+ },
+ {
+  "word": "Meeks",
+  "start": 36.58,
+  "end": 36.98
+ },
+ {
+  "word": "had",
+  "start": 36.98,
+  "end": 37.22
+ },
+ {
+  "word": "held",
+  "start": 37.22,
+  "end": 37.65
+ },
+ {
+  "word": "the",
+  "start": 37.65,
+  "end": 37.72
+ },
+ {
+  "word": "bomb",
+  "start": 37.72,
+  "end": 38.0
+ },
+ {
+  "word": "package",
+  "start": 38.0,
+  "end": 38.38
+ },
+ {
+  "word": "since",
+  "start": 38.38,
+  "end": 38.6
+ },
+ {
+  "word": "September",
+  "start": 38.6,
+  "end": 39.15
+ },
+ {
+  "word": "Shaheen",
+  "start": 39.3,
+  "end": 39.73
+ },
+ {
+  "word": "called",
+  "start": 39.73,
+  "end": 39.92
+ },
+ {
+  "word": "the",
+  "start": 39.92,
+  "end": 39.98
+ },
+ {
+  "word": "move",
+  "start": 39.98,
+  "end": 40.24
+ },
+ {
+  "word": "premature",
+  "start": 40.24,
+  "end": 41.04
+ },
+ {
+  "word": "said",
+  "start": 41.04,
+  "end": 41.23
+ },
+ {
+  "word": "it",
+  "start": 41.23,
+  "end": 41.39
+ },
+ {
+  "word": "blows",
+  "start": 41.39,
+  "end": 41.93
+ },
+ {
+  "word": "through",
+  "start": 41.93,
+  "end": 42.07
+ },
+ {
+  "word": "their",
+  "start": 42.07,
+  "end": 42.24
+ },
+ {
+  "word": "holds",
+  "start": 42.24,
+  "end": 42.63
+ },
+ {
+  "word": "and",
+  "start": 42.63,
+  "end": 42.85
+ },
+ {
+  "word": "put",
+  "start": 42.85,
+  "end": 42.96
+ },
+ {
+  "word": "the",
+  "start": 42.96,
+  "end": 43.02
+ },
+ {
+  "word": "total",
+  "start": 43.02,
+  "end": 43.37
+ },
+ {
+  "word": "at",
+  "start": 43.37,
+  "end": 43.52
+ },
+ {
+  "word": "six",
+  "start": 43.52,
+  "end": 43.98
+ },
+ {
+  "word": "billion",
+  "start": 43.98,
+  "end": 44.3
+ },
+ {
+  "word": "dollars",
+  "start": 44.3,
+  "end": 44.75
+ },
+ {
+  "word": "a",
+  "start": 44.75,
+  "end": 44.87
+ },
+ {
+  "word": "narrower",
+  "start": 44.87,
+  "end": 45.39
+ },
+ {
+  "word": "count",
+  "start": 45.39,
+  "end": 45.76
+ },
+ {
+  "word": "The",
+  "start": 45.93,
+  "end": 46.0
+ },
+ {
+  "word": "State",
+  "start": 46.0,
+  "end": 46.2
+ },
+ {
+  "word": "Department",
+  "start": 46.2,
+  "end": 46.6
+ },
+ {
+  "word": "says",
+  "start": 46.6,
+  "end": 46.94
+ },
+ {
+  "word": "it",
+  "start": 46.94,
+  "end": 47.09
+ },
+ {
+  "word": "fully",
+  "start": 47.09,
+  "end": 47.58
+ },
+ {
+  "word": "consulted",
+  "start": 47.58,
+  "end": 48.01
+ },
+ {
+  "word": "Congress",
+  "start": 48.01,
+  "end": 48.48
+ },
+ {
+  "word": "Here",
+  "start": 48.67,
+  "end": 48.85
+ },
+ {
+  "word": "is",
+  "start": 48.85,
+  "end": 48.96
+ },
+ {
+  "word": "the",
+  "start": 48.96,
+  "end": 49.02
+ },
+ {
+  "word": "catch",
+  "start": 49.02,
+  "end": 49.34
+ },
+ {
+  "word": "under",
+  "start": 49.52,
+  "end": 49.67
+ },
+ {
+  "word": "federal",
+  "start": 49.67,
+  "end": 50.07
+ },
+ {
+  "word": "law",
+  "start": 50.07,
+  "end": 50.38
+ },
+ {
+  "word": "Congress",
+  "start": 50.58,
+  "end": 50.93
+ },
+ {
+  "word": "gets",
+  "start": 50.93,
+  "end": 51.12
+ },
+ {
+  "word": "fifteen",
+  "start": 51.12,
+  "end": 51.87
+ },
+ {
+  "word": "calendar",
+  "start": 51.87,
+  "end": 52.47
+ },
+ {
+  "word": "days",
+  "start": 52.47,
+  "end": 52.83
+ },
+ {
+  "word": "to",
+  "start": 52.83,
+  "end": 53.01
+ },
+ {
+  "word": "pass",
+  "start": 53.01,
+  "end": 53.31
+ },
+ {
+  "word": "a",
+  "start": 53.31,
+  "end": 53.34
+ },
+ {
+  "word": "law",
+  "start": 53.34,
+  "end": 53.58
+ },
+ {
+  "word": "blocking",
+  "start": 53.58,
+  "end": 54.09
+ },
+ {
+  "word": "the",
+  "start": 54.09,
+  "end": 54.16
+ },
+ {
+  "word": "sale",
+  "start": 54.16,
+  "end": 54.56
+ },
+ {
+  "word": "just",
+  "start": 54.68,
+  "end": 55.01
+ },
+ {
+  "word": "as",
+  "start": 55.01,
+  "end": 55.1
+ },
+ {
+  "word": "lawmakers",
+  "start": 55.1,
+  "end": 55.59
+ },
+ {
+  "word": "head",
+  "start": 55.59,
+  "end": 55.73
+ },
+ {
+  "word": "home",
+  "start": 55.73,
+  "end": 55.93
+ },
+ {
+  "word": "for",
+  "start": 55.93,
+  "end": 56.06
+ },
+ {
+  "word": "recess",
+  "start": 56.06,
+  "end": 56.6
+ },
+ {
+  "word": "That",
+  "start": 56.77,
+  "end": 56.92
+ },
+ {
+  "word": "window",
+  "start": 56.92,
+  "end": 57.22
+ },
+ {
+  "word": "closes",
+  "start": 57.22,
+  "end": 57.76
+ },
+ {
+  "word": "before",
+  "start": 57.76,
+  "end": 58.28
+ },
+ {
+  "word": "Democrats",
+  "start": 58.28,
+  "end": 58.78
+ },
+ {
+  "word": "take",
+  "start": 58.78,
+  "end": 58.96
+ },
+ {
+  "word": "control",
+  "start": 58.96,
+  "end": 59.41
+ },
+ {
+  "word": "on",
+  "start": 59.41,
+  "end": 59.53
+ },
+ {
+  "word": "January",
+  "start": 59.53,
+  "end": 59.95
+ },
+ {
+  "word": "third",
+  "start": 59.95,
+  "end": 60.53
+ },
+ {
+  "word": "So",
+  "start": 60.53,
+  "end": 60.84
+ },
+ {
+  "word": "is",
+  "start": 61.0,
+  "end": 61.15
+ },
+ {
+  "word": "this",
+  "start": 61.15,
+  "end": 61.39
+ },
+ {
+  "word": "normal",
+  "start": 61.39,
+  "end": 61.83
+ },
+ {
+  "word": "consultation",
+  "start": 61.83,
+  "end": 62.6
+ },
+ {
+  "word": "or",
+  "start": 62.6,
+  "end": 63.06
+ },
+ {
+  "word": "a",
+  "start": 63.06,
+  "end": 63.1
+ },
+ {
+  "word": "fifteen-day",
+  "start": 63.1,
+  "end": 63.78
+ },
+ {
+  "word": "race",
+  "start": 63.78,
+  "end": 64.22
+ },
+ {
+  "word": "past",
+  "start": 64.22,
+  "end": 64.54
+ },
+ {
+  "word": "Congress",
+  "start": 64.54,
+  "end": 65.07
+ }
+]
