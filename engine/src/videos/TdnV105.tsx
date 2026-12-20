@@ -4,6 +4,9 @@
 // Plan, NOT money already spent. Sources: Reuters 18 Dec 2026 (via SRN);
 // Al Jazeera/DW/The Hindu 18 Dec 2026 (via Vocemundi).
 // 9:16 720x1280 30fps native, 1987 frames (66.21s). HQ-30 scale2.
+import React from "react";
+import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
+import { ThreeCanvas } from "@remotion/three";
 import { Box, Cyl, Ball, CanvasPlane, Shadow } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
