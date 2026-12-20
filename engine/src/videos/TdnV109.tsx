@@ -76,10 +76,10 @@ const Capitol: React.FC<{ p: V3; t: number; cracked?: boolean }> = ({ p, t, crac
       <Cyl p={[0, 8.9, 0]} rt={0.14} h={1.1} color="#ffd36a" line={1} />
       <Ball p={[0, 9.6, 0]} r={0.34} color="#ffd36a" ink={0.02} />
       {[-2.6, 2.6].map((x, i) => <Box key={i} p={[x, 2.6, -0.6]} s={[1.7, 3.4, 1.8]} color="#ddd6c6" line={1} />)}
-      {cracked ? <group rotation={[0, 0, 0.6]}><Box p={[0.4, 6.4, 1.75]} s={[0.22, 3.6, 0.08]} color="#e5233a" line={1} /></group> : null}
+      {cracked ? <group rotation={[0, 0, 0.6]}><Box p={[0.9, 6.6, 1.55]} s={[0.22, 3.2, 0.08]} color="#e5233a" line={1} /></group> : null}
       <Box p={[-4.6, 6.8, -1.4]} s={[0.14, 3.4, 0.14]} color="#8a8474" line={1} />
       <Box p={[-3.9, 8.1, -1.4]} s={[1.5, 0.85, 0.06]} color="#b22234" line={1} />
-      <Box p={[-3.9, 7.85, -1.35]} s={[1.5, 0.3, 0.06]} color="#f5f7fa" line={0} />
+      <Box p={[-3.9, 7.85, -1.35]} s={[1.5, 0.3, 0.06]} color="#f5f7fa" line={0} /><Box p={[-4.35, 8.28, -1.33]} s={[0.62, 0.5, 0.06]} color="#1d4e9e" line={0} />
     </group>
   );
 };
@@ -90,9 +90,9 @@ const Backdrop: React.FC<{ wall: string; floorA: string; floorB: string; glow: s
 </>);
 /* cinematic lateral dolly + push-in, never static */
 const cam = (a: number, b: number, dir = 1): Key[] => [
-  { t: a, pos: [-2.2 * dir, 4.8, 16.2], look: [0, 4.1, -6], fov: 60 },
-  { t: (a + b) / 2, pos: [0, 4.4, 14.6], look: [0, 4.0, -6], fov: 58 },
-  { t: b, pos: [2.2 * dir, 4.2, 13.4], look: [0, 3.9, -6], fov: 56 },
+  { t: a, pos: [-1.8 * dir, 4.9, 14.4], look: [0, 4.4, -6], fov: 60 },
+  { t: (a + b) / 2, pos: [0, 4.6, 13.0], look: [0, 4.3, -6], fov: 58 },
+  { t: b, pos: [1.8 * dir, 4.4, 11.9], look: [0, 4.2, -6], fov: 56 },
 ];
 const B = ({ t: tt, at, until, lines, bg, frame }: { t: number; at: number; until?: number; lines: { t: string; s?: number; c?: string }[]; bg: string; frame: string }) => {
   const k = seg(tt, at, at + 0.5, Easing.out(Easing.back(1.7)));
@@ -146,7 +146,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Lights warm="#c9fff6" />
     <Backdrop wall="#1c4e54" floorA="#1e484e" floorB="#183c42" glow="#25f4ee" />
     {/* hero jet */}
-    <group position={[-2.8, 5.6 + bob, -5.4]} rotation={[0, 0.5, 0.12]}>
+    <group position={[-2.4, 5.9 + bob, -5.0]} rotation={[0, 0.5, 0.12]} scale={[1.35, 1.35, 1.35]}>
       <Box p={[0, 0, 0]} s={[4.6, 0.85, 1.0]} color="#9fb6c9" line={2} />
       <Box p={[2.7, 0.1, 0]} s={[1.4, 0.5, 0.7]} color="#7a94ab" line={1} />
       <Box p={[-0.4, 0, 0]} s={[1.6, 0.18, 3.6]} color="#5a7a94" line={1} />
@@ -154,7 +154,7 @@ const S4 = ({ t, f }: Ctx) => {
       <Ball p={[1.2, 0.55, 0]} r={0.5} color="#8ae8ff" ink={0.02} />
     </group>
     {/* hero ship */}
-    <group position={[3.1, 0, -5.6]}>
+    <group position={[2.9, 0, -5.2]} scale={[1.25, 1.25, 1.25]}>
       <Box p={[0, 1.0, 0]} s={[5.4, 1.5, 1.7]} color="#5a6e82" line={2} />
       <Box p={[-0.6, 2.3, 0]} s={[2.2, 1.2, 1.3]} color="#8499ad" line={1} />
       <Cyl p={[0.9, 3.6, 0]} rt={0.16} h={2.2} color="#3a4a5c" line={1} />
@@ -210,7 +210,7 @@ const S8 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={cam(42.29, 48.53, -1)} impacts={[[42.5, 0.08]]} />
     <Lights warm="#ffe9c9" />
     <Backdrop wall="#24365e" floorA="#2c4470" floorB="#22365c" glow="#ffd36a" />
-    <Cyl p={[0, 5.6, -5.6]} rt={3.0} h={0.5} color="#f5f0d8" line={2} />
+    <group position={[0, 5.6, -5.6]} rotation={[Math.PI / 2, 0, 0]}><Cyl p={[0, 0, 0]} rt={3.0} h={0.5} color="#f5f0d8" line={2} /></group>
     <group position={[0, 5.6, -5.2]} rotation={[0, 0, -ang]}><Box p={[0, 1.15, 0]} s={[0.26, 2.3, 0.1]} color="#101828" line={1} /></group>
     <group position={[0, 5.6, -5.15]} rotation={[0, 0, -ang * 0.35 + 1.2]}><Box p={[0, 0.8, 0]} s={[0.34, 1.6, 0.1]} color="#e5233a" line={1} /></group>
     <Ball p={[0, 5.6, -5.05]} r={0.36} color="#101828" ink={0.02} />
@@ -231,7 +231,7 @@ const S9 = ({ t, f }: Ctx) => {
     <Person p={[-5.2, 0, -2.0]} h={3.85} look={dem} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.2, 0, -2.0]} h={3.85} look={rep} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.35 }} />
     <B t={t} at={48.7} until={51.0} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "NOT DEAD YET", s: 100, c: "#8affc1" }, { t: "THE STREAK LIVES", s: 64, c: "#ffffff" }]} />
-    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="OR 65 YEARS ENDS" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 11.9, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="OR 65 YEARS ENDS" /></group> : null}
   </>);
 };
 /* S10 55.73-60.24 A/B question + brand */
@@ -245,7 +245,7 @@ const S10 = ({ t, f }: Ctx) => {
     <Person p={[-4.8, 0, -2.0]} h={3.85} look={dem} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.8, 0, -2.0]} h={3.85} look={rep} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5 }} />
     <B t={t} at={55.9} until={58.8} bg="#0b1020" frame="#ffd36a" lines={[{ t: "PASS THE BILL FIRST,", s: 64, c: "#8affc1" }, { t: "OR LIMIT THE WAR?", s: 72, c: "#ffd36a" }]} />
-    {brandK > 0.02 ? <group position={[0, 11.4, -9.8]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 12.3, -9.8]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 const CUTS = [0, 4.14, 11.02, 18.87, 24.56, 30.26, 36.33, 42.29, 48.53, 55.73, 60.24];
