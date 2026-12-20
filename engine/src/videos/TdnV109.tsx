@@ -231,7 +231,7 @@ const S9 = ({ t, f }: Ctx) => {
     <Person p={[-5.2, 0, -2.0]} h={3.85} look={dem} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.2, 0, -2.0]} h={3.85} look={rep} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.35 }} />
     <B t={t} at={48.7} until={51.0} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "NOT DEAD YET", s: 100, c: "#8affc1" }, { t: "THE STREAK LIVES", s: 64, c: "#ffffff" }]} />
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={10.6} text="OR 65 YEARS ENDS" /></group> : null}
+    <B t={t} at={51.1} bg="#2e0d18" frame="#e5233a" lines={[{ t: "OR 65 YEARS ENDS", s: 80, c: "#ff8aa5" }, { t: "ONE VOTE DECIDES", s: 62, c: "#ffffff" }]} />
   </>);
 };
 /* S10 55.73-60.24 A/B question + brand */
