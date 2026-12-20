@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV109",
+ "durationInFrames": 1808,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v109",
+ "output": "tdn-109-65-years-4-votes-short-senate-defense-bill.mp4",
+ "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
+ "stills": {"frames": [15, 200, 450, 700, 900, 1100, 1400, 1650, 1795], "scale": 1},
+ "video": "TDN #109 — 65 YEARS, 4 VOTES SHORT — Senate blocks defense bill (21 Dec 2026)",
+ "width": 720
+}

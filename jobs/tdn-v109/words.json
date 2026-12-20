@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Sixty",
+  "start": 0.06,
+  "end": 0.43
+ },
+ {
+  "word": "five",
+  "start": 0.43,
+  "end": 0.69
+ },
+ {
+  "word": "years",
+  "start": 0.69,
+  "end": 1.04
+ },
+ {
+  "word": "Four",
+  "start": 1.16,
+  "end": 1.44
+ },
+ {
+  "word": "votes",
+  "start": 1.44,
+  "end": 1.77
+ },
+ {
+  "word": "just",
+  "start": 1.77,
+  "end": 1.95
+ },
+ {
+  "word": "put",
+  "start": 1.95,
+  "end": 2.1
+ },
+ {
+  "word": "America's",
+  "start": 2.1,
+  "end": 2.51
+ },
+ {
+  "word": "longest",
+  "start": 2.51,
+  "end": 3.02
+ },
+ {
+  "word": "defense",
+  "start": 3.02,
+  "end": 3.33
+ },
+ {
+  "word": "streak",
+  "start": 3.33,
+  "end": 3.59
+ },
+ {
+  "word": "at",
+  "start": 3.59,
+  "end": 3.68
+ },
+ {
+  "word": "risk",
+  "start": 3.68,
+  "end": 4.14
+ },
+ {
+  "word": "Early",
+  "start": 4.14,
+  "end": 4.36
+ },
+ {
+  "word": "Sunday",
+  "start": 4.36,
+  "end": 4.76
+ },
+ {
+  "word": "the",
+  "start": 4.76,
+  "end": 4.87
+ },
+ {
+  "word": "Senate",
+  "start": 4.87,
+  "end": 5.15
+ },
+ {
+  "word": "voted",
+  "start": 5.15,
+  "end": 5.41
+ },
+ {
+  "word": "fifty",
+  "start": 5.41,
+  "end": 5.75
+ },
+ {
+  "word": "six",
+  "start": 5.75,
+  "end": 5.98
+ },
+ {
+  "word": "to",
+  "start": 5.98,
+  "end": 6.06
+ },
+ {
+  "word": "forty",
+  "start": 6.06,
+  "end": 6.33
+ },
+ {
+  "word": "two",
+  "start": 6.33,
+  "end": 6.61
+ },
+ {
+  "word": "to",
+  "start": 6.77,
+  "end": 6.87
+ },
+ {
+  "word": "block",
+  "start": 6.87,
+  "end": 7.28
+ },
+ {
+  "word": "the",
+  "start": 7.28,
+  "end": 7.43
+ },
+ {
+  "word": "annual",
+  "start": 7.43,
+  "end": 7.72
+ },
+ {
+  "word": "defense",
+  "start": 7.72,
+  "end": 8.03
+ },
+ {
+  "word": "policy",
+  "start": 8.03,
+  "end": 8.39
+ },
+ {
+  "word": "bill",
+  "start": 8.39,
+  "end": 8.7
+ },
+ {
+  "word": "four",
+  "start": 8.7,
+  "end": 9.03
+ },
+ {
+  "word": "short",
+  "start": 9.03,
+  "end": 9.37
+ },
+ {
+  "word": "of",
+  "start": 9.37,
+  "end": 9.48
+ },
+ {
+  "word": "the",
+  "start": 9.48,
+  "end": 9.55
+ },
+ {
+  "word": "sixty",
+  "start": 9.55,
+  "end": 9.95
+ },
+ {
+  "word": "needed",
+  "start": 9.95,
+  "end": 10.3
+ },
+ {
+  "word": "to",
+  "start": 10.3,
+  "end": 10.42
+ },
+ {
+  "word": "advance",
+  "start": 10.42,
+  "end": 10.78
+ },
+ {
+  "word": "it",
+  "start": 10.78,
+  "end": 11.02
+ },
+ {
+  "word": "The",
+  "start": 11.02,
+  "end": 11.14
+ },
+ {
+  "word": "Associated",
+  "start": 11.14,
+  "end": 11.6
+ },
+ {
+  "word": "Press",
+  "start": 11.6,
+  "end": 11.89
+ },
+ {
+  "word": "puts",
+  "start": 11.89,
+  "end": 12.13
+ },
+ {
+  "word": "the",
+  "start": 12.13,
+  "end": 12.33
+ },
+ {
+  "word": "package",
+  "start": 12.33,
+  "end": 12.73
+ },
+ {
+  "word": "at",
+  "start": 12.73,
+  "end": 12.8
+ },
+ {
+  "word": "an",
+  "start": 12.8,
+  "end": 12.92
+ },
+ {
+  "word": "estimated",
+  "start": 12.92,
+  "end": 13.39
+ },
+ {
+  "word": "one",
+  "start": 13.39,
+  "end": 13.79
+ },
+ {
+  "word": "trillion",
+  "start": 13.79,
+  "end": 14.35
+ },
+ {
+  "word": "dollars",
+  "start": 14.35,
+  "end": 14.74
+ },
+ {
+  "word": "for",
+  "start": 14.74,
+  "end": 14.81
+ },
+ {
+  "word": "the",
+  "start": 14.81,
+  "end": 14.87
+ },
+ {
+  "word": "Pentagon",
+  "start": 14.87,
+  "end": 15.49
+ },
+ {
+  "word": "Reuters",
+  "start": 15.49,
+  "end": 15.9
+ },
+ {
+  "word": "puts",
+  "start": 15.9,
+  "end": 16.11
+ },
+ {
+  "word": "the",
+  "start": 16.11,
+  "end": 16.35
+ },
+ {
+  "word": "overall",
+  "start": 16.35,
+  "end": 16.72
+ },
+ {
+  "word": "measure",
+  "start": 16.72,
+  "end": 17.02
+ },
+ {
+  "word": "at",
+  "start": 17.02,
+  "end": 17.13
+ },
+ {
+  "word": "one",
+  "start": 17.13,
+  "end": 17.48
+ },
+ {
+  "word": "point",
+  "start": 17.48,
+  "end": 17.69
+ },
+ {
+  "word": "one",
+  "start": 17.69,
+  "end": 17.96
+ },
+ {
+  "word": "five",
+  "start": 17.96,
+  "end": 18.34
+ },
+ {
+  "word": "trillion",
+  "start": 18.34,
+  "end": 18.87
+ },
+ {
+  "word": "Different",
+  "start": 18.87,
+  "end": 19.14
+ },
+ {
+  "word": "scopes",
+  "start": 19.14,
+  "end": 19.71
+ },
+ {
+  "word": "same",
+  "start": 19.71,
+  "end": 20.0
+ },
+ {
+  "word": "giant",
+  "start": 20.0,
+  "end": 20.36
+ },
+ {
+  "word": "bill",
+  "start": 20.36,
+  "end": 20.71
+ },
+ {
+  "word": "troop",
+  "start": 20.71,
+  "end": 20.97
+ },
+ {
+  "word": "pay",
+  "start": 20.97,
+  "end": 21.15
+ },
+ {
+  "word": "raises",
+  "start": 21.15,
+  "end": 21.79
+ },
+ {
+  "word": "aircraft",
+  "start": 21.79,
+  "end": 22.38
+ },
+ {
+  "word": "ships",
+  "start": 22.38,
+  "end": 22.86
+ },
+ {
+  "word": "and",
+  "start": 22.86,
+  "end": 23.1
+ },
+ {
+  "word": "Pentagon",
+  "start": 23.1,
+  "end": 23.51
+ },
+ {
+  "word": "policy",
+  "start": 23.51,
+  "end": 23.91
+ },
+ {
+  "word": "for",
+  "start": 23.91,
+  "end": 24.01
+ },
+ {
+  "word": "the",
+  "start": 24.01,
+  "end": 24.11
+ },
+ {
+  "word": "year",
+  "start": 24.11,
+  "end": 24.37
+ },
+ {
+  "word": "For",
+  "start": 24.56,
+  "end": 24.68
+ },
+ {
+  "word": "sixty",
+  "start": 24.68,
+  "end": 25.08
+ },
+ {
+  "word": "five",
+  "start": 25.08,
+  "end": 25.35
+ },
+ {
+  "word": "years",
+  "start": 25.35,
+  "end": 25.73
+ },
+ {
+  "word": "Congress",
+  "start": 25.73,
+  "end": 26.11
+ },
+ {
+  "word": "approved",
+  "start": 26.11,
+  "end": 26.47
+ },
+ {
+  "word": "this",
+  "start": 26.47,
+  "end": 26.58
+ },
+ {
+  "word": "package",
+  "start": 26.58,
+  "end": 26.97
+ },
+ {
+  "word": "every",
+  "start": 27.1,
+  "end": 27.48
+ },
+ {
+  "word": "year",
+  "start": 27.48,
+  "end": 27.76
+ },
+ {
+  "word": "This",
+  "start": 27.87,
+  "end": 28.0
+ },
+ {
+  "word": "is",
+  "start": 28.0,
+  "end": 28.08
+ },
+ {
+  "word": "the",
+  "start": 28.08,
+  "end": 28.18
+ },
+ {
+  "word": "sixty",
+  "start": 28.18,
+  "end": 28.57
+ },
+ {
+  "word": "sixth",
+  "start": 28.57,
+  "end": 29.19
+ },
+ {
+  "word": "and",
+  "start": 29.19,
+  "end": 29.55
+ },
+ {
+  "word": "it",
+  "start": 29.55,
+  "end": 29.62
+ },
+ {
+  "word": "faltered",
+  "start": 29.62,
+  "end": 30.26
+ },
+ {
+  "word": "Why",
+  "start": 30.26,
+  "end": 30.55
+ },
+ {
+  "word": "Democrats",
+  "start": 30.75,
+  "end": 31.2
+ },
+ {
+  "word": "demanded",
+  "start": 31.2,
+  "end": 31.56
+ },
+ {
+  "word": "limits",
+  "start": 31.56,
+  "end": 32.05
+ },
+ {
+  "word": "on",
+  "start": 32.05,
+  "end": 32.27
+ },
+ {
+  "word": "further",
+  "start": 32.27,
+  "end": 32.7
+ },
+ {
+  "word": "offensive",
+  "start": 32.7,
+  "end": 33.12
+ },
+ {
+  "word": "military",
+  "start": 33.12,
+  "end": 33.58
+ },
+ {
+  "word": "action",
+  "start": 33.58,
+  "end": 33.89
+ },
+ {
+  "word": "against",
+  "start": 33.89,
+  "end": 34.15
+ },
+ {
+  "word": "Iran",
+  "start": 34.15,
+  "end": 34.72
+ },
+ {
+  "word": "a",
+  "start": 34.72,
+  "end": 34.75
+ },
+ {
+  "word": "war",
+  "start": 34.75,
+  "end": 35.02
+ },
+ {
+  "word": "that",
+  "start": 35.02,
+  "end": 35.21
+ },
+ {
+  "word": "began",
+  "start": 35.21,
+  "end": 35.53
+ },
+ {
+  "word": "in",
+  "start": 35.53,
+  "end": 35.62
+ },
+ {
+  "word": "February",
+  "start": 35.62,
+  "end": 36.17
+ },
+ {
+  "word": "Republicans",
+  "start": 36.33,
+  "end": 36.86
+ },
+ {
+  "word": "would",
+  "start": 36.86,
+  "end": 37.04
+ },
+ {
+  "word": "not",
+  "start": 37.04,
+  "end": 37.51
+ },
+ {
+  "word": "accept",
+  "start": 37.51,
+  "end": 37.85
+ },
+ {
+  "word": "those",
+  "start": 37.85,
+  "end": 38.03
+ },
+ {
+  "word": "limits",
+  "start": 38.03,
+  "end": 38.45
+ },
+ {
+  "word": "and",
+  "start": 38.45,
+  "end": 38.75
+ },
+ {
+  "word": "the",
+  "start": 38.75,
+  "end": 38.83
+ },
+ {
+  "word": "House",
+  "start": 38.83,
+  "end": 39.07
+ },
+ {
+  "word": "version",
+  "start": 39.07,
+  "end": 39.36
+ },
+ {
+  "word": "had",
+  "start": 39.36,
+  "end": 39.54
+ },
+ {
+  "word": "already",
+  "start": 39.54,
+  "end": 39.94
+ },
+ {
+  "word": "stalled",
+  "start": 39.94,
+  "end": 40.36
+ },
+ {
+  "word": "too",
+  "start": 40.36,
+  "end": 40.59
+ },
+ {
+  "word": "Now",
+  "start": 40.8,
+  "end": 40.99
+ },
+ {
+  "word": "the",
+  "start": 40.99,
+  "end": 41.06
+ },
+ {
+  "word": "clock",
+  "start": 41.06,
+  "end": 41.41
+ },
+ {
+  "word": "is",
+  "start": 41.41,
+  "end": 41.55
+ },
+ {
+  "word": "brutal",
+  "start": 41.55,
+  "end": 42.29
+ },
+ {
+  "word": "Democrats",
+  "start": 42.29,
+  "end": 42.73
+ },
+ {
+  "word": "take",
+  "start": 42.73,
+  "end": 42.9
+ },
+ {
+  "word": "control",
+  "start": 42.9,
+  "end": 43.18
+ },
+ {
+  "word": "of",
+  "start": 43.18,
+  "end": 43.25
+ },
+ {
+  "word": "Congress",
+  "start": 43.25,
+  "end": 43.68
+ },
+ {
+  "word": "on",
+  "start": 43.68,
+  "end": 43.89
+ },
+ {
+  "word": "January",
+  "start": 43.89,
+  "end": 44.38
+ },
+ {
+  "word": "third",
+  "start": 44.38,
+  "end": 44.91
+ },
+ {
+  "word": "and",
+  "start": 44.91,
+  "end": 45.27
+ },
+ {
+  "word": "it",
+  "start": 45.27,
+  "end": 45.38
+ },
+ {
+  "word": "is",
+  "start": 45.38,
+  "end": 45.59
+ },
+ {
+  "word": "unclear",
+  "start": 45.59,
+  "end": 46.13
+ },
+ {
+  "word": "whether",
+  "start": 46.13,
+  "end": 46.35
+ },
+ {
+  "word": "leaders",
+  "start": 46.35,
+  "end": 46.68
+ },
+ {
+  "word": "will",
+  "start": 46.68,
+  "end": 46.92
+ },
+ {
+  "word": "even",
+  "start": 46.92,
+  "end": 47.12
+ },
+ {
+  "word": "try",
+  "start": 47.12,
+  "end": 47.56
+ },
+ {
+  "word": "again",
+  "start": 47.56,
+  "end": 47.86
+ },
+ {
+  "word": "before",
+  "start": 47.86,
+  "end": 48.14
+ },
+ {
+  "word": "then",
+  "start": 48.14,
+  "end": 48.39
+ },
+ {
+  "word": "So",
+  "start": 48.53,
+  "end": 48.8
+ },
+ {
+  "word": "the",
+  "start": 48.8,
+  "end": 48.89
+ },
+ {
+  "word": "streak",
+  "start": 48.89,
+  "end": 49.18
+ },
+ {
+  "word": "is",
+  "start": 49.18,
+  "end": 49.29
+ },
+ {
+  "word": "not",
+  "start": 49.29,
+  "end": 49.71
+ },
+ {
+  "word": "officially",
+  "start": 49.71,
+  "end": 50.3
+ },
+ {
+  "word": "dead",
+  "start": 50.3,
+  "end": 50.66
+ },
+ {
+  "word": "yet",
+  "start": 50.66,
+  "end": 51.0
+ },
+ {
+  "word": "But",
+  "start": 51.0,
+  "end": 51.33
+ },
+ {
+  "word": "one",
+  "start": 51.33,
+  "end": 51.61
+ },
+ {
+  "word": "more",
+  "start": 51.61,
+  "end": 51.82
+ },
+ {
+  "word": "failed",
+  "start": 51.82,
+  "end": 52.12
+ },
+ {
+  "word": "vote",
+  "start": 52.12,
+  "end": 52.49
+ },
+ {
+  "word": "or",
+  "start": 52.49,
+  "end": 52.74
+ },
+ {
+  "word": "no",
+  "start": 52.86,
+  "end": 53.09
+ },
+ {
+  "word": "vote",
+  "start": 53.09,
+  "end": 53.33
+ },
+ {
+  "word": "at",
+  "start": 53.33,
+  "end": 53.41
+ },
+ {
+  "word": "all",
+  "start": 53.41,
+  "end": 53.74
+ },
+ {
+  "word": "and",
+  "start": 53.74,
+  "end": 53.96
+ },
+ {
+  "word": "sixty",
+  "start": 53.96,
+  "end": 54.41
+ },
+ {
+  "word": "five",
+  "start": 54.41,
+  "end": 54.69
+ },
+ {
+  "word": "years",
+  "start": 54.69,
+  "end": 54.99
+ },
+ {
+  "word": "ends",
+  "start": 55.13,
+  "end": 55.58
+ },
+ {
+  "word": "Should",
+  "start": 55.73,
+  "end": 56.06
+ },
+ {
+  "word": "Congress",
+  "start": 56.06,
+  "end": 56.39
+ },
+ {
+  "word": "pass",
+  "start": 56.39,
+  "end": 56.66
+ },
+ {
+  "word": "the",
+  "start": 56.66,
+  "end": 56.74
+ },
+ {
+  "word": "bill",
+  "start": 56.74,
+  "end": 56.98
+ },
+ {
+  "word": "first",
+  "start": 56.98,
+  "end": 57.41
+ },
+ {
+  "word": "or",
+  "start": 57.41,
+  "end": 57.79
+ },
+ {
+  "word": "limit",
+  "start": 57.79,
+  "end": 58.13
+ },
+ {
+  "word": "the",
+  "start": 58.13,
+  "end": 58.36
+ },
+ {
+  "word": "Iran",
+  "start": 58.36,
+  "end": 58.69
+ },
+ {
+  "word": "war",
+  "start": 58.69,
+  "end": 58.96
+ },
+ {
+  "word": "first",
+  "start": 58.96,
+  "end": 59.44
+ }
+]
