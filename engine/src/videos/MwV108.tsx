@@ -142,8 +142,8 @@ const CoinFace=({p,r,label,sub,bg,fg}:{p:V3;r:number;label:string;sub:string;bg:
    c.globalAlpha=0.72;c.beginPath();
    c.moveTo(W*0.34,H*0.50);c.lineTo(W/2,H*0.62);c.lineTo(W*0.66,H*0.50);c.lineTo(W/2,H*0.84);c.closePath();c.fill();
    c.globalAlpha=1;c.textAlign="center";c.textBaseline="middle";
-   c.fillStyle="#ffffff";c.font="900 74px Inter, Arial";c.fillText(label,W/2,H*0.905);
-   c.fillStyle=fg;c.font="900 46px Inter, Arial";c.fillText(sub,W/2,H*0.075);
+   c.fillStyle="#ffffff";c.font="900 74px Inter, Arial";c.fillText(label,W/2,H*0.88);
+   c.fillStyle=fg;c.font="900 46px Inter, Arial";c.fillText(sub,W/2,H*0.115);
  }}/>);
 const SmallCoin=({x,y,z,r,label,sub,bg,fg,t,ph}:{x:number;y:number;z:number;r:number;label:string;sub:string;bg:string;fg:string;t:number;ph:number})=>(
  <group position={[x,y+Math.sin(t*1.9+ph)*0.16,z]} rotation={[0,Math.sin(t*0.9+ph)*0.3,0]}>
@@ -184,8 +184,8 @@ const S1=({t}:Ctx)=>{const aK=seg(t,5.0,5.45,Easing.out(Easing.back(1.7)));const
 {aK>0.02&&t<8.98?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"$313M SHORTS WIPED",s:84,c:"#ff5a4c"},{t:"BITCOIN + ETHER",s:80,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"ETH SHORTS -$141.8M",s:80,c:"#ff5a4c"},{t:"85% OF LIQUIDATIONS",s:72,c:"#ffd36a"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#627eea" o={0.12}/>
-<Tile p={[-3.4,5.6,-8.6]} label="ETHER SAT" value="$1,565" pct="+8.5%" up={true}/>
-<Tile p={[3.4,5.6,-8.6]} label="SHORTS" value="$313M" pct="WIPED" up={false}/>
+<Tile p={[-3.4,6.35,-8.6]} label="ETHER SAT" value="$1,565" pct="+8.5%" up={true}/>
+<Tile p={[3.4,6.35,-8.6]} label="SHORTS" value="$313M" pct="WIPED" up={false}/>
 <CoinHero x={1.7} t={t} accent="#627eea"/><Bull p={[-4.7,0,-3.4]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 SOL/DOGE 14.28-21.06 */
@@ -198,8 +198,8 @@ const S2=({t}:Ctx)=>{const aK=seg(t,14.28,14.73,Easing.out(Easing.back(1.7)));co
 {aK>0.02&&t<17.89?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1c" frame="#2fd46a" lines={[{t:"SOLANA +9.48%",s:96,c:"#2fd46a"},{t:"$60.10",s:100,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a2108" frame="#c9a227" lines={[{t:"DOGECOIN +9.9%",s:96,c:"#ffd36a"},{t:"PAST $0.05",s:96,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#14f195" o={0.1}/>
-<Tile p={[-3.4,5.6,-8.6]} label="SOLANA" value="$60.10" pct="+9.48%" up={true}/>
-<Tile p={[3.4,5.6,-8.6]} label="DOGECOIN" value="$0.0504" pct="+9.9%" up={true}/>
+<Tile p={[-3.4,6.35,-8.6]} label="SOLANA" value="$60.10" pct="+9.48%" up={true}/>
+<Tile p={[3.4,6.35,-8.6]} label="DOGECOIN" value="$0.0504" pct="+9.9%" up={true}/>
 <CoinHero x={-1.7} t={t} accent="#14f195"/><Bull p={[4.7,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 Sunday cooling 21.06-26.78 */
@@ -211,8 +211,8 @@ const S3=({t}:Ctx)=>{const aK=seg(t,21.06,21.51,Easing.out(Easing.back(1.7)));co
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="SUNDAY COOLED" bg="#101828" fg="#8ae8ff" size={210} frame="#38b6d9"/>
 {aK>0.02&&t<25.09?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"ETHER EASED",s:96,c:"#f5f7fa"},{t:"NEAR $1,550",s:96,c:"#8ae8ff"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"SOLANA SLIPPED",s:88,c:"#f5f7fa"},{t:"BELOW $60",s:100,c:"#ff5a4c"}]}/></group>:null}
-<Tile p={[-3.4,5.6,-8.6]} label="ETHER SUN" value="~$1,550" pct="COOLING" up={false}/>
-<Tile p={[3.4,5.6,-8.6]} label="SOLANA" value="<$60" pct="SLIPPED" up={false}/>
+<Tile p={[-3.4,6.35,-8.6]} label="ETHER SUN" value="~$1,550" pct="COOLING" up={false}/>
+<Tile p={[3.4,6.35,-8.6]} label="SOLANA" value="<$60" pct="SLIPPED" up={false}/>
 <CoinHero x={1.7} t={t} accent="#38b6d9"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 question/NFA 26.78-32.03 — bull small left, NFA board big uncovered */
