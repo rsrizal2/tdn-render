@@ -1,0 +1,37 @@
+{
+ "composition": "TdnV108",
+ "durationInFrames": 2059,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v108",
+ "output": "tdn-108-43-police-hurt-netanyahu-tel-aviv.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   300,
+   600,
+   900,
+   1200,
+   1500,
+   1750,
+   2040
+  ],
+  "scale": 1
+ },
+ "video": "TDN #108 \u2014 43 POLICE HURT \u2014 Netanyahu Tel Aviv street fight (21 Dec 2026)",
+ "width": 720
+}

@@ -1,0 +1,962 @@
+[
+ {
+  "word": "Forty-three",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "word": "police",
+  "start": 0.56,
+  "end": 0.87
+ },
+ {
+  "word": "injured",
+  "start": 0.87,
+  "end": 1.34
+ },
+ {
+  "word": "Forty-five",
+  "start": 1.34,
+  "end": 1.89
+ },
+ {
+  "word": "arrested",
+  "start": 1.89,
+  "end": 2.5
+ },
+ {
+  "word": "Benjamin",
+  "start": 2.5,
+  "end": 2.87
+ },
+ {
+  "word": "Netanyahu",
+  "start": 2.87,
+  "end": 3.5
+ },
+ {
+  "word": "is",
+  "start": 3.5,
+  "end": 3.87
+ },
+ {
+  "word": "out",
+  "start": 3.87,
+  "end": 4.05
+ },
+ {
+  "word": "of",
+  "start": 4.05,
+  "end": 4.12
+ },
+ {
+  "word": "power",
+  "start": 4.12,
+  "end": 4.59
+ },
+ {
+  "word": "but",
+  "start": 4.59,
+  "end": 4.88
+ },
+ {
+  "word": "his",
+  "start": 4.88,
+  "end": 5.11
+ },
+ {
+  "word": "fight",
+  "start": 5.11,
+  "end": 5.36
+ },
+ {
+  "word": "just",
+  "start": 5.36,
+  "end": 5.63
+ },
+ {
+  "word": "moved",
+  "start": 5.63,
+  "end": 5.89
+ },
+ {
+  "word": "to",
+  "start": 5.89,
+  "end": 5.95
+ },
+ {
+  "word": "the",
+  "start": 5.95,
+  "end": 6.03
+ },
+ {
+  "word": "streets",
+  "start": 6.03,
+  "end": 6.39
+ },
+ {
+  "word": "of",
+  "start": 6.39,
+  "end": 6.47
+ },
+ {
+  "word": "Tel",
+  "start": 6.47,
+  "end": 6.71
+ },
+ {
+  "word": "Aviv",
+  "start": 6.71,
+  "end": 7.03
+ },
+ {
+  "word": "On",
+  "start": 7.21,
+  "end": 7.35
+ },
+ {
+  "word": "Saturday",
+  "start": 7.35,
+  "end": 7.68
+ },
+ {
+  "word": "night",
+  "start": 7.68,
+  "end": 8.02
+ },
+ {
+  "word": "thousands",
+  "start": 8.02,
+  "end": 8.58
+ },
+ {
+  "word": "of",
+  "start": 8.58,
+  "end": 8.64
+ },
+ {
+  "word": "his",
+  "start": 8.64,
+  "end": 8.78
+ },
+ {
+  "word": "supporters",
+  "start": 8.78,
+  "end": 9.24
+ },
+ {
+  "word": "rallied",
+  "start": 9.24,
+  "end": 9.65
+ },
+ {
+  "word": "against",
+  "start": 9.65,
+  "end": 9.98
+ },
+ {
+  "word": "Prime",
+  "start": 9.98,
+  "end": 10.23
+ },
+ {
+  "word": "Minister",
+  "start": 10.23,
+  "end": 10.55
+ },
+ {
+  "word": "Gadi",
+  "start": 10.55,
+  "end": 10.91
+ },
+ {
+  "word": "Eisenkot",
+  "start": 10.91,
+  "end": 11.59
+ },
+ {
+  "word": "whose",
+  "start": 11.59,
+  "end": 11.87
+ },
+ {
+  "word": "government",
+  "start": 11.87,
+  "end": 12.23
+ },
+ {
+  "word": "is",
+  "start": 12.23,
+  "end": 12.33
+ },
+ {
+  "word": "only",
+  "start": 12.33,
+  "end": 12.49
+ },
+ {
+  "word": "ten",
+  "start": 12.49,
+  "end": 12.85
+ },
+ {
+  "word": "days",
+  "start": 12.85,
+  "end": 13.11
+ },
+ {
+  "word": "old",
+  "start": 13.11,
+  "end": 13.51
+ },
+ {
+  "word": "Police",
+  "start": 13.51,
+  "end": 13.81
+ },
+ {
+  "word": "say",
+  "start": 13.81,
+  "end": 14.05
+ },
+ {
+  "word": "protesters",
+  "start": 14.05,
+  "end": 14.63
+ },
+ {
+  "word": "blocked",
+  "start": 14.63,
+  "end": 15.03
+ },
+ {
+  "word": "the",
+  "start": 15.03,
+  "end": 15.23
+ },
+ {
+  "word": "Ayalon",
+  "start": 15.23,
+  "end": 15.59
+ },
+ {
+  "word": "Highway",
+  "start": 15.59,
+  "end": 16.2
+ },
+ {
+  "word": "threw",
+  "start": 16.2,
+  "end": 16.39
+ },
+ {
+  "word": "stones",
+  "start": 16.39,
+  "end": 17.0
+ },
+ {
+  "word": "and",
+  "start": 17.0,
+  "end": 17.17
+ },
+ {
+  "word": "pyrotechnics",
+  "start": 17.17,
+  "end": 17.98
+ },
+ {
+  "word": "lit",
+  "start": 18.09,
+  "end": 18.24
+ },
+ {
+  "word": "bonfires",
+  "start": 18.24,
+  "end": 19.05
+ },
+ {
+  "word": "and",
+  "start": 19.05,
+  "end": 19.26
+ },
+ {
+  "word": "set",
+  "start": 19.26,
+  "end": 19.46
+ },
+ {
+  "word": "fire",
+  "start": 19.46,
+  "end": 19.83
+ },
+ {
+  "word": "to",
+  "start": 19.83,
+  "end": 19.96
+ },
+ {
+  "word": "a",
+  "start": 19.96,
+  "end": 19.99
+ },
+ {
+  "word": "police",
+  "start": 19.99,
+  "end": 20.33
+ },
+ {
+  "word": "vehicle",
+  "start": 20.33,
+  "end": 20.66
+ },
+ {
+  "word": "Water",
+  "start": 20.87,
+  "end": 21.14
+ },
+ {
+  "word": "cannon",
+  "start": 21.14,
+  "end": 21.58
+ },
+ {
+  "word": "and",
+  "start": 21.58,
+  "end": 21.75
+ },
+ {
+  "word": "tear",
+  "start": 21.75,
+  "end": 22.0
+ },
+ {
+  "word": "gas",
+  "start": 22.0,
+  "end": 22.36
+ },
+ {
+  "word": "pushed",
+  "start": 22.36,
+  "end": 22.72
+ },
+ {
+  "word": "the",
+  "start": 22.72,
+  "end": 22.79
+ },
+ {
+  "word": "crowds",
+  "start": 22.79,
+  "end": 23.11
+ },
+ {
+  "word": "back",
+  "start": 23.11,
+  "end": 23.39
+ },
+ {
+  "word": "into",
+  "start": 23.39,
+  "end": 23.52
+ },
+ {
+  "word": "the",
+  "start": 23.52,
+  "end": 23.72
+ },
+ {
+  "word": "early",
+  "start": 23.72,
+  "end": 24.05
+ },
+ {
+  "word": "hours",
+  "start": 24.05,
+  "end": 24.43
+ },
+ {
+  "word": "Emergency",
+  "start": 24.55,
+  "end": 24.95
+ },
+ {
+  "word": "medics",
+  "start": 24.95,
+  "end": 25.3
+ },
+ {
+  "word": "evacuated",
+  "start": 25.3,
+  "end": 25.86
+ },
+ {
+  "word": "thirty-four",
+  "start": 25.86,
+  "end": 26.51
+ },
+ {
+  "word": "people",
+  "start": 26.51,
+  "end": 26.91
+ },
+ {
+  "word": "including",
+  "start": 26.91,
+  "end": 27.34
+ },
+ {
+  "word": "nine",
+  "start": 27.34,
+  "end": 27.71
+ },
+ {
+  "word": "officers",
+  "start": 27.71,
+  "end": 28.28
+ },
+ {
+  "word": "while",
+  "start": 28.28,
+  "end": 28.59
+ },
+ {
+  "word": "police",
+  "start": 28.59,
+  "end": 28.92
+ },
+ {
+  "word": "reported",
+  "start": 28.92,
+  "end": 29.26
+ },
+ {
+  "word": "forty-three",
+  "start": 29.26,
+  "end": 30.09
+ },
+ {
+  "word": "injured",
+  "start": 30.09,
+  "end": 30.36
+ },
+ {
+  "word": "officers",
+  "start": 30.36,
+  "end": 30.86
+ },
+ {
+  "word": "thirteen",
+  "start": 30.86,
+  "end": 31.44
+ },
+ {
+  "word": "of",
+  "start": 31.44,
+  "end": 31.52
+ },
+ {
+  "word": "them",
+  "start": 31.52,
+  "end": 31.7
+ },
+ {
+  "word": "taken",
+  "start": 31.7,
+  "end": 31.94
+ },
+ {
+  "word": "to",
+  "start": 31.94,
+  "end": 32.0
+ },
+ {
+  "word": "hospital",
+  "start": 32.0,
+  "end": 32.44
+ },
+ {
+  "word": "Netanyahu",
+  "start": 32.64,
+  "end": 33.12
+ },
+ {
+  "word": "lost",
+  "start": 33.12,
+  "end": 33.52
+ },
+ {
+  "word": "power",
+  "start": 33.52,
+  "end": 33.88
+ },
+ {
+  "word": "on",
+  "start": 33.88,
+  "end": 34.08
+ },
+ {
+  "word": "December",
+  "start": 34.08,
+  "end": 34.45
+ },
+ {
+  "word": "tenth",
+  "start": 34.45,
+  "end": 34.92
+ },
+ {
+  "word": "when",
+  "start": 34.92,
+  "end": 35.25
+ },
+ {
+  "word": "Eisenkot's",
+  "start": 35.25,
+  "end": 35.74
+ },
+ {
+  "word": "coalition",
+  "start": 35.74,
+  "end": 36.31
+ },
+ {
+  "word": "backed",
+  "start": 36.43,
+  "end": 36.69
+ },
+ {
+  "word": "by",
+  "start": 36.69,
+  "end": 36.89
+ },
+ {
+  "word": "Arab-led",
+  "start": 36.89,
+  "end": 37.47
+ },
+ {
+  "word": "parties",
+  "start": 37.47,
+  "end": 37.86
+ },
+ {
+  "word": "took",
+  "start": 37.86,
+  "end": 38.12
+ },
+ {
+  "word": "office",
+  "start": 38.12,
+  "end": 38.51
+ },
+ {
+  "word": "after",
+  "start": 38.51,
+  "end": 38.91
+ },
+ {
+  "word": "October's",
+  "start": 38.91,
+  "end": 39.36
+ },
+ {
+  "word": "election",
+  "start": 39.36,
+  "end": 39.89
+ },
+ {
+  "word": "By",
+  "start": 39.89,
+  "end": 40.02
+ },
+ {
+  "word": "video",
+  "start": 40.02,
+  "end": 40.62
+ },
+ {
+  "word": "Netanyahu",
+  "start": 40.62,
+  "end": 41.24
+ },
+ {
+  "word": "urged",
+  "start": 41.24,
+  "end": 41.56
+ },
+ {
+  "word": "his",
+  "start": 41.56,
+  "end": 41.69
+ },
+ {
+  "word": "supporters",
+  "start": 41.69,
+  "end": 42.1
+ },
+ {
+  "word": "to",
+  "start": 42.1,
+  "end": 42.17
+ },
+ {
+  "word": "keep",
+  "start": 42.17,
+  "end": 42.6
+ },
+ {
+  "word": "protesting",
+  "start": 42.6,
+  "end": 43.19
+ },
+ {
+  "word": "until",
+  "start": 43.19,
+  "end": 43.51
+ },
+ {
+  "word": "this",
+  "start": 43.51,
+  "end": 43.78
+ },
+ {
+  "word": "government",
+  "start": 43.78,
+  "end": 44.16
+ },
+ {
+  "word": "falls",
+  "start": 44.16,
+  "end": 44.77
+ },
+ {
+  "word": "Security",
+  "start": 44.77,
+  "end": 45.13
+ },
+ {
+  "word": "minister",
+  "start": 45.13,
+  "end": 45.58
+ },
+ {
+  "word": "Yair",
+  "start": 45.58,
+  "end": 45.97
+ },
+ {
+  "word": "Golan",
+  "start": 45.97,
+  "end": 46.59
+ },
+ {
+  "word": "accused",
+  "start": 46.59,
+  "end": 47.05
+ },
+ {
+  "word": "Netanyahu",
+  "start": 47.05,
+  "end": 47.62
+ },
+ {
+  "word": "of",
+  "start": 47.62,
+  "end": 47.82
+ },
+ {
+  "word": "inciting",
+  "start": 47.82,
+  "end": 48.33
+ },
+ {
+  "word": "violence",
+  "start": 48.33,
+  "end": 48.93
+ },
+ {
+  "word": "and",
+  "start": 48.93,
+  "end": 49.12
+ },
+ {
+  "word": "endangering",
+  "start": 49.12,
+  "end": 49.71
+ },
+ {
+  "word": "police",
+  "start": 49.71,
+  "end": 50.04
+ },
+ {
+  "word": "lives",
+  "start": 50.04,
+  "end": 50.54
+ },
+ {
+  "word": "a",
+  "start": 50.54,
+  "end": 50.6
+ },
+ {
+  "word": "charge",
+  "start": 50.6,
+  "end": 50.89
+ },
+ {
+  "word": "his",
+  "start": 50.89,
+  "end": 51.04
+ },
+ {
+  "word": "supporters",
+  "start": 51.04,
+  "end": 51.48
+ },
+ {
+  "word": "dispute",
+  "start": 51.48,
+  "end": 52.08
+ },
+ {
+  "word": "On",
+  "start": 52.08,
+  "end": 52.21
+ },
+ {
+  "word": "Sunday",
+  "start": 52.21,
+  "end": 52.81
+ },
+ {
+  "word": "Eisenkot",
+  "start": 52.81,
+  "end": 53.32
+ },
+ {
+  "word": "answered",
+  "start": 53.32,
+  "end": 53.64
+ },
+ {
+  "word": "with",
+  "start": 53.64,
+  "end": 53.75
+ },
+ {
+  "word": "a",
+  "start": 53.75,
+  "end": 53.78
+ },
+ {
+  "word": "warning",
+  "start": 53.78,
+  "end": 54.36
+ },
+ {
+  "word": "we",
+  "start": 54.36,
+  "end": 54.58
+ },
+ {
+  "word": "will",
+  "start": 54.58,
+  "end": 54.8
+ },
+ {
+  "word": "not",
+  "start": 54.8,
+  "end": 55.19
+ },
+ {
+  "word": "surrender",
+  "start": 55.19,
+  "end": 55.66
+ },
+ {
+  "word": "to",
+  "start": 55.66,
+  "end": 55.77
+ },
+ {
+  "word": "violence",
+  "start": 55.77,
+  "end": 56.29
+ },
+ {
+  "word": "So",
+  "start": 56.45,
+  "end": 56.7
+ },
+ {
+  "word": "only",
+  "start": 56.83,
+  "end": 57.02
+ },
+ {
+  "word": "ten",
+  "start": 57.02,
+  "end": 57.41
+ },
+ {
+  "word": "days",
+  "start": 57.41,
+  "end": 57.71
+ },
+ {
+  "word": "in",
+  "start": 57.71,
+  "end": 57.9
+ },
+ {
+  "word": "this",
+  "start": 57.9,
+  "end": 58.19
+ },
+ {
+  "word": "is",
+  "start": 58.19,
+  "end": 58.29
+ },
+ {
+  "word": "no",
+  "start": 58.29,
+  "end": 58.55
+ },
+ {
+  "word": "longer",
+  "start": 58.55,
+  "end": 58.89
+ },
+ {
+  "word": "just",
+  "start": 58.89,
+  "end": 59.08
+ },
+ {
+  "word": "an",
+  "start": 59.08,
+  "end": 59.14
+ },
+ {
+  "word": "election",
+  "start": 59.14,
+  "end": 59.55
+ },
+ {
+  "word": "loss",
+  "start": 59.55,
+  "end": 59.9
+ },
+ {
+  "word": "It",
+  "start": 60.03,
+  "end": 60.12
+ },
+ {
+  "word": "is",
+  "start": 60.12,
+  "end": 60.23
+ },
+ {
+  "word": "a",
+  "start": 60.23,
+  "end": 60.29
+ },
+ {
+  "word": "street",
+  "start": 60.29,
+  "end": 60.83
+ },
+ {
+  "word": "battle",
+  "start": 60.83,
+  "end": 61.22
+ },
+ {
+  "word": "over",
+  "start": 61.22,
+  "end": 61.43
+ },
+ {
+  "word": "who",
+  "start": 61.43,
+  "end": 61.68
+ },
+ {
+  "word": "really",
+  "start": 61.68,
+  "end": 62.2
+ },
+ {
+  "word": "governs",
+  "start": 62.2,
+  "end": 62.62
+ },
+ {
+  "word": "Israel",
+  "start": 62.62,
+  "end": 62.99
+ },
+ {
+  "word": "Should",
+  "start": 63.13,
+  "end": 63.45
+ },
+ {
+  "word": "Netanyahu",
+  "start": 63.45,
+  "end": 64.01
+ },
+ {
+  "word": "call",
+  "start": 64.01,
+  "end": 64.31
+ },
+ {
+  "word": "his",
+  "start": 64.31,
+  "end": 64.42
+ },
+ {
+  "word": "supporters",
+  "start": 64.42,
+  "end": 64.78
+ },
+ {
+  "word": "home",
+  "start": 64.78,
+  "end": 65.14
+ },
+ {
+  "word": "or",
+  "start": 65.14,
+  "end": 65.49
+ },
+ {
+  "word": "keep",
+  "start": 65.49,
+  "end": 65.8
+ },
+ {
+  "word": "protesting",
+  "start": 65.8,
+  "end": 66.39
+ },
+ {
+  "word": "until",
+  "start": 66.39,
+  "end": 66.82
+ },
+ {
+  "word": "Eisenkot",
+  "start": 66.82,
+  "end": 67.3
+ },
+ {
+  "word": "falls",
+  "start": 67.3,
+  "end": 67.76
+ }
+]
