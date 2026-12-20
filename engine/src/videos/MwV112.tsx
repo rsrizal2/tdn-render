@@ -178,7 +178,7 @@ const S1=({t}:Ctx)=>{const aK=seg(t,5.06,5.51,Easing.out(Easing.back(1.7)));retu
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#241610" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — BITCOIN" bg="#101828" fg="#ffd36a" size={150} frame="#c9a227"/>
 {t<5.06?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FEAR: 13 / 100",s:92,c:"#ff5a4c"},{t:"BITCOIN ~$46,700",s:84,c:"#f5f7fa"}]}/>:null}
-{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-$902.4M ETF WEEK",s:84,c:"#ff5a4c"},{t:"INVESTORS PULLED OUT",s:68,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-$902.4M ETF WEEK",s:74,c:"#ff5a4c"},{t:"INVESTORS PULLED OUT",s:68,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#f7931a" o={0.12}/>
 <Tile p={[-3.4,6.35,-8.6]} label="FEAR INDEX" value="13/100" pct="EXTREME" up={false}/>
 <Tile p={[3.4,6.35,-8.6]} label="BTC ETF WEEK" value="-$902.4M" pct="OUTFLOW" up={false}/>
@@ -191,7 +191,7 @@ const S2=({t}:Ctx)=>{const aK=seg(t,9.58,10.03,Easing.out(Easing.back(1.7)));con
 <Floor kind="tile" a="#14291e" b="#0e1f16" unit={2.4} w={60} d={52}/><CircuitWall accent="#14f195"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#12241a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="ONE GREEN DAY" bg="#101828" fg="#ffd36a" size={210} frame="#c9a227"/>
-{aK>0.02&&t<14.42?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1c" frame="#2fd46a" lines={[{t:"FRIDAY +$12.6M IN",s:88,c:"#2fd46a"},{t:"6 OUTFLOW DAYS END",s:72,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<14.42?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1c" frame="#2fd46a" lines={[{t:"FRIDAY +$12.6M IN",s:78,c:"#2fd46a"},{t:"6 OUTFLOW DAYS END",s:72,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"BARELY DENTED IT",s:84,c:"#ff5a4c"},{t:"WEEK STILL -$902.4M",s:72,c:"#ffd36a"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#14f195" o={0.1}/>
 <Tile p={[-3.4,6.35,-8.6]} label="FRIDAY ETF" value="+$12.6M" pct="INFLOW" up={true}/>
