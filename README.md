@@ -1,7 +1,7 @@
 # tdn-render — The Daily Toon News render lane (GitHub Actions)
 
 Renders TDN vertical toon shorts (Remotion + Three.js, 720x1280 @30fps design,
-final render at scale 1.5 = 1080x1920) on GitHub Actions standard runners
+HQ-30 grid final render at scale 2 = 1440x2560 supersample, CRF 13/JPEG 100, Lanczos downscale to 1080x1920 CRF 17 (20 Dec 2026; old jobs without render.deliver render direct CRF 16)) on GitHub Actions standard runners
 (4 vCPU / 7 GB RAM, no GPU — WebGL runs on SwiftShader via `--gl=swangle`).
 
 ## Layout
@@ -20,7 +20,7 @@ final render at scale 1.5 = 1080x1920) on GitHub Actions standard runners
 Actions tab → **render** workflow → Run workflow:
 
 - `job`: job folder name (e.g. `tdn-v5`)
-- `mode`: `stills` (QA stills at scale 0.4) or `render` (final MP4)
+- `mode`: `stills` (QA stills, HQ grid scale 1) or `render` (final MP4)
 
 The finished files land as a workflow artifact named `<job>-<mode>`.
 
