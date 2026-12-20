@@ -60,25 +60,6 @@ const Stamp: React.FC<{ p: V3; w: number; text: string; color?: string }> = ({ p
     }} />
   </group>
 );
-const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: string }[]; bg?: string; frame?: string }> = ({ p, w, lines, bg = "#101828", frame = "#ffd36a" }) => (
-  <CanvasPlane p={p} s={[w, w * 0.36]} px={[1024, 369]} frame={frame} draw={(c, W, H) => {
-    c.fillStyle = bg; c.fillRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
-    const total = lines.reduce((a, l) => a + (l.s ?? 92), 0); let y = (H - total) / 2;
-    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
-  }} />
-);
-const Stamp: React.FC<{ p: V3; w: number; text: string; color?: string }> = ({ p, w, text, color = "#e5233a" }) => (
-  <group position={p} rotation={[0, 0, -0.14]}>
-    <CanvasPlane p={[0, 0, 0]} s={[w, w * 0.3]} px={[1024, 307]} draw={(c, W, H) => {
-      c.clearRect(0, 0, W, H); c.strokeStyle = color; c.lineWidth = 16; c.strokeRect(14, 14, W - 28, H - 28);
-      c.fillStyle = color; c.textAlign = "center"; c.textBaseline = "middle";
-      let fs = 118; c.font = `900 ${fs}px Inter, Arial`;
-      while (c.measureText(text).width > W - 110 && fs > 30) { fs -= 6; c.font = `900 ${fs}px Inter, Arial`; }
-      c.fillText(text, W / 2, H / 2 + 4);
-    }} />
-  </group>
-);
-
 /* giant Capitol: dome + columns + steps, hero object with panel detail */
 const Capitol: React.FC<{ p: V3; t: number; cracked?: boolean }> = ({ p, t, cracked }) => {
   const sway = Math.sin(t * 0.9) * 0.02;
