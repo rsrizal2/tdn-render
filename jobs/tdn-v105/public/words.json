@@ -1,0 +1,932 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "hundred",
+  "start": 0.22,
+  "end": 0.46
+ },
+ {
+  "word": "ten",
+  "start": 0.46,
+  "end": 0.71
+ },
+ {
+  "word": "billion",
+  "start": 0.71,
+  "end": 1.16
+ },
+ {
+  "word": "dollars",
+  "start": 1.16,
+  "end": 1.73
+ },
+ {
+  "word": "Japan's",
+  "start": 1.73,
+  "end": 2.12
+ },
+ {
+  "word": "biggest",
+  "start": 2.12,
+  "end": 2.57
+ },
+ {
+  "word": "military",
+  "start": 2.57,
+  "end": 2.99
+ },
+ {
+  "word": "buildup",
+  "start": 2.99,
+  "end": 3.32
+ },
+ {
+  "word": "since",
+  "start": 3.32,
+  "end": 3.56
+ },
+ {
+  "word": "World",
+  "start": 3.56,
+  "end": 3.83
+ },
+ {
+  "word": "War",
+  "start": 3.83,
+  "end": 3.98
+ },
+ {
+  "word": "Two",
+  "start": 3.98,
+  "end": 4.25
+ },
+ {
+  "word": "And",
+  "start": 4.47,
+  "end": 4.65
+ },
+ {
+  "word": "China",
+  "start": 4.65,
+  "end": 5.02
+ },
+ {
+  "word": "is",
+  "start": 5.02,
+  "end": 5.34
+ },
+ {
+  "word": "already",
+  "start": 5.34,
+  "end": 5.83
+ },
+ {
+  "word": "protesting",
+  "start": 5.83,
+  "end": 6.36
+ },
+ {
+  "word": "On",
+  "start": 6.51,
+  "end": 6.64
+ },
+ {
+  "word": "December",
+  "start": 6.64,
+  "end": 6.96
+ },
+ {
+  "word": "eighteenth",
+  "start": 6.96,
+  "end": 7.44
+ },
+ {
+  "word": "Prime",
+  "start": 7.44,
+  "end": 7.69
+ },
+ {
+  "word": "Minister",
+  "start": 7.69,
+  "end": 8.16
+ },
+ {
+  "word": "Sanae",
+  "start": 8.16,
+  "end": 8.63
+ },
+ {
+  "word": "Takaichi's",
+  "start": 8.63,
+  "end": 9.21
+ },
+ {
+  "word": "cabinet",
+  "start": 9.21,
+  "end": 9.72
+ },
+ {
+  "word": "approved",
+  "start": 9.72,
+  "end": 10.0
+ },
+ {
+  "word": "a",
+  "start": 10.0,
+  "end": 10.03
+ },
+ {
+  "word": "record",
+  "start": 10.03,
+  "end": 10.46
+ },
+ {
+  "word": "sixty-six",
+  "start": 10.46,
+  "end": 11.17
+ },
+ {
+  "word": "point",
+  "start": 11.17,
+  "end": 11.4
+ },
+ {
+  "word": "three",
+  "start": 11.4,
+  "end": 11.63
+ },
+ {
+  "word": "trillion",
+  "start": 11.63,
+  "end": 12.29
+ },
+ {
+  "word": "yen",
+  "start": 12.29,
+  "end": 12.54
+ },
+ {
+  "word": "defense",
+  "start": 12.54,
+  "end": 12.87
+ },
+ {
+  "word": "plan",
+  "start": 12.87,
+  "end": 13.27
+ },
+ {
+  "word": "about",
+  "start": 13.27,
+  "end": 13.48
+ },
+ {
+  "word": "four",
+  "start": 13.48,
+  "end": 13.73
+ },
+ {
+  "word": "hundred",
+  "start": 13.73,
+  "end": 13.93
+ },
+ {
+  "word": "ten",
+  "start": 13.93,
+  "end": 14.13
+ },
+ {
+  "word": "billion",
+  "start": 14.13,
+  "end": 14.47
+ },
+ {
+  "word": "dollars",
+  "start": 14.47,
+  "end": 14.87
+ },
+ {
+  "word": "over",
+  "start": 14.87,
+  "end": 15.01
+ },
+ {
+  "word": "five",
+  "start": 15.01,
+  "end": 15.29
+ },
+ {
+  "word": "years",
+  "start": 15.29,
+  "end": 15.71
+ },
+ {
+  "word": "That",
+  "start": 15.71,
+  "end": 15.87
+ },
+ {
+  "word": "is",
+  "start": 15.87,
+  "end": 16.02
+ },
+ {
+  "word": "fifty-four",
+  "start": 16.02,
+  "end": 16.78
+ },
+ {
+  "word": "percent",
+  "start": 16.78,
+  "end": 17.14
+ },
+ {
+  "word": "more",
+  "start": 17.14,
+  "end": 17.46
+ },
+ {
+  "word": "than",
+  "start": 17.46,
+  "end": 17.67
+ },
+ {
+  "word": "the",
+  "start": 17.67,
+  "end": 17.82
+ },
+ {
+  "word": "forty-three",
+  "start": 17.82,
+  "end": 18.49
+ },
+ {
+  "word": "trillion",
+  "start": 18.49,
+  "end": 18.9
+ },
+ {
+  "word": "yen",
+  "start": 18.9,
+  "end": 19.13
+ },
+ {
+  "word": "plan",
+  "start": 19.13,
+  "end": 19.44
+ },
+ {
+  "word": "from",
+  "start": 19.44,
+  "end": 19.68
+ },
+ {
+  "word": "twenty",
+  "start": 19.68,
+  "end": 19.96
+ },
+ {
+  "word": "twenty-two",
+  "start": 19.96,
+  "end": 20.47
+ },
+ {
+  "word": "Tokyo",
+  "start": 20.66,
+  "end": 21.04
+ },
+ {
+  "word": "calls",
+  "start": 21.04,
+  "end": 21.32
+ },
+ {
+  "word": "China",
+  "start": 21.32,
+  "end": 21.73
+ },
+ {
+  "word": "its",
+  "start": 21.73,
+  "end": 21.91
+ },
+ {
+  "word": "greatest",
+  "start": 21.91,
+  "end": 22.52
+ },
+ {
+  "word": "strategic",
+  "start": 22.52,
+  "end": 23.07
+ },
+ {
+  "word": "challenge",
+  "start": 23.07,
+  "end": 23.56
+ },
+ {
+  "word": "and",
+  "start": 23.56,
+  "end": 23.81
+ },
+ {
+  "word": "says",
+  "start": 23.81,
+  "end": 23.99
+ },
+ {
+  "word": "a",
+  "start": 23.99,
+  "end": 24.03
+ },
+ {
+  "word": "strong",
+  "start": 24.03,
+  "end": 24.53
+ },
+ {
+  "word": "sense",
+  "start": 24.53,
+  "end": 24.79
+ },
+ {
+  "word": "of",
+  "start": 24.79,
+  "end": 24.87
+ },
+ {
+  "word": "crisis",
+  "start": 24.87,
+  "end": 25.5
+ },
+ {
+  "word": "forced",
+  "start": 25.5,
+  "end": 25.99
+ },
+ {
+  "word": "this",
+  "start": 25.99,
+  "end": 26.17
+ },
+ {
+  "word": "rewrite",
+  "start": 26.17,
+  "end": 26.64
+ },
+ {
+  "word": "a",
+  "start": 26.64,
+  "end": 26.71
+ },
+ {
+  "word": "year",
+  "start": 26.71,
+  "end": 27.1
+ },
+ {
+  "word": "early",
+  "start": 27.1,
+  "end": 27.44
+ },
+ {
+  "word": "This",
+  "start": 27.66,
+  "end": 27.79
+ },
+ {
+  "word": "is",
+  "start": 27.79,
+  "end": 27.91
+ },
+ {
+  "word": "not",
+  "start": 27.91,
+  "end": 28.23
+ },
+ {
+  "word": "just",
+  "start": 28.23,
+  "end": 28.42
+ },
+ {
+  "word": "buying",
+  "start": 28.42,
+  "end": 28.72
+ },
+ {
+  "word": "weapons",
+  "start": 28.72,
+  "end": 29.24
+ },
+ {
+  "word": "Factories",
+  "start": 29.24,
+  "end": 29.74
+ },
+ {
+  "word": "would",
+  "start": 29.74,
+  "end": 29.96
+ },
+ {
+  "word": "switch",
+  "start": 29.96,
+  "end": 30.3
+ },
+ {
+  "word": "civilian",
+  "start": 30.3,
+  "end": 30.73
+ },
+ {
+  "word": "lines",
+  "start": 30.73,
+  "end": 31.14
+ },
+ {
+  "word": "to",
+  "start": 31.14,
+  "end": 31.3
+ },
+ {
+  "word": "military",
+  "start": 31.3,
+  "end": 31.77
+ },
+ {
+  "word": "production",
+  "start": 31.77,
+  "end": 32.17
+ },
+ {
+  "word": "in",
+  "start": 32.17,
+  "end": 32.25
+ },
+ {
+  "word": "wartime",
+  "start": 32.25,
+  "end": 32.86
+ },
+ {
+  "word": "munitions",
+  "start": 33.02,
+  "end": 33.52
+ },
+ {
+  "word": "would",
+  "start": 33.52,
+  "end": 33.61
+ },
+ {
+  "word": "be",
+  "start": 33.61,
+  "end": 33.7
+ },
+ {
+  "word": "stockpiled",
+  "start": 33.7,
+  "end": 34.53
+ },
+ {
+  "word": "and",
+  "start": 34.53,
+  "end": 34.82
+ },
+ {
+  "word": "drones",
+  "start": 34.82,
+  "end": 35.26
+ },
+ {
+  "word": "mass-produced",
+  "start": 35.26,
+  "end": 36.24
+ },
+ {
+  "word": "lessons",
+  "start": 36.24,
+  "end": 36.57
+ },
+ {
+  "word": "Japan",
+  "start": 36.57,
+  "end": 36.96
+ },
+ {
+  "word": "says",
+  "start": 36.96,
+  "end": 37.19
+ },
+ {
+  "word": "it",
+  "start": 37.19,
+  "end": 37.31
+ },
+ {
+  "word": "learned",
+  "start": 37.31,
+  "end": 37.73
+ },
+ {
+  "word": "from",
+  "start": 37.73,
+  "end": 37.98
+ },
+ {
+  "word": "Russia's",
+  "start": 37.98,
+  "end": 38.38
+ },
+ {
+  "word": "war",
+  "start": 38.38,
+  "end": 38.68
+ },
+ {
+  "word": "on",
+  "start": 38.68,
+  "end": 38.77
+ },
+ {
+  "word": "Ukraine",
+  "start": 38.77,
+  "end": 39.25
+ },
+ {
+  "word": "Tokyo",
+  "start": 39.43,
+  "end": 39.77
+ },
+ {
+  "word": "will",
+  "start": 39.77,
+  "end": 40.01
+ },
+ {
+  "word": "even",
+  "start": 40.01,
+  "end": 40.26
+ },
+ {
+  "word": "decide",
+  "start": 40.26,
+  "end": 40.61
+ },
+ {
+  "word": "by",
+  "start": 40.61,
+  "end": 40.72
+ },
+ {
+  "word": "twenty",
+  "start": 40.72,
+  "end": 41.06
+ },
+ {
+  "word": "twenty-eight",
+  "start": 41.06,
+  "end": 41.74
+ },
+ {
+  "word": "whether",
+  "start": 41.74,
+  "end": 42.03
+ },
+ {
+  "word": "its",
+  "start": 42.03,
+  "end": 42.15
+ },
+ {
+  "word": "new",
+  "start": 42.15,
+  "end": 42.42
+ },
+ {
+  "word": "missile",
+  "start": 42.42,
+  "end": 42.77
+ },
+ {
+  "word": "submarines",
+  "start": 42.77,
+  "end": 43.3
+ },
+ {
+  "word": "get",
+  "start": 43.3,
+  "end": 43.48
+ },
+ {
+  "word": "nuclear",
+  "start": 43.48,
+  "end": 43.95
+ },
+ {
+  "word": "reactors",
+  "start": 43.95,
+  "end": 44.56
+ },
+ {
+  "word": "while",
+  "start": 44.56,
+  "end": 44.83
+ },
+ {
+  "word": "keeping",
+  "start": 44.83,
+  "end": 45.19
+ },
+ {
+  "word": "its",
+  "start": 45.19,
+  "end": 45.31
+ },
+ {
+  "word": "pledge",
+  "start": 45.31,
+  "end": 45.67
+ },
+ {
+  "word": "against",
+  "start": 45.67,
+  "end": 45.96
+ },
+ {
+  "word": "nuclear",
+  "start": 45.96,
+  "end": 46.29
+ },
+ {
+  "word": "weapons",
+  "start": 46.29,
+  "end": 46.76
+ },
+ {
+  "word": "China",
+  "start": 46.92,
+  "end": 47.25
+ },
+ {
+  "word": "says",
+  "start": 47.25,
+  "end": 47.51
+ },
+ {
+  "word": "this",
+  "start": 47.51,
+  "end": 47.73
+ },
+ {
+  "word": "breaks",
+  "start": 47.73,
+  "end": 48.16
+ },
+ {
+  "word": "Japan's",
+  "start": 48.16,
+  "end": 48.61
+ },
+ {
+  "word": "defense-only",
+  "start": 48.61,
+  "end": 49.3
+ },
+ {
+  "word": "policy",
+  "start": 49.3,
+  "end": 49.93
+ },
+ {
+  "word": "lodged",
+  "start": 49.93,
+  "end": 50.22
+ },
+ {
+  "word": "a",
+  "start": 50.22,
+  "end": 50.32
+ },
+ {
+  "word": "formal",
+  "start": 50.32,
+  "end": 50.7
+ },
+ {
+  "word": "protest",
+  "start": 50.7,
+  "end": 51.3
+ },
+ {
+  "word": "and",
+  "start": 51.3,
+  "end": 51.5
+ },
+ {
+  "word": "warned",
+  "start": 51.5,
+  "end": 51.87
+ },
+ {
+  "word": "the",
+  "start": 51.87,
+  "end": 51.95
+ },
+ {
+  "word": "world",
+  "start": 51.95,
+  "end": 52.27
+ },
+ {
+  "word": "to",
+  "start": 52.27,
+  "end": 52.44
+ },
+ {
+  "word": "thwart",
+  "start": 52.44,
+  "end": 52.91
+ },
+ {
+  "word": "remilitarization",
+  "start": 52.91,
+  "end": 54.07
+ },
+ {
+  "word": "But",
+  "start": 54.07,
+  "end": 54.35
+ },
+ {
+  "word": "here",
+  "start": 54.35,
+  "end": 54.57
+ },
+ {
+  "word": "is",
+  "start": 54.57,
+  "end": 54.66
+ },
+ {
+  "word": "the",
+  "start": 54.66,
+  "end": 54.72
+ },
+ {
+  "word": "catch",
+  "start": 54.72,
+  "end": 55.12
+ },
+ {
+  "word": "this",
+  "start": 55.28,
+  "end": 55.44
+ },
+ {
+  "word": "is",
+  "start": 55.44,
+  "end": 55.53
+ },
+ {
+  "word": "a",
+  "start": 55.53,
+  "end": 55.58
+ },
+ {
+  "word": "plan",
+  "start": 55.58,
+  "end": 56.28
+ },
+ {
+  "word": "not",
+  "start": 56.28,
+  "end": 56.56
+ },
+ {
+  "word": "money",
+  "start": 56.56,
+  "end": 56.96
+ },
+ {
+  "word": "already",
+  "start": 56.96,
+  "end": 57.24
+ },
+ {
+  "word": "spent",
+  "start": 57.24,
+  "end": 57.81
+ },
+ {
+  "word": "It",
+  "start": 57.81,
+  "end": 57.91
+ },
+ {
+  "word": "starts",
+  "start": 57.91,
+  "end": 58.18
+ },
+ {
+  "word": "in",
+  "start": 58.18,
+  "end": 58.43
+ },
+ {
+  "word": "April",
+  "start": 58.43,
+  "end": 58.74
+ },
+ {
+  "word": "twenty",
+  "start": 58.74,
+  "end": 58.96
+ },
+ {
+  "word": "twenty-seven",
+  "start": 58.96,
+  "end": 59.59
+ },
+ {
+  "word": "averaging",
+  "start": 59.59,
+  "end": 60.21
+ },
+ {
+  "word": "one",
+  "start": 60.21,
+  "end": 60.51
+ },
+ {
+  "word": "point",
+  "start": 60.51,
+  "end": 60.77
+ },
+ {
+  "word": "nine",
+  "start": 60.77,
+  "end": 61.22
+ },
+ {
+  "word": "percent",
+  "start": 61.22,
+  "end": 61.58
+ },
+ {
+  "word": "of",
+  "start": 61.58,
+  "end": 61.64
+ },
+ {
+  "word": "GDP",
+  "start": 61.64,
+  "end": 62.14
+ },
+ {
+  "word": "a",
+  "start": 62.14,
+  "end": 62.19
+ },
+ {
+  "word": "year",
+  "start": 62.19,
+  "end": 62.75
+ },
+ {
+  "word": "So",
+  "start": 62.75,
+  "end": 63.08
+ },
+ {
+  "word": "is",
+  "start": 63.08,
+  "end": 63.24
+ },
+ {
+  "word": "this",
+  "start": 63.24,
+  "end": 63.37
+ },
+ {
+  "word": "defense",
+  "start": 63.37,
+  "end": 64.03
+ },
+ {
+  "word": "or",
+  "start": 64.03,
+  "end": 64.3
+ },
+ {
+  "word": "remilitarization",
+  "start": 64.3,
+  "end": 65.41
+ }
+]

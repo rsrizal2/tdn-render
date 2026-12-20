@@ -1,0 +1,40 @@
+{
+ "composition": "TdnV105",
+ "durationInFrames": 1987,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v105",
+ "output": "tdn-105-410-billion-japan-biggest-buildup-wwii.mp4",
+ "render": {
+  "scale": 1.5,
+  "gl": "swangle",
+  "concurrency": 3,
+  "crf": 16,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 16,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   300,
+   560,
+   800,
+   1050,
+   1280,
+   1500,
+   1720,
+   1900,
+   1975
+  ],
+  "scale": 1
+ },
+ "video": "TDN #105 \u2014 $410 BILLION JAPAN, BIGGEST BUILDUP SINCE WWII (20 Dec 2026) HQ-FALLBACK scale1.5 slot 22:00 already passed at production start",
+ "width": 720
+}
