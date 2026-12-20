@@ -127,13 +127,13 @@ const Bull: React.FC<{ p: V3; t: number; pose?: BullPose; flip?: boolean; headTi
 
 /* HQ hero: giant detailed Ether coin (procedural face, diamond logo, rim ticks) + SOL/DOGE support coins */
 const CoinFace=({p,r,label,sub,bg,fg}:{p:V3;r:number;label:string;sub:string;bg:string;fg:string})=>(
- <CanvasPlane p={p} s={[r*2,r*2]} px={[768,768]} draw={(c,W,H)=>{
+ <CanvasPlane p={p} s={[r*2,r*2]} px={[512,512]} draw={(c,W,H)=>{
    const g=c.createRadialGradient(W*0.38,H*0.34,60,W/2,H/2,W/2);
    g.addColorStop(0,"#ffffff");g.addColorStop(0.25,bg);g.addColorStop(1,"#101828");
    c.fillStyle=g;c.beginPath();c.arc(W/2,H/2,W/2-4,0,7);c.fill();
    c.strokeStyle=fg;c.lineWidth=10;c.beginPath();c.arc(W/2,H/2,W/2-34,0,7);c.stroke();
    c.lineWidth=4;c.beginPath();c.arc(W/2,H/2,W/2-64,0,7);c.stroke();
-   for(let i=0;i<48;i++){const a=i/48*Math.PI*2;c.strokeStyle=fg;c.lineWidth=i%4?4:9;c.beginPath();
+   for(let i=0;i<36;i++){const a=i/36*Math.PI*2;c.strokeStyle=fg;c.lineWidth=i%4?4:9;c.beginPath();
      c.moveTo(W/2+Math.cos(a)*(W/2-58),H/2+Math.sin(a)*(H/2-58));
      c.lineTo(W/2+Math.cos(a)*(W/2-30),H/2+Math.sin(a)*(H/2-30));c.stroke();}
    // diamond logo
