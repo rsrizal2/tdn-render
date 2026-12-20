@@ -54,8 +54,8 @@ const Arena = ({ wall, floorA, floorB, glow }: { wall: string; floorA: string; f
   <Floor kind="tile" a={floorA} b={floorB} unit={2.6} w={60} d={52} />
   <Box p={[0, 6.2, -11]} s={[28, 12.4, 0.4]} color={wall} line={0} />
   <Glow p={[0, 9, -10]} r={4.6} color={glow} o={0.3} />
-  {[-9, -4.5, 0, 4.5, 9].map((x, i) => <Box key={i} p={[x, 11.4, -9.2]} s={[0.28, 3.6, 0.28]} color="#8a93a8" line={1} />)}
-  <Box p={[0, 13.1, -9.2]} s={[21, 0.3, 0.3]} color="#8a93a8" line={1} />
+  {[-9, -4.5, 0, 4.5, 9].map((x, i) => <Box key={i} p={[x, 12.6, -10.9]} s={[0.28, 3.6, 0.28]} color="#8a93a8" line={1} />)}
+  <Box p={[0, 14.2, -10.9]} s={[21, 0.3, 0.3]} color="#8a93a8" line={1} />
   {[-7.5, 7.5].map((x, i) => (<group key={i}><Box p={[x, 7.6, -10.2]} s={[2.6, 4.6, 0.12]} color={i ? "#1d2f6e" : "#b81f2e"} line={1} /><Box p={[x, 8.9, -10.05]} s={[2.6, 0.5, 0.06]} color="#ffffff" line={0} /><Box p={[x, 6.4, -10.05]} s={[2.6, 0.5, 0.06]} color="#ffffff" line={0} /></group>))}
 </>);
 /* giant detailed podium hero: panels, seal, mics, steps */
@@ -71,38 +71,38 @@ const Podium = ({ x = 0, z = -4.6 }: { x?: number; z?: number }) => (<group posi
 /* crowd depth: fg/mg/bg head rows bobbing deterministically */
 const Crowd = ({ t, blue = 0 }: { t: number; blue?: number }) => (<>
   {[0, 1, 2].map((row) => Array.from({ length: 9 - row }, (_, i) => {
-    const x = (i - (8 - row) / 2) * (2.15 + row * 0.35), z = 2.6 - row * 2.1, bob = Math.sin(t * 3.1 + i * 1.7 + row * 2.3) * 0.09;
+    const x = (i - (8 - row) / 2) * (2.15 + row * 0.35), z = 1.9 - row * 2.0, bob = Math.sin(t * 3.1 + i * 1.7 + row * 2.3) * 0.09;
     const isBlue = blue > 0 && (i + row * 3) % blue === 0;
     return (<group key={`${row}-${i}`} position={[x, bob, z]}>
-      <Box p={[0, 0.62, 0]} s={[1.05, 1.25, 0.62]} color={isBlue ? "#2456c8" : ["#b81f2e", "#e8e4da", "#1d2f6e", "#3a7a5a"][(i + row) % 4]} line={1} />
-      <Ball p={[0, 1.62, 0]} r={0.44} s={[0.95, 1.05, 0.95 ]} color={["#e8b98d", "#d9a06a", "#f2c894", "#c98a5a"][(i + row * 2) % 4]} />
-      {isBlue ? <Box p={[0, 2.02, 0]} s={[0.92, 0.22, 0.92]} color="#2456c8" line={1} /> : null}
+      <Box p={[0, 0.5, 0]} s={[1.0, 1.0, 0.6]} color={isBlue ? "#2456c8" : ["#b81f2e", "#e8e4da", "#1d2f6e", "#3a7a5a"][(i + row) % 4]} line={1} />
+      <Ball p={[0, 1.32, 0]} r={0.4} s={[0.95, 1.05, 0.95 ]} color={["#e8b98d", "#d9a06a", "#f2c894", "#c98a5a"][(i + row * 2) % 4]} />
+      {isBlue ? <Box p={[0, 1.68, 0]} s={[0.85, 0.2, 0.85]} color="#2456c8" line={1} /> : null}
     </group>);
   }))}
 </>);
 const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 0, 0.35, Easing.out(Easing.back(1.7))); const sK = seg(t, 4.4, 4.95, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(0, 8.31)} impacts={[[0.15, 0.1], [4.5, 0.09]]} /><Lights warm="#ffe9c9" />
   <Arena wall="#1c2a4a" floorA="#1e2e52" floorB="#16223e" glow="#ffd36a" /><Podium />
-  <Person p={[0, 0.5, -5.6]} h={4.3} look={vance} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.35] }} />
+  <Person p={[0, 1.7, -5.8]} h={4.7} look={vance} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.35] }} />
   <Crowd t={t} blue={3} />
-  <group position={[0, 12.9, -10.6]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}><Board p={[0,0,0]} w={12.6} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "100 ESCORTED OUT", s: 112, c: "#ffd36a" }, { t: "VANCE BOOED AT AMERICAFEST", s: 58, c: "#ffffff" }]} /></group>
-  {sK > 0.02 ? <Sign p={[0, 9.7, -10]} s={[11.6, 0.95]} text="PHOENIX — MEANT TO WELCOME HIM HOME" bg="#2e0d18" fg="#ff8a9a" size={56} frame="#e5233a" /> : null}
+  <group position={[0, 11.5, -10.4]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "100 ESCORTED OUT", s: 112, c: "#ffd36a" }, { t: "VANCE BOOED AT AMERICAFEST", s: 58, c: "#ffffff" }]} /></group>
+  {sK > 0.02 ? <Sign p={[0, 9.2, -10]} s={[11.2, 0.9]} text="PHOENIX — MEANT TO WELCOME HIM HOME" bg="#2e0d18" fg="#ff8a9a" size={56} frame="#e5233a" /> : null}
 </>); };
 const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 8.5, 9.05, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camB(8.31, 15.41)} impacts={[[8.6, 0.08]]} /><Lights warm="#c9d9ff" />
   <Arena wall="#243a5e" floorA="#243a5e" floorB="#1a2c48" glow="#8ae8ff" /><Podium />
-  <Person p={[0, 0.5, -5.6]} h={4.3} look={vance} f={f} pose={{ mood: "deadpan", arms: "down" }} />
+  <Person p={[0, 1.7, -5.8]} h={4.7} look={vance} f={f} pose={{ mood: "deadpan", arms: "down" }} />
   <Crowd t={t} blue={4} />
-  <group position={[0, 12.9, -10.6]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={12.6} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "~20,000 IN THE HALL", s: 92, c: "#8ae8ff" }, { t: "45-MINUTE SPEECH — SAT DEC 19", s: 56, c: "#ffffff" }]} /></group>
+  <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "~20,000 IN THE HALL", s: 92, c: "#8ae8ff" }, { t: "45-MINUTE SPEECH — SAT DEC 19", s: 56, c: "#ffffff" }]} /></group>
 </>); };
 const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 15.6, 16.15, Easing.out(Easing.back(1.7))); const sK = seg(t, 18.2, 18.75, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camC(15.41, 20.66)} impacts={[[15.7, 0.09], [18.3, 0.08]]} /><Lights warm="#ffd9a8" />
   <Arena wall="#3e2a2a" floorA="#3a2626" floorB="#2c1c1c" glow="#e5233a" /><Podium />
-  <Person p={[-4.6, 0, -1.6]} h={4.0} look={heck} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.6 }} />
-  <Person p={[4.6, 0, -1.6]} h={4.0} look={fan} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [-0.95, 0.7], lookX: -0.6 }} />
+  <Person p={[-4.6, 0.9, -1.8]} h={4.4} look={heck} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.6 }} />
+  <Person p={[4.6, 0.9, -1.8]} h={4.4} look={fan} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [-0.95, 0.7], lookX: -0.6 }} />
   <Crowd t={t} blue={3} />
-  {t < 18.2 ? <group position={[0, 12.9, -10.6]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={12.2} bg="#2e0d18" frame="#e5233a" lines={[{ t: "\"NEVER VANCE\"", s: 104, c: "#ff8a9a" }, { t: "COORDINATED HECKLING", s: 60, c: "#ffffff" }]} /></group> : null}
-  {sK > 0.02 ? <group position={[0, 12.9, -10.6]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={12.2} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "\"U S A!\" — SUPPORTERS", s: 84, c: "#ffd36a" }, { t: "ANSWERED BACK", s: 64, c: "#ffffff" }]} /></group> : null}
+  {t < 18.2 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#2e0d18" frame="#e5233a" lines={[{ t: "\"NEVER VANCE\"", s: 104, c: "#ff8a9a" }, { t: "COORDINATED HECKLING", s: 60, c: "#ffffff" }]} /></group> : null}
+  {sK > 0.02 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "\"U S A!\" — SUPPORTERS", s: 84, c: "#ffd36a" }, { t: "ANSWERED BACK", s: 64, c: "#ffffff" }]} /></group> : null}
 </>); };
 const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 20.85, 21.4, Easing.out(Easing.back(1.7))); const sK = seg(t, 25.6, 26.15, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(20.66, 29.96)} impacts={[[20.95, 0.08], [25.7, 0.09]]} /><Lights warm="#c9fff6" />
@@ -111,28 +111,28 @@ const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 20.85, 21.4, Easing.out(Easing
   <Box p={[0, 5.6, -7.2]} s={[8.6, 6.4, 0.4]} color="#0b0b18" line={2} />
   <Box p={[0, 5.6, -6.95]} s={[7.7, 5.5, 0.1]} color="#123a44" line={0} />
   <Cyl p={[0, 1.2, -7.2]} rt={0.3} h={2.6} color="#2a3448" line={1} />
-  <Person p={[0, 2.6, -6.2]} h={4.4} look={streamer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5] }} />
+  <Person p={[0, 2.3, -6.2]} h={5.4} look={streamer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5] }} />
   <Crowd t={t} blue={2} />
-  {t < 25.6 ? <group position={[0, 12.9, -10.6]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={12.6} bg="#0b2a30" frame="#25f4ee" lines={[{ t: "NICK FUENTES", s: 104, c: "#8ae8ff" }, { t: "FAR-RIGHT STREAMER — REPORTS SAY", s: 52, c: "#ffffff" }]} /></group> : null}
-  {sK > 0.02 ? <group position={[0, 12.9, -10.6]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={12.6} bg="#0b2a30" frame="#ffd36a" lines={[{ t: "\"BOO THE VICE PRESIDENT\"", s: 72, c: "#ffd36a" }, { t: "HIS MESSAGE TO FOLLOWERS", s: 56, c: "#ffffff" }]} /></group> : null}
+  {t < 25.6 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b2a30" frame="#25f4ee" lines={[{ t: "NICK FUENTES", s: 104, c: "#8ae8ff" }, { t: "FAR-RIGHT STREAMER — REPORTS SAY", s: 52, c: "#ffffff" }]} /></group> : null}
+  {sK > 0.02 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#0b2a30" frame="#ffd36a" lines={[{ t: "\"BOO THE VICE PRESIDENT\"", s: 72, c: "#ffd36a" }, { t: "HIS MESSAGE TO FOLLOWERS", s: 56, c: "#ffffff" }]} /></group> : null}
 </>); };
 const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 30.15, 30.7, Easing.out(Easing.back(1.7))); const sK = seg(t, 33.4, 33.95, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camB(29.96, 35.21)} impacts={[[30.25, 0.1], [33.5, 0.09]]} /><Lights warm="#ffe9c9" />
   <Arena wall="#2a2a3e" floorA="#2e2e42" floorB="#222232" glow="#ffd36a" /><Podium />
-  <Person p={[0, 0.5, -5.6]} h={4.4} look={vance} f={f} pose={{ mood: "angry", arms: "point", armK: 1, armR: [1, 0.55] }} />
+  <Person p={[0, 1.7, -5.8]} h={4.8} look={vance} f={f} pose={{ mood: "angry", arms: "point", armK: 1, armR: [1, 0.55] }} />
   <Crowd t={t} blue={3} />
-  {t < 33.4 ? <group position={[0, 12.9, -10.6]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={12.2} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "\"ANKLE BITERS\"", s: 110, c: "#ffd36a" }, { t: "VANCE FIRES BACK", s: 64, c: "#ffffff" }]} /></group> : null}
-  {sK > 0.02 ? <group position={[0, 12.9, -10.6]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={12.6} bg="#0b0b18" frame="#e5233a" lines={[{ t: "COME ON STAGE", s: 104, c: "#ffffff" }, { t: "SPEAK FOR YOURSELF", s: 72, c: "#ff8a9a" }]} /></group> : null}
+  {t < 33.4 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "\"ANKLE BITERS\"", s: 110, c: "#ffd36a" }, { t: "VANCE FIRES BACK", s: 64, c: "#ffffff" }]} /></group> : null}
+  {sK > 0.02 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#e5233a" lines={[{ t: "COME ON STAGE", s: 104, c: "#ffffff" }, { t: "SPEAK FOR YOURSELF", s: 72, c: "#ff8a9a" }]} /></group> : null}
 </>); };
 const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 35.4, 35.95, Easing.out(Easing.back(1.7))); const sK = seg(t, 40.9, 41.45, Easing.out(Easing.back(1.7))); const walk = clamp((t - 35.4) / 7); return (<>
   <Cam t={t} keys={camC(35.21, 43.77)} impacts={[[35.5, 0.08], [41.0, 0.1]]} /><Lights warm="#ffd9a8" />
   <Arena wall="#3a2c18" floorA="#42321c" floorB="#322612" glow="#ffb36a" /><Podium x={-4.8} />
-  <Person p={[-4.8, 0.5, -5.6]} h={4.1} look={vance} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.6 }} />
+  <Person p={[-4.8, 1.7, -5.8]} h={4.5} look={vance} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.6 }} />
   <Person p={[lerp(1.5, 6.4, walk), 0, -1.8]} h={4.0} look={heck} f={f} pose={{ mood: "angry", arms: "down", walk: walk * 14, speed: 1.1, flip: true }} />
   <Person p={[lerp(2.6, 7.4, walk), 0, -2.6]} h={4.15} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.2], walk: walk * 14, speed: 1.1, flip: true }} />
   <Crowd t={t} blue={3} />
-  {t < 40.9 ? <group position={[0, 12.9, -10.6]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={12.6} bg="#2e1808" frame="#ffb36a" lines={[{ t: "SECURITY MOVES IN", s: 88, c: "#ffb36a" }, { t: "BLUE AMERICA FIRST CAPS", s: 60, c: "#ffffff" }]} /></group> : null}
-  {sK > 0.02 ? <group position={[0, 12.9, -10.6]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={12.6} bg="#2e1808" frame="#ffd36a" lines={[{ t: "AT LEAST 100 ESCORTED OUT", s: 76, c: "#ffd36a" }, { t: "THE TIMES REPORTED", s: 60, c: "#ffffff" }]} /></group> : null}
+  {t < 40.9 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#2e1808" frame="#ffb36a" lines={[{ t: "SECURITY MOVES IN", s: 88, c: "#ffb36a" }, { t: "BLUE AMERICA FIRST CAPS", s: 60, c: "#ffffff" }]} /></group> : null}
+  {sK > 0.02 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#2e1808" frame="#ffd36a" lines={[{ t: "AT LEAST 100 ESCORTED OUT", s: 76, c: "#ffd36a" }, { t: "THE TIMES REPORTED", s: 60, c: "#ffffff" }]} /></group> : null}
 </>); };
 const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 43.95, 44.5, Easing.out(Easing.back(1.7))); const sK = seg(t, 47.2, 47.75, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(43.77, 49.75)} impacts={[[44.05, 0.08], [47.3, 0.08]]} /><Lights warm="#c9d9ff" />
@@ -144,27 +144,27 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 43.95, 44.5, Easing.out(Easing
   <Sign p={[3.6, 6.2, -6.05]} s={[5.0, 1.7]} text="~50 BOOED" bg="#2e1808" fg="#ffb36a" size={120} frame="#ffb36a" />
   <Person p={[0, 0, -2.0]} h={4.0} look={fan} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.25 }} />
   <Crowd t={t} blue={5} />
-  {t < 47.2 ? <group position={[0, 12.9, -10.6]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={12.6} bg="#0b0b18" frame="#8ae8ff" lines={[{ t: "ONE ATTENDEE: ~50 BOOED", s: 76, c: "#8ae8ff" }, { t: "A SEPARATE ESTIMATE", s: 60, c: "#ffffff" }]} /></group> : null}
-  {sK > 0.02 ? <Sign p={[0, 12.7, -10.4]} s={[12.2, 1.05]} text="DIFFERENT FIGURES — DO NOT MERGE" bg="#0b0b18" fg="#ffd36a" size={64} frame="#ffd36a" /> : null}
+  {t < 47.2 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#8ae8ff" lines={[{ t: "ONE ATTENDEE: ~50 BOOED", s: 76, c: "#8ae8ff" }, { t: "A SEPARATE ESTIMATE", s: 60, c: "#ffffff" }]} /></group> : null}
+  {sK > 0.02 ? <Sign p={[0, 11.4, -10.4]} s={[11.6, 1.0]} text="DIFFERENT FIGURES — DO NOT MERGE" bg="#0b0b18" fg="#ffd36a" size={64} frame="#ffd36a" /> : null}
 </>); };
 const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 49.95, 50.5, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camB(49.75, 54.12)} impacts={[[50.05, 0.09]]} /><Lights warm="#ffe9c9" />
   <Arena wall="#243a3a" floorA="#243a3a" floorB="#1a2c2c" glow="#25f4ee" /><Podium />
-  <Person p={[0, 0.5, -5.6]} h={4.3} look={vance} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [-0.9, 0.35] }} />
+  <Person p={[0, 1.7, -5.8]} h={4.7} look={vance} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [-0.9, 0.35] }} />
   {/* empty second mic stand: nobody came */}
   <Cyl p={[4.6, 1.6, -3.4]} rt={0.07} h={3.2} color="#22222e" line={1} />
   <Ball p={[4.6, 3.35, -3.4]} r={0.22} color="#111118" />
   <Crowd t={t} blue={6} />
-  <group position={[0, 12.9, -10.6]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={12.6} bg="#0b2a30" frame="#25f4ee" lines={[{ t: "NOBODY TOOK THE STAGE", s: 84, c: "#8ae8ff" }, { t: "VANCE FINISHED THE SPEECH", s: 58, c: "#ffffff" }]} /></group>
+  <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b2a30" frame="#25f4ee" lines={[{ t: "NOBODY TOOK THE STAGE", s: 84, c: "#8ae8ff" }, { t: "VANCE FINISHED THE SPEECH", s: 58, c: "#ffffff" }]} /></group>
 </>); };
 const S9 = ({ t, f }: Ctx) => { const bK = seg(t, 57.15, 57.7, Easing.out(Easing.back(1.7))); const brandK = seg(t, 61.3, 61.85, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camC(54.12, 62.73)} impacts={[[57.25, 0.1]]} /><Lights warm="#ffe9c9" />
   <Arena wall="#2a2a3e" floorA="#2e2e42" floorB="#222232" glow="#ffd36a" /><Podium />
-  <Person p={[0, 0.5, -5.6]} h={4.3} look={vance} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.2 }} />
+  <Person p={[0, 1.7, -5.8]} h={4.7} look={vance} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.2 }} />
   <Crowd t={t} blue={4} />
-  {t < 57.15 ? <Sign p={[0, 12.7, -10.4]} s={[12.2, 1.05]} text="BIGGER THAN ONE NOISY HALL" bg="#0b0b18" fg="#8ae8ff" size={72} frame="#25f4ee" /> : null}
-  {bK > 0.02 && t < 61.3 ? <group position={[0, 12.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0,0,0]} w={12.6} bg="#0b0b18" frame="#e5233a" lines={[{ t: "SMALL PROTEST — OR", s: 76, c: "#8affc1" }, { t: "WARNING FOR 2028?", s: 92, c: "#ffd36a" }]} /></group> : null}
-  {brandK > 0.02 ? <group position={[0, 10.4, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0,0,0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+  {t < 57.15 ? <Sign p={[0, 11.4, -10.4]} s={[11.6, 1.0]} text="BIGGER THAN ONE NOISY HALL" bg="#0b0b18" fg="#8ae8ff" size={72} frame="#25f4ee" /> : null}
+  {bK > 0.02 && t < 61.3 ? <group position={[0, 11.5, -10.4]} scale={[bK, bK, 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#e5233a" lines={[{ t: "SMALL PROTEST — OR", s: 76, c: "#8affc1" }, { t: "WARNING FOR 2028?", s: 92, c: "#ffd36a" }]} /></group> : null}
+  {brandK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0,0,0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 8.31, 15.41, 20.66, 29.96, 35.21, 43.77, 49.75, 54.12, 62.73];
 export const TdnV107: React.FC = () => {
