@@ -208,8 +208,8 @@ const S1 = ({ t, f }: Ctx) => {
     <group position={[0, 13.7, -11]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}>
       <Board p={[0, 0, 0]} w={13.6} bg="#1a050a" frame="#e5233a" lines={[{ t: "40,000 BOMBS", s: 128, c: "#ffd36a" }, { t: "15-DAY CLOCK", s: 92, c: "#ffffff" }]} />
     </group>
-    {t >= 1.17 && t < 3.62 ? <Stamp p={[0, 10.05, -9.4]} w={10.2} text="20,000 WARHEADS" color="#ffb03a" /> : null}
-    {t >= 3.62 ? <Stamp p={[0, 10.05, -9.4]} w={10.8} text="CONGRESS: 15 DAYS" /> : null}
+    {t >= 1.17 && t < 3.62 ? <Stamp p={[0, 9.95, -8.4]} w={9.8} text="20,000 WARHEADS" color="#ffb03a" /> : null}
+    {t >= 3.62 ? <Stamp p={[0, 9.95, -8.4]} w={10.4} text="CONGRESS: 15 DAYS" /> : null}
   </>);
 };
 /* S2 5.95-12.45 Dec 18 notified, nearly $7B for Israel */
@@ -372,7 +372,7 @@ const S8 = ({ t, f }: Ctx) => {
     <Person p={[4.2, 0, -1.7]} h={4.0} look={official} f={f} pose={{ mood: "grin", arms: "shrug", armK: 0.85, lookX: -0.5 }} />
     {t < 60.55 ? <Board p={[0, 13.9, -11]} w={13.4} bg="#1a050a" frame="#e5233a" lines={[{ t: "WINDOW CLOSES", s: 92, c: "#ffffff" }, { t: "BEFORE JANUARY 3", s: 92, c: "#ffd36a" }]} /> : null}
     {qK > 0.02 && t < 64.55 ? <group position={[0, 13.9, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={13.6} bg="#0b1430" frame="#ffd36a" lines={[{ t: "A: NORMAL CONSULTATION?", s: 66, c: "#8affc1" }, { t: "B: 15-DAY RACE PAST CONGRESS?", s: 58, c: "#ffd36a" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 13.7, -10.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 13.7, -10.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 1.25]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 const CUTS = [0, 5.95, 12.45, 20.2, 27.1, 32.85, 45.85, 56.7, 65.87];
