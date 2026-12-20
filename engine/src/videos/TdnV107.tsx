@@ -39,7 +39,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   <CanvasPlane p={p} s={[w, w * 0.36]} px={[1024, 369]} frame={frame} draw={(c, W, H) => {
     c.fillStyle = bg; c.fillRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
     const total = lines.reduce((a, l) => a + (l.s ?? 92), 0); let y = (H - total) / 2;
-    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
+    for (const l of lines) { let s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; while (c.measureText(l.t).width > W - 70 && s > 28) { s -= 4; c.font = `900 ${s}px Inter, Arial`; } c.fillText(l.t, W / 2, y + (l.s ?? 92) / 2); y += l.s ?? 92; }
   }} />
 );
 const vance: Look = { skin: "#e8b98d", body: "#1d2f6e", outfit: "suit", tie: "#e5233a", hair: "short", hairColor: "#3a2a1a", shoe: "#0c0c12" };
@@ -47,8 +47,8 @@ const heck: Look = { skin: "#d9a06a", body: "#2456c8", outfit: "shirt", hair: "s
 const fan: Look = { skin: "#f2c894", body: "#b81f2e", outfit: "shirt", hair: "short", hairColor: "#5a3a1a", shoe: "#0c0c12" };
 const guard: Look = { skin: "#c98a5a", body: "#14141c", outfit: "suit", tie: "#ffd36a", hair: "short", hairColor: "#111111", shoe: "#0c0c12" };
 const streamer: Look = { skin: "#e8b98d", body: "#111118", outfit: "shirt", hair: "short", hairColor: "#0c0c12", shoe: "#1b1b2a" };
-const camA = (a: number, b: number): Key[] => [{ t: a, pos: [-2.5, 5.2, 16.5], look: [0, 4.2, -6], fov: 60 }, { t: b, pos: [1.8, 4.4, 13.8], look: [0, 4.0, -6], fov: 56 }];
-const camB = (a: number, b: number): Key[] => [{ t: a, pos: [3.2, 6.4, 17], look: [0, 3.8, -6], fov: 62 }, { t: b, pos: [-1.5, 4.6, 14], look: [0, 4.0, -6], fov: 57 }];
+const camA = (a: number, b: number): Key[] => [{ t: a, pos: [-1.2, 5.2, 16.5], look: [0, 4.2, -6], fov: 60 }, { t: b, pos: [0.9, 4.4, 13.8], look: [0, 4.0, -6], fov: 56 }];
+const camB = (a: number, b: number): Key[] => [{ t: a, pos: [1.4, 6.4, 17], look: [0, 3.8, -6], fov: 62 }, { t: b, pos: [-0.8, 4.6, 14], look: [0, 4.0, -6], fov: 57 }];
 const camC = (a: number, b: number): Key[] => [{ t: a, pos: [0, 3.4, 15], look: [0, 4.6, -6], fov: 58 }, { t: b, pos: [0, 5.8, 16.8], look: [0, 4.2, -6], fov: 61 }];
 const Arena = ({ wall, floorA, floorB, glow }: { wall: string; floorA: string; floorB: string; glow: string }) => (<>
   <Floor kind="tile" a={floorA} b={floorB} unit={2.6} w={60} d={52} />
