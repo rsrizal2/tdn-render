@@ -64,6 +64,7 @@ import { TdnV101 } from "./videos/TdnV101";
 import { TdnV104 } from "./videos/TdnV104";
 import { TdnV105 } from "./videos/TdnV105";
 import { TdnV107 } from "./videos/TdnV107";
+import { TdnV106 } from "./videos/TdnV106";
 import { FbV24 } from "./videos/FbV24";
 import { FbV23 } from "./videos/FbV23";
 import { MarketWireV1 } from "./videos/MarketWireV1";
@@ -173,4 +174,5 @@ export const Root: React.FC = () => <>
       <Composition id="TdnV104" component={TdnV104} width={720} height={1280} fps={30} durationInFrames={1977} />
       <Composition id="TdnV105" component={TdnV105} width={720} height={1280} fps={30} durationInFrames={1987} />
       <Composition id="TdnV107" component={TdnV107} width={720} height={1280} fps={30} durationInFrames={1882} />
+      <Composition id="TdnV106" component={TdnV106} width={720} height={1280} fps={30} durationInFrames={1972} />
 </>;
