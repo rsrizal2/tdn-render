@@ -1,0 +1,2 @@
+# MW #114 $270M liquidated 24h, Bitcoin $44,855
+Bull host, hero giant detailed Bitcoin coin (rim segments, B marking, crack when hot), fg/mg/bg depth, camera moves every scene, no board-only scene. S1 hook $270 MILLION LIQUIDATED IN 24 HOURS then BITCOIN BELOW $45,000 MONDAY. S2 CoinGlass forced closures then payoff 78% WERE LONGS betting on a bounce. S3 Bitcoin alone $108M. S4 Monday evening UTC $44,855. S5 dip buyers or falling knife, NFA board big uncovered bull small left. 921 frames 30.70s HQ-30 scale2 jpeg100 -> local Lanczos crf17.
