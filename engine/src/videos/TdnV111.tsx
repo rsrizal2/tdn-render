@@ -47,7 +47,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 );
 /* night strait: sea floor, far shore towers bg, wave stripes, buoys fg */
 const Strait = ({ glow }: { glow: string }) => (<>
-  <Floor kind="tile" a="#0e2a4a" b="#0a2038" unit={2.6} w={64} d={54} />
+  <Floor kind="tile" a="#12365c" b="#0f2f52" unit={4.6} w={64} d={54} />
   {[-12,-8,-4,0,4,8,12].map((x,i)=>{const h=[5,7,4.5,8,6,7.5,5][i];return <group key={x}>
     <Box p={[x,h/2,-14]} s={[3.2,h,0.6]} color={i%2?"#22304e":"#1a2742"} line={1}/>
     {[0.3,0.55,0.8].map(k=><Box key={k} p={[x,h*k,-13.65]} s={[2.3,0.26,0.06]} color="#ffd36a" line={0}/>)}
@@ -85,9 +85,9 @@ const Bridge = ({ p, s = 1, trainX = 0, roadDown = false }: { p: V3; s?: number;
 </group>);
 /* small drone silhouettes, deterministic drift, no impact gore */
 const Drones = ({ t, n = 7 }: { t: number; n?: number }) => (<>
-  {Array.from({length:n}).map((_,i)=>{const x=-8+i*2.6+Math.sin(t*0.9+i*1.7)*0.7;const y=9.6+((i*37)%3)*0.9+Math.sin(t*1.6+i)*0.25;return(
+  {Array.from({length:n}).map((_,i)=>{const x=-8+i*2.6+Math.sin(t*0.9+i*1.7)*0.7;const y=9.1+((i*37)%3)*0.9+Math.sin(t*1.6+i)*0.25;return(
     <group key={i} position={[x,y,-6.5-(i%3)]}>
-      <Ball p={[0,0,0]} r={0.34} color="#23232e"/>
+      <Ball p={[0,0,0]} r={0.46} color="#23232e"/>
       <Box p={[0,0.32,0]} s={[1.5,0.09,0.22]} color="#3a3a4a" line={0}/>
       <Box p={[0,0.32,0]} s={[0.22,0.09,1.5]} color="#3a3a4a" line={0}/>
       <Ball p={[0,-0.28,0.2]} r={0.13} color="#e5233a"/>
@@ -102,8 +102,8 @@ const camMove = (a:number,b:number,x0=-2.2,x1=2.2):Key[]=>[
   {t:b,pos:[x1,5.1,15.6],look:[0,4.6,-5],fov:59},
 ];
 const Pair = ({f}:{f:number})=>(<>
-  <Person p={[-5.6,0,-0.6]} h={3.9} look={official} f={f} pose={{mood:"worry",arms:"point",armK:0.85,armR:[0.9,0.6],lookX:0.5}}/>
-  <Person p={[5.6,0,-0.6]} h={3.9} look={officer} f={f} pose={{mood:"worry",arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
+  <Person p={[-4.1,0,0.5]} h={3.9} look={official} f={f} pose={{mood:"worry",arms:"point",armK:0.85,armR:[0.9,0.6],lookX:0.5}}/>
+  <Person p={[4.1,0,0.5]} h={3.9} look={officer} f={f} pose={{mood:"worry",arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
 </>);
 /* S1 0-7.36 HOOK bridge hero + drones */
 const S1=({t,f}:Ctx)=>{const bK=seg(t,0,0.35,Easing.out(Easing.back(1.7)));const sK=seg(t,4.4,4.95,Easing.out(Easing.back(1.7)));return(<>
@@ -133,8 +133,8 @@ const S3=({t,f}:Ctx)=>{const bK=seg(t,18.3,18.85,Easing.out(Easing.back(1.7)));r
 const S4=({t,f}:Ctx)=>{const bK=seg(t,26.5,27.05,Easing.out(Easing.back(1.7)));const sK=seg(t,30.5,31.05,Easing.out(Easing.back(1.7)));return(<>
   <Cam t={t} keys={camMove(26.32,39.45,2.2,-2.2)} impacts={[[26.7,0.09],[30.7,0.08]]}/><Lights warm="#ffd9d9"/>
   <Strait glow="#e5233a"/><Bridge p={[0,0,-4.8]} s={1.02} trainX={0}/>
-  <Person p={[-5.6,0,-0.6]} h={3.9} look={officer} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.5}}/>
-  <Person p={[5.6,0,-0.6]} h={3.9} look={official} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5,nerv:0.3}}/>
+  <Person p={[-4.1,0,0.5]} h={3.9} look={officer} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.5}}/>
+  <Person p={[4.1,0,0.5]} h={3.9} look={official} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5,nerv:0.3}}/>
   {t<30.5?<group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#2e2408" frame="#ffd36a" lines={[{t:"UKRAINE SAYS: ALL HALTED",s:64,c:"#ffd36a"},{t:"ALL TRANSPORT LINKS CUT",s:56,c:"#ffffff"}]}/></group>:null}
   {sK>0.02?<group position={[0,13.1,-9]} scale={[sK,sK,1]}>
@@ -145,8 +145,8 @@ const S5=({t,f}:Ctx)=>{const bK=seg(t,39.65,40.2,Easing.out(Easing.back(1.7)));r
   <Cam t={t} keys={camMove(39.45,44.17)} impacts={[[39.8,0.08]]}/><Lights warm="#c9fff6"/>
   <Strait glow="#25f4ee"/><Bridge p={[0,0,-5.6]} s={0.92} trainX={-2}/>
   <group position={[0,6.4,-3.6]}><Sign p={[0,0,0]} s={[3.4,4.2]} text="?" bg="#101828" fg="#25f4ee" size={330} frame="#25f4ee"/></group>
-  <Person p={[-5.2,0,-0.6]} h={3.95} look={reporter} f={f} pose={{mood:"deadpan",arms:"point",armK:0.85,armR:[0.9,0.5],lookX:0.5}}/>
-  <Person p={[5.2,0,-0.6]} h={3.95} look={reporter} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.5}}/>
+  <Person p={[-4.1,0,0.5]} h={3.95} look={reporter} f={f} pose={{mood:"deadpan",arms:"point",armK:0.85,armR:[0.9,0.5],lookX:0.5}}/>
+  <Person p={[4.1,0,0.5]} h={3.95} look={reporter} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.5}}/>
   <group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b2a30" frame="#25f4ee" lines={[{t:"AP: NOT INDEPENDENTLY",s:66,c:"#8ae8ff"},{t:"VERIFIED — EITHER SIDE",s:62,c:"#ffffff"}]}/></group>
 </>);};
