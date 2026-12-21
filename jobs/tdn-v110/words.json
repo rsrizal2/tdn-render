@@ -1,0 +1,937 @@
+[
+ {
+  "word": "Nine",
+  "start": 0.07,
+  "end": 0.41
+ },
+ {
+  "word": "hundred",
+  "start": 0.41,
+  "end": 0.72
+ },
+ {
+  "word": "seventy-five",
+  "start": 0.72,
+  "end": 1.47
+ },
+ {
+  "word": "million",
+  "start": 1.47,
+  "end": 1.94
+ },
+ {
+  "word": "dollars",
+  "start": 1.94,
+  "end": 2.37
+ },
+ {
+  "word": "Avengers",
+  "start": 2.51,
+  "end": 2.88
+ },
+ {
+  "word": "Doomsday",
+  "start": 2.88,
+  "end": 3.33
+ },
+ {
+  "word": "just",
+  "start": 3.33,
+  "end": 3.61
+ },
+ {
+  "word": "delivered",
+  "start": 3.61,
+  "end": 3.91
+ },
+ {
+  "word": "one",
+  "start": 3.91,
+  "end": 4.03
+ },
+ {
+  "word": "of",
+  "start": 4.03,
+  "end": 4.1
+ },
+ {
+  "word": "the",
+  "start": 4.1,
+  "end": 4.18
+ },
+ {
+  "word": "biggest",
+  "start": 4.18,
+  "end": 4.73
+ },
+ {
+  "word": "movie",
+  "start": 4.73,
+  "end": 4.99
+ },
+ {
+  "word": "openings",
+  "start": 4.99,
+  "end": 5.34
+ },
+ {
+  "word": "in",
+  "start": 5.34,
+  "end": 5.42
+ },
+ {
+  "word": "history",
+  "start": 5.42,
+  "end": 5.86
+ },
+ {
+  "word": "and",
+  "start": 5.86,
+  "end": 6.11
+ },
+ {
+  "word": "the",
+  "start": 6.11,
+  "end": 6.17
+ },
+ {
+  "word": "twist",
+  "start": 6.17,
+  "end": 6.47
+ },
+ {
+  "word": "is",
+  "start": 6.47,
+  "end": 6.73
+ },
+ {
+  "word": "critics",
+  "start": 6.73,
+  "end": 7.2
+ },
+ {
+  "word": "hated",
+  "start": 7.2,
+  "end": 7.63
+ },
+ {
+  "word": "it",
+  "start": 7.63,
+  "end": 8.0
+ },
+ {
+  "word": "Disney",
+  "start": 8.0,
+  "end": 8.33
+ },
+ {
+  "word": "estimates",
+  "start": 8.33,
+  "end": 8.78
+ },
+ {
+  "word": "three",
+  "start": 8.78,
+  "end": 9.07
+ },
+ {
+  "word": "hundred",
+  "start": 9.07,
+  "end": 9.3
+ },
+ {
+  "word": "sixty-five",
+  "start": 9.3,
+  "end": 9.94
+ },
+ {
+  "word": "million",
+  "start": 9.94,
+  "end": 10.41
+ },
+ {
+  "word": "dollars",
+  "start": 10.41,
+  "end": 10.77
+ },
+ {
+  "word": "in",
+  "start": 10.77,
+  "end": 10.88
+ },
+ {
+  "word": "North",
+  "start": 10.88,
+  "end": 11.09
+ },
+ {
+  "word": "America",
+  "start": 11.09,
+  "end": 11.44
+ },
+ {
+  "word": "alone",
+  "start": 11.44,
+  "end": 11.96
+ },
+ {
+  "word": "across",
+  "start": 12.1,
+  "end": 12.37
+ },
+ {
+  "word": "four",
+  "start": 12.37,
+  "end": 12.7
+ },
+ {
+  "word": "thousand",
+  "start": 12.7,
+  "end": 13.14
+ },
+ {
+  "word": "twenty",
+  "start": 13.14,
+  "end": 13.51
+ },
+ {
+  "word": "theaters",
+  "start": 13.51,
+  "end": 13.97
+ },
+ {
+  "word": "That",
+  "start": 14.11,
+  "end": 14.25
+ },
+ {
+  "word": "would",
+  "start": 14.25,
+  "end": 14.35
+ },
+ {
+  "word": "break",
+  "start": 14.35,
+  "end": 14.53
+ },
+ {
+  "word": "the",
+  "start": 14.53,
+  "end": 14.78
+ },
+ {
+  "word": "all-time",
+  "start": 14.78,
+  "end": 15.34
+ },
+ {
+  "word": "domestic",
+  "start": 15.34,
+  "end": 15.75
+ },
+ {
+  "word": "record",
+  "start": 15.75,
+  "end": 16.16
+ },
+ {
+  "word": "set",
+  "start": 16.16,
+  "end": 16.46
+ },
+ {
+  "word": "only",
+  "start": 16.46,
+  "end": 16.67
+ },
+ {
+  "word": "months",
+  "start": 16.67,
+  "end": 17.07
+ },
+ {
+  "word": "ago",
+  "start": 17.07,
+  "end": 17.31
+ },
+ {
+  "word": "by",
+  "start": 17.31,
+  "end": 17.52
+ },
+ {
+  "word": "Spider-Man",
+  "start": 17.52,
+  "end": 18.12
+ },
+ {
+  "word": "Brand",
+  "start": 18.12,
+  "end": 18.48
+ },
+ {
+  "word": "New",
+  "start": 18.48,
+  "end": 18.65
+ },
+ {
+  "word": "Day",
+  "start": 18.65,
+  "end": 18.96
+ },
+ {
+  "word": "at",
+  "start": 18.96,
+  "end": 19.23
+ },
+ {
+  "word": "three",
+  "start": 19.23,
+  "end": 19.47
+ },
+ {
+  "word": "hundred",
+  "start": 19.47,
+  "end": 19.68
+ },
+ {
+  "word": "sixty",
+  "start": 19.68,
+  "end": 20.05
+ },
+ {
+  "word": "million",
+  "start": 20.05,
+  "end": 20.39
+ },
+ {
+  "word": "Add",
+  "start": 20.6,
+  "end": 20.91
+ },
+ {
+  "word": "six",
+  "start": 20.91,
+  "end": 21.18
+ },
+ {
+  "word": "hundred",
+  "start": 21.18,
+  "end": 21.45
+ },
+ {
+  "word": "ten",
+  "start": 21.45,
+  "end": 21.71
+ },
+ {
+  "word": "million",
+  "start": 21.71,
+  "end": 21.99
+ },
+ {
+  "word": "overseas",
+  "start": 21.99,
+  "end": 22.59
+ },
+ {
+  "word": "and",
+  "start": 22.59,
+  "end": 22.8
+ },
+ {
+  "word": "the",
+  "start": 22.8,
+  "end": 22.86
+ },
+ {
+  "word": "global",
+  "start": 22.86,
+  "end": 23.29
+ },
+ {
+  "word": "launch",
+  "start": 23.29,
+  "end": 23.58
+ },
+ {
+  "word": "hits",
+  "start": 23.58,
+  "end": 23.76
+ },
+ {
+  "word": "nine",
+  "start": 23.76,
+  "end": 24.14
+ },
+ {
+  "word": "hundred",
+  "start": 24.14,
+  "end": 24.36
+ },
+ {
+  "word": "seventy-five",
+  "start": 24.36,
+  "end": 24.96
+ },
+ {
+  "word": "million",
+  "start": 24.96,
+  "end": 25.35
+ },
+ {
+  "word": "second",
+  "start": 25.45,
+  "end": 25.84
+ },
+ {
+  "word": "only",
+  "start": 25.84,
+  "end": 26.27
+ },
+ {
+  "word": "to",
+  "start": 26.27,
+  "end": 26.51
+ },
+ {
+  "word": "Avengers",
+  "start": 26.51,
+  "end": 26.88
+ },
+ {
+  "word": "Endgame",
+  "start": 26.88,
+  "end": 27.39
+ },
+ {
+  "word": "which",
+  "start": 27.39,
+  "end": 27.7
+ },
+ {
+  "word": "still",
+  "start": 27.7,
+  "end": 28.05
+ },
+ {
+  "word": "stands",
+  "start": 28.05,
+  "end": 28.35
+ },
+ {
+  "word": "alone",
+  "start": 28.35,
+  "end": 28.73
+ },
+ {
+  "word": "above",
+  "start": 28.73,
+  "end": 28.99
+ },
+ {
+  "word": "one",
+  "start": 28.99,
+  "end": 29.28
+ },
+ {
+  "word": "point",
+  "start": 29.28,
+  "end": 29.53
+ },
+ {
+  "word": "two",
+  "start": 29.53,
+  "end": 29.75
+ },
+ {
+  "word": "billion",
+  "start": 29.75,
+  "end": 30.31
+ },
+ {
+  "word": "dollars",
+  "start": 30.31,
+  "end": 30.67
+ },
+ {
+  "word": "worldwide",
+  "start": 30.67,
+  "end": 31.41
+ },
+ {
+  "word": "Friday",
+  "start": 31.41,
+  "end": 31.8
+ },
+ {
+  "word": "alone",
+  "start": 31.8,
+  "end": 32.32
+ },
+ {
+  "word": "brought",
+  "start": 32.32,
+  "end": 32.57
+ },
+ {
+  "word": "a",
+  "start": 32.57,
+  "end": 32.63
+ },
+ {
+  "word": "record",
+  "start": 32.63,
+  "end": 33.12
+ },
+ {
+  "word": "one",
+  "start": 33.12,
+  "end": 33.45
+ },
+ {
+  "word": "hundred",
+  "start": 33.45,
+  "end": 33.75
+ },
+ {
+  "word": "eighty",
+  "start": 33.75,
+  "end": 34.18
+ },
+ {
+  "word": "million",
+  "start": 34.18,
+  "end": 34.69
+ },
+ {
+  "word": "Together",
+  "start": 34.69,
+  "end": 34.97
+ },
+ {
+  "word": "with",
+  "start": 34.97,
+  "end": 35.17
+ },
+ {
+  "word": "Dune",
+  "start": 35.17,
+  "end": 35.54
+ },
+ {
+  "word": "Part",
+  "start": 35.54,
+  "end": 35.76
+ },
+ {
+  "word": "Three",
+  "start": 35.76,
+  "end": 36.22
+ },
+ {
+  "word": "at",
+  "start": 36.22,
+  "end": 36.38
+ },
+ {
+  "word": "seventy-eight",
+  "start": 36.38,
+  "end": 36.96
+ },
+ {
+  "word": "million",
+  "start": 36.96,
+  "end": 37.43
+ },
+ {
+  "word": "theaters",
+  "start": 37.43,
+  "end": 37.83
+ },
+ {
+  "word": "just",
+  "start": 37.83,
+  "end": 38.03
+ },
+ {
+  "word": "had",
+  "start": 38.03,
+  "end": 38.16
+ },
+ {
+  "word": "their",
+  "start": 38.16,
+  "end": 38.26
+ },
+ {
+  "word": "biggest",
+  "start": 38.26,
+  "end": 38.77
+ },
+ {
+  "word": "weekend",
+  "start": 38.77,
+  "end": 39.27
+ },
+ {
+  "word": "ever",
+  "start": 39.27,
+  "end": 39.73
+ },
+ {
+  "word": "over",
+  "start": 39.73,
+  "end": 39.9
+ },
+ {
+  "word": "four",
+  "start": 39.9,
+  "end": 40.26
+ },
+ {
+  "word": "hundred",
+  "start": 40.26,
+  "end": 40.51
+ },
+ {
+  "word": "sixty",
+  "start": 40.51,
+  "end": 40.92
+ },
+ {
+  "word": "million",
+  "start": 40.92,
+  "end": 41.39
+ },
+ {
+  "word": "domestic",
+  "start": 41.39,
+  "end": 41.98
+ },
+ {
+  "word": "But",
+  "start": 41.98,
+  "end": 42.33
+ },
+ {
+  "word": "here",
+  "start": 42.33,
+  "end": 42.6
+ },
+ {
+  "word": "is",
+  "start": 42.6,
+  "end": 42.69
+ },
+ {
+  "word": "the",
+  "start": 42.69,
+  "end": 42.76
+ },
+ {
+  "word": "catch",
+  "start": 42.76,
+  "end": 43.14
+ },
+ {
+  "word": "Critics",
+  "start": 43.14,
+  "end": 43.64
+ },
+ {
+  "word": "gave",
+  "start": 43.64,
+  "end": 43.85
+ },
+ {
+  "word": "Doomsday",
+  "start": 43.85,
+  "end": 44.27
+ },
+ {
+  "word": "forty",
+  "start": 44.27,
+  "end": 44.83
+ },
+ {
+  "word": "percent",
+  "start": 44.83,
+  "end": 45.38
+ },
+ {
+  "word": "on",
+  "start": 45.38,
+  "end": 45.48
+ },
+ {
+  "word": "Rotten",
+  "start": 45.48,
+  "end": 45.76
+ },
+ {
+  "word": "Tomatoes",
+  "start": 45.76,
+  "end": 46.24
+ },
+ {
+  "word": "the",
+  "start": 46.24,
+  "end": 46.42
+ },
+ {
+  "word": "lowest",
+  "start": 46.42,
+  "end": 46.95
+ },
+ {
+  "word": "score",
+  "start": 46.95,
+  "end": 47.29
+ },
+ {
+  "word": "of",
+  "start": 47.29,
+  "end": 47.41
+ },
+ {
+  "word": "any",
+  "start": 47.59,
+  "end": 47.85
+ },
+ {
+  "word": "Marvel",
+  "start": 47.85,
+  "end": 48.17
+ },
+ {
+  "word": "movie",
+  "start": 48.17,
+  "end": 48.49
+ },
+ {
+  "word": "ever",
+  "start": 48.6,
+  "end": 49.09
+ },
+ {
+  "word": "Audiences",
+  "start": 49.09,
+  "end": 49.54
+ },
+ {
+  "word": "were",
+  "start": 49.54,
+  "end": 49.63
+ },
+ {
+  "word": "kinder",
+  "start": 49.63,
+  "end": 50.17
+ },
+ {
+  "word": "at",
+  "start": 50.17,
+  "end": 50.44
+ },
+ {
+  "word": "eighty-three",
+  "start": 50.44,
+  "end": 50.91
+ },
+ {
+  "word": "percent",
+  "start": 50.91,
+  "end": 51.46
+ },
+ {
+  "word": "And",
+  "start": 51.46,
+  "end": 51.58
+ },
+ {
+  "word": "that",
+  "start": 51.58,
+  "end": 51.72
+ },
+ {
+  "word": "record",
+  "start": 51.72,
+  "end": 52.14
+ },
+ {
+  "word": "margin",
+  "start": 52.14,
+  "end": 52.51
+ },
+ {
+  "word": "is",
+  "start": 52.51,
+  "end": 52.73
+ },
+ {
+  "word": "only",
+  "start": 52.73,
+  "end": 52.97
+ },
+ {
+  "word": "about",
+  "start": 52.97,
+  "end": 53.17
+ },
+ {
+  "word": "five",
+  "start": 53.17,
+  "end": 53.61
+ },
+ {
+  "word": "million",
+  "start": 53.61,
+  "end": 53.94
+ },
+ {
+  "word": "dollars",
+  "start": 53.94,
+  "end": 54.47
+ },
+ {
+  "word": "so",
+  "start": 54.47,
+  "end": 54.71
+ },
+ {
+  "word": "Monday's",
+  "start": 54.71,
+  "end": 55.12
+ },
+ {
+  "word": "final",
+  "start": 55.12,
+  "end": 55.49
+ },
+ {
+  "word": "numbers",
+  "start": 55.49,
+  "end": 55.87
+ },
+ {
+  "word": "decide",
+  "start": 55.87,
+  "end": 56.23
+ },
+ {
+  "word": "whether",
+  "start": 56.23,
+  "end": 56.45
+ },
+ {
+  "word": "Doomsday",
+  "start": 56.45,
+  "end": 56.9
+ },
+ {
+  "word": "truly",
+  "start": 56.9,
+  "end": 57.55
+ },
+ {
+  "word": "owns",
+  "start": 57.55,
+  "end": 57.83
+ },
+ {
+  "word": "the",
+  "start": 57.83,
+  "end": 57.9
+ },
+ {
+  "word": "crown",
+  "start": 57.9,
+  "end": 58.24
+ },
+ {
+  "word": "Biggest",
+  "start": 58.51,
+  "end": 58.85
+ },
+ {
+  "word": "opening",
+  "start": 58.85,
+  "end": 59.16
+ },
+ {
+  "word": "ever",
+  "start": 59.16,
+  "end": 59.65
+ },
+ {
+  "word": "worst",
+  "start": 59.65,
+  "end": 60.03
+ },
+ {
+  "word": "reviews",
+  "start": 60.03,
+  "end": 60.44
+ },
+ {
+  "word": "ever",
+  "start": 60.44,
+  "end": 60.86
+ },
+ {
+  "word": "Is",
+  "start": 60.86,
+  "end": 60.96
+ },
+ {
+  "word": "this",
+  "start": 60.96,
+  "end": 61.24
+ },
+ {
+  "word": "Marvel's",
+  "start": 61.24,
+  "end": 61.67
+ },
+ {
+  "word": "comeback",
+  "start": 61.67,
+  "end": 62.24
+ },
+ {
+  "word": "or",
+  "start": 62.24,
+  "end": 62.59
+ },
+ {
+  "word": "proof",
+  "start": 62.59,
+  "end": 62.99
+ },
+ {
+  "word": "fans",
+  "start": 62.99,
+  "end": 63.31
+ },
+ {
+  "word": "will",
+  "start": 63.31,
+  "end": 63.41
+ },
+ {
+  "word": "pay",
+  "start": 63.41,
+  "end": 63.61
+ },
+ {
+  "word": "for",
+  "start": 63.61,
+  "end": 63.8
+ },
+ {
+  "word": "anything",
+  "start": 63.9,
+  "end": 64.42
+ }
+]
