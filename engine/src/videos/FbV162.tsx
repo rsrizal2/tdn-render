@@ -53,7 +53,7 @@ const raph: Look = { skin: "#a06a3c", body: "#a50044", outfit: "shirt", shirt: "
 const keeper: Look = { skin: "#e8b88a", body: "#1e4a8a", outfit: "shirt", shirt: "#2a6ac8", hair: "short", hairColor: "#2a1c12", shoe: "#0c0c12" };
 
 // Birthday cake hero: three tiers, icing drips, lit candles, glow. Foreground depth prop.
-const Cake = ({ x = -5.4, z = -2.6, t = 0 }: { x?: number; z?: number; t?: number }) => (<group position={[x, 0, z]}>
+const Cake = ({ x = -4.3, z = -2.6, t = 0 }: { x?: number; z?: number; t?: number }) => (<group position={[x, 0, z]}>
   <Cyl p={[0, 0.18, 0]} rt={1.9} h={0.36} color="#c9a227" line={1} />
   <Cyl p={[0, 0.95, 0]} rt={1.65} h={1.2} color="#f5f0e6" line={1} />
   <Cyl p={[0, 1.62, 0]} rt={1.68} h={0.22} color="#e0483e" line={1} />
@@ -69,7 +69,7 @@ const Cake = ({ x = -5.4, z = -2.6, t = 0 }: { x?: number; z?: number; t?: numbe
   <Glow p={[0, 4.6, 0.5]} r={2.0} color="#ffe9a8" o={0.4} />
 </group>);
 // Gold trophy hero for the 25/25 payoff.
-const Trophy = ({ x = 5.2, z = -3.4 }: { x?: number; z?: number }) => (<group position={[x, 0, z]}>
+const Trophy = ({ x = 4.3, z = -2.4 }: { x?: number; z?: number }) => (<group position={[x, 0, z]}>
   <Box p={[0, 0.35, 0]} s={[1.7, 0.7, 1.7]} color="#14243e" line={1} />
   <Cyl p={[0, 1.15, 0]} rt={0.32} h={0.9} color="#c9a227" line={1} />
   <Cyl p={[0, 2.5, 0]} rt={1.05} h={1.9} color="#ffd36a" line={1} />
@@ -117,7 +117,7 @@ const S2 = ({ t, f }: Ctx) => {
   const ball: V3 = [lerp(-0.8, 5.0, shot), 0.5 + Math.sin(shot * Math.PI) * 0.9, lerp(-1.0, -4.2, shot)];
   return (<>
     <Cam t={t} keys={K(5.21, 7.93)} impacts={[[5.36, 0.1], [6.36, 0.11], [7.15, 0.09]]} /><Lights warm="#e8eef7" />
-    <Stadium /><Cake x={-6.0} z={-5.2} t={t} />
+    <Stadium /><Cake x={-4.9} z={-5.2} t={t} />
     <Person p={[-1.9, 0, -0.9]} h={5.6} look={mbappe} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
     <Person p={[2.6, 0, -3.4]} h={5.0} look={keeper} f={f} pose={{ mood: "shock", arms: "down", lookX: -0.4 }} />
     <Football p={ball} r={0.5} />
@@ -146,7 +146,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   {/* 25 small balls in a 5x5 wall behind-left: every team faced, scored on */}
   {Array.from({ length: 25 }, (_, i) => {
     const on = t > 13.64 + i * 0.09;
-    return on ? <Football key={i} p={[-6.4 + (i % 5) * 1.05, 0.55 + Math.floor(i / 5) * 1.05, -6.2]} r={0.42} /> : null;
+    return on ? <Football key={i} p={[-5.7 + (i % 5) * 1.0, 0.55 + Math.floor(i / 5) * 1.05, -6.2]} r={0.42} /> : null;
   })}
   <Football p={[1.6, 0.45 + Math.abs(Math.sin(t * 3.2)) * 0.4, -0.5]} r={0.5} />
   {t < 14.7 ? <B k={pop(t, 11.41)} frame="#e0483e" lines={[{ t: "THE MAD PART", s: 118, c: "#ff6a4a" }, { t: "SCORED AGAINST ALL...", s: 76, c: "#f5f7fa" }]} /> : null}
@@ -158,7 +158,7 @@ const S5 = ({ t, f }: Ctx) => {
   const ball: V3 = [lerp(0.2, 5.0, shot), 0.6 + Math.sin(shot * Math.PI) * 0.9, lerp(-1.2, -4.2, shot)];
   return (<>
     <Cam t={t} keys={K(19.51, 24.12)} impacts={[[19.8, 0.1], [22.62, 0.1], [23.51, 0.11]]} /><Lights warm="#ffe9c4" />
-    <Stadium /><Trophy x={-5.6} z={-5.0} />
+    <Stadium /><Trophy x={-4.8} z={-4.6} />
     <Person p={[-2.2, 0, -1.0]} h={5.6} look={mbappe} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
     <Person p={[1.4, 0, -1.1]} h={5.7} look={belli} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.3 }} />
     <Football p={ball} r={0.5} />
@@ -168,7 +168,7 @@ const S5 = ({ t, f }: Ctx) => {
 };
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(24.12, 27.6)} impacts={[[24.12, 0.1], [25.53, 0.1], [26.44, 0.11]]} /><Lights warm="#e8eef7" />
-  <Stadium /><Cake x={-5.8} z={-4.6} t={t} /><Stars p={[0, 12.5, -12]} s={[26, 8]} t={t} />
+  <Stadium /><Cake x={-4.7} z={-4.2} t={t} /><Stars p={[0, 12.5, -12]} s={[26, 8]} t={t} />
   <Person p={[-2.1, 0, -1.0]} h={5.7} look={mbappe} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.3 }} />
   <Person p={[2.2, 0, -1.1]} h={5.6} look={raph} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.3 }} />
   <Football p={[0, 0.45 + Math.abs(Math.sin(t * 3.2)) * 0.4, -0.5]} r={0.5} />
