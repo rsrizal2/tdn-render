@@ -142,7 +142,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Person p={[3.4, 0, -4.9]} h={5.8} look={trump} f={f} pose={{ mood: t < 15.35 ? "grin" : "deadpan", arms: "shrug", lookX: -0.45 }} />
   {t < 12.3 ? <B k={pop(t, 10.6)} frame="#ffd36a" lines={[{ t: "THE AGENDA", s: 118, c: "#ffd36a" }, { t: "IS ENORMOUS", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 12.3 && t < 15.35 ? <B k={pop(t, 12.3)} frame="#e0483e" lines={[{ t: "IRAN NUCLEAR", s: 108, c: "#ff6a4a" }, { t: "PROGRAM FIRST", s: 92, c: "#f5f7fa" }]} /> : null}
-  {t >= 15.35 ? <B k={pop(t, 15.35)} frame="#8fd0f2" lines={[{ t: "GAZA 20-POINT", s: 96, c: "#f5f7fa" }, { t: "LEBANON · SYRIA · SAUDI", s: 72, c: "#8fd0f2" }]} /> : null}
+  {t >= 15.35 ? <B k={pop(t, 15.35)} frame="#8fd0f2" lines={[{ t: "GAZA 20-POINT", s: 96, c: "#f5f7fa" }, { t: "LEBANON · SYRIA", s: 72, c: "#8fd0f2" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.54, 23.68, -1.0, 1.0)} impacts={[[20.49, 0.1], [22.99, 0.1]]} /><Lights warm="#ffe9c4" />
