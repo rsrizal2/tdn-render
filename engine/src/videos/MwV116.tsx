@@ -151,7 +151,7 @@ const PriceChip=({x,y,z,r,label,sub,bg,fg,t,ph}:{x:number;y:number;z:number;r:nu
 /* HQ hero: giant Gemini-style sparkle star over a rising price chart, token coins, orbiting chips, deal tag */
 const SparkHero=({x=1.6,z=-4.2,t=0,s=1,accent="#8ae8ff",tag1="+2.6%",tag2="ALPHABET",chipL="GEMINI",chipS="HELIUM"}:{x?:number;z?:number;t?:number;s?:number;accent?:string;tag1?:string;tag2?:string;chipL?:string;chipS?:string})=>{
  const yaw=Math.sin(t*0.45)*0.26, bob=Math.sin(t*1.4)*0.08;
- return(<group position={[x,3.0+bob,z]} rotation={[0.02,yaw,Math.sin(t*0.6)*0.015]} scale={[s,s,s]}>
+ return(<group position={[x,3.7+bob,z]} rotation={[0.02,yaw,Math.sin(t*0.6)*0.015]} scale={[s,s,s]}>
  <Cyl p={[0,-2.95,0.3]} rt={3.1} h={0.06} color="#000000" line={0}/>
  <Glow p={[0,0.6,-1.2]} r={4.2} color={accent} o={0.16}/>
  <CanvasPlane p={[0,0.55,0.4]} s={[5.6,6.4]} px={[840,960]} draw={(c,W,H)=>{
