@@ -110,11 +110,11 @@ const Table = ({ t }: { t: number }) => {
       <Ball p={[x + 0.7, 2.5, -2.7]} r={0.11} color="#2a3a52" />
       <Box p={[x, 1.05, -4.15]} s={[1.3, 2.1, 0.22]} color="#3a2a4a" />
     </group>)}
-    <Sign p={[-2.9, 2.05, -1.35]} s={[2.2, 0.55]} text="EISENKOT" bg="#0c2a5e" fg="#f5f7fa" size={120} frame="#c9a227" />
-    <Sign p={[2.9, 2.05, -1.35]} s={[2.2, 0.55]} text="TRUMP" bg="#5e0c14" fg="#f5f7fa" size={120} frame="#c9a227" />
+    <Sign p={[-2.55, 2.05, -1.35]} s={[2.2, 0.55]} text="EISENKOT" bg="#0c2a5e" fg="#f5f7fa" size={120} frame="#c9a227" />
+    <Sign p={[2.55, 2.05, -1.35]} s={[2.2, 0.55]} text="TRUMP" bg="#5e0c14" fg="#f5f7fa" size={120} frame="#c9a227" />
     {cards.map(([at, a, b], i) => t >= at ? (
-      <group key={a} position={[-3.5 + i * 3.5, 5.75 + Math.sin(t * 2.2 + i) * 0.12, -3.8]} scale={[pop(t, at), pop(t, at), 1]}>
-        <Board p={[0, 0, 0]} w={3.2} bg={i === 0 ? "#3a0c14" : "#0c1c3a"} frame="#ffd36a" lines={[{ t: a, s: 96, c: "#ffd36a" }, { t: b, s: 72, c: "#f5f7fa" }]} />
+      <group key={a} position={[-3.25 + i * 3.25, 5.75 + Math.sin(t * 2.2 + i) * 0.12, -3.8]} scale={[pop(t, at), pop(t, at), 1]}>
+        <Board p={[0, 0, 0]} w={3.0} bg={i === 0 ? "#3a0c14" : "#0c1c3a"} frame="#ffd36a" lines={[{ t: a, s: 96, c: "#ffd36a" }, { t: b, s: 72, c: "#f5f7fa" }]} />
       </group>
     ) : null)}
   </>);
@@ -142,7 +142,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Person p={[3.4, 0, -4.9]} h={5.8} look={trump} f={f} pose={{ mood: t < 15.35 ? "grin" : "deadpan", arms: "shrug", lookX: -0.45 }} />
   {t < 12.3 ? <B k={pop(t, 10.6)} frame="#ffd36a" lines={[{ t: "THE AGENDA", s: 118, c: "#ffd36a" }, { t: "IS ENORMOUS", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 12.3 && t < 15.35 ? <B k={pop(t, 12.3)} frame="#e0483e" lines={[{ t: "IRAN NUCLEAR", s: 108, c: "#ff6a4a" }, { t: "PROGRAM FIRST", s: 92, c: "#f5f7fa" }]} /> : null}
-  {t >= 15.35 ? <B k={pop(t, 15.35)} frame="#8fd0f2" lines={[{ t: "GAZA 20-POINT PLAN", s: 84, c: "#f5f7fa" }, { t: "STALLED · LEBANON · SYRIA", s: 68, c: "#8fd0f2" }]} /> : null}
+  {t >= 15.35 ? <B k={pop(t, 15.35)} frame="#8fd0f2" lines={[{ t: "GAZA 20-POINT", s: 96, c: "#f5f7fa" }, { t: "LEBANON · SYRIA · SAUDI", s: 72, c: "#8fd0f2" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.54, 23.68, -1.0, 1.0)} impacts={[[20.49, 0.1], [22.99, 0.1]]} /><Lights warm="#ffe9c4" />
@@ -170,7 +170,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[lerp(3.4, 1.15, meet), 0, -0.8]} h={5.5} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, lookX: -0.5, flip: true }} />
     <Glow p={[0, 3.1, -0.4]} r={1.15} color="#ffe9a8" o={0.5} />
     {t < 27.65 ? <B k={pop(t, 23.76)} frame="#ffd36a" lines={[{ t: "15 HOURS TO RESET", s: 88, c: "#ffd36a" }, { t: "YEARS OF STRAIN?", s: 96, c: "#f5f7fa" }]} /> : null}
-    {t >= 27.65 ? <B k={pop(t, 27.65)} frame="#e0483e" lines={[{ t: "RESET", s: 132, c: "#f5f7fa" }, { t: "JUST A HANDSHAKE?", s: 88, c: "#ff6a4a" }]} /> : null}
+    {t >= 27.65 ? <B k={pop(t, 27.65)} frame="#e0483e" lines={[{ t: "RESET", s: 132, c: "#f5f7fa" }, { t: "JUST A HANDSHAKE", s: 84, c: "#ff6a4a" }]} /> : null}
     {t >= 29.15 ? <group position={[0, 6.4, -5.4]} scale={[pop(t, 29.15), pop(t, 29.15), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#2456a8" /></group> : null}
   </>);
 };
