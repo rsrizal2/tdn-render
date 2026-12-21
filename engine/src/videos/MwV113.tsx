@@ -129,8 +129,8 @@ const Bull: React.FC<{ p: V3; t: number; pose?: BullPose; flip?: boolean; headTi
    phased-array face, dish, blinking beacons, Earth limb + signal rings below */
 const SolarWing=({x,t,ph}:{x:number;t:number;ph:number})=>(
  <group position={[x,0.55,0]} rotation={[0.12,Math.sin(t*0.6+ph)*0.14,0]}>
-  <Box p={[0,0,-0.09]} s={[3.1,1.55,0.1]} color="#8a94a6" line={2}/>
-  <CanvasPlane p={[0,0,0]} s={[3.0,1.45]} px={[600,290]} draw={(c,W,H)=>{
+  <Box p={[0,0,-0.09]} s={[2.5,1.35,0.1]} color="#8a94a6" line={2}/>
+  <CanvasPlane p={[0,0,0]} s={[2.4,1.25]} px={[600,290]} draw={(c,W,H)=>{
     const g=c.createLinearGradient(0,0,W,H); g.addColorStop(0,"#1d4ed8"); g.addColorStop(0.5,"#0b2a6b"); g.addColorStop(1,"#38b6d9");
     c.fillStyle=g; c.fillRect(0,0,W,H);
     c.strokeStyle="#9fd8ff"; c.lineWidth=3;
@@ -144,15 +144,16 @@ const SatHero=({x=1.6,z=-4.2,t=0,s=1,accent="#38b6d9"}:{x?:number;z?:number;t?:n
  return(<group position={[x,3.6+bob,z]} rotation={[0.05,yaw,Math.sin(t*0.7)*0.04]} scale={[s,s,s]}>
  <Glow p={[0,0.4,-1.2]} r={4.2} color={accent} o={0.20}/>
  {/* Earth limb below */}
- <Ball p={[0,-4.6,-0.6]} r={2.5} color="#1450a0" s={[1.5,0.62,1]} ink={0.03}/>
- <Ball p={[-1.5,-3.55,0.55]} r={0.55} color="#2fd46a" s={[1.4,0.5,0.7]} ink={0.02}/>
- <Ball p={[1.6,-3.65,0.5]} r={0.45} color="#2fd46a" s={[1.3,0.5,0.7]} ink={0.02}/>
+ <Ball p={[0,-5.0,-0.8]} r={2.3} color="#1450a0" s={[1.6,0.55,1]} ink={0.03}/>
+ <Ball p={[-1.5,-4.05,0.35]} r={0.55} color="#2fd46a" s={[1.4,0.5,0.7]} ink={0.02}/>
+ <Ball p={[1.6,-4.15,0.3]} r={0.45} color="#2fd46a" s={[1.3,0.5,0.7]} ink={0.02}/>
  {/* signal rings to Earth */}
- {[0,1,2].map(i=>{const k=((t*0.55+i/3)%1);return <Cyl key={i} p={[0,-1.15-k*1.9,0.4]} rt={0.55+k*1.7} h={0.05} color={accent} line={0}/>;})}
+ <Cyl p={[0,-2.15,0.35]} rt={0.09} rb={0.85} h={1.9} color={accent} line={0}/>
+ {[0,1].map(i=>{const k=((t*0.55+i/2)%1);return <Ball key={i} p={[0,-1.35-k*1.7,0.45]} r={0.13} color="#ffffff" ink={0}/>;})}
  {/* solar wings + booms */}
  <Box p={[-1.95,0.55,0]} s={[1.3,0.16,0.16]} color="#c9d4e4" line={1}/>
  <Box p={[1.95,0.55,0]} s={[1.3,0.16,0.16]} color="#c9d4e4" line={1}/>
- <SolarWing x={-3.6} t={t} ph={0}/><SolarWing x={3.6} t={t} ph={2}/>
+ <SolarWing x={-3.05} t={t} ph={0}/><SolarWing x={3.05} t={t} ph={2}/>
  {/* main bus with panel/marking texture */}
  <Box p={[0,0.55,0]} s={[2.3,2.5,1.5]} color="#dfe7f2" line={3}/>
  <CanvasPlane p={[0,0.55,0.77]} s={[2.2,2.4]} px={[440,480]} draw={(c,W,H)=>{
@@ -198,7 +199,7 @@ const S1=({t}:Ctx)=>{const aK=seg(t,4.37,4.82,Easing.out(Easing.back(1.7)));retu
 <Glow p={[0,11,-11]} r={7} color="#38b6d9" o={0.12}/>
 <Tile p={[-3.4,6.35,-8.6]} label="ASTS MONDAY" value="+21%" pct="ROCKETED" up={true}/>
 <Tile p={[3.4,6.35,-8.6]} label="FIRST PICK" value="3 CARRIERS" pct="JV CHOICE" up={true}/>
-<SatHero x={1.7} t={t} accent="#38b6d9"/><Bull p={[-4.7,0,-3.4]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
+<SatHero x={1.55} z={-3.2} s={1.32} t={t} accent="#38b6d9"/><Bull p={[-4.7,0,-3.4]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 phones straight to satellites 8.29-15.15 */
 const K2: Key[] = [{t:8.29,pos:[2.2,4.8,17.6],look:[-0.3,4.3,-6],fov:60},{t:10.6,pos:[-2.4,3.9,15.4],look:[0.3,4.2,-6],fov:57},{t:12.99,pos:[1.8,5.5,14.8],look:[-0.2,4.5,-6],fov:56},{t:15.15,pos:[-1.4,4.3,15.8],look:[0,4.3,-6],fov:57}];
@@ -212,7 +213,7 @@ const S2=({t}:Ctx)=>{const aK=seg(t,8.29,8.74,Easing.out(Easing.back(1.7)));cons
 <Glow p={[0,11,-11]} r={7} color="#2fd46a" o={0.1}/>
 <Tile p={[-3.4,6.35,-8.6]} label="DEAD ZONES" value="NO TOWERS" pct="COVERAGE" up={true}/>
 <Tile p={[3.4,6.35,-8.6]} label="IN ORBIT" value="13 SATS" pct="ALREADY UP" up={true}/>
-<SatHero x={-1.7} t={t} accent="#2fd46a"/><Bull p={[4.7,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<SatHero x={-1.55} z={-3.2} s={1.32} t={t} accent="#2fd46a"/><Bull p={[4.7,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 the catch 15.15-22.68 */
 const K3: Key[] = [{t:15.15,pos:[-2.2,4.7,17.6],look:[0.3,4.3,-6],fov:60},{t:17.6,pos:[2.5,5.3,15.6],look:[-0.3,4.4,-6],fov:57},{t:20.0,pos:[-2.0,3.9,14.9],look:[0.2,4.2,-6],fov:56},{t:22.68,pos:[1.5,4.6,15.6],look:[0,4.3,-6],fov:57}];
@@ -225,7 +226,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,15.15,15.6,Easing.out(Easing.back(1.7)));con
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NO FINAL CONTRACT",s:76,c:"#ff5a4c"},{t:"NO TERMS DISCLOSED",s:72,c:"#ffd36a"}]}/></group>:null}
 <Tile p={[-3.4,6.35,-8.6]} label="DEAL STATUS" value="IN PRINCIPLE" pct="NOT FINAL" up={false}/>
 <Tile p={[3.4,6.35,-8.6]} label="EXCLUSIVE?" value="NO" pct="RIVALS STAY" up={false}/>
-<SatHero x={1.7} t={t} accent="#ffb020"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
+<SatHero x={1.55} z={-3.2} s={1.32} t={t} accent="#ffb020"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 2027 + question/NFA 22.68-32.5 — bull small left, NFA board big uncovered */
 const K4: Key[] = [{t:22.68,pos:[-1.8,4.7,17.8],look:[0.4,4.5,-6],fov:60},{t:25.5,pos:[0.6,4.4,16.2],look:[0.3,4.6,-6],fov:58},{t:27.21,pos:[-0.6,4.5,16.6],look:[0.4,4.6,-6],fov:58},{t:29.51,pos:[0.4,4.35,15.6],look:[0.3,4.6,-6],fov:57},{t:32.5,pos:[0,4.3,15.2],look:[0.3,4.6,-6],fov:57}];
