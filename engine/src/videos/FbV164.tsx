@@ -110,11 +110,11 @@ const Table = ({ t }: { t: number }) => {
       <Ball p={[x + 0.7, 2.5, -2.7]} r={0.11} color="#2a3a52" />
       <Box p={[x, 1.05, -4.15]} s={[1.3, 2.1, 0.22]} color="#3a2a4a" />
     </group>)}
-    <Sign p={[-3.4, 2.05, -1.35]} s={[2.6, 0.55]} text="EISENKOT" bg="#0c2a5e" fg="#f5f7fa" size={120} frame="#c9a227" />
-    <Sign p={[3.4, 2.05, -1.35]} s={[2.6, 0.55]} text="TRUMP" bg="#5e0c14" fg="#f5f7fa" size={120} frame="#c9a227" />
+    <Sign p={[-2.9, 2.05, -1.35]} s={[2.2, 0.55]} text="EISENKOT" bg="#0c2a5e" fg="#f5f7fa" size={120} frame="#c9a227" />
+    <Sign p={[2.9, 2.05, -1.35]} s={[2.2, 0.55]} text="TRUMP" bg="#5e0c14" fg="#f5f7fa" size={120} frame="#c9a227" />
     {cards.map(([at, a, b], i) => t >= at ? (
-      <group key={a} position={[-3.6 + i * 3.6, 4.15 + Math.sin(t * 2.2 + i) * 0.12, -3.6]} scale={[pop(t, at), pop(t, at), 1]}>
-        <Board p={[0, 0, 0]} w={3.5} bg={i === 0 ? "#3a0c14" : "#0c1c3a"} frame="#ffd36a" lines={[{ t: a, s: 96, c: "#ffd36a" }, { t: b, s: 72, c: "#f5f7fa" }]} />
+      <group key={a} position={[-3.5 + i * 3.5, 5.75 + Math.sin(t * 2.2 + i) * 0.12, -3.8]} scale={[pop(t, at), pop(t, at), 1]}>
+        <Board p={[0, 0, 0]} w={3.2} bg={i === 0 ? "#3a0c14" : "#0c1c3a"} frame="#ffd36a" lines={[{ t: a, s: 96, c: "#ffd36a" }, { t: b, s: 72, c: "#f5f7fa" }]} />
       </group>
     ) : null)}
   </>);
@@ -125,10 +125,10 @@ const S1 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K(0, 10.52, -1.6, 1.4)} impacts={[[0.1, 0.11], [3.91, 0.1], [6.37, 0.1]]} /><Lights warm="#ffe9c4" />
     <Resort runway />
-    <Jet p={[-0.6, 0, -5.2]} rotY={0.06} />
-    <Clock p={[5.6, 6.6, -7.5]} r={1.15} t={t} speed={3} />
-    <Person p={[lerp(-3.6, 0.4, walk), 0, -0.7]} h={5.2} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "down", walk: t * 5.2, speed: 0.75, lookX: 0.35 }} />
-    <Person p={[3.1, 0, -1.1]} h={5.4} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.85, lookX: -0.4 }} />
+    <Jet p={[-0.4, 0.9, -6.0]} rotY={0.06} />
+    <Clock p={[4.8, 6.6, -7.5]} r={1.15} t={t} speed={3} />
+    <Person p={[lerp(-3.6, 0.4, walk), 0, -0.7]} h={4.6} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "down", walk: t * 5.2, speed: 0.75, lookX: 0.35 }} />
+    <Person p={[3.0, 0, -1.1]} h={4.8} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.85, lookX: -0.4 }} />
     {t < 3.91 ? <B k={1} frame="#ffd36a" lines={[{ t: "15 HOURS", s: 150, c: "#ffd36a" }, { t: "EISENKOT × TRUMP", s: 92, c: "#f5f7fa" }]} /> : null}
     {t >= 3.91 && t < 6.37 ? <B k={pop(t, 3.91)} frame="#8fd0f2" lines={[{ t: "EISENKOT", s: 128, c: "#f5f7fa" }, { t: "12 DAYS IN OFFICE", s: 84, c: "#8fd0f2" }]} /> : null}
     {t >= 6.37 ? <B k={pop(t, 6.37)} frame="#c8102e" lines={[{ t: "MAR-A-LAGO", s: 118, c: "#ffd36a" }, { t: "FIRST MEETING · THEN HOME", s: 72, c: "#f5f7fa" }]} /> : null}
@@ -160,7 +160,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   {t >= 22.06 ? <B k={pop(t, 22.06)} frame="#ffd36a" lines={[{ t: "TRUMP CALLS HIM", s: 84, c: "#f5f7fa" }, { t: "\"THE GENERAL\"", s: 112, c: "#ffd36a" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => {
-  const lift = seg(t, 25.4, 30.0) * 3.4;
+  const lift = seg(t, 26.2, 30.0) * 1.9;
   const meet = seg(t, 23.8, 25.6);
   return (<>
     <Cam t={t} keys={K(23.68, 30.03, 1.2, -0.6)} impacts={[[24.53, 0.11], [28.81, 0.1]]} /><Lights warm="#ffe9c4" />
@@ -170,7 +170,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[lerp(3.4, 1.15, meet), 0, -0.8]} h={5.5} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, lookX: -0.5, flip: true }} />
     <Glow p={[0, 3.1, -0.4]} r={1.15} color="#ffe9a8" o={0.5} />
     {t < 27.65 ? <B k={pop(t, 23.76)} frame="#ffd36a" lines={[{ t: "15 HOURS TO RESET", s: 88, c: "#ffd36a" }, { t: "YEARS OF STRAIN?", s: 96, c: "#f5f7fa" }]} /> : null}
-    {t >= 27.65 ? <B k={pop(t, 27.65)} frame="#e0483e" lines={[{ t: "RESET", s: 132, c: "#f5f7fa" }, { t: "OR JUST A HANDSHAKE?", s: 80, c: "#ff6a4a" }]} /> : null}
+    {t >= 27.65 ? <B k={pop(t, 27.65)} frame="#e0483e" lines={[{ t: "RESET", s: 132, c: "#f5f7fa" }, { t: "JUST A HANDSHAKE?", s: 88, c: "#ff6a4a" }]} /> : null}
     {t >= 29.15 ? <group position={[0, 6.4, -5.4]} scale={[pop(t, 29.15), pop(t, 29.15), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#2456a8" /></group> : null}
   </>);
 };
