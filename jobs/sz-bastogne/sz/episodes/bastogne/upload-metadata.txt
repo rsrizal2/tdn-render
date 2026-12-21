@@ -1,0 +1,58 @@
+TITLE:
+8,000 Tanks. One Trap. Kursk
+
+STATUS: Segment Zero HQ30 big-war special READY 20 Dec 2026 night for 21 Dec verdict. Rendered GitHub Actions kitabedah run 50617025218 (dispatch 19:05 WITA, success 21:37 WITA, 2h31m), 1080x1920 30fps 41.99s, kursk.mp4 + kursk-share.mp4 (19.8MB). NOT uploaded; Rizal must watch and give gas first. QC final stills episodes/kursk/qc/final-sheet.jpg + final-hook.jpg: hook frame strong; known defects: DEFENSE IN DEPTH board title partly overlapped by +DECEPTION, TANKS IN AMBUSH cropped at board edge, map labels OREL/BELGOROD partly covered.
+VO: English, Helio avocado_v2:MAI_03 speed152, raw 45.333s -> trimmed 41.487s, pocketsphinx forced alignment 149/149 words, film_dur 42.0s.
+CAPTIONS: captions.en_US.srt + captions.id_ID.srt (20 cues each, from timeline.json).
+FACTS: 5 July 1943, Germany launched Operation Citadel against the Kursk salient with about 780,900 men and 2,928 tanks. Soviet forces fielded 1,910,361 men and 5,128 tanks — about 8,000 tanks combined. Soviet commanders knew the attack was coming, used deception, and built a defense in depth of mine belts, trenches and guns. On 12 July tanks clashed at Prokhorovka and the southern push halted. Germany called off the offensive, Soviet counteroffensives followed, and Germany never regained the strategic initiative in the east. No gore, no casualty detail.
+
+VIRAL CHECK SCORE: predicted 88/100 (before render; hook 19/20, stop-scroll 18/20, curiosity+payoff 14/15, pacing/visual 13/15, title+description 11/12, hashtags 7/8, first comment 5/5, platform+freshness 1/5). FINAL 89/100 after render+first-frame check (hook 19/20, stop-scroll 18/20, curiosity+payoff 14/15, pacing/visual 12/15, title+description 11/12, hashtags 7/8, first comment 5/5, platform+freshness 3/5). Weakest: numbers-heavy middle and defense-board label overlap/crop.
+
+YOUTUBE SHORTS
+TITLE (verbatim): 8,000 Tanks. One Trap. Kursk
+DESCRIPTION (verbatim):
+8,000 TANKS. ONE TRAP.
+
+On 5 July 1943 Germany launched Operation Citadel against the Kursk salient: 780,900 men and 2,928 tanks in two pincers. But Soviet commanders already knew — behind mine belts, trenches and guns waited 1,910,361 men and 5,128 tanks. On 12 July the armor clashed at Prokhorovka, and the push stopped.
+
+The salient, the deception, or Prokhorovka — which moment decided Kursk?
+
+#Kursk #WWII #History #Shorts
+FIRST COMMENT (verbatim):
+Germany attacked a bulge that was loaded, not weak. Genius trap or obvious mistake? 👇
+
+INSTAGRAM REELS
+CAPTION (verbatim):
+8,000 TANKS. ONE TRAP.
+
+Kursk, 5 July 1943: Germany sent 2,928 tanks to cut off the salient. Waiting behind layers of mines and trenches: 5,128 Soviet tanks. The pincers never closed.
+
+Did you know the Soviets knew it was coming?
+
+#Kursk #WWII #History #TrueStory #TheDailyToonNews
+FIRST COMMENT (verbatim):
+About 8,000 tanks, one salient, zero breakthrough. Which side had the better plan? 👇
+
+FACEBOOK PAGE (The Daily Toon News)
+CAPTION (verbatim):
+8,000 TANKS. ONE TRAP.
+
+On 5 July 1943 Germany attacked the Kursk salient from north and south with nearly 800,000 men and 2,928 tanks. But Soviet commanders knew the plan, hid their strength with deception, and dug a defense in depth — mine belts, trenches and guns, with over 1.9 million men and 5,128 tanks behind them. On 12 July tanks clashed at Prokhorovka, the southern push halted, and Germany called off its great offensive. It never regained the initiative in the east.
+
+The trap, the numbers, or Prokhorovka — what really stopped Citadel?
+
+#Kursk #WWII #History #TheDailyToonNews
+FIRST COMMENT (verbatim):
+2,928 German tanks against 5,128 Soviet tanks. Was Citadel doomed from day one? 👇
+
+SAI FU — MANUAL UPLOAD BY RIZAL ONLY (no subtitle tracks)
+CAPTION (verbatim):
+8,000 TANKS. ONE TRAP.
+
+Germany attacked the Kursk salient with 2,928 tanks — but the Soviets knew, and 5,128 tanks waited behind mines and trenches. The pincers never closed.
+
+Genius trap or obvious mistake?
+
+#Kursk #WWII #History #TrueStory
+FIRST COMMENT (verbatim):
+The bulge was not weak. It was loaded. Did Germany ever stand a chance at Kursk? 👇
