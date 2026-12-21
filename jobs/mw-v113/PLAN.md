@@ -1,0 +1,1 @@
+MW113 AST SpaceMobile +21% Monday intraday 21 Dec (Finnhub 12:00 EST $32.98 +17.3% vs Fri $28.12; morning +21% ~$33.90), carrier JV first pick, in-principle non-exclusive, 86 words, 975 frames 32.5s, HQ-30 scale2 jpeg100 stills scale1, bull host, NFA uncovered final.

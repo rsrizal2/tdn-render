@@ -1,0 +1,437 @@
+[
+ {
+  "word": "Plus",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "twenty-one",
+  "start": 0.33,
+  "end": 0.83
+ },
+ {
+  "word": "percent",
+  "start": 0.83,
+  "end": 1.26
+ },
+ {
+  "word": "AST",
+  "start": 1.4,
+  "end": 1.67
+ },
+ {
+  "word": "SpaceMobile",
+  "start": 1.67,
+  "end": 2.48
+ },
+ {
+  "word": "just",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "word": "rocketed",
+  "start": 2.72,
+  "end": 3.38
+ },
+ {
+  "word": "Monday",
+  "start": 3.38,
+  "end": 3.67
+ },
+ {
+  "word": "morning",
+  "start": 3.67,
+  "end": 4.02
+ },
+ {
+  "word": "after",
+  "start": 4.02,
+  "end": 4.37
+ },
+ {
+  "word": "AT",
+  "start": 4.37,
+  "end": 4.49
+ },
+ {
+  "word": "T",
+  "start": 4.49,
+  "end": 5.02
+ },
+ {
+  "word": "T-Mobile",
+  "start": 5.02,
+  "end": 5.62
+ },
+ {
+  "word": "and",
+  "start": 5.62,
+  "end": 5.77
+ },
+ {
+  "word": "Verizon",
+  "start": 5.77,
+  "end": 6.41
+ },
+ {
+  "word": "picked",
+  "start": 6.41,
+  "end": 6.6
+ },
+ {
+  "word": "it",
+  "start": 6.6,
+  "end": 6.67
+ },
+ {
+  "word": "as",
+  "start": 6.67,
+  "end": 6.79
+ },
+ {
+  "word": "their",
+  "start": 6.79,
+  "end": 6.9
+ },
+ {
+  "word": "first",
+  "start": 6.9,
+  "end": 7.31
+ },
+ {
+  "word": "satellite",
+  "start": 7.31,
+  "end": 7.78
+ },
+ {
+  "word": "partner",
+  "start": 7.78,
+  "end": 8.12
+ },
+ {
+  "word": "The",
+  "start": 8.29,
+  "end": 8.48
+ },
+ {
+  "word": "joint",
+  "start": 8.48,
+  "end": 8.76
+ },
+ {
+  "word": "venture",
+  "start": 8.76,
+  "end": 9.02
+ },
+ {
+  "word": "wants",
+  "start": 9.02,
+  "end": 9.32
+ },
+ {
+  "word": "ordinary",
+  "start": 9.32,
+  "end": 9.75
+ },
+ {
+  "word": "phones",
+  "start": 9.75,
+  "end": 10.1
+ },
+ {
+  "word": "to",
+  "start": 10.1,
+  "end": 10.18
+ },
+ {
+  "word": "connect",
+  "start": 10.18,
+  "end": 10.45
+ },
+ {
+  "word": "straight",
+  "start": 10.45,
+  "end": 10.94
+ },
+ {
+  "word": "to",
+  "start": 10.94,
+  "end": 11.03
+ },
+ {
+  "word": "satellites",
+  "start": 11.03,
+  "end": 11.56
+ },
+ {
+  "word": "where",
+  "start": 11.56,
+  "end": 11.8
+ },
+ {
+  "word": "towers",
+  "start": 11.8,
+  "end": 12.21
+ },
+ {
+  "word": "cannot",
+  "start": 12.21,
+  "end": 12.56
+ },
+ {
+  "word": "reach",
+  "start": 12.56,
+  "end": 12.99
+ },
+ {
+  "word": "Thirteen",
+  "start": 12.99,
+  "end": 13.59
+ },
+ {
+  "word": "satellites",
+  "start": 13.59,
+  "end": 14.06
+ },
+ {
+  "word": "are",
+  "start": 14.06,
+  "end": 14.21
+ },
+ {
+  "word": "already",
+  "start": 14.21,
+  "end": 14.65
+ },
+ {
+  "word": "in",
+  "start": 14.65,
+  "end": 14.75
+ },
+ {
+  "word": "orbit",
+  "start": 14.75,
+  "end": 15.15
+ },
+ {
+  "word": "But",
+  "start": 15.15,
+  "end": 15.42
+ },
+ {
+  "word": "here",
+  "start": 15.42,
+  "end": 15.72
+ },
+ {
+  "word": "is",
+  "start": 15.72,
+  "end": 15.82
+ },
+ {
+  "word": "the",
+  "start": 15.82,
+  "end": 15.88
+ },
+ {
+  "word": "catch",
+  "start": 15.88,
+  "end": 16.22
+ },
+ {
+  "word": "this",
+  "start": 16.38,
+  "end": 16.54
+ },
+ {
+  "word": "is",
+  "start": 16.54,
+  "end": 16.71
+ },
+ {
+  "word": "only",
+  "start": 16.82,
+  "end": 17.24
+ },
+ {
+  "word": "an",
+  "start": 17.24,
+  "end": 17.31
+ },
+ {
+  "word": "agreement",
+  "start": 17.31,
+  "end": 17.73
+ },
+ {
+  "word": "in",
+  "start": 17.73,
+  "end": 17.83
+ },
+ {
+  "word": "principle",
+  "start": 17.83,
+  "end": 18.57
+ },
+ {
+  "word": "non-exclusive",
+  "start": 18.57,
+  "end": 19.47
+ },
+ {
+  "word": "with",
+  "start": 19.47,
+  "end": 19.75
+ },
+ {
+  "word": "no",
+  "start": 19.75,
+  "end": 20.04
+ },
+ {
+  "word": "final",
+  "start": 20.04,
+  "end": 20.36
+ },
+ {
+  "word": "contract",
+  "start": 20.36,
+  "end": 20.89
+ },
+ {
+  "word": "and",
+  "start": 20.89,
+  "end": 21.13
+ },
+ {
+  "word": "no",
+  "start": 21.13,
+  "end": 21.47
+ },
+ {
+  "word": "financial",
+  "start": 21.47,
+  "end": 21.91
+ },
+ {
+  "word": "terms",
+  "start": 21.91,
+  "end": 22.18
+ },
+ {
+  "word": "disclosed",
+  "start": 22.18,
+  "end": 22.68
+ },
+ {
+  "word": "Commercial",
+  "start": 22.68,
+  "end": 23.24
+ },
+ {
+  "word": "service",
+  "start": 23.24,
+  "end": 23.58
+ },
+ {
+  "word": "is",
+  "start": 23.58,
+  "end": 23.76
+ },
+ {
+  "word": "targeted",
+  "start": 23.76,
+  "end": 24.31
+ },
+ {
+  "word": "for",
+  "start": 24.31,
+  "end": 24.49
+ },
+ {
+  "word": "twenty",
+  "start": 24.49,
+  "end": 24.83
+ },
+ {
+  "word": "twenty-seven",
+  "start": 24.83,
+  "end": 25.5
+ },
+ {
+  "word": "if",
+  "start": 25.5,
+  "end": 25.74
+ },
+ {
+  "word": "launches",
+  "start": 25.83,
+  "end": 26.29
+ },
+ {
+  "word": "and",
+  "start": 26.29,
+  "end": 26.38
+ },
+ {
+  "word": "approvals",
+  "start": 26.38,
+  "end": 26.78
+ },
+ {
+  "word": "land",
+  "start": 26.78,
+  "end": 27.21
+ },
+ {
+  "word": "First",
+  "start": 27.21,
+  "end": 27.48
+ },
+ {
+  "word": "pick",
+  "start": 27.48,
+  "end": 27.92
+ },
+ {
+  "word": "or",
+  "start": 27.92,
+  "end": 28.38
+ },
+ {
+  "word": "just",
+  "start": 28.38,
+  "end": 28.65
+ },
+ {
+  "word": "first",
+  "start": 28.65,
+  "end": 28.93
+ },
+ {
+  "word": "in",
+  "start": 28.93,
+  "end": 29.02
+ },
+ {
+  "word": "line",
+  "start": 29.02,
+  "end": 29.36
+ },
+ {
+  "word": "Not",
+  "start": 29.51,
+  "end": 29.9
+ },
+ {
+  "word": "financial",
+  "start": 29.9,
+  "end": 30.36
+ },
+ {
+  "word": "advice",
+  "start": 30.36,
+  "end": 30.8
+ }
+]
