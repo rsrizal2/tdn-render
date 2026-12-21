@@ -132,7 +132,7 @@ const S3 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K(7.93, 11.34)} impacts={[[8.58, 0.1], [9.61, 0.1], [10.79, 0.11]]} /><Lights warm="#ffe9c4" />
     <Stadium />
-    <Person p={[-3.6, 0, -1.2]} h={5.3} look={guler} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
+    <Person p={[-2.9, 0, -1.2]} h={5.3} look={guler} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
     <Person p={[0.9, 0, -1.0]} h={5.7} look={mbappe} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.4 }} />
     <Football p={ball} r={0.5} />
     {t < 9.61 ? <B k={pop(t, 8.0)} frame="#8fd0f2" lines={[{ t: "ARDA GÜLER", s: 118, c: "#8fd0f2" }, { t: "PLAYS HIM IN", s: 92, c: "#f5f7fa" }]} /> : null}
