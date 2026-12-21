@@ -132,7 +132,7 @@ const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 14.3, 14.85, Easing.out(Easing
   <Sign p={[3.2, 8.15, -6.2]} s={[3.8, 1.0]} text="$365M" bg="#2e0d18" fg="#ffd36a" size={110} frame="#ffd36a" />
   <Sign p={[-3.2, 1.6, -5.7]} s={[3.2, 0.8]} text="SPIDER-MAN" bg="#2456c8" fg="#ffffff" size={64} frame="#2456c8" />
   <Sign p={[3.2, 1.6, -5.7]} s={[3.2, 0.8]} text="DOOMSDAY" bg="#e5233a" fg="#ffffff" size={64} frame="#e5233a" />
-  <Crown p={[3.2, 9.35 + Math.sin(t * 2.2) * 0.12, -6.2]} s={1.5} rot={[0, Math.sin(t * 0.9) * 0.25, 0]} />
+  <Crown p={[3.2, 8.95 + Math.sin(t * 2.2) * 0.1, -6.2]} s={1.3} rot={[0, Math.sin(t * 0.9) * 0.25, 0]} />
   <Crowd t={t} />
   <TopBoard k={bK} bg="#12081f" frame="#e5233a" lines={[{ t: "ALL-TIME RECORD?", s: 96, c: "#ffffff" }, { t: "SET ONLY MONTHS AGO", s: 58, c: "#ff8a9a" }]} />
 </>); };
@@ -171,12 +171,12 @@ const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 42.2, 42.75, Easing.out(Easing
   <Box p={[-3.4, 4.1, -6.2]} s={[5.4, 8.2, 0.6]} color="#1c1c28" line={2} />
   <Ball p={[-3.4, lerp(8.6, 5.9, drop), -5.8]} r={1.35} s={[1, 0.92, 0.8]} color="#e5233a" />
   <Cyl p={[-3.4, lerp(9.85, 7.15, drop), -5.8]} rt={0.16} h={0.55} color="#3a7a2e" line={1} />
-  <Sign p={[-3.4, 3.6, -6.0]} s={[4.6, 1.6]} text="40%" bg="#1c1c28" fg="#ff8a9a" size={160} frame="#e5233a" />
-  <Sign p={[-3.4, 1.7, -6.0]} s={[4.6, 1.0]} text="CRITICS" bg="#1c1c28" fg="#ffffff" size={80} frame="#e5233a" />
+  <Sign p={[-3.4, 3.6, -5.75]} s={[4.6, 1.6]} text="40%" bg="#1c1c28" fg="#ff8a9a" size={160} frame="#e5233a" />
+  <Sign p={[-3.4, 1.7, -5.75]} s={[4.6, 1.0]} text="CRITICS" bg="#1c1c28" fg="#ffffff" size={80} frame="#e5233a" />
   <Box p={[3.4, 4.1, -6.2]} s={[5.4, 8.2, 0.6]} color="#123a24" line={2} />
-  <Sign p={[3.4, 5.2, -6.0]} s={[4.6, 1.9]} text="83%" bg="#123a24" fg="#8affc1" size={170} frame="#2fd46a" />
-  <Sign p={[3.4, 2.9, -6.0]} s={[4.6, 1.0]} text="AUDIENCES" bg="#123a24" fg="#ffffff" size={72} frame="#2fd46a" />
-  <Sign p={[3.4, 1.55, -6.0]} s={[4.6, 0.85]} text="KINDER" bg="#123a24" fg="#8affc1" size={72} frame="#2fd46a" />
+  <Sign p={[3.4, 5.2, -5.75]} s={[4.6, 1.9]} text="83%" bg="#123a24" fg="#8affc1" size={170} frame="#2fd46a" />
+  <Sign p={[3.4, 2.9, -5.75]} s={[4.6, 1.0]} text="AUDIENCES" bg="#123a24" fg="#ffffff" size={72} frame="#2fd46a" />
+  <Sign p={[3.4, 1.55, -5.75]} s={[4.6, 0.85]} text="KINDER" bg="#123a24" fg="#8affc1" size={72} frame="#2fd46a" />
   <Person p={[0, 0, -2.2]} h={4.1} look={critic} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.5 }} />
   <Crowd t={t} />
   {t < 47.4 ? <TopBoard k={bK} bg="#2e0d18" frame="#e5233a" lines={[{ t: "BUT HERE'S THE CATCH", s: 84, c: "#ffffff" }, { t: "CRITICS HATED IT", s: 72, c: "#ff8a9a" }]} /> : null}
