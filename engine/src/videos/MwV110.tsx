@@ -151,7 +151,6 @@ const PriceChip=({x,y,z,r,label,sub,bg,fg,t,ph}:{x:number;y:number;z:number;r:nu
 /* HQ hero: giant detailed GPU server rack (cabinet, server rows, vents, LEDs, fans, chip, cables, tag) */
 const GpuRackHero=({x=1.6,z=-4.2,t=0,s=1,accent="#2fd46a",tag1="$55.51",tag2="+36%",chipL="182",chipS="DAYS"}:{x?:number;z?:number;t?:number;s?:number;accent?:string;tag1?:string;tag2?:string;chipL?:string;chipS?:string})=>{
  const yaw=Math.sin(t*0.5)*0.3, bob=Math.sin(t*1.5)*0.1;
- const rows=[2.55,1.75,0.95,0.15,-0.65,-1.45];
  return(<group position={[x,3.05+bob,z]} rotation={[0.02,yaw,Math.sin(t*0.7)*0.02]} scale={[s,s,s]}>
  <Cyl p={[0,-2.95,0.3]} rt={2.9} h={0.06} color="#000000" line={0}/>
  <Glow p={[0,0.4,-1.1]} r={4.0} color={accent} o={0.18}/>
@@ -166,15 +165,23 @@ const GpuRackHero=({x=1.6,z=-4.2,t=0,s=1,accent="#2fd46a",tag1="$55.51",tag2="+3
    c.fillStyle="#0b1220";c.fillRect(0,0,W,H);c.textAlign="center";c.textBaseline="middle";
    c.fillStyle="#8ae8ff";c.font="900 44px Inter, Arial";c.fillText("COREWEAVE GPU CLOUD",W/2,H/2+2);
  }}/>
- {/* server rows: unit, vent slits, fan, blinking LEDs */}
- {rows.map((ry,i)=>(<group key={i}>
-   <Box p={[0,ry,0.45]} s={[3.3,0.68,0.55]} color={i%2?"#24365c":"#2c4470"} line={3}/>
-   {[-1.35,-1.05,-0.75,-0.45].map((vx,j)=>(<Box key={j} p={[vx,ry,0.76]} s={[0.18,0.42,0.06]} color="#0b1220" line={1}/>))}
-   <Cyl p={[0.15,ry,0.76]} rt={0.24} h={0.08} color="#0b1220" line={2} rot={[Math.PI/2,0,0]}/>
-   {[0,1,2].map((b)=>(<Box key={b} p={[0.15,ry,0.82]} s={[0.4,0.09,0.04]} color="#8ae8ff" line={1} rot={[0,0,t*7+i+b*2.09]}/>))}
-   {[0.75,1.05,1.35].map((lx,j)=>{const on=Math.sin(t*6+i*1.7+j*2.3)>-0.2;return(<Ball key={j} p={[lx,ry+0.12,0.78]} r={0.075} color={on?(j===2?accent:"#ffd36a"):"#3a4a63"} ink={0.01}/>);})}
-   <Box p={[1.05,ry-0.16,0.76]} s={[0.85,0.1,0.05]} color={accent} line={1}/>
- </group>))}
+ {/* server rows as one detailed canvas front panel (light: vents, spinning fans, blinking LEDs) */}
+ <CanvasPlane p={[0,0.55,0.62]} s={[3.3,5.6]} px={[660,1120]} draw={(c,W,H)=>{
+   c.fillStyle="#16233a";c.fillRect(0,0,W,H);
+   const rh=H/6;
+   for(let i=0;i<6;i++){const y=i*rh;
+     c.fillStyle=i%2?"#24365c":"#2c4470";c.fillRect(10,y+10,W-20,rh-20);
+     c.strokeStyle="#0b0d1a";c.lineWidth=6;c.strokeRect(10,y+10,W-20,rh-20);
+     c.fillStyle="#0b1220";
+     for(let j=0;j<4;j++)c.fillRect(40+j*52,y+rh*0.28,30,rh*0.44);
+     const fx=W*0.52,fy=y+rh/2;
+     c.beginPath();c.arc(fx,fy,rh*0.34,0,7);c.fill();
+     c.strokeStyle="#8ae8ff";c.lineWidth=9;
+     for(let b=0;b<3;b++){const a=t*7+i+b*2.09;c.beginPath();c.moveTo(fx,fy);c.lineTo(fx+Math.cos(a)*rh*0.3,fy+Math.sin(a)*rh*0.3);c.stroke();}
+     for(let j=0;j<3;j++){const on=Math.sin(t*6+i*1.7+j*2.3)>-0.2;c.fillStyle=on?(j===2?accent:"#ffd36a"):"#3a4a63";c.beginPath();c.arc(W*0.72+j*56,y+rh*0.36,13,0,7);c.fill();}
+     c.fillStyle=accent;c.fillRect(W*0.7,y+rh*0.62,150,14);
+   }
+ }}/>
  {/* giant GPU chip on the front */}
  <group position={[0,-2.0,0.85]} rotation={[0,0,Math.sin(t*1.1)*0.05]}>
    <Box p={[0,0,0]} s={[1.7,1.15,0.16]} color="#0f5132" line={3}/>
