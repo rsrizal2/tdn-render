@@ -1,0 +1,422 @@
+[
+ {
+  "word": "Trump",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "says",
+  "start": 0.27,
+  "end": 0.48
+ },
+ {
+  "word": "the",
+  "start": 0.48,
+  "end": 0.73
+ },
+ {
+  "word": "election",
+  "start": 0.73,
+  "end": 1.1
+ },
+ {
+  "word": "fraud",
+  "start": 1.1,
+  "end": 1.36
+ },
+ {
+  "word": "report",
+  "start": 1.36,
+  "end": 1.64
+ },
+ {
+  "word": "is",
+  "start": 1.64,
+  "end": 1.76
+ },
+ {
+  "word": "done",
+  "start": 1.76,
+  "end": 2.36
+ },
+ {
+  "word": "So",
+  "start": 2.36,
+  "end": 2.71
+ },
+ {
+  "word": "why",
+  "start": 2.71,
+  "end": 3.19
+ },
+ {
+  "word": "is",
+  "start": 3.19,
+  "end": 3.3
+ },
+ {
+  "word": "it",
+  "start": 3.3,
+  "end": 3.38
+ },
+ {
+  "word": "classified",
+  "start": 3.38,
+  "end": 4.19
+ },
+ {
+  "word": "with",
+  "start": 4.19,
+  "end": 4.34
+ },
+ {
+  "word": "zero",
+  "start": 4.34,
+  "end": 4.82
+ },
+ {
+  "word": "findings",
+  "start": 4.82,
+  "end": 5.24
+ },
+ {
+  "word": "released",
+  "start": 5.24,
+  "end": 5.74
+ },
+ {
+  "word": "On",
+  "start": 5.74,
+  "end": 5.99
+ },
+ {
+  "word": "December",
+  "start": 5.99,
+  "end": 6.28
+ },
+ {
+  "word": "20",
+  "start": 6.28,
+  "end": 6.58
+ },
+ {
+  "word": "he",
+  "start": 6.58,
+  "end": 6.69
+ },
+ {
+  "word": "posted",
+  "start": 6.69,
+  "end": 7.02
+ },
+ {
+  "word": "it",
+  "start": 7.02,
+  "end": 7.09
+ },
+ {
+  "word": "was",
+  "start": 7.09,
+  "end": 7.27
+ },
+ {
+  "word": "submitted",
+  "start": 7.27,
+  "end": 7.67
+ },
+ {
+  "word": "on",
+  "start": 7.67,
+  "end": 7.92
+ },
+ {
+  "word": "time",
+  "start": 7.92,
+  "end": 8.3
+ },
+ {
+  "word": "comprehensive",
+  "start": 8.3,
+  "end": 9.07
+ },
+ {
+  "word": "and",
+  "start": 9.07,
+  "end": 9.24
+ },
+ {
+  "word": "highly",
+  "start": 9.24,
+  "end": 9.73
+ },
+ {
+  "word": "accurate",
+  "start": 9.73,
+  "end": 10.27
+ },
+ {
+  "word": "but",
+  "start": 10.27,
+  "end": 10.59
+ },
+ {
+  "word": "temporarily",
+  "start": 10.59,
+  "end": 11.19
+ },
+ {
+  "word": "classified",
+  "start": 11.19,
+  "end": 11.81
+ },
+ {
+  "word": "until",
+  "start": 11.81,
+  "end": 12.03
+ },
+ {
+  "word": "the",
+  "start": 12.03,
+  "end": 12.13
+ },
+ {
+  "word": "appropriate",
+  "start": 12.13,
+  "end": 12.72
+ },
+ {
+  "word": "time",
+  "start": 12.72,
+  "end": 13.04
+ },
+ {
+  "word": "No",
+  "start": 13.18,
+  "end": 13.31
+ },
+ {
+  "word": "findings",
+  "start": 13.31,
+  "end": 13.86
+ },
+ {
+  "word": "No",
+  "start": 13.97,
+  "end": 14.16
+ },
+ {
+  "word": "author",
+  "start": 14.16,
+  "end": 14.77
+ },
+ {
+  "word": "No",
+  "start": 14.77,
+  "end": 14.91
+ },
+ {
+  "word": "release",
+  "start": 14.91,
+  "end": 15.26
+ },
+ {
+  "word": "date",
+  "start": 15.26,
+  "end": 15.73
+ },
+ {
+  "word": "Two",
+  "start": 15.73,
+  "end": 15.93
+ },
+ {
+  "word": "days",
+  "start": 15.93,
+  "end": 16.14
+ },
+ {
+  "word": "earlier",
+  "start": 16.14,
+  "end": 16.65
+ },
+ {
+  "word": "intelligence",
+  "start": 16.65,
+  "end": 17.16
+ },
+ {
+  "word": "officials",
+  "start": 17.16,
+  "end": 17.54
+ },
+ {
+  "word": "finished",
+  "start": 17.54,
+  "end": 17.89
+ },
+ {
+  "word": "their",
+  "start": 17.89,
+  "end": 18.1
+ },
+ {
+  "word": "required",
+  "start": 18.1,
+  "end": 18.64
+ },
+ {
+  "word": "assessment",
+  "start": 18.64,
+  "end": 19.19
+ },
+ {
+  "word": "of",
+  "start": 19.19,
+  "end": 19.3
+ },
+ {
+  "word": "the",
+  "start": 19.3,
+  "end": 19.47
+ },
+ {
+  "word": "2026",
+  "start": 19.47,
+  "end": 20.11
+ },
+ {
+  "word": "midterms",
+  "start": 20.11,
+  "end": 20.68
+ },
+ {
+  "word": "but",
+  "start": 20.68,
+  "end": 21.0
+ },
+ {
+  "word": "nobody",
+  "start": 21.0,
+  "end": 21.47
+ },
+ {
+  "word": "has",
+  "start": 21.47,
+  "end": 21.58
+ },
+ {
+  "word": "confirmed",
+  "start": 21.58,
+  "end": 21.99
+ },
+ {
+  "word": "it",
+  "start": 21.99,
+  "end": 22.06
+ },
+ {
+  "word": "is",
+  "start": 22.06,
+  "end": 22.17
+ },
+ {
+  "word": "the",
+  "start": 22.17,
+  "end": 22.24
+ },
+ {
+  "word": "same",
+  "start": 22.24,
+  "end": 22.61
+ },
+ {
+  "word": "document",
+  "start": 22.61,
+  "end": 23.26
+ },
+ {
+  "word": "His",
+  "start": 23.26,
+  "end": 23.46
+ },
+ {
+  "word": "transparency",
+  "start": 23.46,
+  "end": 24.03
+ },
+ {
+  "word": "task",
+  "start": 24.03,
+  "end": 24.34
+ },
+ {
+  "word": "force",
+  "start": 24.34,
+  "end": 24.6
+ },
+ {
+  "word": "now",
+  "start": 24.6,
+  "end": 24.77
+ },
+ {
+  "word": "runs",
+  "start": 24.77,
+  "end": 25.08
+ },
+ {
+  "word": "until",
+  "start": 25.08,
+  "end": 25.41
+ },
+ {
+  "word": "January",
+  "start": 25.41,
+  "end": 25.82
+ },
+ {
+  "word": "28",
+  "start": 25.82,
+  "end": 26.41
+ },
+ {
+  "word": "Proof",
+  "start": 26.41,
+  "end": 26.75
+ },
+ {
+  "word": "coming",
+  "start": 26.75,
+  "end": 27.16
+ },
+ {
+  "word": "or",
+  "start": 27.16,
+  "end": 27.55
+ },
+ {
+  "word": "a",
+  "start": 27.55,
+  "end": 27.63
+ },
+ {
+  "word": "secret",
+  "start": 27.8,
+  "end": 28.23
+ },
+ {
+  "word": "with",
+  "start": 28.23,
+  "end": 28.35
+ },
+ {
+  "word": "no",
+  "start": 28.35,
+  "end": 28.59
+ },
+ {
+  "word": "receipts",
+  "start": 28.59,
+  "end": 29.24
+ }
+]
