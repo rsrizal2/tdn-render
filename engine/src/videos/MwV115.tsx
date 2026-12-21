@@ -210,13 +210,13 @@ const S1=({t}:Ctx)=>{const bK=seg(t,2.47,2.92,Easing.out(Easing.back(1.7)));cons
 <Floor kind="tile" a="#10243a" b="#0a1a2c" unit={2.4} w={60} d={56}/><CircuitWall accent="#ffd36a"/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#0e2238" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — AMAZON NUCLEAR" bg="#101828" fg="#ffd36a" size={132} frame="#c9a227"/>
-{t<2.47?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a1f08" frame="#ffd36a" lines={[{t:"1,872 MW",s:118,c:"#ffd36a"},{t:"AMAZON BUYS IT ALL",s:80,c:"#f5f7fa"}]}/>:null}
-{bK>0.02&&t<7.69?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#ffd36a" lines={[{t:"20-YEAR DEAL SIGNED",s:80,c:"#ffd36a"},{t:"BEAVER VALLEY OUTPUT",s:78,c:"#f5f7fa"}]}/></group>:null}
-{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#0b2a16" frame="#2fd46a" lines={[{t:"STARTS JAN 1, 2027",s:84,c:"#2fd46a"},{t:"FULL VOLUME BY 2029",s:80,c:"#f5f7fa"}]}/></group>:null}
+{t<2.47?<Board p={[0,11.2,-10.6]} w={14.2} bg="#2a1f08" frame="#ffd36a" lines={[{t:"1,872 MW",s:118,c:"#ffd36a"},{t:"AMAZON BUYS IT ALL",s:80,c:"#f5f7fa"}]}/>:null}
+{bK>0.02&&t<7.69?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#ffd36a" lines={[{t:"20-YEAR DEAL SIGNED",s:80,c:"#ffd36a"},{t:"BEAVER VALLEY OUTPUT",s:78,c:"#f5f7fa"}]}/></group>:null}
+{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={14.2} bg="#0b2a16" frame="#2fd46a" lines={[{t:"STARTS JAN 1, 2027",s:84,c:"#2fd46a"},{t:"FULL VOLUME BY 2029",s:80,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#ffd36a" o={0.12}/>
-<Tile p={[-3.6,6.9,-8.6]} w={3.9} label="BEAVER VALLEY" value="1,872 MW" pct="ENTIRE OUTPUT" up={true}/>
-<Tile p={[3.6,6.9,-8.6]} w={3.9} label="AMAZON PPA" value="20 YEARS" pct="SIGNED" up={true}/>
-<ReactorHero x={1.9} t={t} s={1.18} accent="#ffd36a"/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.95}/><Plant p={[6.6,0,-4.5]}/></>);};
+<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="BEAVER VALLEY" value="1,872 MW" pct="ENTIRE OUTPUT" up={true}/>
+<Tile p={[4.3,7.4,-8.6]} w={3.3} label="AMAZON PPA" value="20 YEARS" pct="SIGNED" up={true}/>
+<ReactorHero x={1.9} t={t} s={1.32} accent="#ffd36a"/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.95}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 stocks 11.73-16.77 */
 const K2: Key[] = [{t:11.73,pos:[2.2,4.8,17.6],look:[-0.3,4.3,-6],fov:60},{t:14.0,pos:[-2.4,3.9,15.4],look:[0.3,4.2,-6],fov:57},{t:16.77,pos:[1.4,4.5,15.6],look:[0,4.3,-6],fov:57}];
@@ -225,12 +225,12 @@ const S2=({t}:Ctx)=>{const aK=seg(t,11.73,12.18,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#10241a" b="#0a1a12" unit={2.4} w={60} d={52}/><CircuitWall accent="#2fd46a"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#0e2016" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MONDAY AFTERNOON, DEC 21" bg="#101828" fg="#ffd36a" size={138} frame="#c9a227"/>
-{aK>0.02&&t<15.06?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0b2a16" frame="#2fd46a" lines={[{t:"VISTRA +6.5%",s:104,c:"#2fd46a"},{t:"MONDAY AFTERNOON",s:80,c:"#f5f7fa"}]}/></group>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#2fd46a" lines={[{t:"X-ENERGY +7.6%",s:100,c:"#2fd46a"},{t:"SAME SESSION",s:84,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<15.06?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#0b2a16" frame="#2fd46a" lines={[{t:"VISTRA +6.5%",s:104,c:"#2fd46a"},{t:"MONDAY AFTERNOON",s:80,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#2fd46a" lines={[{t:"X-ENERGY +7.6%",s:100,c:"#2fd46a"},{t:"SAME SESSION",s:84,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#2fd46a" o={0.1}/>
-<Tile p={[-3.6,6.9,-8.6]} w={3.9} label="VISTRA MON PM" value="+6.5%" pct="DEC 21" up={true}/>
-<Tile p={[3.6,6.9,-8.6]} w={3.9} label="X-ENERGY MON PM" value="+7.6%" pct="DEC 21" up={true}/>
-<ReactorHero x={-1.9} t={t} s={1.18} accent="#2fd46a" tag1="+6.5%" tag2="VISTRA" chipL="+7.6%" chipS="X-ENERGY"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="VISTRA MON PM" value="+6.5%" pct="DEC 21" up={true}/>
+<Tile p={[4.3,7.4,-8.6]} w={3.3} label="X-ENERGY MON PM" value="+7.6%" pct="DEC 21" up={true}/>
+<ReactorHero x={-1.9} t={t} s={1.32} accent="#2fd46a" tag1="+6.5%" tag2="VISTRA" chipL="+7.6%" chipS="X-ENERGY"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 catch: SMR study only 16.77-24.03 (payoff middle) */
 const K3: Key[] = [{t:16.77,pos:[-2.2,4.7,17.6],look:[0.3,4.3,-6],fov:60},{t:19.6,pos:[2.5,5.3,15.6],look:[-0.3,4.4,-6],fov:57},{t:22.0,pos:[-1.8,4.1,15.0],look:[0.2,4.4,-6],fov:56},{t:24.03,pos:[1.5,4.6,15.6],look:[0,4.3,-6],fov:57}];
@@ -239,11 +239,11 @@ const S3=({t}:Ctx)=>{const aK=seg(t,16.77,17.22,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#2a1a10" b="#1e120a" unit={2.4} w={60} d={52}/><CircuitWall accent="#ff9a3c"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#24160e" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="BUT HERE IS THE CATCH" bg="#101828" fg="#ffd36a" size={150} frame="#c9a227"/>
-{aK>0.02&&t<21.83?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a1a08" frame="#ff9a3c" lines={[{t:"12 SMALL REACTORS?",s:88,c:"#ffb36a"},{t:"960 MW EXTRA",s:92,c:"#f5f7fa"}]}/></group>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ONLY A FEASIBILITY",s:84,c:"#ff5a4c"},{t:"STUDY. NOT BUILT.",s:92,c:"#ffd36a"}]}/></group>:null}
-<Tile p={[-3.6,6.9,-8.6]} w={3.9} label="X-ENERGY SMR" value="12 x 80 MW" pct="960 MW" up={true}/>
-<Tile p={[3.6,6.9,-8.6]} w={3.9} label="STATUS" value="STUDY" pct="FEASIBILITY" up={false}/>
-<ReactorHero x={1.9} t={t} s={1.18} accent="#ff9a3c" tag1="960 MW" tag2="STUDY ONLY" chipL="12 SMR" chipS="XE-100"/><Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.9}/><Plant p={[6.6,0,-4.5]}/></>);};
+{aK>0.02&&t<21.83?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#2a1a08" frame="#ff9a3c" lines={[{t:"12 SMALL REACTORS?",s:88,c:"#ffb36a"},{t:"960 MW EXTRA",s:92,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"ONLY A FEASIBILITY",s:84,c:"#ff5a4c"},{t:"STUDY. NOT BUILT.",s:92,c:"#ffd36a"}]}/></group>:null}
+<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="X-ENERGY SMR" value="12 x 80 MW" pct="960 MW" up={true}/>
+<Tile p={[4.3,7.4,-8.6]} w={3.3} label="STATUS" value="STUDY" pct="FEASIBILITY" up={false}/>
+<ReactorHero x={1.9} t={t} s={1.32} accent="#ff9a3c" tag1="960 MW" tag2="STUDY ONLY" chipL="12 SMR" chipS="XE-100"/><Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.9}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 no permit/FID/price 24.03-28.02 */
 const K4: Key[] = [{t:24.03,pos:[2.0,4.7,17.4],look:[-0.3,4.4,-6],fov:60},{t:26.2,pos:[-2.0,4.2,15.4],look:[0.3,4.4,-6],fov:57},{t:28.02,pos:[0.8,4.5,15.8],look:[0,4.4,-6],fov:57}];
@@ -252,10 +252,10 @@ const S4=({t}:Ctx)=>{const aK=seg(t,24.03,24.48,Easing.out(Easing.back(1.7)));re
 <Floor kind="tile" a="#241018" b="#1a0c12" unit={2.4} w={60} d={52}/><CircuitWall accent="#e5233a"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#201018" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="WHAT IS MISSING" bg="#101828" fg="#ffd36a" size={160} frame="#c9a227"/>
-{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NO PERMIT. NO FID.",s:88,c:"#ff5a4c"},{t:"NO PRICE DISCLOSED",s:80,c:"#f5f7fa"}]}/></group>:null}
-<Tile p={[-3.6,6.9,-8.6]} w={3.9} label="CONSTRUCTION" value="NO PERMIT" pct="YET" up={false}/>
-<Tile p={[3.6,6.9,-8.6]} w={3.9} label="INVESTMENT" value="NO FID" pct="YET" up={false}/>
-<ReactorHero x={-1.9} t={t} s={1.18} accent="#e5233a" tag1="NO PERMIT" tag2="NO FID" chipL="PRICE" chipS="UNDISCLOSED"/><Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.9} headTilt={0.1}/><Plant p={[-6.6,0,-4.5]}/></>);};
+{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"NO PERMIT. NO FID.",s:88,c:"#ff5a4c"},{t:"NO PRICE DISCLOSED",s:80,c:"#f5f7fa"}]}/></group>:null}
+<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="CONSTRUCTION" value="NO PERMIT" pct="YET" up={false}/>
+<Tile p={[4.3,7.4,-8.6]} w={3.3} label="INVESTMENT" value="NO FID" pct="YET" up={false}/>
+<ReactorHero x={-1.9} t={t} s={1.32} accent="#e5233a" tag1="NO PERMIT" tag2="NO FID" chipL="PRICE" chipS="UNDISCLOSED"/><Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.9} headTilt={0.1}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 question/NFA 28.02-32.78 - bull small left, NFA board big uncovered */
 const K5: Key[] = [{t:28.02,pos:[-1.8,4.7,17.8],look:[0.4,4.5,-6],fov:60},{t:30.2,pos:[0.6,4.4,16.2],look:[0.3,4.6,-6],fov:58},{t:32.78,pos:[0,4.3,15.2],look:[0.3,4.6,-6],fov:57}];
@@ -265,7 +265,7 @@ const S5=({t}:Ctx)=>{const qK=seg(t,28.02,28.47,Easing.out(Easing.back(1.7)));co
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 {qK>0.02&&t<29.97?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={14.5} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"SIGNED POWER,",s:92,c:"#2fd46a"},{t:"OR NUCLEAR HYPE?",s:88,c:"#ff9a3c"}]}/></group>:null}
 {(qK>0.02&&t<29.97)?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.3,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02?<group position={[0,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,11.73,16.77,24.03,28.02,32.78];
