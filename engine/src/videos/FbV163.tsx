@@ -39,8 +39,8 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; const tw = c.measureText(l.t).width; const fs = tw > W - 56 ? Math.floor(s * (W - 56) / tw) : s; c.font = `900 ${fs}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, frame, lines, y = 10.9 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[Math.min(k, 1), Math.min(k, 1), 1]}><Board p={[0, 0, 0]} w={13.9} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
+const B = ({ k, frame, lines, y = 11.0 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[Math.min(k, 1), Math.min(k, 1), 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number, x = 0): Key[] => [{ t: a, pos: [x - 0.7, 4.5, 11.8], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [x + 0.7, 4.1, 10.0], look: [0, 4.5, -6], fov: 57 }];
 
@@ -116,7 +116,7 @@ const Taipei = () => (<>
     <Box p={[x, 2.6 + (i % 3), -10.8]} s={[2.8, 5.2 + (i % 3) * 2, 1.6]} color={i % 2 ? "#1d3a5c" : "#274a72"} line={1} />
     {[-1.6, 0, 1.6].map((dy) => <Box key={dy} p={[x, 3.4 + dy + (i % 3), -9.9]} s={[2.0, 0.4, 0.1]} color="#ffd36a" line={0} />)}
   </group>)}
-  <group position={[4.9, 0, -8.6]}>
+  <group position={[5.7, 0, -9.6]}>
     {[0, 1, 2, 3].map((i) => <Box key={i} p={[0, 1.6 + i * 2.5, 0]} s={[2.5 - i * 0.42, 2.5, 2.5 - i * 0.42]} color={i % 2 ? "#2e6a8f" : "#3a84ad"} line={1} />)}
     <Cyl p={[0, 11.6, 0]} rt={0.09} h={2.6} color="#f5f7fa" line={0} />
     <Glow p={[0, 12.9, 0]} r={1.1} color="#ff8a7a" o={0.8} />
@@ -139,7 +139,7 @@ const Washington = () => (<>
 const S1 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K(0, 3.48)} impacts={[[0.08, 0.12], [2.69, 0.1]]} /><Lights warm="#cfeaff" />
   <Fab /><Stars p={[0, 12.5, -12]} s={[26, 8]} t={t} />
-  <Chip p={[0, 4.6 + Math.sin(t * 1.6) * 0.18, -3.4]} t={t} s={1.06} />
+  <Chip p={[0, 4.15 + Math.sin(t * 1.6) * 0.18, -3.4]} t={t} s={0.95} />
   <B k={1} frame="#57e6ff" lines={[{ t: "90%", s: 168, c: "#57e6ff" }, { t: "MADE IN TAIWAN", s: 84, c: "#f5f7fa" }]} />
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
@@ -163,7 +163,7 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(11.19, 16.52, -0.5)} impacts={[[11.59, 0.11], [13.28, 0.1], [14.62, 0.12], [15.87, 0.1]]} /><Lights warm="#d8f2ff" />
   <Taipei /><Stars p={[0, 12.5, -12]} s={[26, 8]} t={t} />
-  <Chip p={[-3.1, 5.0 + Math.sin(t * 1.5) * 0.15, -4.4]} t={t} s={0.8} label="TAIWAN CHIP" />
+  <Chip p={[-2.6, 4.7 + Math.sin(t * 1.5) * 0.15, -4.4]} t={t} s={0.72} label="TAIWAN CHIP" />
   <Person p={[2.2, 0, -1.2]} h={5.7} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, lookX: -0.4 }} />
   {t < 12.88 ? <B k={pop(t, 11.26)} frame="#ffd36a" lines={[{ t: "TAIPEI FIRED BACK", s: 88, c: "#ffd36a" }, { t: "WITHIN A DAY", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 12.88 && t < 15.33 ? <B k={pop(t, 12.88)} frame="#57e6ff" lines={[{ t: "\"MADE IN TAIWAN MEANS", s: 68, c: "#f5f7fa" }, { t: "MADE IN TAIWAN\"", s: 92, c: "#57e6ff" }]} /> : null}
@@ -181,11 +181,11 @@ const S5 = ({ t, f }: Ctx) => (<>
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(22.46, 26.0)} impacts={[[22.85, 0.1], [23.86, 0.11]]} /><Lights warm="#ffe9c4" />
   <Fab /><Stars p={[0, 12.5, -12]} s={[26, 8]} t={t} />
-  <Chip p={[0, 4.7 + Math.sin(t * 1.6) * 0.16, -3.6]} t={t} s={0.95} />
+  <Chip p={[0, 4.2 + Math.sin(t * 1.6) * 0.16, -3.6]} t={t} s={0.85} />
   <Person p={[-3.6, 0, -1.4]} h={5.2} look={prez} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
   <Person p={[3.6, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 25.15 ? <B k={pop(t, 22.53)} frame="#ffd36a" lines={[{ t: "SLIP OF THE TONGUE?", s: 80, c: "#ffd36a" }, { t: "OR A SIGNAL TO BEIJING?", s: 72, c: "#ff6a4a" }]} /> : null}
-  {t >= 25.2 ? <group position={[0, 6.3, -5.2]} scale={[Math.min(pop(t, 25.2), 1), Math.min(pop(t, 25.2), 1), 1]}><Sign p={[0, 0, 0]} s={[8.8, 1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
+  {t >= 25.2 ? <group position={[0, 8.1, -4.4]} scale={[Math.min(pop(t, 25.2), 1), Math.min(pop(t, 25.2), 1), 1]}><Sign p={[0, 0, 0]} s={[8.8, 1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
 
 const CUTS = [0, 3.48, 5.97, 11.19, 16.52, 22.46, 26.0];
