@@ -12,3 +12,6 @@ CUTS=[0,7.36,18.09,26.32,39.45,44.17,52.46,57.32,67.82], 2035 frames.
 Hook: 200+ DRONES + ROCKETS — RUSSIA SAYS: PUTIN'S CRIMEA BRIDGE frame one.
 Payoff near end: road down, rail last link, can Russia supply Crimea, A/B.
 HQ-30: scale2 jpeg100 -> local Lanczos crf17. Viral predicted 86.
+HQ-FALLBACK: final render run 50884264724 scale2 conc2 FAILED frame 1179/2035
+timeout 30s after ~110min (ETA +2h37m) — slot SHORT 10:00 WITA threatened.
+Fallback per hq30-standard: scale1.5 CRF16 JPEG100 concurrency3, fps tetap 30.
