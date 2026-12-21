@@ -1,0 +1,31 @@
+1
+00:00:00,00 --> 00:00:01,30
+Two point six percent
+
+2
+00:00:01,30 --> 00:00:05,16
+Alphabet jumped late Monday as Google's Gemini Helium won over Wall Street
+
+3
+00:00:05,16 --> 00:00:12,40
+The new model released Friday reportedly uses over forty percent fewer output tokens cutting coding costs twenty to thirty percent Google says
+
+4
+00:00:12,56 --> 00:00:17,16
+An independent test reportedly matched a top rival at about one third the cost per task
+
+5
+00:00:17,32 --> 00:00:21,30
+Alphabet had touched a fifty-two-week low of two hundred fifty-nine dollars last week
+
+6
+00:00:21,30 --> 00:00:23,88
+Now it is up roughly ten percent in four sessions
+
+7
+00:00:24,01 --> 00:00:26,31
+Cheaper AI or a dead-cat bounce
+
+8
+00:00:26,47 --> 00:00:27,62
+Not financial advice

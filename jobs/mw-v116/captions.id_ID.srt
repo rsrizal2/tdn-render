@@ -1,0 +1,31 @@
+1
+00:00:00,00 --> 00:00:01,30
+Dua koma enam persen.
+
+2
+00:00:01,30 --> 00:00:05,16
+Alphabet melonjak Senin sore saat Gemini Helium dari Google memikat Wall Street.
+
+3
+00:00:05,16 --> 00:00:12,40
+Model baru yang rilis Jumat itu dilaporkan memakai token output lebih dari 40% lebih sedikit, memangkas biaya coding 20-30%, kata Google.
+
+4
+00:00:12,56 --> 00:00:17,16
+Tes independen dilaporkan menyamai rival teratas dengan biaya per tugas sekitar sepertiganya.
+
+5
+00:00:17,32 --> 00:00:21,30
+Alphabet sempat menyentuh titik terendah 52 minggu di 259 dolar pekan lalu.
+
+6
+00:00:21,30 --> 00:00:23,88
+Kini naik kira-kira 10% dalam empat sesi.
+
+7
+00:00:24,01 --> 00:00:26,31
+AI lebih murah, atau pantulan sesaat?
+
+8
+00:00:26,47 --> 00:00:27,62
+Bukan nasihat keuangan.

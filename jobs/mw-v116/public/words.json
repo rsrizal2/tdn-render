@@ -1,0 +1,432 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "point",
+  "start": 0.25,
+  "end": 0.51
+ },
+ {
+  "word": "six",
+  "start": 0.51,
+  "end": 0.77
+ },
+ {
+  "word": "percent",
+  "start": 0.77,
+  "end": 1.3
+ },
+ {
+  "word": "Alphabet",
+  "start": 1.3,
+  "end": 1.66
+ },
+ {
+  "word": "jumped",
+  "start": 1.66,
+  "end": 1.9
+ },
+ {
+  "word": "late",
+  "start": 1.9,
+  "end": 2.13
+ },
+ {
+  "word": "Monday",
+  "start": 2.13,
+  "end": 2.55
+ },
+ {
+  "word": "as",
+  "start": 2.55,
+  "end": 2.8
+ },
+ {
+  "word": "Google's",
+  "start": 2.8,
+  "end": 3.21
+ },
+ {
+  "word": "Gemini",
+  "start": 3.21,
+  "end": 3.6
+ },
+ {
+  "word": "Helium",
+  "start": 3.6,
+  "end": 4.07
+ },
+ {
+  "word": "won",
+  "start": 4.07,
+  "end": 4.36
+ },
+ {
+  "word": "over",
+  "start": 4.36,
+  "end": 4.59
+ },
+ {
+  "word": "Wall",
+  "start": 4.59,
+  "end": 4.77
+ },
+ {
+  "word": "Street",
+  "start": 4.77,
+  "end": 5.16
+ },
+ {
+  "word": "The",
+  "start": 5.16,
+  "end": 5.28
+ },
+ {
+  "word": "new",
+  "start": 5.28,
+  "end": 5.39
+ },
+ {
+  "word": "model",
+  "start": 5.39,
+  "end": 5.76
+ },
+ {
+  "word": "released",
+  "start": 5.76,
+  "end": 6.12
+ },
+ {
+  "word": "Friday",
+  "start": 6.12,
+  "end": 6.48
+ },
+ {
+  "word": "reportedly",
+  "start": 6.6,
+  "end": 7.02
+ },
+ {
+  "word": "uses",
+  "start": 7.02,
+  "end": 7.32
+ },
+ {
+  "word": "over",
+  "start": 7.32,
+  "end": 7.51
+ },
+ {
+  "word": "forty",
+  "start": 7.51,
+  "end": 7.98
+ },
+ {
+  "word": "percent",
+  "start": 7.98,
+  "end": 8.36
+ },
+ {
+  "word": "fewer",
+  "start": 8.36,
+  "end": 8.75
+ },
+ {
+  "word": "output",
+  "start": 8.75,
+  "end": 9.07
+ },
+ {
+  "word": "tokens",
+  "start": 9.07,
+  "end": 9.48
+ },
+ {
+  "word": "cutting",
+  "start": 9.48,
+  "end": 9.81
+ },
+ {
+  "word": "coding",
+  "start": 9.81,
+  "end": 10.1
+ },
+ {
+  "word": "costs",
+  "start": 10.1,
+  "end": 10.53
+ },
+ {
+  "word": "twenty",
+  "start": 10.53,
+  "end": 11.02
+ },
+ {
+  "word": "to",
+  "start": 11.02,
+  "end": 11.09
+ },
+ {
+  "word": "thirty",
+  "start": 11.09,
+  "end": 11.43
+ },
+ {
+  "word": "percent",
+  "start": 11.43,
+  "end": 11.83
+ },
+ {
+  "word": "Google",
+  "start": 11.83,
+  "end": 12.09
+ },
+ {
+  "word": "says",
+  "start": 12.09,
+  "end": 12.4
+ },
+ {
+  "word": "An",
+  "start": 12.56,
+  "end": 12.67
+ },
+ {
+  "word": "independent",
+  "start": 12.67,
+  "end": 13.1
+ },
+ {
+  "word": "test",
+  "start": 13.1,
+  "end": 13.38
+ },
+ {
+  "word": "reportedly",
+  "start": 13.38,
+  "end": 13.95
+ },
+ {
+  "word": "matched",
+  "start": 13.95,
+  "end": 14.28
+ },
+ {
+  "word": "a",
+  "start": 14.28,
+  "end": 14.34
+ },
+ {
+  "word": "top",
+  "start": 14.34,
+  "end": 14.69
+ },
+ {
+  "word": "rival",
+  "start": 14.69,
+  "end": 15.13
+ },
+ {
+  "word": "at",
+  "start": 15.13,
+  "end": 15.19
+ },
+ {
+  "word": "about",
+  "start": 15.19,
+  "end": 15.4
+ },
+ {
+  "word": "one",
+  "start": 15.4,
+  "end": 15.79
+ },
+ {
+  "word": "third",
+  "start": 15.79,
+  "end": 16.24
+ },
+ {
+  "word": "the",
+  "start": 16.24,
+  "end": 16.33
+ },
+ {
+  "word": "cost",
+  "start": 16.33,
+  "end": 16.63
+ },
+ {
+  "word": "per",
+  "start": 16.63,
+  "end": 16.74
+ },
+ {
+  "word": "task",
+  "start": 16.74,
+  "end": 17.16
+ },
+ {
+  "word": "Alphabet",
+  "start": 17.32,
+  "end": 17.68
+ },
+ {
+  "word": "had",
+  "start": 17.68,
+  "end": 17.82
+ },
+ {
+  "word": "touched",
+  "start": 17.82,
+  "end": 18.06
+ },
+ {
+  "word": "a",
+  "start": 18.06,
+  "end": 18.15
+ },
+ {
+  "word": "fifty-two-week",
+  "start": 18.15,
+  "end": 18.92
+ },
+ {
+  "word": "low",
+  "start": 18.92,
+  "end": 19.24
+ },
+ {
+  "word": "of",
+  "start": 19.24,
+  "end": 19.34
+ },
+ {
+  "word": "two",
+  "start": 19.34,
+  "end": 19.66
+ },
+ {
+  "word": "hundred",
+  "start": 19.66,
+  "end": 19.87
+ },
+ {
+  "word": "fifty-nine",
+  "start": 19.87,
+  "end": 20.4
+ },
+ {
+  "word": "dollars",
+  "start": 20.4,
+  "end": 20.73
+ },
+ {
+  "word": "last",
+  "start": 20.73,
+  "end": 20.94
+ },
+ {
+  "word": "week",
+  "start": 20.94,
+  "end": 21.3
+ },
+ {
+  "word": "Now",
+  "start": 21.3,
+  "end": 21.63
+ },
+ {
+  "word": "it",
+  "start": 21.63,
+  "end": 21.73
+ },
+ {
+  "word": "is",
+  "start": 21.73,
+  "end": 21.85
+ },
+ {
+  "word": "up",
+  "start": 21.85,
+  "end": 21.96
+ },
+ {
+  "word": "roughly",
+  "start": 21.96,
+  "end": 22.22
+ },
+ {
+  "word": "ten",
+  "start": 22.22,
+  "end": 22.59
+ },
+ {
+  "word": "percent",
+  "start": 22.59,
+  "end": 23.02
+ },
+ {
+  "word": "in",
+  "start": 23.02,
+  "end": 23.11
+ },
+ {
+  "word": "four",
+  "start": 23.11,
+  "end": 23.42
+ },
+ {
+  "word": "sessions",
+  "start": 23.42,
+  "end": 23.88
+ },
+ {
+  "word": "Cheaper",
+  "start": 24.01,
+  "end": 24.38
+ },
+ {
+  "word": "AI",
+  "start": 24.38,
+  "end": 24.92
+ },
+ {
+  "word": "or",
+  "start": 24.92,
+  "end": 25.29
+ },
+ {
+  "word": "a",
+  "start": 25.29,
+  "end": 25.4
+ },
+ {
+  "word": "dead-cat",
+  "start": 25.4,
+  "end": 25.93
+ },
+ {
+  "word": "bounce",
+  "start": 25.93,
+  "end": 26.31
+ },
+ {
+  "word": "Not",
+  "start": 26.47,
+  "end": 26.77
+ },
+ {
+  "word": "financial",
+  "start": 26.77,
+  "end": 27.21
+ },
+ {
+  "word": "advice",
+  "start": 27.21,
+  "end": 27.62
+ }
+]
