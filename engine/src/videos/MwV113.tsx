@@ -143,13 +143,7 @@ const SatHero=({x=1.6,z=-4.2,t=0,s=1,accent="#38b6d9"}:{x?:number;z?:number;t?:n
  const yaw=Math.sin(t*0.5)*0.3, bob=Math.sin(t*1.4)*0.16, blink=(Math.sin(t*6)>0.4)?1:0.15;
  return(<group position={[x,3.6+bob,z]} rotation={[0.05,yaw,Math.sin(t*0.7)*0.04]} scale={[s,s,s]}>
  <Glow p={[0,0.4,-1.2]} r={4.2} color={accent} o={0.20}/>
- {/* Earth limb below */}
- <Ball p={[0,-5.0,-0.8]} r={2.3} color="#1450a0" s={[1.6,0.55,1]} ink={0.03}/>
- <Ball p={[-1.5,-4.05,0.35]} r={0.55} color="#2fd46a" s={[1.4,0.5,0.7]} ink={0.02}/>
- <Ball p={[1.6,-4.15,0.3]} r={0.45} color="#2fd46a" s={[1.3,0.5,0.7]} ink={0.02}/>
- {/* signal rings to Earth */}
- <Cyl p={[0,-2.15,0.35]} rt={0.09} rb={0.85} h={1.9} color={accent} line={0}/>
- {[0,1].map(i=>{const k=((t*0.55+i/2)%1);return <Ball key={i} p={[0,-1.35-k*1.7,0.45]} r={0.13} color="#ffffff" ink={0}/>;})}
+ {[0,1].map(i=>{const k=((t*0.55+i/2)%1);return <Ball key={i} p={[0,-1.35-k*0.9,0.45]} r={0.13} color="#ffffff" ink={0}/>;})}
  {/* solar wings + booms */}
  <Box p={[-1.95,0.55,0]} s={[1.3,0.16,0.16]} color="#c9d4e4" line={1}/>
  <Box p={[1.95,0.55,0]} s={[1.3,0.16,0.16]} color="#c9d4e4" line={1}/>
@@ -197,8 +191,8 @@ const S1=({t}:Ctx)=>{const aK=seg(t,4.37,4.82,Easing.out(Easing.back(1.7)));retu
 {t<4.37?<Board p={[0,11.2,-10.6]} w={16.0} bg="#0f2a1c" frame="#2fd46a" lines={[{t:"+21% MONDAY",s:104,c:"#2fd46a"},{t:"AST SPACEMOBILE",s:80,c:"#f5f7fa"}]}/>:null}
 {aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1c" frame="#2fd46a" lines={[{t:"AT&T + T-MOBILE",s:82,c:"#8ae8ff"},{t:"+ VERIZON PICK AST",s:76,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#38b6d9" o={0.12}/>
-<Tile p={[-3.4,6.35,-8.6]} label="ASTS MONDAY" value="+21%" pct="ROCKETED" up={true}/>
-<Tile p={[3.4,6.35,-8.6]} label="FIRST PICK" value="3 CARRIERS" pct="JV CHOICE" up={true}/>
+<Tile p={[-4.6,6.35,-8.6]} label="ASTS MONDAY" value="+21%" pct="ROCKETED" up={true}/>
+<Tile p={[4.6,6.35,-8.6]} label="FIRST PICK" value="3 CARRIERS" pct="JV CHOICE" up={true}/>
 <SatHero x={1.55} z={-3.2} s={1.32} t={t} accent="#38b6d9"/><Bull p={[-4.7,0,-3.4]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 phones straight to satellites 8.29-15.15 */
@@ -211,8 +205,8 @@ const S2=({t}:Ctx)=>{const aK=seg(t,8.29,8.74,Easing.out(Easing.back(1.7)));cons
 {aK>0.02&&t<12.99?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a3a" frame="#38b6d9" lines={[{t:"ORDINARY PHONES,",s:78,c:"#8ae8ff"},{t:"STRAIGHT TO SATELLITES",s:66,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1c" frame="#2fd46a" lines={[{t:"13 SATELLITES",s:96,c:"#2fd46a"},{t:"ALREADY IN ORBIT",s:72,c:"#ffd36a"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#2fd46a" o={0.1}/>
-<Tile p={[-3.4,6.35,-8.6]} label="DEAD ZONES" value="NO TOWERS" pct="COVERAGE" up={true}/>
-<Tile p={[3.4,6.35,-8.6]} label="IN ORBIT" value="13 SATS" pct="ALREADY UP" up={true}/>
+<Tile p={[-4.6,6.35,-8.6]} label="DEAD ZONES" value="NO TOWERS" pct="COVERAGE" up={true}/>
+<Tile p={[4.6,6.35,-8.6]} label="IN ORBIT" value="13 SATS" pct="ALREADY UP" up={true}/>
 <SatHero x={-1.55} z={-3.2} s={1.32} t={t} accent="#2fd46a"/><Bull p={[4.7,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 the catch 15.15-22.68 */
@@ -224,8 +218,8 @@ const S3=({t}:Ctx)=>{const aK=seg(t,15.15,15.6,Easing.out(Easing.back(1.7)));con
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="BUT HERE'S THE CATCH" bg="#101828" fg="#ffb020" size={170} frame="#ffb020"/>
 {aK>0.02&&t<19.75?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a1e08" frame="#ffb020" lines={[{t:"IN PRINCIPLE ONLY",s:82,c:"#ffb020"},{t:"NON-EXCLUSIVE",s:84,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NO FINAL CONTRACT",s:76,c:"#ff5a4c"},{t:"NO TERMS DISCLOSED",s:72,c:"#ffd36a"}]}/></group>:null}
-<Tile p={[-3.4,6.35,-8.6]} label="DEAL STATUS" value="IN PRINCIPLE" pct="NOT FINAL" up={false}/>
-<Tile p={[3.4,6.35,-8.6]} label="EXCLUSIVE?" value="NO" pct="RIVALS STAY" up={false}/>
+<Tile p={[-4.6,6.35,-8.6]} label="DEAL STATUS" value="IN PRINCIPLE" pct="NOT FINAL" up={false}/>
+<Tile p={[4.6,6.35,-8.6]} label="EXCLUSIVE?" value="NO" pct="RIVALS STAY" up={false}/>
 <SatHero x={1.55} z={-3.2} s={1.32} t={t} accent="#ffb020"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 2027 + question/NFA 22.68-32.5 — bull small left, NFA board big uncovered */
