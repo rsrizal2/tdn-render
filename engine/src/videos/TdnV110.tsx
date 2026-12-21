@@ -59,9 +59,12 @@ const Cinema = ({ wall, glow, t }: { wall: string; glow: string; t: number }) =>
   {[-8.6, 8.6].map((x, i) => (<group key={i}><Box p={[x, 5.2, -9.6]} s={[2.4, 10.4, 1.2]} color="#241430" line={1} />
     {Array.from({ length: 7 }, (_, j) => <Ball key={j} p={[x, 1.6 + j * 1.35, -8.9]} r={0.21} color={(j + Math.floor(t * 3)) % 2 ? "#ffd36a" : "#fff3c9"} />)}</group>))}
   {Array.from({ length: 13 }, (_, i) => <Ball key={i} p={[-7.2 + i * 1.2, 13.55, -10.2]} r={0.23} color={(i + Math.floor(t * 3)) % 2 ? "#ffd36a" : "#ff8a9a"} />)}
+  {[-6.4, 6.4].map((x, i) => (<group key={i}><Box p={[x, 5.6, -10.5]} s={[2.7, 6.4, 0.18]} color={i ? "#123a44" : "#3e0d2a"} line={1} /><Box p={[x, 7.6, -10.35]} s={[2.2, 1.1, 0.08]} color="#ffd36a" line={0} /><Ball p={[x, 5.5, -10.3]} r={0.85} color={i ? "#8ae8ff" : "#ff8a9a"} /><Box p={[x, 3.4, -10.35]} s={[2.2, 0.55, 0.08]} color="#f5f7fa" line={0} /></group>))}
+  <SpotCone p={[-5.5, 12.6, -7]} h={9} r={3.2} color="#fff2c0" o={0.10} rot={[0, 0, -0.35]} />
+  <SpotCone p={[5.5, 12.6, -7]} h={9} r={3.2} color="#ffe9c9" o={0.10} rot={[0, 0, 0.35]} />
 </>);
 /* giant detailed ticket booth hero */
-const Booth = ({ x = 0, z = -4.8 }: { x?: number; z?: number }) => (<group position={[x, 0, z]}>
+const Booth = ({ x = 0, z = -4.8, sc = 1.35 }: { x?: number; z?: number; sc?: number }) => (<group position={[x, 0, z]} scale={[sc, sc, sc]}>
   <Box p={[0, 0.25, 0.9]} s={[7.8, 0.5, 3.6]} color="#2a1430" line={2} />
   <Box p={[0, 2.0, 0]} s={[4.4, 3.6, 1.8]} color="#7a1020" line={2} />
   <Box p={[0, 2.35, 0.96]} s={[3.2, 2.2, 0.1]} color="#bfe8ff" line={1} />
@@ -95,7 +98,7 @@ const TopBoard = ({ k, bg, frame, lines }: { k: number; bg: string; frame: strin
 const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 0, 0.35, Easing.out(Easing.back(1.7))); const sK = seg(t, 5.2, 5.75, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(0, 8.0)} impacts={[[0.15, 0.1], [5.3, 0.09]]} /><Lights warm="#ffe9c9" />
   <Cinema wall="#241430" glow="#ffd36a" t={t} /><Booth />
-  <Person p={[0, 0.5, -3.4]} h={4.4} look={usher} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6] }} />
+  <Person p={[-4.7, 0, -2.6]} h={4.6} look={usher} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} /><Person p={[4.7, 0, -2.6]} h={4.6} look={fan} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Popcorn p={[-4.6, 0, 0.6]} s={1.15} /><Popcorn p={[4.6, 0, 0.6]} s={1.15} />
   <Crowd t={t} />
   <TopBoard k={bK} bg="#12081f" frame="#ffd36a" lines={[{ t: "$975 MILLION", s: 118, c: "#ffd36a" }, { t: "AVENGERS: DOOMSDAY", s: 72, c: "#ffffff" }]} />
@@ -105,7 +108,7 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 8.2, 8.75, Easing.out(Easing.b
   <Cam t={t} keys={camB(8.0, 14.11)} impacts={[[8.3, 0.08], [11.3, 0.08]]} /><Lights warm="#c9d9ff" />
   <Cinema wall="#14264a" glow="#8ae8ff" t={t} />
   {/* giant ticket stub hero */}
-  <group position={[0, 4.1, -6.2]} rotation={[0, Math.sin(t * 0.7) * 0.06, -0.03]}>
+  <group position={[0, 4.6, -5.2]} scale={[1.18, 1.25, 1]} rotation={[0, Math.sin(t * 0.7) * 0.06, -0.03]}>
     <Box p={[0, 0, 0]} s={[9.6, 4.4, 0.35]} color="#ffd36a" line={2} />
     <Box p={[2.9, 0, 0.22]} s={[0.14, 4.0, 0.08]} color="#7a1020" line={0} />
     <Sign p={[-1.2, 0.7, 0.24]} s={[6.4, 1.5]} text="$365M" bg="#ffd36a" fg="#7a1020" size={150} frame="#ffd36a" />
@@ -123,20 +126,20 @@ const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 14.3, 14.85, Easing.out(Easing
   <Cinema wall="#2a1a3e" glow="#e5233a" t={t} />
   {/* record bars hero: Doomsday edges past Spider-Man */}
   <Box p={[0, 0.35, -6.4]} s={[11, 0.7, 1.6]} color="#101828" line={2} />
-  <Box p={[-3.2, 0.7 + 2.55 * grow, -6.4]} s={[3.4, 5.1 * Math.max(grow, 0.02), 1.2]} color="#2456c8" line={2} />
-  <Box p={[3.2, 0.7 + 2.62 * grow, -6.4]} s={[3.4, 5.24 * Math.max(grow, 0.02), 1.2]} color="#e5233a" line={2} />
-  <Sign p={[-3.2, 6.6, -6.2]} s={[3.8, 1.0]} text="$360M" bg="#0d1b3e" fg="#8ae8ff" size={110} frame="#8ae8ff" />
-  <Sign p={[3.2, 6.85, -6.2]} s={[3.8, 1.0]} text="$365M" bg="#2e0d18" fg="#ffd36a" size={110} frame="#ffd36a" />
+  <Box p={[-3.2, 0.7 + 3.2 * grow, -6.4]} s={[3.6, 6.4 * Math.max(grow, 0.02), 1.2]} color="#2456c8" line={2} />
+  <Box p={[3.2, 0.7 + 3.29 * grow, -6.4]} s={[3.6, 6.58 * Math.max(grow, 0.02), 1.2]} color="#e5233a" line={2} />
+  <Sign p={[-3.2, 7.9, -6.2]} s={[3.8, 1.0]} text="$360M" bg="#0d1b3e" fg="#8ae8ff" size={110} frame="#8ae8ff" />
+  <Sign p={[3.2, 8.15, -6.2]} s={[3.8, 1.0]} text="$365M" bg="#2e0d18" fg="#ffd36a" size={110} frame="#ffd36a" />
   <Sign p={[-3.2, 1.6, -5.7]} s={[3.2, 0.8]} text="SPIDER-MAN" bg="#2456c8" fg="#ffffff" size={64} frame="#2456c8" />
   <Sign p={[3.2, 1.6, -5.7]} s={[3.2, 0.8]} text="DOOMSDAY" bg="#e5233a" fg="#ffffff" size={64} frame="#e5233a" />
-  <Crown p={[3.2, 8.15 + Math.sin(t * 2.2) * 0.12, -6.2]} s={1.15} rot={[0, Math.sin(t * 0.9) * 0.25, 0]} />
+  <Crown p={[3.2, 9.35 + Math.sin(t * 2.2) * 0.12, -6.2]} s={1.5} rot={[0, Math.sin(t * 0.9) * 0.25, 0]} />
   <Crowd t={t} />
   <TopBoard k={bK} bg="#12081f" frame="#e5233a" lines={[{ t: "ALL-TIME RECORD?", s: 96, c: "#ffffff" }, { t: "SET ONLY MONTHS AGO", s: 58, c: "#ff8a9a" }]} />
 </>); };
 const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 20.8, 21.35, Easing.out(Easing.back(1.7))); const sK = seg(t, 25.4, 25.95, Easing.out(Easing.back(1.7))); const eK = seg(t, 28.6, 29.15, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(20.6, 31.41)} impacts={[[20.9, 0.08], [25.5, 0.1]]} /><Lights warm="#c9fff6" />
   <Cinema wall="#0e2a30" glow="#25f4ee" t={t} />
-  <Globe p={[0, 4.6, -6.4]} r={3.1} rotY={t * 0.35} />
+  <Globe p={[0, 5.0, -6.2]} r={3.9} rotY={t * 0.35} />
   <Cyl p={[0, 0.9, -6.4]} rt={0.35} h={1.8} color="#2a3448" line={1} />
   <Box p={[0, 0.25, -6.4]} s={[4.6, 0.5, 2.2]} color="#101828" line={2} />
   <Popcorn p={[-4.8, 0, -0.4]} /><Popcorn p={[4.8, 0, -0.4]} />
@@ -149,11 +152,11 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 31.6, 32.15, Easing.out(Easing
   <Cam t={t} keys={camB(31.41, 41.98)} impacts={[[31.7, 0.09], [36.5, 0.1]]} /><Lights warm="#ffe9c9" />
   <Cinema wall="#33240e" glow="#ffb36a" t={t} />
   {/* twin marquee heroes */}
-  <group position={[-3.7, 0, -6.0]}><Box p={[0, 3.4, 0]} s={[5.6, 6.8, 0.7]} color="#7a1020" line={2} />
+  <group position={[-3.7, 0, -5.6]} scale={[1.08, 1.22, 1]}><Box p={[0, 3.4, 0]} s={[5.6, 6.8, 0.7]} color="#7a1020" line={2} />
     <Sign p={[0, 5.3, 0.42]} s={[4.9, 1.5]} text="$180M" bg="#2e0d18" fg="#ffd36a" size={140} frame="#ffd36a" />
     <Sign p={[0, 3.5, 0.42]} s={[4.9, 1.1]} text="FRIDAY RECORD" bg="#2e0d18" fg="#ffffff" size={66} frame="#e5233a" />
     <Sign p={[0, 1.7, 0.42]} s={[4.9, 1.1]} text="DOOMSDAY" bg="#e5233a" fg="#ffffff" size={80} frame="#e5233a" /></group>
-  <group position={[3.7, 0, -6.0]}><Box p={[0, 3.4, 0]} s={[5.6, 6.8, 0.7]} color="#8a5a1a" line={2} />
+  <group position={[3.7, 0, -5.6]} scale={[1.08, 1.22, 1]}><Box p={[0, 3.4, 0]} s={[5.6, 6.8, 0.7]} color="#8a5a1a" line={2} />
     <Sign p={[0, 5.3, 0.42]} s={[4.9, 1.5]} text="$78M" bg="#2e1808" fg="#ffb36a" size={140} frame="#ffb36a" />
     <Sign p={[0, 3.5, 0.42]} s={[4.9, 1.1]} text="DUNE PART THREE" bg="#2e1808" fg="#ffffff" size={60} frame="#ffb36a" />
     <Sign p={[0, 1.7, 0.42]} s={[4.9, 1.1]} text="SAME WEEKEND" bg="#8a5a1a" fg="#ffffff" size={66} frame="#8a5a1a" /></group>
@@ -165,12 +168,12 @@ const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 42.2, 42.75, Easing.out(Easing
   <Cam t={t} keys={camC(41.98, 51.46)} impacts={[[42.3, 0.08], [45.3, 0.11], [49.4, 0.08]]} /><Lights warm="#ffd9d9" />
   <Cinema wall="#2e1420" glow="#e5233a" t={t} />
   {/* giant review meter hero: critics 40 vs audience 83 */}
-  <Box p={[-3.4, 3.6, -6.4]} s={[5.2, 7.2, 0.6]} color="#1c1c28" line={2} />
+  <Box p={[-3.4, 4.1, -6.2]} s={[5.4, 8.2, 0.6]} color="#1c1c28" line={2} />
   <Ball p={[-3.4, lerp(8.6, 5.9, drop), -5.8]} r={1.35} s={[1, 0.92, 0.8]} color="#e5233a" />
   <Cyl p={[-3.4, lerp(9.85, 7.15, drop), -5.8]} rt={0.16} h={0.55} color="#3a7a2e" line={1} />
   <Sign p={[-3.4, 3.6, -6.0]} s={[4.6, 1.6]} text="40%" bg="#1c1c28" fg="#ff8a9a" size={160} frame="#e5233a" />
   <Sign p={[-3.4, 1.7, -6.0]} s={[4.6, 1.0]} text="CRITICS" bg="#1c1c28" fg="#ffffff" size={80} frame="#e5233a" />
-  <Box p={[3.4, 3.6, -6.4]} s={[5.2, 7.2, 0.6]} color="#123a24" line={2} />
+  <Box p={[3.4, 4.1, -6.2]} s={[5.4, 8.2, 0.6]} color="#123a24" line={2} />
   <Sign p={[3.4, 5.2, -6.0]} s={[4.6, 1.9]} text="83%" bg="#123a24" fg="#8affc1" size={170} frame="#2fd46a" />
   <Sign p={[3.4, 2.9, -6.0]} s={[4.6, 1.0]} text="AUDIENCES" bg="#123a24" fg="#ffffff" size={72} frame="#2fd46a" />
   <Sign p={[3.4, 1.55, -6.0]} s={[4.6, 0.85]} text="KINDER" bg="#123a24" fg="#8affc1" size={72} frame="#2fd46a" />
@@ -186,7 +189,7 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 51.7, 52.25, Easing.out(Easing
   {/* crown on pedestal hero, margin ruler */}
   <Box p={[0, 1.1, -6.2]} s={[5.4, 2.2, 2.4]} color="#2a2a3e" line={2} />
   <Box p={[0, 2.45, -6.2]} s={[6.2, 0.5, 3.0]} color="#ffd36a" line={1} />
-  <Crown p={[0, 4.6 + Math.sin(t * 2.0) * 0.14, -6.2]} s={2.1} rot={[0, Math.sin(t * 0.8) * 0.3, 0]} />
+  <Crown p={[0, 5.2 + Math.sin(t * 2.0) * 0.14, -6.2]} s={3.4} rot={[0, Math.sin(t * 0.8) * 0.3, 0]} />
   <SpotCone p={[0, 9.6, -6.2]} h={5.4} r={2.8} color="#fff2c0" o={0.14} />
   <Sign p={[0, 1.15, -4.9]} s={[4.8, 1.1]} text="THE CROWN" bg="#2a2a3e" fg="#ffd36a" size={84} frame="#ffd36a" />
   <Person p={[-4.5, 0, -2.0]} h={4.2} look={fan} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.3, lookX: 0.5 }} />
@@ -200,7 +203,7 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 58.7, 59.25, Easing.out(Easing
   <Cinema wall="#241430" glow="#ffd36a" t={t} /><Booth />
   <Curtain p={[-6.9, 5.6, -8.6]} s={[2.6, 11]} color="#8a1024" />
   <Curtain p={[6.9, 5.6, -8.6]} s={[2.6, 11]} color="#8a1024" />
-  <Person p={[0, 0.5, -3.4]} h={4.4} look={usher} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4] }} />
+  <Person p={[-4.7, 0, -2.6]} h={4.6} look={usher} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.4 }} /><Person p={[4.7, 0, -2.6]} h={4.6} look={fan2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.25, lookX: -0.4 }} />
   <Popcorn p={[-4.6, 0, 0.6]} s={1.15} /><Popcorn p={[4.6, 0, 0.6]} s={1.15} />
   <Crowd t={t} />
   {t < 61.0 ? <TopBoard k={bK} bg="#12081f" frame="#ffd36a" lines={[{ t: "BIGGEST OPENING EVER", s: 88, c: "#ffd36a" }, { t: "WORST REVIEWS EVER", s: 80, c: "#ff8a9a" }]} /> : null}
