@@ -140,7 +140,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(5.74, 13.18, -0.5)} impacts={[[7.27, 0.1], [9.24, 0.09], [11.19, 0.13]]} /><Lights warm="#ffe2b8" />
   <Podium />
   <Person p={[-2.9, 0, -1.3]} h={5.7} look={prez} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, lookX: 0.55 }} />
-  <Doc p={[2.8, 4.3 + Math.sin(t * 1.5) * 0.14, -4.4]} t={t} s={0.78} />
+  <Doc p={[3.0, 4.55 + Math.sin(t * 1.5) * 0.14, -4.4]} t={t} s={0.78} />
   {t < 8.3 ? <B k={pop(t, 5.81)} frame="#ffd36a" lines={[{ t: "DECEMBER 20:", s: 96, c: "#ffd36a" }, { t: "\"SUBMITTED ON TIME\"", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 8.3 && t < 10.59 ? <B k={pop(t, 8.3)} frame="#57e6ff" lines={[{ t: "\"COMPREHENSIVE +", s: 84, c: "#f5f7fa" }, { t: "HIGHLY ACCURATE\"", s: 92, c: "#57e6ff" }]} /> : null}
   {t >= 10.59 ? <B k={pop(t, 10.59)} frame="#e0483e" lines={[{ t: "\"TEMPORARILY CLASSIFIED\"", s: 68, c: "#ff6a4a" }, { t: "UNTIL \"THE APPROPRIATE TIME\"", s: 62, c: "#f5f7fa" }]} /> : null}
@@ -149,8 +149,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(13.18, 15.73, 0.4)} impacts={[[13.18, 0.12], [13.97, 0.12], [14.77, 0.13]]} /><Lights warm="#e8eef7" />
   <Archive />
   <Doc p={[0, 3.8 + Math.sin(t * 1.6) * 0.14, -3.8]} t={t} s={0.88} stamp="NO FINDINGS" />
-  <Person p={[-3.9, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
-  <Person p={[3.9, 0, -1.4]} h={5.2} look={aide} f={f} pose={{ mood: "shock", arms: "shrug", lookX: -0.4 }} />
+  <Person p={[-3.35, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
+  <Person p={[3.35, 0, -1.4]} h={5.2} look={aide} f={f} pose={{ mood: "shock", arms: "shrug", lookX: -0.4 }} />
   {t < 13.97 ? <B k={pop(t, 13.18)} frame="#e0483e" lines={[{ t: "NO FINDINGS.", s: 128, c: "#ff6a4a" }]} /> : null}
   {t >= 13.97 && t < 14.77 ? <B k={pop(t, 13.97)} frame="#e0483e" lines={[{ t: "NO AUTHOR.", s: 128, c: "#ff6a4a" }]} /> : null}
   {t >= 14.77 ? <B k={pop(t, 14.77)} frame="#ffd36a" lines={[{ t: "NO RELEASE DATE.", s: 112, c: "#ffd36a" }]} /> : null}
@@ -167,7 +167,7 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(23.26, 26.41, 0.4)} impacts={[[23.46, 0.1], [25.82, 0.12]]} /><Lights warm="#ffe9c4" />
   <Archive />
-  <Doc p={[2.8, 4.3 + Math.sin(t * 1.5) * 0.14, -4.4]} t={t} s={0.78} stamp="TASK FORCE" />
+  <Doc p={[3.0, 4.55 + Math.sin(t * 1.5) * 0.14, -4.4]} t={t} s={0.78} stamp="TASK FORCE" />
   <Person p={[-2.9, 0, -1.3]} h={5.7} look={prez} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, lookX: 0.55 }} />
   {t < 25.08 ? <B k={pop(t, 23.33)} frame="#ffd36a" lines={[{ t: "TRANSPARENCY TASK FORCE", s: 72, c: "#ffd36a" }, { t: "EXTENDED", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 25.08 ? <B k={pop(t, 25.08)} frame="#57e6ff" lines={[{ t: "NOW RUNS UNTIL", s: 84, c: "#f5f7fa" }, { t: "JANUARY 28", s: 128, c: "#57e6ff" }]} /> : null}
@@ -176,10 +176,10 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(26.41, 29.77)} impacts={[[26.41, 0.12], [27.8, 0.11]]} /><Lights warm="#ffe9c4" />
   <Archive /><Stars p={[0, 12.5, -12]} s={[26, 8]} t={t} />
   <Doc p={[0, 4.0 + Math.sin(t * 1.6) * 0.15, -3.7]} t={t} s={0.85} />
-  <Person p={[-3.8, 0, -1.4]} h={5.2} look={prez} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
-  <Person p={[3.8, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: -0.4 }} />
+  <Person p={[-3.35, 0, -1.4]} h={5.2} look={prez} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
+  <Person p={[3.35, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 28.9 ? <B k={pop(t, 26.48)} frame="#ffd36a" lines={[{ t: "PROOF COMING?", s: 104, c: "#ffd36a" }, { t: "OR A SECRET, NO RECEIPTS?", s: 72, c: "#ff6a4a" }]} /> : null}
-  {t >= 28.95 ? <group position={[0, 8.1, -4.4]} scale={[Math.min(pop(t, 28.95), 1), Math.min(pop(t, 28.95), 1), 1]}><Sign p={[0, 0, 0]} s={[8.8, 1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
+  {t >= 28.95 ? <group position={[0, 8.1, -4.4]} scale={[Math.min(pop(t, 28.95), 1), Math.min(pop(t, 28.95), 1), 1]}><Sign p={[0, 0, 0]} s={[7.4, 1.6]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
 
 const CUTS = [0, 5.74, 13.18, 15.73, 23.26, 26.41, 29.77];
