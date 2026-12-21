@@ -1,0 +1,437 @@
+[
+ {
+  "word": "90",
+  "start": 0.06,
+  "end": 0.45
+ },
+ {
+  "word": "percent",
+  "start": 0.45,
+  "end": 0.76
+ },
+ {
+  "word": "of",
+  "start": 0.76,
+  "end": 0.83
+ },
+ {
+  "word": "the",
+  "start": 0.83,
+  "end": 0.91
+ },
+ {
+  "word": "world's",
+  "start": 0.91,
+  "end": 1.21
+ },
+ {
+  "word": "most",
+  "start": 1.21,
+  "end": 1.59
+ },
+ {
+  "word": "advanced",
+  "start": 1.59,
+  "end": 1.95
+ },
+ {
+  "word": "chips",
+  "start": 1.95,
+  "end": 2.25
+ },
+ {
+  "word": "are",
+  "start": 2.25,
+  "end": 2.33
+ },
+ {
+  "word": "made",
+  "start": 2.33,
+  "end": 2.56
+ },
+ {
+  "word": "in",
+  "start": 2.56,
+  "end": 2.69
+ },
+ {
+  "word": "Taiwan",
+  "start": 2.69,
+  "end": 3.32
+ },
+ {
+  "word": "So",
+  "start": 3.48,
+  "end": 3.69
+ },
+ {
+  "word": "why",
+  "start": 3.69,
+  "end": 3.97
+ },
+ {
+  "word": "did",
+  "start": 3.97,
+  "end": 4.08
+ },
+ {
+  "word": "Trump",
+  "start": 4.08,
+  "end": 4.3
+ },
+ {
+  "word": "just",
+  "start": 4.3,
+  "end": 4.46
+ },
+ {
+  "word": "call",
+  "start": 4.46,
+  "end": 4.62
+ },
+ {
+  "word": "them",
+  "start": 4.62,
+  "end": 4.85
+ },
+ {
+  "word": "made",
+  "start": 4.85,
+  "end": 5.16
+ },
+ {
+  "word": "in",
+  "start": 5.16,
+  "end": 5.3
+ },
+ {
+  "word": "China",
+  "start": 5.3,
+  "end": 5.7
+ },
+ {
+  "word": "At",
+  "start": 5.97,
+  "end": 6.14
+ },
+ {
+  "word": "Mar-a-Lago",
+  "start": 6.14,
+  "end": 6.75
+ },
+ {
+  "word": "on",
+  "start": 6.75,
+  "end": 6.88
+ },
+ {
+  "word": "December",
+  "start": 6.88,
+  "end": 7.22
+ },
+ {
+  "word": "18",
+  "start": 7.22,
+  "end": 7.57
+ },
+ {
+  "word": "he",
+  "start": 7.57,
+  "end": 7.65
+ },
+ {
+  "word": "said",
+  "start": 7.65,
+  "end": 8.07
+ },
+ {
+  "word": "They're",
+  "start": 8.07,
+  "end": 8.23
+ },
+ {
+  "word": "made",
+  "start": 8.23,
+  "end": 8.54
+ },
+ {
+  "word": "in",
+  "start": 8.54,
+  "end": 8.66
+ },
+ {
+  "word": "Taiwan",
+  "start": 8.66,
+  "end": 9.25
+ },
+ {
+  "word": "to",
+  "start": 9.25,
+  "end": 9.34
+ },
+ {
+  "word": "be",
+  "start": 9.34,
+  "end": 9.43
+ },
+ {
+  "word": "exact",
+  "start": 9.43,
+  "end": 10.03
+ },
+ {
+  "word": "They're",
+  "start": 10.03,
+  "end": 10.21
+ },
+ {
+  "word": "made",
+  "start": 10.21,
+  "end": 10.48
+ },
+ {
+  "word": "in",
+  "start": 10.48,
+  "end": 10.6
+ },
+ {
+  "word": "China",
+  "start": 10.6,
+  "end": 11.06
+ },
+ {
+  "word": "Taipei",
+  "start": 11.19,
+  "end": 11.59
+ },
+ {
+  "word": "fired",
+  "start": 11.59,
+  "end": 11.92
+ },
+ {
+  "word": "back",
+  "start": 11.92,
+  "end": 12.14
+ },
+ {
+  "word": "within",
+  "start": 12.14,
+  "end": 12.34
+ },
+ {
+  "word": "a",
+  "start": 12.34,
+  "end": 12.4
+ },
+ {
+  "word": "day",
+  "start": 12.4,
+  "end": 12.76
+ },
+ {
+  "word": "Made",
+  "start": 12.88,
+  "end": 13.17
+ },
+ {
+  "word": "in",
+  "start": 13.17,
+  "end": 13.28
+ },
+ {
+  "word": "Taiwan",
+  "start": 13.28,
+  "end": 13.8
+ },
+ {
+  "word": "means",
+  "start": 13.8,
+  "end": 14.13
+ },
+ {
+  "word": "Made",
+  "start": 14.13,
+  "end": 14.49
+ },
+ {
+  "word": "in",
+  "start": 14.49,
+  "end": 14.62
+ },
+ {
+  "word": "Taiwan",
+  "start": 14.62,
+  "end": 15.33
+ },
+ {
+  "word": "calling",
+  "start": 15.33,
+  "end": 15.58
+ },
+ {
+  "word": "the",
+  "start": 15.58,
+  "end": 15.64
+ },
+ {
+  "word": "claim",
+  "start": 15.64,
+  "end": 15.87
+ },
+ {
+  "word": "false",
+  "start": 15.87,
+  "end": 16.31
+ },
+ {
+  "word": "Washington",
+  "start": 16.52,
+  "end": 16.98
+ },
+ {
+  "word": "says",
+  "start": 16.98,
+  "end": 17.24
+ },
+ {
+  "word": "its",
+  "start": 17.24,
+  "end": 17.41
+ },
+ {
+  "word": "Taiwan",
+  "start": 17.41,
+  "end": 17.97
+ },
+ {
+  "word": "and",
+  "start": 17.97,
+  "end": 18.12
+ },
+ {
+  "word": "chip",
+  "start": 18.12,
+  "end": 18.37
+ },
+ {
+  "word": "policy",
+  "start": 18.37,
+  "end": 18.75
+ },
+ {
+  "word": "has",
+  "start": 18.75,
+  "end": 18.91
+ },
+ {
+  "word": "not",
+  "start": 18.91,
+  "end": 19.3
+ },
+ {
+  "word": "changed",
+  "start": 19.3,
+  "end": 19.78
+ },
+ {
+  "word": "and",
+  "start": 19.78,
+  "end": 19.93
+ },
+ {
+  "word": "the",
+  "start": 19.93,
+  "end": 20.11
+ },
+ {
+  "word": "White",
+  "start": 20.11,
+  "end": 20.33
+ },
+ {
+  "word": "House",
+  "start": 20.33,
+  "end": 20.54
+ },
+ {
+  "word": "still",
+  "start": 20.54,
+  "end": 20.97
+ },
+ {
+  "word": "has",
+  "start": 20.97,
+  "end": 21.1
+ },
+ {
+  "word": "not",
+  "start": 21.1,
+  "end": 21.46
+ },
+ {
+  "word": "explained",
+  "start": 21.46,
+  "end": 21.84
+ },
+ {
+  "word": "the",
+  "start": 21.84,
+  "end": 21.9
+ },
+ {
+  "word": "remark",
+  "start": 21.9,
+  "end": 22.46
+ },
+ {
+  "word": "Slip",
+  "start": 22.46,
+  "end": 22.69
+ },
+ {
+  "word": "of",
+  "start": 22.69,
+  "end": 22.77
+ },
+ {
+  "word": "the",
+  "start": 22.77,
+  "end": 22.85
+ },
+ {
+  "word": "tongue",
+  "start": 22.85,
+  "end": 23.39
+ },
+ {
+  "word": "or",
+  "start": 23.39,
+  "end": 23.67
+ },
+ {
+  "word": "a",
+  "start": 23.67,
+  "end": 23.86
+ },
+ {
+  "word": "signal",
+  "start": 23.86,
+  "end": 24.31
+ },
+ {
+  "word": "Beijing",
+  "start": 24.31,
+  "end": 24.75
+ },
+ {
+  "word": "will",
+  "start": 24.75,
+  "end": 24.87
+ },
+ {
+  "word": "celebrate",
+  "start": 24.87,
+  "end": 25.48
+ }
+]
