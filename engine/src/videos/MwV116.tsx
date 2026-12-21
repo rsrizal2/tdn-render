@@ -217,9 +217,9 @@ const S1=({t}:Ctx)=>{const bK=seg(t,1.3,1.75,Easing.out(Easing.back(1.7)));const
 {bK>0.02&&t<3.21?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#2fd46a" lines={[{t:"LATE MONDAY",s:88,c:"#2fd46a"},{t:"WALL STREET CHEERS",s:76,c:"#f5f7fa"}]}/></group>:null}
 {cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={14.2} bg="#141033" frame="#8ae8ff" lines={[{t:"GEMINI HELIUM",s:96,c:"#8ae8ff"},{t:"GOOGLE'S NEW MODEL",s:76,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#8ae8ff" o={0.12}/>
-<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="ALPHABET LATE MON" value="+2.6%" pct="DEC 21" up={true}/>
-<Tile p={[4.3,7.4,-8.6]} w={3.3} label="GEMINI HELIUM" value="NEW MODEL" pct="FRIDAY" up={true}/>
-<SparkHero x={1.9} t={t} s={1.32} accent="#8ae8ff"/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.95}/><Plant p={[6.6,0,-4.5]}/></>);};
+<Tile p={[-4.4,7.6,-6.4]} w={3.3} label="ALPHABET LATE MON" value="+2.6%" pct="DEC 21" up={true}/>
+<Tile p={[4.4,7.6,-6.4]} w={3.3} label="GEMINI HELIUM" value="NEW MODEL" pct="FRIDAY" up={true}/>
+<SparkHero x={1.9} t={t} s={1.2} accent="#8ae8ff"/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.95}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 cheaper model 5.16-12.56 */
 const K2: Key[] = [{t:5.16,pos:[2.2,4.8,17.6],look:[-0.3,4.3,-6],fov:60},{t:8.6,pos:[-2.4,3.9,15.4],look:[0.3,4.2,-6],fov:57},{t:12.56,pos:[1.4,4.5,15.6],look:[0,4.3,-6],fov:57}];
@@ -231,9 +231,9 @@ const S2=({t}:Ctx)=>{const aK=seg(t,5.16,5.61,Easing.out(Easing.back(1.7)));cons
 {aK>0.02&&t<9.48?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#0b2a16" frame="#2fd46a" lines={[{t:"OVER 40% FEWER",s:88,c:"#2fd46a"},{t:"OUTPUT TOKENS",s:88,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#2fd46a" lines={[{t:"CODING COSTS",s:88,c:"#f5f7fa"},{t:"-20% TO -30%",s:96,c:"#2fd46a"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#2fd46a" o={0.1}/>
-<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="OUTPUT TOKENS" value="-40%+" pct="REPORTED" up={true}/>
-<Tile p={[4.3,7.4,-8.6]} w={3.3} label="CODING COST" value="-20-30%" pct="GOOGLE SAYS" up={true}/>
-<SparkHero x={-1.9} t={t} s={1.32} accent="#2fd46a" tag1="-40%" tag2="TOKENS" chipL="CODING" chipS="-20-30%"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<Tile p={[-4.4,7.6,-6.4]} w={3.3} label="OUTPUT TOKENS" value="-40%+" pct="REPORTED" up={true}/>
+<Tile p={[4.4,7.6,-6.4]} w={3.3} label="CODING COST" value="-20-30%" pct="GOOGLE SAYS" up={true}/>
+<SparkHero x={-1.9} t={t} s={1.2} accent="#2fd46a" tag1="-40%" tag2="TOKENS" chipL="CODING" chipS="-20-30%"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 payoff: matched rival at 1/3 cost 12.56-17.32 */
 const K3: Key[] = [{t:12.56,pos:[-2.2,4.7,17.6],look:[0.3,4.3,-6],fov:60},{t:15.0,pos:[2.5,5.3,15.6],look:[-0.3,4.4,-6],fov:57},{t:17.32,pos:[1.5,4.6,15.6],look:[0,4.3,-6],fov:57}];
@@ -244,9 +244,9 @@ const S3=({t}:Ctx)=>{const aK=seg(t,12.56,13.01,Easing.out(Easing.back(1.7)));co
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="INDEPENDENT TEST" bg="#101828" fg="#ffd36a" size={150} frame="#c9a227"/>
 {aK>0.02&&t<15.4?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#2a1f08" frame="#ffd36a" lines={[{t:"MATCHED A TOP",s:88,c:"#ffd36a"},{t:"RIVAL MODEL",s:88,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#0b2a16" frame="#2fd46a" lines={[{t:"AT ONE THIRD",s:96,c:"#2fd46a"},{t:"THE COST PER TASK",s:80,c:"#f5f7fa"}]}/></group>:null}
-<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="BENCHMARK" value="MATCHED" pct="TOP RIVAL" up={true}/>
-<Tile p={[4.3,7.4,-8.6]} w={3.3} label="COST PER TASK" value="1/3" pct="REPORTED" up={true}/>
-<SparkHero x={1.9} t={t} s={1.32} accent="#ffd36a" tag1="1/3 COST" tag2="PER TASK" chipL="MATCHED" chipS="TOP RIVAL"/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.9}/><Plant p={[6.6,0,-4.5]}/></>);};
+<Tile p={[-4.4,7.6,-6.4]} w={3.3} label="BENCHMARK" value="MATCHED" pct="TOP RIVAL" up={true}/>
+<Tile p={[4.4,7.6,-6.4]} w={3.3} label="COST PER TASK" value="1/3" pct="REPORTED" up={true}/>
+<SparkHero x={1.9} t={t} s={1.2} accent="#ffd36a" tag1="1/3 COST" tag2="PER TASK" chipL="MATCHED" chipS="TOP RIVAL"/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.9}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 rebound from $259 low 17.32-24.01 */
 const K4: Key[] = [{t:17.32,pos:[2.0,4.7,17.4],look:[-0.3,4.4,-6],fov:60},{t:20.6,pos:[-2.0,4.2,15.4],look:[0.3,4.4,-6],fov:57},{t:24.01,pos:[0.8,4.5,15.8],look:[0,4.4,-6],fov:57}];
@@ -257,9 +257,9 @@ const S4=({t}:Ctx)=>{const aK=seg(t,17.32,17.77,Easing.out(Easing.back(1.7)));co
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="FROM THE LOWS" bg="#101828" fg="#ffd36a" size={160} frame="#c9a227"/>
 {aK>0.02&&t<21.3?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"52-WEEK LOW $259",s:84,c:"#ff5a4c"},{t:"TOUCHED LAST WEEK",s:80,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#0b2a16" frame="#2fd46a" lines={[{t:"ROUGHLY +10%",s:96,c:"#2fd46a"},{t:"IN FOUR SESSIONS",s:84,c:"#f5f7fa"}]}/></group>:null}
-<Tile p={[-4.3,7.4,-8.6]} w={3.3} label="52-WEEK LOW" value="$259" pct="LAST WEEK" up={false}/>
-<Tile p={[4.3,7.4,-8.6]} w={3.3} label="FOUR SESSIONS" value="~+10%" pct="REBOUND" up={true}/>
-<SparkHero x={-1.9} t={t} s={1.32} accent="#38b6d9" tag1="~+10%" tag2="4 SESSIONS" chipL="$259" chipS="52W LOW"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<Tile p={[-4.4,7.6,-6.4]} w={3.3} label="52-WEEK LOW" value="$259" pct="LAST WEEK" up={false}/>
+<Tile p={[4.4,7.6,-6.4]} w={3.3} label="FOUR SESSIONS" value="~+10%" pct="REBOUND" up={true}/>
+<SparkHero x={-1.9} t={t} s={1.2} accent="#38b6d9" tag1="~+10%" tag2="4 SESSIONS" chipL="$259" chipS="52W LOW"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 question/NFA 24.01-29.32 - bull small left, NFA board big uncovered */
 const K5: Key[] = [{t:24.01,pos:[-1.8,4.7,17.8],look:[0.4,4.5,-6],fov:60},{t:26.4,pos:[0.6,4.4,16.2],look:[0.3,4.6,-6],fov:58},{t:29.32,pos:[0,4.3,15.2],look:[0.3,4.6,-6],fov:57}];
