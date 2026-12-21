@@ -75,8 +75,8 @@ const Capitol = ({ x = 0, z = -7 }: { x?: number; z?: number }) => (<group posit
 const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 0, 0.35, Easing.out(Easing.back(1.7))); const sK = seg(t, 6.6, 7.15, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(0, 13.38)} impacts={[[0.15, 0.1], [6.7, 0.08]]} /><Lights warm="#ffe9c9" />
   <Hall wall="#1c2a4a" floorA="#1e2e52" floorB="#16223e" glow="#ffd36a" /><FileStack />
-  <Person p={[-4.3, 0, -1.6]} h={4.9} look={melania} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.6 }} />
-  <Person p={[4.3, 0, -1.6]} h={4.7} look={massie} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.3, lookX: -0.6 }} />
+  <Person p={[-4.0, 0, -1.6]} h={4.9} look={melania} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.6 }} />
+  <Person p={[4.0, 0, -1.6]} h={4.7} look={massie} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.3, lookX: -0.6 }} />
   {t < 6.6 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "MILLIONS OF PAGES", s: 104, c: "#ffd36a" }, { t: "MELANIA vs MASSIE: QUOTE ONE", s: 56, c: "#ffffff" }]} /></group> : null}
   {sK > 0.02 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#2e0d18" frame="#e5233a" lines={[{ t: "SPECULATION — NO EVIDENCE", s: 76, c: "#ff8a9a" }, { t: "SHE DEMANDS AN APOLOGY", s: 60, c: "#ffffff" }]} /></group> : null}
 </>); };
@@ -89,8 +89,8 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 13.55, 14.1, Easing.out(Easing
   {[6.9, 6.1, 5.3].map((y, i) => <Cyl key={i} p={[0, y, -5.6]} rt={1.32} h={0.18} color="#25f4ee" line={0} />)}
   <Cyl p={[0, 2.4, -5.6]} rt={0.22} h={3.6} color="#8a93a8" line={1} />
   <Box p={[0, 0.35, -5.6]} s={[3.6, 0.7, 2.4]} color="#14141c" line={1} />
-  <Person p={[-4.3, 0, -1.8]} h={4.6} look={massie} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.45], lookX: 0.6 }} />
-  <Person p={[4.3, 0, -1.8]} h={4.6} look={host} f={f} pose={{ mood: "shock", arms: "down", lookX: -0.6 }} />
+  <Person p={[-4.0, 0, -1.8]} h={4.6} look={massie} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.45], lookX: 0.6 }} />
+  <Person p={[4.0, 0, -1.8]} h={4.6} look={host} f={f} pose={{ mood: "shock", arms: "down", lookX: -0.6 }} />
   {t < 17.6 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b2a30" frame="#25f4ee" lines={[{ t: "ON THEO VON'S PODCAST", s: 80, c: "#8ae8ff" }, { t: "MASSIE MADE THE CLAIM", s: 60, c: "#ffffff" }]} /></group> : null}
   {sK > 0.02 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#0b2a30" frame="#ffd36a" lines={[{ t: "VETOED TO HIDE IT?", s: 92, c: "#ffd36a" }, { t: "HIS SUGGESTION — UNPROVEN", s: 56, c: "#ffffff" }]} /></group> : null}
 </>); };
@@ -111,8 +111,8 @@ const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 30.9, 31.45, Easing.out(Easing
     <Cyl p={[0, 4.6, 0]} rt={1.55} h={0.7} color="#4a3220" line={1} />
     <Ball p={[0, 6.1, 0]} r={1.45} color="#8a5f36" />
   </group>
-  <Person p={[-4.3, 0, -1.6]} h={4.8} look={melania} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.6 }} />
-  <Person p={[4.3, 0, -1.6]} h={4.6} look={massie} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.25, lookX: -0.6 }} />
+  <Person p={[-4.0, 0, -1.6]} h={4.8} look={melania} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.6 }} />
+  <Person p={[4.0, 0, -1.6]} h={4.6} look={massie} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.25, lookX: -0.6 }} />
   {t < 35.5 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "\"USED AS A PAWN\"", s: 100, c: "#ffd36a" }, { t: "IN HIS POLITICAL GAME", s: 60, c: "#ffffff" }]} /></group> : null}
   {sK > 0.02 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "TWO DAYS AFTER CONGRESS", s: 76, c: "#8ae8ff" }, { t: "CRUSHED TRUMP'S VETO", s: 72, c: "#ffffff" }]} /></group> : null}
 </>); };
@@ -155,8 +155,8 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 58.35, 58.9, Easing.out(Easing
     <Box p={[0, 4.0, 0]} s={[4.2, 6.2, 0.24]} color="#fff8e6" line={2} />
     {[6.2, 5.3, 4.4, 3.5, 2.6].map((y, i) => <Box key={i} p={[0, y, 0.16]} s={[3.2 - (i % 2) * 0.7, 0.32, 0.06]} color={i === 2 ? "#e5233a" : "#8a93a8"} line={0} />)}
   </group>
-  <Person p={[-4.3, 0, -1.6]} h={4.9} look={melania} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.6 }} />
-  <Person p={[4.3, 0, -1.6]} h={4.7} look={massie} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.35, lookX: -0.6 }} />
+  <Person p={[-4.0, 0, -1.6]} h={4.9} look={melania} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.6 }} />
+  <Person p={[4.0, 0, -1.6]} h={4.7} look={massie} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.35, lookX: -0.6 }} />
   {t < 61.55 ? <group position={[0, 11.5, -10.4]} scale={[Math.max(bK,0.01), Math.max(bK,0.01), 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "PRODUCE ONE PASSAGE", s: 92, c: "#ffd36a" }, { t: "MASSIE'S PUBLIC TEST", s: 60, c: "#ffffff" }]} /></group> : null}
   {sK > 0.02 && t < 64.6 ? <group position={[0, 11.5, -10.4]} scale={[sK, sK, 1]}><Board p={[0,0,0]} w={11.8} bg="#0b0b18" frame="#e5233a" lines={[{ t: "APOLOGIZE — OR", s: 84, c: "#8affc1" }, { t: "HER DENIAL STANDS?", s: 88, c: "#ff8a9a" }]} /></group> : null}
   {brandK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0,0,0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
