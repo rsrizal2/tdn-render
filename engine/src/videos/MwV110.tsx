@@ -192,7 +192,7 @@ const GpuRackHero=({x=1.6,z=-4.2,t=0,s=1,accent="#2fd46a",tag1="$55.51",tag2="+3
    <Ball p={[cx+(i?0.18:-0.18),-0.85,-0.2]} r={0.16} color="#f5f7fa" ink={0.02}/>
  </group>))}
  {/* hanging price tag */}
- <group position={[2.55,2.9,0.8]} rotation={[0,0,Math.sin(t*2.2)*0.13-0.16]}>
+ <group position={[2.3,2.9,0.8]} rotation={[0,0,Math.sin(t*2.2)*0.13-0.16]}>
    <Box p={[0,0,0]} s={[1.95,1.1,0.1]} color="#ffd36a" line={3}/>
    <CanvasPlane p={[0,0,0.07]} s={[1.85,1.0]} px={[370,200]} draw={(c,W,H)=>{
      c.clearRect(0,0,W,H);c.textAlign="center";c.textBaseline="middle";
@@ -214,9 +214,9 @@ const S1=({t}:Ctx)=>{const bK=seg(t,4.88,5.33,Easing.out(Easing.back(1.7)));retu
 {t<4.88?<Board p={[0,11.2,-10.6]} w={16.0} bg="#0b2a16" frame="#2fd46a" lines={[{t:"COREWEAVE +36%",s:96,c:"#2fd46a"},{t:"KICKED OUT MONDAY",s:84,c:"#ff5a4c"}]}/>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#2fd46a" lines={[{t:"+36% IN 5 SESSIONS",s:84,c:"#2fd46a"},{t:"$55.51 FRIDAY +7.56%",s:76,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#2fd46a" o={0.12}/>
-<Tile p={[-3.4,6.35,-8.6]} label="COREWEAVE FRI" value="$55.51" pct="+7.56%" up={true}/>
-<Tile p={[3.4,6.35,-8.6]} label="5 SESSIONS" value="+36%" pct="RALLY" up={true}/>
-<GpuRackHero x={1.7} t={t} s={1.05} accent="#2fd46a"/><Bull p={[-4.7,0,-3.4]} t={t} pose="point"/><Plant p={[6.6,0,-4.5]}/></>);};
+<Tile p={[-3.6,6.9,-8.6]} w={3.9} label="COREWEAVE FRI" value="$55.51" pct="+7.56%" up={true}/>
+<Tile p={[3.6,6.9,-8.6]} w={3.9} label="5 SESSIONS" value="+36%" pct="RALLY" up={true}/>
+<GpuRackHero x={1.9} t={t} s={1.22} accent="#2fd46a"/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.95}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S2 exit payoff 7.17-12.5 */
 const K2: Key[] = [{t:7.17,pos:[2.2,4.8,17.6],look:[-0.3,4.3,-6],fov:60},{t:9.4,pos:[-2.4,3.9,15.4],look:[0.3,4.2,-6],fov:57},{t:11.2,pos:[1.8,5.5,14.8],look:[-0.2,4.5,-6],fov:56},{t:12.5,pos:[-1.4,4.3,15.8],look:[0,4.3,-6],fov:57}];
@@ -228,9 +228,9 @@ const S2=({t}:Ctx)=>{const aK=seg(t,7.17,7.62,Easing.out(Easing.back(1.7)));cons
 {aK>0.02&&t<9.97?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"LEAVES NASDAQ-100",s:84,c:"#ff5a4c"},{t:"MONDAY, BEFORE OPEN",s:76,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"ONLY 182 DAYS",s:100,c:"#ffd36a"},{t:"AFTER JOINING",s:84,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.1}/>
-<Tile p={[-3.4,6.35,-8.6]} label="NASDAQ-100" value="EXIT" pct="MONDAY" up={false}/>
-<Tile p={[3.4,6.35,-8.6]} label="IN INDEX" value="182 DAYS" pct="ONLY" up={false}/>
-<GpuRackHero x={-1.7} t={t} s={1.05} accent="#e5233a" tag1="182 DAYS" tag2="EXIT MON"/><Bull p={[4.7,0,-3.4]} t={t} pose="down" s={0.8} headTilt={0.1}/><Plant p={[-6.6,0,-4.5]}/></>);};
+<Tile p={[-3.6,6.9,-8.6]} w={3.9} label="NASDAQ-100" value="EXIT" pct="MONDAY" up={false}/>
+<Tile p={[3.6,6.9,-8.6]} w={3.9} label="IN INDEX" value="182 DAYS" pct="ONLY" up={false}/>
+<GpuRackHero x={-1.9} t={t} s={1.22} accent="#e5233a" tag1="182 DAYS" tag2="EXIT MON"/><Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.9} headTilt={0.1}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 loan vs debt 12.5-20.75 */
 const K3: Key[] = [{t:12.5,pos:[-2.2,4.7,17.6],look:[0.3,4.3,-6],fov:60},{t:15.5,pos:[2.5,5.3,15.6],look:[-0.3,4.4,-6],fov:57},{t:18.2,pos:[-1.8,4.1,15.0],look:[0.2,4.4,-6],fov:56},{t:20.75,pos:[1.5,4.6,15.6],look:[0,4.3,-6],fov:57}];
@@ -241,9 +241,9 @@ const S3=({t}:Ctx)=>{const aK=seg(t,12.5,12.95,Easing.out(Easing.back(1.7)));con
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="LOAN UP, DEBT LOOMS" bg="#101828" fg="#ffd36a" size={160} frame="#c9a227"/>
 {aK>0.02&&t<15.5?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0b2a16" frame="#2fd46a" lines={[{t:"$4.3 BILLION LOAN",s:84,c:"#2fd46a"},{t:"FUELLED THE RALLY",s:80,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"BUT $66.22B DEBT",s:88,c:"#ff5a4c"},{t:"AT SEPTEMBER 30",s:80,c:"#f5f7fa"}]}/></group>:null}
-<Tile p={[-3.4,6.35,-8.6]} label="LOAN" value="$4.3B" pct="FUEL" up={true}/>
-<Tile p={[3.4,6.35,-8.6]} label="DEBT SEP 30" value="$66.22B" pct="CARRIED" up={false}/>
-<GpuRackHero x={1.7} t={t} s={1.05} accent="#ffd36a" tag1="$66.22B" tag2="DEBT" chipL="$4.3B" chipS="LOAN"/><Bull p={[-4.7,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
+<Tile p={[-3.6,6.9,-8.6]} w={3.9} label="LOAN" value="$4.3B" pct="FUEL" up={true}/>
+<Tile p={[3.6,6.9,-8.6]} w={3.9} label="DEBT SEP 30" value="$66.22B" pct="CARRIED" up={false}/>
+<GpuRackHero x={1.9} t={t} s={1.22} accent="#ffd36a" tag1="$66.22B" tag2="DEBT" chipL="$4.3B" chipS="LOAN"/><Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.9}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S4 question/NFA 20.75-26.66 — bull small left, NFA board big uncovered */
 const K4: Key[] = [{t:20.75,pos:[-1.8,4.7,17.8],look:[0.4,4.5,-6],fov:60},{t:23.8,pos:[0.6,4.4,16.2],look:[0.3,4.6,-6],fov:58},{t:26.66,pos:[0,4.3,15.2],look:[0.3,4.6,-6],fov:57}];
