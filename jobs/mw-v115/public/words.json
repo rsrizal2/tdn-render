@@ -1,0 +1,427 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "thousand",
+  "start": 0.27,
+  "end": 0.74
+ },
+ {
+  "word": "eight",
+  "start": 0.74,
+  "end": 0.9
+ },
+ {
+  "word": "hundred",
+  "start": 0.9,
+  "end": 1.21
+ },
+ {
+  "word": "seventy-two",
+  "start": 1.21,
+  "end": 1.95
+ },
+ {
+  "word": "megawatts",
+  "start": 1.95,
+  "end": 2.47
+ },
+ {
+  "word": "Amazon",
+  "start": 2.47,
+  "end": 2.93
+ },
+ {
+  "word": "just",
+  "start": 2.93,
+  "end": 3.09
+ },
+ {
+  "word": "signed",
+  "start": 3.09,
+  "end": 3.29
+ },
+ {
+  "word": "a",
+  "start": 3.29,
+  "end": 3.34
+ },
+ {
+  "word": "twenty-year",
+  "start": 3.34,
+  "end": 4.06
+ },
+ {
+  "word": "deal",
+  "start": 4.06,
+  "end": 4.38
+ },
+ {
+  "word": "to",
+  "start": 4.38,
+  "end": 4.46
+ },
+ {
+  "word": "buy",
+  "start": 4.46,
+  "end": 4.67
+ },
+ {
+  "word": "Beaver",
+  "start": 4.67,
+  "end": 5.03
+ },
+ {
+  "word": "Valley",
+  "start": 5.03,
+  "end": 5.31
+ },
+ {
+  "word": "nuclear",
+  "start": 5.31,
+  "end": 5.69
+ },
+ {
+  "word": "plant's",
+  "start": 5.69,
+  "end": 6.01
+ },
+ {
+  "word": "entire",
+  "start": 6.01,
+  "end": 6.69
+ },
+ {
+  "word": "output",
+  "start": 6.69,
+  "end": 7.03
+ },
+ {
+  "word": "from",
+  "start": 7.03,
+  "end": 7.2
+ },
+ {
+  "word": "Vistra",
+  "start": 7.2,
+  "end": 7.69
+ },
+ {
+  "word": "starting",
+  "start": 7.69,
+  "end": 8.06
+ },
+ {
+  "word": "January",
+  "start": 8.06,
+  "end": 8.47
+ },
+ {
+  "word": "first",
+  "start": 8.47,
+  "end": 8.86
+ },
+ {
+  "word": "twenty",
+  "start": 8.86,
+  "end": 9.09
+ },
+ {
+  "word": "twenty-seven",
+  "start": 9.09,
+  "end": 9.79
+ },
+ {
+  "word": "full",
+  "start": 9.79,
+  "end": 10.13
+ },
+ {
+  "word": "volume",
+  "start": 10.13,
+  "end": 10.57
+ },
+ {
+  "word": "by",
+  "start": 10.57,
+  "end": 10.8
+ },
+ {
+  "word": "twenty",
+  "start": 10.8,
+  "end": 11.04
+ },
+ {
+  "word": "twenty-nine",
+  "start": 11.04,
+  "end": 11.54
+ },
+ {
+  "word": "Vistra",
+  "start": 11.73,
+  "end": 11.98
+ },
+ {
+  "word": "jumped",
+  "start": 11.98,
+  "end": 12.25
+ },
+ {
+  "word": "about",
+  "start": 12.25,
+  "end": 12.59
+ },
+ {
+  "word": "six",
+  "start": 12.59,
+  "end": 12.93
+ },
+ {
+  "word": "point",
+  "start": 12.93,
+  "end": 13.15
+ },
+ {
+  "word": "five",
+  "start": 13.15,
+  "end": 13.49
+ },
+ {
+  "word": "percent",
+  "start": 13.49,
+  "end": 13.88
+ },
+ {
+  "word": "Monday",
+  "start": 13.88,
+  "end": 14.12
+ },
+ {
+  "word": "afternoon",
+  "start": 14.12,
+  "end": 14.67
+ },
+ {
+  "word": "and",
+  "start": 14.67,
+  "end": 15.06
+ },
+ {
+  "word": "X-energy",
+  "start": 15.06,
+  "end": 15.65
+ },
+ {
+  "word": "rose",
+  "start": 15.65,
+  "end": 15.9
+ },
+ {
+  "word": "seven",
+  "start": 15.9,
+  "end": 16.25
+ },
+ {
+  "word": "point",
+  "start": 16.25,
+  "end": 16.47
+ },
+ {
+  "word": "six",
+  "start": 16.47,
+  "end": 16.77
+ },
+ {
+  "word": "But",
+  "start": 16.77,
+  "end": 17.24
+ },
+ {
+  "word": "here",
+  "start": 17.24,
+  "end": 17.43
+ },
+ {
+  "word": "is",
+  "start": 17.43,
+  "end": 17.52
+ },
+ {
+  "word": "the",
+  "start": 17.52,
+  "end": 17.58
+ },
+ {
+  "word": "catch",
+  "start": 17.58,
+  "end": 17.91
+ },
+ {
+  "word": "Amazon's",
+  "start": 18.03,
+  "end": 18.52
+ },
+ {
+  "word": "extra",
+  "start": 18.52,
+  "end": 18.9
+ },
+ {
+  "word": "twelve",
+  "start": 18.9,
+  "end": 19.37
+ },
+ {
+  "word": "small",
+  "start": 19.37,
+  "end": 19.64
+ },
+ {
+  "word": "reactors",
+  "start": 19.64,
+  "end": 20.31
+ },
+ {
+  "word": "nine",
+  "start": 20.31,
+  "end": 20.67
+ },
+ {
+  "word": "hundred",
+  "start": 20.67,
+  "end": 20.9
+ },
+ {
+  "word": "sixty",
+  "start": 20.9,
+  "end": 21.32
+ },
+ {
+  "word": "megawatts",
+  "start": 21.32,
+  "end": 21.83
+ },
+ {
+  "word": "are",
+  "start": 21.83,
+  "end": 22.07
+ },
+ {
+  "word": "only",
+  "start": 22.07,
+  "end": 22.27
+ },
+ {
+  "word": "a",
+  "start": 22.27,
+  "end": 22.33
+ },
+ {
+  "word": "funded",
+  "start": 22.33,
+  "end": 22.85
+ },
+ {
+  "word": "feasibility",
+  "start": 22.85,
+  "end": 23.55
+ },
+ {
+  "word": "study",
+  "start": 23.55,
+  "end": 23.84
+ },
+ {
+  "word": "No",
+  "start": 24.03,
+  "end": 24.28
+ },
+ {
+  "word": "construction",
+  "start": 24.28,
+  "end": 24.77
+ },
+ {
+  "word": "permit",
+  "start": 24.77,
+  "end": 25.22
+ },
+ {
+  "word": "no",
+  "start": 25.22,
+  "end": 25.42
+ },
+ {
+  "word": "final",
+  "start": 25.42,
+  "end": 25.79
+ },
+ {
+  "word": "investment",
+  "start": 25.79,
+  "end": 26.2
+ },
+ {
+  "word": "decision",
+  "start": 26.2,
+  "end": 26.74
+ },
+ {
+  "word": "no",
+  "start": 26.74,
+  "end": 26.92
+ },
+ {
+  "word": "price",
+  "start": 26.92,
+  "end": 27.37
+ },
+ {
+  "word": "disclosed",
+  "start": 27.37,
+  "end": 28.02
+ },
+ {
+  "word": "Signed",
+  "start": 28.02,
+  "end": 28.31
+ },
+ {
+  "word": "power",
+  "start": 28.31,
+  "end": 28.85
+ },
+ {
+  "word": "or",
+  "start": 28.85,
+  "end": 29.25
+ },
+ {
+  "word": "nuclear",
+  "start": 29.25,
+  "end": 29.61
+ },
+ {
+  "word": "hype",
+  "start": 29.61,
+  "end": 29.97
+ },
+ {
+  "word": "Not",
+  "start": 29.97,
+  "end": 30.19
+ },
+ {
+  "word": "financial",
+  "start": 30.19,
+  "end": 30.62
+ },
+ {
+  "word": "advice",
+  "start": 30.62,
+  "end": 31.08
+ }
+]

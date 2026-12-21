@@ -1,0 +1,1 @@
+# MW115 plan: S1 hook 1,872MW/deal/2027-29 (0-11.73) S2 Vistra+6.5/X-energy+7.6 Mon PM Dec21 (11.73-16.77) S3 catch 12 SMR 960MW study only payoff (16.77-24.03) S4 no permit/FID/price (24.03-28.02) S5 question/NFA uncovered (28.02-32.78). Hero detailed Beaver Valley cooling towers/domes/atom/steam/river, bull host, camera moves each scene, key+rim Lights.
