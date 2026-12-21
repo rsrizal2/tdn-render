@@ -1,0 +1,28 @@
+{
+ "composition": "FbV164",
+ "durationInFrames": 901,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v164",
+ "output": "fb-164-15-hours-eisenkot-trump.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [10, 150, 300, 400, 520, 650, 730, 820, 890],
+  "scale": 1
+ },
+ "video": "FB REEL #164 - 15 Hours: Eisenkot Meets Trump (HQ-30, 22 Dec 2026)",
+ "width": 720
+}

@@ -1,0 +1,392 @@
+[
+ {
+  "word": "15",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "word": "hours",
+  "start": 0.56,
+  "end": 1.02
+ },
+ {
+  "word": "That's",
+  "start": 1.02,
+  "end": 1.3
+ },
+ {
+  "word": "all",
+  "start": 1.3,
+  "end": 1.73
+ },
+ {
+  "word": "Israel's",
+  "start": 1.73,
+  "end": 2.14
+ },
+ {
+  "word": "new",
+  "start": 2.14,
+  "end": 2.43
+ },
+ {
+  "word": "prime",
+  "start": 2.43,
+  "end": 2.69
+ },
+ {
+  "word": "minister",
+  "start": 2.69,
+  "end": 3.01
+ },
+ {
+  "word": "gets",
+  "start": 3.01,
+  "end": 3.29
+ },
+ {
+  "word": "with",
+  "start": 3.29,
+  "end": 3.44
+ },
+ {
+  "word": "Trump",
+  "start": 3.44,
+  "end": 3.91
+ },
+ {
+  "word": "Gadi",
+  "start": 3.91,
+  "end": 4.26
+ },
+ {
+  "word": "Eisenkot",
+  "start": 4.26,
+  "end": 4.9
+ },
+ {
+  "word": "in",
+  "start": 4.9,
+  "end": 5.05
+ },
+ {
+  "word": "office",
+  "start": 5.05,
+  "end": 5.32
+ },
+ {
+  "word": "just",
+  "start": 5.32,
+  "end": 5.53
+ },
+ {
+  "word": "twelve",
+  "start": 5.53,
+  "end": 5.94
+ },
+ {
+  "word": "days",
+  "start": 5.94,
+  "end": 6.37
+ },
+ {
+  "word": "flies",
+  "start": 6.37,
+  "end": 6.76
+ },
+ {
+  "word": "to",
+  "start": 6.76,
+  "end": 6.84
+ },
+ {
+  "word": "Mar-a-Lago",
+  "start": 6.84,
+  "end": 7.38
+ },
+ {
+  "word": "for",
+  "start": 7.38,
+  "end": 7.52
+ },
+ {
+  "word": "his",
+  "start": 7.52,
+  "end": 7.68
+ },
+ {
+  "word": "first",
+  "start": 7.68,
+  "end": 8.1
+ },
+ {
+  "word": "face-to-face",
+  "start": 8.1,
+  "end": 8.66
+ },
+ {
+  "word": "meeting",
+  "start": 8.66,
+  "end": 8.97
+ },
+ {
+  "word": "and",
+  "start": 8.97,
+  "end": 9.22
+ },
+ {
+  "word": "he",
+  "start": 9.22,
+  "end": 9.3
+ },
+ {
+  "word": "flies",
+  "start": 9.3,
+  "end": 9.61
+ },
+ {
+  "word": "straight",
+  "start": 9.61,
+  "end": 10.11
+ },
+ {
+  "word": "home",
+  "start": 10.11,
+  "end": 10.37
+ },
+ {
+  "word": "The",
+  "start": 10.52,
+  "end": 10.63
+ },
+ {
+  "word": "agenda",
+  "start": 10.63,
+  "end": 11.03
+ },
+ {
+  "word": "is",
+  "start": 11.03,
+  "end": 11.22
+ },
+ {
+  "word": "enormous",
+  "start": 11.22,
+  "end": 12.16
+ },
+ {
+  "word": "Iran's",
+  "start": 12.3,
+  "end": 12.69
+ },
+ {
+  "word": "nuclear",
+  "start": 12.69,
+  "end": 13.07
+ },
+ {
+  "word": "program",
+  "start": 13.07,
+  "end": 13.46
+ },
+ {
+  "word": "first",
+  "start": 13.46,
+  "end": 14.02
+ },
+ {
+  "word": "then",
+  "start": 14.02,
+  "end": 14.31
+ },
+ {
+  "word": "Trump's",
+  "start": 14.31,
+  "end": 14.78
+ },
+ {
+  "word": "stalled",
+  "start": 14.78,
+  "end": 15.35
+ },
+ {
+  "word": "twenty-point",
+  "start": 15.35,
+  "end": 15.95
+ },
+ {
+  "word": "Gaza",
+  "start": 15.95,
+  "end": 16.25
+ },
+ {
+  "word": "plan",
+  "start": 16.25,
+  "end": 16.8
+ },
+ {
+  "word": "Lebanon",
+  "start": 16.8,
+  "end": 17.41
+ },
+ {
+  "word": "Syria",
+  "start": 17.41,
+  "end": 18.01
+ },
+ {
+  "word": "and",
+  "start": 18.01,
+  "end": 18.27
+ },
+ {
+  "word": "Saudi",
+  "start": 18.27,
+  "end": 18.62
+ },
+ {
+  "word": "normalization",
+  "start": 18.62,
+  "end": 19.33
+ },
+ {
+  "word": "Eisenkot",
+  "start": 19.54,
+  "end": 19.98
+ },
+ {
+  "word": "calls",
+  "start": 19.98,
+  "end": 20.26
+ },
+ {
+  "word": "it",
+  "start": 20.26,
+  "end": 20.49
+ },
+ {
+  "word": "very",
+  "start": 20.49,
+  "end": 20.92
+ },
+ {
+  "word": "short",
+  "start": 20.92,
+  "end": 21.31
+ },
+ {
+  "word": "and",
+  "start": 21.31,
+  "end": 21.43
+ },
+ {
+  "word": "focused",
+  "start": 21.43,
+  "end": 22.06
+ },
+ {
+  "word": "Trump",
+  "start": 22.06,
+  "end": 22.3
+ },
+ {
+  "word": "calls",
+  "start": 22.3,
+  "end": 22.53
+ },
+ {
+  "word": "him",
+  "start": 22.53,
+  "end": 22.84
+ },
+ {
+  "word": "the",
+  "start": 22.84,
+  "end": 22.99
+ },
+ {
+  "word": "general",
+  "start": 22.99,
+  "end": 23.68
+ },
+ {
+  "word": "Can",
+  "start": 23.68,
+  "end": 23.91
+ },
+ {
+  "word": "fifteen",
+  "start": 23.91,
+  "end": 24.53
+ },
+ {
+  "word": "hours",
+  "start": 24.53,
+  "end": 24.87
+ },
+ {
+  "word": "reset",
+  "start": 24.87,
+  "end": 25.32
+ },
+ {
+  "word": "a",
+  "start": 25.32,
+  "end": 25.37
+ },
+ {
+  "word": "relationship",
+  "start": 25.37,
+  "end": 26.02
+ },
+ {
+  "word": "Netanyahu",
+  "start": 26.02,
+  "end": 26.59
+ },
+ {
+  "word": "strained",
+  "start": 26.59,
+  "end": 26.95
+ },
+ {
+  "word": "for",
+  "start": 26.95,
+  "end": 27.1
+ },
+ {
+  "word": "years",
+  "start": 27.1,
+  "end": 27.65
+ },
+ {
+  "word": "or",
+  "start": 27.65,
+  "end": 27.9
+ },
+ {
+  "word": "is",
+  "start": 28.06,
+  "end": 28.18
+ },
+ {
+  "word": "this",
+  "start": 28.18,
+  "end": 28.35
+ },
+ {
+  "word": "just",
+  "start": 28.35,
+  "end": 28.59
+ },
+ {
+  "word": "a",
+  "start": 28.59,
+  "end": 28.81
+ },
+ {
+  "word": "handshake",
+  "start": 28.81,
+  "end": 29.53
+ }
+]
