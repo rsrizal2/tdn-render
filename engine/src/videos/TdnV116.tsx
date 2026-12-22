@@ -70,7 +70,7 @@ const Crowd = ({ t }: { t: number }) => (<>
   }))}
 </>);
 const TopBoard = ({ k, bg, frame, lines }: { k: number; bg: string; frame: string; lines: { t: string; s?: number; c?: string }[] }) => (
-  <group position={[0, 11.5, -10.4]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={11.8} bg={bg} frame={frame} lines={lines} /></group>
+  <group position={[0, 11.5, -10.4]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={10.3} bg={bg} frame={frame} lines={lines} /></group>
 );
 /* giant detailed ballistic missile hero, diagonal, markings + fins + flame */
 const Missile = ({ x = 0, y = 4.6, z = -5.6, sc = 1, t = 0, label = "FP-7", col = "#d8dee8" }: { x?: number; y?: number; z?: number; sc?: number; t?: number; label?: string; col?: string }) => (
@@ -113,7 +113,7 @@ const Resort = ({ x = 0, z = -6.2 }: { x?: number; z?: number }) => (<group posi
     <Box p={[0, 4.75, 0]} s={[3.4, 0.7, 2.1]} color="#b8452e" line={1} />
     {[0, 1, 2].map((r) => [-0.85, 0, 0.85].map((cx, j) => <Box key={`${r}-${j}`} p={[cx, 1.2 + r * 1.3, 0.94]} s={[0.55, 0.75, 0.06]} color="#ffd36a" line={0} />))}
   </group>))}
-  <Sign p={[0, 0.55, 1.15]} s={[8.6, 1.0]} text="RESORT BASES · KHERSON" bg="#101828" fg="#ffd36a" size={66} frame="#ffd36a" />
+  <Sign p={[0, 6.05, 1.15]} s={[8.2, 0.95]} text="RESORT BASES - KHERSON" bg="#101828" fg="#ffd36a" size={66} frame="#ffd36a" />
 </group>);
 const Drone = ({ p, t }: { p: V3; t: number }) => (<group position={[p[0], p[1] + Math.sin(t * 2.4) * 0.14, p[2]]} rotation={[0, Math.sin(t * 0.8) * 0.3, 0]}>
   <Box p={[0, 0, 0]} s={[1.7, 0.45, 1.1]} color="#2a3448" line={2} />
@@ -129,7 +129,7 @@ const Factory = ({ t }: { t: number }) => (<group position={[0, 0, -6.4]}>
   {[-4.4, 4.4].map((cx, i) => (<group key={i}><Cyl p={[cx, 7.6, 0]} rt={0.55} rb={0.7} h={3.6} color="#4a5468" line={1} />
     <Ball p={[cx, 9.8 + Math.sin(t * 2 + i * 2) * 0.15, 0]} r={0.75} color="#c9d4e4" /></group>))}
   {[-3.6, -1.2, 1.2, 3.6].map((wx, i) => <Box key={i} p={[wx, 3.4, 1.04]} s={[1.7, 1.5, 0.06]} color="#ffd36a" line={0} />)}
-  <Sign p={[0, 1.15, 1.1]} s={[8.8, 1.25]} text="FIRE POINT · MADE IN UKRAINE" bg="#0d1b3e" fg="#ffd36a" size={70} frame="#ffd36a" />
+  <Sign p={[0, 1.15, 1.1]} s={[8.0, 1.15]} text="FIRE POINT - MADE IN UKRAINE" bg="#0d1b3e" fg="#ffd36a" size={70} frame="#ffd36a" />
 </group>);
 /* distant capital towers */
 const Capital = ({ x = 3.6, z = -7.0 }: { x?: number; z?: number }) => (<group position={[x, 0, z]}>
@@ -239,7 +239,7 @@ const S9 = ({ t, f }: Ctx) => { const bK = seg(t, 58.9, 59.45, Easing.out(Easing
   <Person p={[5.0, 0, -2.2]} h={4.5} look={analyst} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 62.5 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "TURNING POINT?", s: 108, c: "#8ae8ff" }, { t: "OR ONE CLAIM AWAITING PROOF?", s: 60, c: "#ff8a9a" }]} /> : null}
-  {brandK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+  {brandK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[7.4, 0.85]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 7.02, 16.24, 22.83, 29.05, 34.31, 44.88, 50.55, 58.66, 63.73];
 export const TdnV116: React.FC = () => {
