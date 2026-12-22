@@ -98,18 +98,18 @@ const TableDoc = () => (<group>
 const Crane = ({t=0}:{t?:number}) => (<group position={[-2.9,0,-6.2]}>
   <Box p={[1.8,2.4,0]} s={[3.2,4.8,2.6]} color="#9a8f7d" line={1} />
   {[1.2,2.6,4.0].map((y)=>[-0.7,0.7].map((dx)=><Box key={y+dx} p={[1.8+dx,y,1.34]} s={[0.85,0.95,0.06]} color="#2a3442" line={0}/>))}
-  <Cyl p={[-1.6,4.4,0]} rt={0.16} h={8.8} color="#c9a227" line={1} />
-  <Box p={[0.4,8.75,0]} s={[5.6,0.28,0.28]} color="#c9a227" line={1} />
-  <Cyl p={[2.6,7.1+Math.sin(t*0.9)*0.25,0]} rt={0.045} h={3.0} color="#3a3a3a" line={0} />
-  <Box p={[2.6,5.45+Math.sin(t*0.9)*0.25,0]} s={[1.15,0.7,0.9]} color="#b0a28c" line={1} />
-  <Glow p={[2.6,8.9,0.4]} r={1.1} color="#ffb13c" o={0.6} />
+  <Cyl p={[-1.6,3.3,0]} rt={0.16} h={6.6} color="#c9a227" line={1} />
+  <Box p={[0.4,6.55,0]} s={[5.6,0.28,0.28]} color="#c9a227" line={1} />
+  <Cyl p={[2.6,5.6+Math.sin(t*0.9)*0.2,0]} rt={0.045} h={1.8} color="#3a3a3a" line={0} />
+  <Box p={[2.6,4.55+Math.sin(t*0.9)*0.2,0]} s={[1.15,0.7,0.9]} color="#b0a28c" line={1} />
+  <Glow p={[2.6,6.7,0.4]} r={1.1} color="#ffb13c" o={0.6} />
 </group>);
 // Timeline pillar with label board.
 const Pillar = ({x,h,color,label,sub}:{x:number;h:number;color:string;label:string;sub:string}) => (<group position={[x,0,-4.8]}>
   <Box p={[0,h/2,0]} s={[1.7,h,1.6]} color={color} line={1} />
   <Box p={[0,h+0.55,0.3]} s={[2.3,1.05,0.18]} color="#101828" line={1} />
-  <Sign p={[0,h+0.55,0.45]} s={[2.2,1.0]} text={label} bg="#101828" fg="#ffd36a" size={150} frame={color} />
-  <Sign p={[0,0.65,0.95]} s={[2.1,0.8]} text={sub} bg="#101828" fg="#f5f7fa" size={120} frame={color} />
+  <Sign p={[0,h+0.55,0.45]} s={[2.2,1.0]} text={label} bg="#101828" fg="#ffd36a" size={92} frame={color} />
+  <Sign p={[0,0.65,0.95]} s={[2.1,0.8]} text={sub} bg="#101828" fg="#f5f7fa" size={78} frame={color} />
 </group>);
 
 const S1 = ({ t, f }: Ctx) => (<>
@@ -153,7 +153,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Pillar x={0} h={3.4} color="#c9a227" label="4 MONTHS" sub="REPORTEDLY" />
   <Pillar x={2.75} h={5.2} color="#2a4a72" label="18 MONTHS" sub="EISENKOT" />
   <Person p={[-1.6,0,-0.9]} h={5.6} look={pm} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:0.4 }} />
-  {t >= 27.07 ? <group position={[1.7,4.3,-2.8]} rotation={[0,0,0.12]}><Sign p={[0,0,0]} s={[4.6,1.4]} text="HAMAS: REJECTED" bg="#a83232" fg="#f5f7fa" size={170} frame="#f5f7fa" /></group> : null}
+  {t >= 27.07 ? <group position={[1.3,4.3,-2.8]} rotation={[0,0,0.12]}><Sign p={[0,0,0]} s={[4.6,1.4]} text="HAMAS: REJECTED" bg="#a83232" fg="#f5f7fa" size={105} frame="#f5f7fa" /></group> : null}
   {t < 23.72 ? <B k={pop(t,22.0)} frame="#8fd0f2" lines={[{t:"PM EISENKOT",s:112,c:"#f5f7fa"},{t:"REPORTEDLY PLANNED...",s:80,c:"#8fd0f2"}]} /> : null}
   {t >= 23.72 && t < 27.07 ? <B k={pop(t,23.72)} frame="#ffd36a" lines={[{t:"4 MONTHS vs 18",s:116,c:"#ffd36a"},{t:"THREE CLOCKS, ONE WAR",s:76,c:"#f5f7fa"}]} /> : null}
   {t >= 27.07 ? <B k={pop(t,27.07)} frame="#e0483e" lines={[{t:"HAMAS REJECTED IT",s:100,c:"#ff6a4a"},{t:"OUTRIGHT",s:104,c:"#f5f7fa"}]} /> : null}
