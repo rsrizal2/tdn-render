@@ -65,7 +65,7 @@ const Jerusalem = () => (<>
   {[-12,-8,-4,0,4,8,12].map((x,i)=><Box key={x} p={[x,0.01,-1]} s={[3.6,0.04,16]} color={i%2?"#7d684c":"#63503a"} line={0}/>)}
 </>);
 // Giant hourglass hero: glass bulbs, falling sand, wooden caps.
-const Hourglass = ({x=-3.6,z=-3.0,t=0}:{x?:number;z?:number;t?:number}) => (<group position={[x,0,z]}>
+const Hourglass = ({x=-2.7,z=-3.4,t=0}:{x?:number;z?:number;t?:number}) => (<group position={[x,0,z]}>
   <Cyl p={[0,0.25,0]} rt={1.55} h={0.5} color="#5a3a22" line={1} />
   <Cyl p={[0,5.35,0]} rt={1.55} h={0.5} color="#5a3a22" line={1} />
   {[-1.35,1.35].map((dx)=><Cyl key={dx} p={[dx,2.8,0]} rt={0.13} h={5.1} color="#8a5a34" line={1}/>)}
@@ -78,7 +78,7 @@ const Hourglass = ({x=-3.6,z=-3.0,t=0}:{x?:number;z?:number;t?:number}) => (<gro
   <Glow p={[0,2.9,0.6]} r={2.3} color="#ffe9a8" o={0.4} />
 </group>);
 // Calendar wall hero: 90 day cells lighting up.
-const Calendar90 = ({t=0}:{t?:number}) => (<group position={[3.9,0,-5.4]}>
+const Calendar90 = ({t=0}:{t?:number}) => (<group position={[2.9,0,-6.0]}>
   <Box p={[0,3.1,0]} s={[4.6,5.4,0.35]} color="#f0e8d8" line={1} />
   <Box p={[0,5.45,0.22]} s={[4.6,0.75,0.1]} color="#a83232" line={0} />
   {Array.from({length:90},(_,i)=>{
@@ -95,7 +95,7 @@ const TableDoc = () => (<group>
   <Ball p={[0.85,2.12,-1.85]} r={0.3} color="#a83232" />
 </group>);
 // Reconstruction crane + unfinished tower hero.
-const Crane = ({t=0}:{t?:number}) => (<group position={[-3.4,0,-4.6]}>
+const Crane = ({t=0}:{t?:number}) => (<group position={[-2.9,0,-6.2]}>
   <Box p={[1.8,2.4,0]} s={[3.2,4.8,2.6]} color="#9a8f7d" line={1} />
   {[1.2,2.6,4.0].map((y)=>[-0.7,0.7].map((dx)=><Box key={y+dx} p={[1.8+dx,y,1.34]} s={[0.85,0.95,0.06]} color="#2a3442" line={0}/>))}
   <Cyl p={[-1.6,4.4,0]} rt={0.16} h={8.8} color="#c9a227" line={1} />
@@ -106,22 +106,22 @@ const Crane = ({t=0}:{t?:number}) => (<group position={[-3.4,0,-4.6]}>
 </group>);
 // Timeline pillar with label board.
 const Pillar = ({x,h,color,label,sub}:{x:number;h:number;color:string;label:string;sub:string}) => (<group position={[x,0,-4.8]}>
-  <Box p={[0,h/2,0]} s={[2.0,h,1.6]} color={color} line={1} />
-  <Box p={[0,h+0.55,0.3]} s={[2.7,1.05,0.18]} color="#101828" line={1} />
-  <Sign p={[0,h+0.55,0.45]} s={[2.6,1.0]} text={label} bg="#101828" fg="#ffd36a" size={150} frame={color} />
-  <Sign p={[0,0.65,0.95]} s={[2.4,0.8]} text={sub} bg="#101828" fg="#f5f7fa" size={120} frame={color} />
+  <Box p={[0,h/2,0]} s={[1.7,h,1.6]} color={color} line={1} />
+  <Box p={[0,h+0.55,0.3]} s={[2.3,1.05,0.18]} color="#101828" line={1} />
+  <Sign p={[0,h+0.55,0.45]} s={[2.2,1.0]} text={label} bg="#101828" fg="#ffd36a" size={150} frame={color} />
+  <Sign p={[0,0.65,0.95]} s={[2.1,0.8]} text={sub} bg="#101828" fg="#f5f7fa" size={120} frame={color} />
 </group>);
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 6.21)} impacts={[[0.05,0.12],[3.03,0.1],[4.4,0.1]]} /><Lights warm="#ffe0b8" />
-  <Jerusalem /><Hourglass t={t} /><Calendar90 t={t} /><Stars p={[0,12.5,-12]} s={[26,8]} t={t} />
+  <Jerusalem /><Hourglass t={t} /><Calendar90 t={t} />
   <Person p={[0.6,0,-0.9]} h={5.7} look={minister} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:-0.35 }} />
   {t < 3.03 ? <B k={1} frame="#e0483e" lines={[{t:"90 DAYS",s:150,c:"#ffd36a"},{t:"LIBERMAN vs HAMAS",s:88,c:"#f5f7fa"}]} /> : null}
   {t >= 3.03 ? <B k={pop(t,3.03)} frame="#ffd36a" lines={[{t:"SURRENDER WEAPONS",s:92,c:"#f5f7fa"},{t:"OR ISRAEL ACTS",s:92,c:"#ff6a4a"}]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(6.21, 14.82)} impacts={[[6.65,0.1],[8.72,0.11],[12.97,0.12]]} /><Lights warm="#e8eef7" />
-  <Jerusalem /><TableDoc /><Hourglass x={-4.6} z={-5.6} t={t} />
+  <Jerusalem /><TableDoc /><Hourglass x={-3.9} z={-7.0} t={t} />
   <Person p={[-2.3,0,-1.0]} h={5.6} look={minister} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:0.45 }} />
   <Person p={[2.4,0,-1.1]} h={5.5} look={envoy} f={f} pose={{ mood:"worry", arms:"down", lookX:-0.45 }} />
   {t < 8.72 ? <B k={pop(t,6.28)} frame="#8fd0f2" lines={[{t:"JERUSALEM TALKS",s:104,c:"#f5f7fa"},{t:"BOARD OF PEACE",s:92,c:"#8fd0f2"}]} /> : null}
@@ -149,20 +149,20 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.93, 29.09)} impacts={[[22.49,0.1],[23.72,0.11],[25.66,0.11],[27.07,0.12]]} /><Lights warm="#ffe0b8" />
   <Jerusalem />
-  <Pillar x={-3.6} h={2.2} color="#a83232" label="90 DAYS" sub="LIBERMAN" />
+  <Pillar x={-2.75} h={2.2} color="#a83232" label="90 DAYS" sub="LIBERMAN" />
   <Pillar x={0} h={3.4} color="#c9a227" label="4 MONTHS" sub="REPORTEDLY" />
-  <Pillar x={3.6} h={5.2} color="#2a4a72" label="18 MONTHS" sub="EISENKOT" />
+  <Pillar x={2.75} h={5.2} color="#2a4a72" label="18 MONTHS" sub="EISENKOT" />
   <Person p={[-1.6,0,-0.9]} h={5.6} look={pm} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:0.4 }} />
-  {t >= 27.07 ? <group position={[2.5,4.3,-2.6]} rotation={[0,0,0.12]}><Sign p={[0,0,0]} s={[5.2,1.4]} text="HAMAS: REJECTED" bg="#a83232" fg="#f5f7fa" size={170} frame="#f5f7fa" /></group> : null}
+  {t >= 27.07 ? <group position={[1.7,4.3,-2.8]} rotation={[0,0,0.12]}><Sign p={[0,0,0]} s={[4.6,1.4]} text="HAMAS: REJECTED" bg="#a83232" fg="#f5f7fa" size={170} frame="#f5f7fa" /></group> : null}
   {t < 23.72 ? <B k={pop(t,22.0)} frame="#8fd0f2" lines={[{t:"PM EISENKOT",s:112,c:"#f5f7fa"},{t:"REPORTEDLY PLANNED...",s:80,c:"#8fd0f2"}]} /> : null}
   {t >= 23.72 && t < 27.07 ? <B k={pop(t,23.72)} frame="#ffd36a" lines={[{t:"4 MONTHS vs 18",s:116,c:"#ffd36a"},{t:"THREE CLOCKS, ONE WAR",s:76,c:"#f5f7fa"}]} /> : null}
   {t >= 27.07 ? <B k={pop(t,27.07)} frame="#e0483e" lines={[{t:"HAMAS REJECTED IT",s:100,c:"#ff6a4a"},{t:"OUTRIGHT",s:104,c:"#f5f7fa"}]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(29.09, 31.2)} impacts={[[29.09,0.12],[29.91,0.1]]} /><Lights warm="#e8eef7" />
-  <Jerusalem /><Hourglass x={0} z={-4.4} t={t} /><Stars p={[0,12.5,-12]} s={[26,8]} t={t} />
-  <Person p={[-2.9,0,-1.0]} h={5.6} look={minister} f={f} pose={{ mood:"worry", arms:"down", lookX:0.35 }} />
-  <Person p={[2.9,0,-1.0]} h={5.5} look={envoy} f={f} pose={{ mood:"worry", arms:"down", lookX:-0.35 }} />
+  <Jerusalem /><Hourglass x={0} z={-4.4} t={t} />
+  <Person p={[-2.2,0,-1.0]} h={5.6} look={minister} f={f} pose={{ mood:"worry", arms:"down", lookX:0.35 }} />
+  <Person p={[2.2,0,-1.0]} h={5.5} look={envoy} f={f} pose={{ mood:"worry", arms:"down", lookX:-0.35 }} />
   {t < 30.55 ? <B k={pop(t,29.16)} frame="#e0483e" lines={[{t:"90 DAYS",s:140,c:"#ffd36a"},{t:"THEN WHAT?",s:116,c:"#f5f7fa"}]} /> : null}
   {t >= 30.55 ? <group position={[0,6.3,-5.2]}><Sign p={[0,0,0]} s={[8.8,1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
