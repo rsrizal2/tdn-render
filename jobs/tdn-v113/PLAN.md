@@ -18,3 +18,9 @@ US: RUSSIAN SPIES ALLEGEDLY DID IT. Payoff end: question not verdict,
 alleged GRU link unproven, Baric waits with no public answer.
 HQ-30: scale2 conc2 crf13 slow jpeg100 -> local Lanczos crf17 1080x1920.
 Viral predicted 82/100.
+Stills QA: run 50972490833 success, fixes (hook split, board fonts, camera),
+stills v2 run 50973292151 success, contact sheet checked hook/mid/end.
+Render HQ dispatch: run 50973895238, branch prod/premake-1222-tdn113,
+head 2105a6a4833a26c2d3a7386bbaf4c0eeaed1be9f, created 2026-12-22T04:39:19Z.
+After artifact: download, Lanczos downscale 1080x1920 CRF17, verify
+ffprobe/LUFS/black-freeze/still, place MP4 in kit. NOT released.
