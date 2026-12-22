@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:00,970
+Two million chips.
+
+2
+00:00:01,120 --> 00:00:03,220
+Intel reportedly just stole Nvidia's China.
+
+3
+00:00:03,420 --> 00:00:10,850
+Reuters says ByteDance, Alibaba and Tencent committed to over two million Crescent Island chips, potentially worth sixteen to twenty-two billion dollars,
+
+4
+00:00:10,850 --> 00:00:15,420
+at eight to eleven thousand dollars each, under Nvidia's roughly eleven thousand four hundred.
+
+5
+00:00:15,420 --> 00:00:20,210
+Nvidia suspended its China shipments under export scrutiny, and Intel is pitching the cheaper alternative.
+
+6
+00:00:20,210 --> 00:00:21,930
+But there are no firm orders yet,
+
+7
+00:00:21,930 --> 00:00:24,040
+mass production only starts in 2027,
+
+8
+00:00:24,040 --> 00:00:27,080
+and Intel stock still closed down about four percent Tuesday.
+
+9
+00:00:27,330 --> 00:00:29,120
+Intel comeback, or paper deal?
+
+10
+00:00:29,290 --> 00:00:30,460
+Not financial advice.
