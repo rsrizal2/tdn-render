@@ -223,7 +223,7 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 54.65, 55.2, Easing.out(Easing
   <Person p={[5.0, 0, -2.2]} h={4.5} look={analyst} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 58.6 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "ROCKETS BECAME AIRPLANES?", s: 88, c: "#8ae8ff" }, { t: "OR PRICIEST PARTY TRICK?", s: 56, c: "#ff8a9a" }]} /> : null}
-  {brandK > 0.02 ? <group position={[-1.4, 10.3, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[7.4, 0.85]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={68} frame="#7a4a8c" /></group> : null}
+  {brandK > 0.02 ? <group position={[-1.2, 11.9, -4.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[7.4, 0.85]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={68} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 5.23, 12.71, 21.76, 34.67, 42.08, 49.81, 54.42, 60.81];
 export const TdnV117: React.FC = () => {
