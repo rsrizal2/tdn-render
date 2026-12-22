@@ -104,7 +104,7 @@ const PhoneIR = ({ t }: { t: number }) => (<group position={[0, 5.2, -6.0]} rota
   <Ball p={[0.8, 1.2, 0.4]} r={0.85 + Math.sin(t * 6) * 0.1} color="#ffffff" />
   <Glow p={[0.8, 1.2, 0.5]} r={1.9} color="#c9ffd9" o={0.4} />
   <Sign p={[0, -2.35, 0.3]} s={[6.2, 1.15]} text="INFRARED STRIKE VIDEO" bg="#101828" fg="#8affc1" size={64} frame="#101828" />
-  <Sign p={[0, -3.7, 0.3]} s={[6.2, 1.15]} text="\"100% EFFECTIVE\"" bg="#2e0d18" fg="#ffd36a" size={84} frame="#e5233a" />
+  <Sign p={[0, -3.7, 0.3]} s={[6.2, 1.15]} text={'"100% EFFECTIVE"'} bg="#2e0d18" fg="#ffd36a" size={84} frame="#e5233a" />
 </group>);
 /* resort buildings + drone */
 const Resort = ({ x = 0, z = -6.2 }: { x?: number; z?: number }) => (<group position={[x, 0, z]}>
@@ -227,7 +227,7 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 50.8, 51.35, Easing.out(Easing
   <Capital />
   <Person p={[-5.0, 0, -2.0]} h={4.4} look={engineer} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.7], lookX: 0.4 }} />
   <Crowd t={t} />
-  {t < 54.6 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "ONE HIT ≠ MASS PRODUCTION", s: 82, c: "#8ae8ff" }, { t: "EXPERTS URGE CAUTION", s: 58, c: "#ffffff" }]} /> : null}
+  {t < 54.6 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "ONE HIT IS NOT MASS PRODUCTION", s: 82, c: "#8ae8ff" }, { t: "EXPERTS URGE CAUTION", s: 58, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#e5233a" lines={[{ t: "NEXT: THE FP-9", s: 112, c: "#ff8a9a" }, { t: "CLAIMED TO REACH MOSCOW", s: 60, c: "#ffffff" }]} /> : null}
 </>); };
 const S9 = ({ t, f }: Ctx) => { const bK = seg(t, 58.9, 59.45, Easing.out(Easing.back(1.7))); const brandK = seg(t, 62.5, 63.05, Easing.out(Easing.back(1.7))); return (<>
