@@ -1,0 +1,407 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "hundred",
+  "start": 0.21,
+  "end": 0.45
+ },
+ {
+  "word": "thirty-one",
+  "start": 0.45,
+  "end": 0.88
+ },
+ {
+  "word": "to",
+  "start": 0.88,
+  "end": 0.97
+ },
+ {
+  "word": "zero",
+  "start": 0.97,
+  "end": 1.32
+ },
+ {
+  "word": "Congress",
+  "start": 1.32,
+  "end": 1.77
+ },
+ {
+  "word": "just",
+  "start": 1.77,
+  "end": 2.11
+ },
+ {
+  "word": "hit",
+  "start": 2.11,
+  "end": 2.3
+ },
+ {
+  "word": "Nvidia",
+  "start": 2.3,
+  "end": 2.77
+ },
+ {
+  "word": "and",
+  "start": 2.77,
+  "end": 3.04
+ },
+ {
+  "word": "AMD",
+  "start": 3.04,
+  "end": 3.52
+ },
+ {
+  "word": "The",
+  "start": 3.52,
+  "end": 3.68
+ },
+ {
+  "word": "House",
+  "start": 3.68,
+  "end": 3.86
+ },
+ {
+  "word": "passed",
+  "start": 3.86,
+  "end": 4.16
+ },
+ {
+  "word": "sweeping",
+  "start": 4.16,
+  "end": 4.8
+ },
+ {
+  "word": "chip",
+  "start": 4.8,
+  "end": 5.06
+ },
+ {
+  "word": "export",
+  "start": 5.06,
+  "end": 5.43
+ },
+ {
+  "word": "curbs",
+  "start": 5.43,
+  "end": 5.73
+ },
+ {
+  "word": "Monday",
+  "start": 5.73,
+  "end": 5.96
+ },
+ {
+  "word": "night",
+  "start": 5.96,
+  "end": 6.3
+ },
+ {
+  "word": "after",
+  "start": 6.3,
+  "end": 6.55
+ },
+ {
+  "word": "the",
+  "start": 6.55,
+  "end": 6.62
+ },
+ {
+  "word": "Senate",
+  "start": 6.62,
+  "end": 6.91
+ },
+ {
+  "word": "agreed",
+  "start": 6.91,
+  "end": 7.18
+ },
+ {
+  "word": "unanimously",
+  "start": 7.18,
+  "end": 7.96
+ },
+ {
+  "word": "By",
+  "start": 7.96,
+  "end": 8.08
+ },
+ {
+  "word": "Tuesday",
+  "start": 8.08,
+  "end": 8.45
+ },
+ {
+  "word": "midday",
+  "start": 8.45,
+  "end": 8.95
+ },
+ {
+  "word": "AMD",
+  "start": 9.09,
+  "end": 9.41
+ },
+ {
+  "word": "was",
+  "start": 9.41,
+  "end": 9.56
+ },
+ {
+  "word": "down",
+  "start": 9.56,
+  "end": 9.78
+ },
+ {
+  "word": "about",
+  "start": 9.78,
+  "end": 10.18
+ },
+ {
+  "word": "seven",
+  "start": 10.18,
+  "end": 10.56
+ },
+ {
+  "word": "percent",
+  "start": 10.56,
+  "end": 11.13
+ },
+ {
+  "word": "Nvidia",
+  "start": 11.13,
+  "end": 11.48
+ },
+ {
+  "word": "over",
+  "start": 11.48,
+  "end": 11.7
+ },
+ {
+  "word": "four",
+  "start": 11.7,
+  "end": 12.15
+ },
+ {
+  "word": "and",
+  "start": 12.15,
+  "end": 12.37
+ },
+ {
+  "word": "the",
+  "start": 12.37,
+  "end": 12.43
+ },
+ {
+  "word": "Nasdaq",
+  "start": 12.43,
+  "end": 12.85
+ },
+ {
+  "word": "one",
+  "start": 12.85,
+  "end": 13.07
+ },
+ {
+  "word": "point",
+  "start": 13.07,
+  "end": 13.28
+ },
+ {
+  "word": "four",
+  "start": 13.28,
+  "end": 13.56
+ },
+ {
+  "word": "The",
+  "start": 13.73,
+  "end": 13.8
+ },
+ {
+  "word": "bill",
+  "start": 13.8,
+  "end": 14.01
+ },
+ {
+  "word": "would",
+  "start": 14.01,
+  "end": 14.24
+ },
+ {
+  "word": "block",
+  "start": 14.24,
+  "end": 14.65
+ },
+ {
+  "word": "America's",
+  "start": 14.65,
+  "end": 15.1
+ },
+ {
+  "word": "most",
+  "start": 15.1,
+  "end": 15.48
+ },
+ {
+  "word": "advanced",
+  "start": 15.48,
+  "end": 15.9
+ },
+ {
+  "word": "AI",
+  "start": 15.9,
+  "end": 16.15
+ },
+ {
+  "word": "chips",
+  "start": 16.15,
+  "end": 16.43
+ },
+ {
+  "word": "from",
+  "start": 16.43,
+  "end": 16.56
+ },
+ {
+  "word": "China",
+  "start": 16.56,
+  "end": 17.06
+ },
+ {
+  "word": "and",
+  "start": 17.06,
+  "end": 17.33
+ },
+ {
+  "word": "other",
+  "start": 17.33,
+  "end": 17.53
+ },
+ {
+  "word": "adversaries",
+  "start": 17.53,
+  "end": 18.15
+ },
+ {
+  "word": "and",
+  "start": 18.15,
+  "end": 18.51
+ },
+ {
+  "word": "license",
+  "start": 18.51,
+  "end": 18.86
+ },
+ {
+  "word": "weaker",
+  "start": 18.86,
+  "end": 19.2
+ },
+ {
+  "word": "ones",
+  "start": 19.2,
+  "end": 19.56
+ },
+ {
+  "word": "But",
+  "start": 19.56,
+  "end": 19.8
+ },
+ {
+  "word": "it",
+  "start": 19.8,
+  "end": 19.86
+ },
+ {
+  "word": "is",
+  "start": 19.86,
+  "end": 20.11
+ },
+ {
+  "word": "not",
+  "start": 20.11,
+  "end": 20.52
+ },
+ {
+  "word": "law",
+  "start": 20.52,
+  "end": 20.76
+ },
+ {
+  "word": "yet",
+  "start": 20.76,
+  "end": 21.18
+ },
+ {
+  "word": "It",
+  "start": 21.18,
+  "end": 21.27
+ },
+ {
+  "word": "now",
+  "start": 21.27,
+  "end": 21.46
+ },
+ {
+  "word": "waits",
+  "start": 21.46,
+  "end": 21.69
+ },
+ {
+  "word": "for",
+  "start": 21.69,
+  "end": 21.87
+ },
+ {
+  "word": "President",
+  "start": 21.87,
+  "end": 22.26
+ },
+ {
+  "word": "Trump's",
+  "start": 22.26,
+  "end": 22.5
+ },
+ {
+  "word": "signature",
+  "start": 22.5,
+  "end": 22.86
+ },
+ {
+  "word": "Chip",
+  "start": 23.06,
+  "end": 23.3
+ },
+ {
+  "word": "panic",
+  "start": 23.3,
+  "end": 23.71
+ },
+ {
+  "word": "or",
+  "start": 23.71,
+  "end": 24.08
+ },
+ {
+  "word": "overreaction",
+  "start": 24.08,
+  "end": 24.82
+ },
+ {
+  "word": "Not",
+  "start": 24.95,
+  "end": 25.35
+ },
+ {
+  "word": "financial",
+  "start": 25.35,
+  "end": 25.78
+ },
+ {
+  "word": "advice",
+  "start": 25.78,
+  "end": 26.27
+ }
+]
