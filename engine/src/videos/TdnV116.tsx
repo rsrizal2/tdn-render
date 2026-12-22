@@ -156,7 +156,7 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 7.2, 7.75, Easing.out(Easing.b
   <Person p={[-5.0, 0, -2.0]} h={4.4} look={leader} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4 }} />
   <Person p={[5.0, 0, -2.0]} h={4.4} look={analyst} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.3, lookX: -0.4 }} />
   <Crowd t={t} />
-  {t < 13.2 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "TUESDAY: THE VIDEO DROPS", s: 82, c: "#8ae8ff" }, { t: "FP-7 VS RUSSIAN TARGET", s: 60, c: "#ffffff" }]} /> : null}
+  {t < 13.2 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "TUESDAY: THE VIDEO DROPS", s: 82, c: "#8ae8ff" }, { t: "FP-7 VS RUSSIAN TARGET", s: 46, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0d1b3e" frame="#2fd46a" lines={[{ t: "\"SUCCESSFULLY.\"", s: 112, c: "#8affc1" }, { t: "ONE WORD FROM ZELENSKY", s: 58, c: "#ffffff" }]} /> : null}
 </>); };
 const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 16.45, 17.0, Easing.out(Easing.back(1.7))); const sK = seg(t, 19.9, 20.45, Easing.out(Easing.back(1.7))); return (<>
@@ -181,7 +181,7 @@ const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 23.05, 23.6, Easing.out(Easing
   <Missile t={t} x={-3.9} y={4.9} z={-4.2} sc={0.55} />
   <Person p={[4.8, 0, -2.0]} h={4.4} look={engineer} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
-  <TopBoard k={bK} bg="#0b2a30" frame="#25f4ee" lines={[{ t: "BUILT BY FIRE POINT", s: 94, c: "#8ae8ff" }, { t: "PRIVATE FIRM, BORN OF INVASION", s: 52, c: "#ffffff" }]} />
+  <TopBoard k={bK} bg="#0b2a30" frame="#25f4ee" lines={[{ t: "BUILT BY FIRE POINT", s: 94, c: "#8ae8ff" }, { t: "PRIVATE FIRM, BORN OF INVASION", s: 42, c: "#ffffff" }]} />
 </>); };
 const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 29.25, 29.8, Easing.out(Easing.back(1.7))); const sK = seg(t, 32.3, 32.85, Easing.out(Easing.back(1.7))); const arc = seg(t, 29.6, 33.6); return (<>
   <Cam t={t} keys={camB(29.05, 34.31)} impacts={[[29.7, 0.09], [33.8, 0.1]]} /><Lights warm="#ffe9f2" />
@@ -239,7 +239,7 @@ const S9 = ({ t, f }: Ctx) => { const bK = seg(t, 58.9, 59.45, Easing.out(Easing
   <Person p={[5.0, 0, -2.2]} h={4.5} look={analyst} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 62.5 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "TURNING POINT?", s: 108, c: "#8ae8ff" }, { t: "OR ONE CLAIM AWAITING PROOF?", s: 60, c: "#ff8a9a" }]} /> : null}
-  {brandK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[7.4, 0.85]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={68} frame="#7a4a8c" /></group> : null}
+  {brandK > 0.02 ? <group position={[-1.4, 10.3, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[7.4, 0.85]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={68} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 7.02, 16.24, 22.83, 29.05, 34.31, 44.88, 50.55, 58.66, 63.73];
 export const TdnV116: React.FC = () => {
