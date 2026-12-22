@@ -49,8 +49,8 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 const Stadium = ({ glow, confetti = false, t = 0 }: { glow: string; confetti?: boolean; t?: number }) => (<>
   <Floor kind="tile" a="#1e7a3a" b="#176331" unit={4.6} w={64} d={54} />
   {/* pitch stripes + centre circle markings */}
-  {[-9,-4.5,0,4.5,9].map(x=><Box key={x} p={[x,0.06,-2]} s={[2.2,0.08,16]} color="#f5f7fa" line={0}/>)}
-  <Box p={[0,0.07,3.4]} s={[18,0.08,0.35]} color="#ffffff" line={0}/>
+  {[-7.2,-2.4,2.4,7.2].map(x=><Box key={x} p={[x,0.05,-2]} s={[2.4,0.06,18]} color="#2a9a4c" line={0}/>)}
+  <Box p={[0,0.07,3.4]} s={[18,0.08,0.3]} color="#ffffff" line={0}/>
   {/* steep stands: three tiers with crowd dots + blue/yellow bands */}
   {[0,1,2].map(i=><group key={i}>
     <Box p={[0,3.4+i*2.6,-13-i*1.6]} s={[30,2.5,1.2]} color={["#123a7a","#0e2f66","#123a7a"][i]} line={2}/>
@@ -98,8 +98,8 @@ const camMove = (a:number,b:number,x0=-2.2,x1=2.2):Key[]=>[
   {t:b,pos:[x1,5.1,15.6],look:[0,4.6,-5],fov:59},
 ];
 const Pair = ({f, mood="joy"}:{f:number; mood?:string})=>(<>
-  <Person p={[-4.1,0,0.5]} h={3.9} look={messi} f={f} pose={{mood,arms:"point",armK:0.85,armR:[0.9,0.6],lookX:0.5}}/>
-  <Person p={[4.1,0,0.5]} h={3.9} look={tevez} f={f} pose={{mood,arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
+  <Person p={[-3.5,0,0.5]} h={4.15} look={messi} f={f} pose={{mood,arms:"point",armK:0.85,armR:[0.9,0.6],lookX:0.5}}/>
+  <Person p={[3.5,0,0.5]} h={4.15} look={tevez} f={f} pose={{mood,arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
 </>);
 /* S1 0-7.03 HOOK 7-5 stadium hero, ball centre, Messi/Tevez flanking */
 const S1=({t,f}:Ctx)=>{const bK=seg(t,0,0.35,Easing.out(Easing.back(1.7)));const sK=seg(t,4.6,5.15,Easing.out(Easing.back(1.7)));return(<>
@@ -113,9 +113,9 @@ const S1=({t,f}:Ctx)=>{const bK=seg(t,0,0.35,Easing.out(Easing.back(1.7)));const
 const S2=({t,f}:Ctx)=>{const bK=seg(t,7.25,7.8,Easing.out(Easing.back(1.7)));const sK=seg(t,10.6,11.15,Easing.out(Easing.back(1.7)));return(<>
   <Cam t={t} keys={camMove(7.03,13.59,2.2,-2.2)} impacts={[[7.45,0.08],[10.8,0.08]]}/><Lights warm="#c9d9ff"/>
   <Stadium glow="#8ae8ff" confetti t={t}/>
-  <Person p={[-4.6,0,0.5]} h={3.9} look={legend} f={f} pose={{mood:"joy",arms:"point",armK:0.8,armR:[0.9,0.5],lookX:0.5}}/>
+  <Person p={[-3.8,0,0.5]} h={3.9} look={legend} f={f} pose={{mood:"joy",arms:"point",armK:0.8,armR:[0.9,0.5],lookX:0.5}}/>
   <Person p={[0,0,0.2]} h={4.15} look={tevez} f={f} pose={{mood:"joy",arms:"point",armK:0.9,armR:[0.4,1],lookX:0}}/>
-  <Person p={[4.6,0,0.5]} h={3.9} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.8,armR:[-0.9,0.5],lookX:-0.5}}/>
+  <Person p={[3.8,0,0.5]} h={3.9} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.8,armR:[-0.9,0.5],lookX:-0.5}}/>
   <BigBall p={[0,0.85,2.6]} r={0.85} spin={t*0.5}/>
   <group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0d1b3e" frame="#8ae8ff" lines={[{t:"ADIOS APACHE",s:96,c:"#ffd36a"},{t:"TEVEZ'S GOODBYE MATCH",s:58,c:"#ffffff"}]}/></group>
@@ -126,8 +126,8 @@ const S3=({t,f}:Ctx)=>{const bK=seg(t,13.8,14.35,Easing.out(Easing.back(1.7)));
   const arc=clamp((t-16.6)/1.1);const bx=lerp(-3.4,0.6,arc),by=2.2+Math.sin(arc*Math.PI)*3.4-arc*0.6;return(<>
   <Cam t={t} keys={camMove(13.59,19.77)} impacts={[[14,0.09],[17.7,0.09]]}/><Lights warm="#ffe9c9"/>
   <Stadium glow="#8ae8ff"/>
-  <Person p={[-4.1,0,0.5]} h={4.0} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.9,armR:[0.9,0.8],lookX:0.5}}/>
-  <Person p={[4.3,0,0.5]} h={3.9} look={keeper} f={f} pose={{mood:"worry",arms:"point",armK:0.85,armR:[-0.9,0.7],lookX:-0.5,nerv:0.3}}/>
+  <Person p={[-3.5,0,0.5]} h={4.2} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.9,armR:[0.9,0.8],lookX:0.5}}/>
+  <Person p={[3.6,0,0.5]} h={4.1} look={keeper} f={f} pose={{mood:"worry",arms:"point",armK:0.85,armR:[-0.9,0.7],lookX:-0.5,nerv:0.3}}/>
   <BigBall p={[bx,by,-3.4]} r={1.15} spin={t*1.4}/>
   {["1","2","3"].map((n,i)=><group key={n} position={[-3.4+i*3.4,7.6,-6.4]}>
     <Sign p={[0,0,0]} s={[1.7,1.7]} text={n} bg={t>15+i*1.1?"#8ae8ff":"#3a4a6e"} fg="#101828" size={150} frame="#101828"/></group>)}
@@ -139,8 +139,8 @@ const S4=({t,f}:Ctx)=>{const bK=seg(t,20,20.55,Easing.out(Easing.back(1.7)));
   const arc=clamp((t-20.6)/1.6);const bx=lerp(-3.6,1.2,arc),by=1.6+Math.sin(arc*Math.PI)*4.2;return(<>
   <Cam t={t} keys={camMove(19.77,25.18,2.2,-2.2)} impacts={[[20.2,0.09]]}/><Lights warm="#ffd9d9"/>
   <Stadium glow="#e5233a"/>
-  <Person p={[-4.1,0,0.5]} h={3.95} look={legend} f={f} pose={{mood:"joy",arms:"point",armK:0.9,armR:[0.9,0.7],lookX:0.5}}/>
-  <Person p={[4.3,0,0.5]} h={3.9} look={keeper} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5,nerv:0.3}}/>
+  <Person p={[-3.5,0,0.5]} h={4.15} look={legend} f={f} pose={{mood:"joy",arms:"point",armK:0.9,armR:[0.9,0.7],lookX:0.5}}/>
+  <Person p={[3.6,0,0.5]} h={4.1} look={keeper} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5,nerv:0.3}}/>
   <BigBall p={[bx,by,-3.6]} r={1.05} spin={t*1.2}/>
   <group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#2e0d14" frame="#ff8a9a" lines={[{t:"GIGGS CHIPS IN TOO",s:74,c:"#ff8a9a"},{t:"EVRA WITH THE ASSIST",s:60,c:"#ffffff"}]}/></group>
@@ -157,8 +157,8 @@ const S5=({t,f}:Ctx)=>{const bK=seg(t,25.4,25.95,Easing.out(Easing.back(1.7)));c
     <group position={[2.9,1.9,0]} rotation={[0,0,-0.6]}><Box p={[0,0,0]} s={[1.9,1.5,0.5]} color="#8ae8ff" line={3}/></group>
     <Sign p={[0,0.1,0.45]} s={[3.2,3.2]} text="10" bg="#8ae8ff" fg="#0d1b3e" size={300} frame="#8ae8ff"/>
   </group>
-  <Person p={[-4.4,0,0.5]} h={3.95} look={tevez} f={f} pose={{mood:"joy",arms:"point",armK:0.9,armR:[0.9,0.7],lookX:0.5}}/>
-  <Person p={[4.4,0,0.5]} h={3.95} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
+  <Person p={[-3.7,0,0.5]} h={4.15} look={tevez} f={f} pose={{mood:"joy",arms:"point",armK:0.9,armR:[0.9,0.7],lookX:0.5}}/>
+  <Person p={[3.7,0,0.5]} h={4.15} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
   <group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#ffd36a" lines={[{t:"TEVEZ SCORES EARLY",s:72,c:"#ffd36a"},{t:"THEN MARADONA'S NO. 10",s:64,c:"#8ae8ff"}]}/></group>
 </>);};
@@ -169,40 +169,40 @@ const S6=({t,f}:Ctx)=>{const bK=seg(t,30.7,31.25,Easing.out(Easing.back(1.7)));
   <Stadium glow="#25f4ee"/>
   <Box p={[0,0.09,1.2]} s={[1.1,0.1,1.1]} color="#ffffff" line={0}/>
   <BigBall p={[0,0.95,1.2]} r={0.95} spin={t*0.6}/>
-  <Person p={[-4.2,0,0.5]} h={3.95} look={legend} f={f} pose={{mood:att<3?"worry":"joy",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
-  <Person p={[3.6,0,-4.6]} h={4.3} look={keeper} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[-0.7,0.6],lookX:-0.4}}/>
+  <Person p={[-3.5,0,0.5]} h={4.15} look={legend} f={f} pose={{mood:att<3?"worry":"joy",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
+  <Person p={[2.9,0,-4.4]} h={4.5} look={keeper} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[-0.7,0.6],lookX:-0.4}}/>
   {["1","2","3"].map((n,i)=><group key={n} position={[-3.2+i*3.2,8.4,-6.4]}>
     <Sign p={[0,0,0]} s={[1.8,1.8]} text={n} bg={att>i?(i<2?"#ff8a9a":"#8affc1"):"#3a4a6e"} fg="#101828" size={150} frame="#101828"/></group>)}
   <group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b2a30" frame="#25f4ee" lines={[{t:"PALERMO PENALTY:",s:72,c:"#8ae8ff"},{t:"THREE TRIES VS BUFFON",s:64,c:"#ffffff"}]}/></group>
 </>);};
 /* S7 36.75-48.96 Tevez +3 = four; twelve goals, 7-5 scoresheet */
-const S7=({t,f}:Ctx)=>{const bK=seg(t,37,37.55,Easing.out(Easing.back(1.7)));const sK=seg(t,43.1,43.65,Easing.out(Easing.back(1.7)));return(<>
+const S7=({t,f}:Ctx)=>{const bK=seg(t,37,37.55,Easing.out(Easing.back(1.7)));const sK=seg(t,42.95,43.5,Easing.out(Easing.back(1.7)));return(<>
   <Cam t={t} keys={camMove(36.75,48.96)} impacts={[[37.2,0.1],[43.3,0.1]]}/><Lights warm="#ffe9c9"/>
   <Stadium glow="#ffd36a" confetti t={t}/>
   <Person p={[0,0,0.2]} h={4.2} look={tevez} f={f} pose={{mood:"joy",arms:"point",armK:0.95,armR:[0.4,1],lookX:0}}/>
-  <Person p={[-4.6,0,0.5]} h={3.9} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.85,armR:[0.9,0.6],lookX:0.5}}/>
-  <Person p={[4.6,0,0.5]} h={3.9} look={legend} f={f} pose={{mood:"joy",arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
+  <Person p={[-3.8,0,0.5]} h={3.9} look={messi} f={f} pose={{mood:"joy",arms:"point",armK:0.85,armR:[0.9,0.6],lookX:0.5}}/>
+  <Person p={[3.8,0,0.5]} h={3.9} look={legend} f={f} pose={{mood:"joy",arms:"point",armK:0.85,armR:[-0.9,0.6],lookX:-0.5}}/>
   <BigBall p={[0,1.0,2.9]} r={1.0} spin={t*0.8}/>
   {["1","2","3","4"].map((n,i)=><group key={n} position={[-4.8+i*3.2,8.2,-6.4]}>
     <Sign p={[0,0,0]} s={[1.8,1.8]} text={n} bg={t>38.6+i*1.1?"#ffd36a":"#3a4a6e"} fg="#101828" size={150} frame="#101828"/></group>)}
-  {t<43.1?<group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+  {t<43.35?<group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#2e2408" frame="#ffd36a" lines={[{t:"TEVEZ ADDS THREE MORE",s:68,c:"#ffd36a"},{t:"FOUR IN HIS FAREWELL",s:68,c:"#ffffff"}]}/></group>:null}
   {sK>0.02?<group position={[0,13.1,-9]} scale={[sK,sK,1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#ffd36a" lines={[{t:"TWELVE GOALS — 7-5",s:80,c:"#ffd36a"},{t:"HAT-TRICK + FOUR, ONE SHEET",s:52,c:"#8ae8ff"}]}/></group>:null}
 </>);};
 /* S8 48.96-64.11 payoff: no trophy, memory, A/B + brand */
-const S8=({t,f}:Ctx)=>{const bK=seg(t,49.2,49.75,Easing.out(Easing.back(1.7)));const mK=seg(t,55,55.55,Easing.out(Easing.back(1.7)));
-  const qK=seg(t,59.2,59.75,Easing.out(Easing.back(1.7)));const brandK=seg(t,62.9,63.45,Easing.out(Easing.back(1.7)));return(<>
+const S8=({t,f}:Ctx)=>{const bK=seg(t,49.2,49.75,Easing.out(Easing.back(1.7)));const mK=seg(t,54.8,55.35,Easing.out(Easing.back(1.7)));
+  const qK=seg(t,59.0,59.55,Easing.out(Easing.back(1.7)));const brandK=seg(t,62.7,63.25,Easing.out(Easing.back(1.7)));return(<>
   <Cam t={t} keys={camMove(48.96,64.11,2.2,-2.2)} impacts={[[49.4,0.09],[59.4,0.1]]}/><Lights warm="#ffe9c9"/>
   <Stadium glow="#ffd36a" confetti t={t}/><BigBall p={[0,1.9,-3.2]} r={1.5} spin={t*0.6}/><Pair f={f}/>
-  {t<55?<group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
+  {t<55.2?<group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#8ae8ff" lines={[{t:"NO TROPHY. NO RECORD.",s:70,c:"#8ae8ff"},{t:"JUST A GOAL FESTIVAL",s:70,c:"#ffd36a"}]}/></group>:null}
-  {mK>0.02&&t<59.2?<group position={[0,13.1,-9]} scale={[mK,mK,1]}>
+  {mK>0.02&&t<59.45?<group position={[0,13.1,-9]} scale={[mK,mK,1]}>
     <Board p={[0,0,0]} w={11.6} bg="#1c1030" frame="#c99aff" lines={[{t:"EVERY GOAL, A MEMORY",s:72,c:"#c99aff"},{t:"HANDED BACK TO THE FANS",s:58,c:"#ffffff"}]}/></group>:null}
-  {qK>0.02&&t<62.9?<group position={[0,13.1,-9]} scale={[qK,qK,1]}>
+  {qK>0.02&&t<63.1?<group position={[0,13.1,-9]} scale={[qK,qK,1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#ffd36a" lines={[{t:"WHO OWNED THE NIGHT?",s:70,c:"#ffffff"},{t:"MESSI 3  OR  TEVEZ 4?",s:74,c:"#ffd36a"}]}/></group>:null}
-  {brandK>0.02?<group position={[0,10.4,-8.6]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c"/></group>:null}
+  {brandK>0.02?<group position={[0,10.4,-8.6]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[10.2,1.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c"/></group>:null}
 </>);};
 const CUTS=[0,7.03,13.59,19.77,25.18,30.49,36.75,48.96,64.11];
 export const TdnV112: React.FC = () => {
