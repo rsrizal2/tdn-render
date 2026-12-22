@@ -150,7 +150,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Archive />
   <Doc p={[0, 3.8 + Math.sin(t * 1.6) * 0.14, -3.8]} t={t} s={0.88} stamp="NO FINDINGS" />
   <Person p={[-3.0, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
-  <Person p={[-3.0, 0, -1.4]} h={5.2} look={aide} f={f} pose={{ mood: "shock", arms: "shrug", lookX: -0.4 }} />
+  <Person p={[3.0, 0, -1.4]} h={5.2} look={aide} f={f} pose={{ mood: "shock", arms: "shrug", lookX: -0.4 }} />
   {t < 13.97 ? <B k={pop(t, 13.18)} frame="#e0483e" lines={[{ t: "NO FINDINGS.", s: 128, c: "#ff6a4a" }]} /> : null}
   {t >= 13.97 && t < 14.77 ? <B k={pop(t, 13.97)} frame="#e0483e" lines={[{ t: "NO AUTHOR.", s: 128, c: "#ff6a4a" }]} /> : null}
   {t >= 14.77 ? <B k={pop(t, 14.77)} frame="#ffd36a" lines={[{ t: "NO RELEASE DATE.", s: 112, c: "#ffd36a" }]} /> : null}
@@ -177,7 +177,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Archive /><Stars p={[0, 12.5, -12]} s={[26, 8]} t={t} />
   <Doc p={[0, 4.0 + Math.sin(t * 1.6) * 0.15, -3.7]} t={t} s={0.85} />
   <Person p={[-3.0, 0, -1.4]} h={5.2} look={prez} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
-  <Person p={[-3.0, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: -0.4 }} />
+  <Person p={[3.0, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 28.9 ? <B k={pop(t, 26.48)} frame="#ffd36a" lines={[{ t: "PROOF COMING?", s: 104, c: "#ffd36a" }, { t: "OR A SECRET, NO RECEIPTS?", s: 72, c: "#ff6a4a" }]} /> : null}
   {t >= 28.95 ? <group position={[0, 8.1, -4.4]} scale={[Math.min(pop(t, 28.95), 1), Math.min(pop(t, 28.95), 1), 1]}><Sign p={[0, 0, 0]} s={[6.0, 1.35]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
