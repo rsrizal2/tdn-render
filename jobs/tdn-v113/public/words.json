@@ -1,0 +1,977 @@
+[
+ {
+  "word": "More",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "than",
+  "start": 0.3,
+  "end": 0.59
+ },
+ {
+  "word": "seventeen",
+  "start": 0.59,
+  "end": 1.22
+ },
+ {
+  "word": "hundred",
+  "start": 1.22,
+  "end": 1.46
+ },
+ {
+  "word": "injured",
+  "start": 1.46,
+  "end": 1.82
+ },
+ {
+  "word": "At",
+  "start": 1.82,
+  "end": 1.99
+ },
+ {
+  "word": "least",
+  "start": 1.99,
+  "end": 2.27
+ },
+ {
+  "word": "sixteen",
+  "start": 2.27,
+  "end": 2.88
+ },
+ {
+  "word": "dead",
+  "start": 2.88,
+  "end": 3.29
+ },
+ {
+  "word": "And",
+  "start": 3.29,
+  "end": 3.45
+ },
+ {
+  "word": "now",
+  "start": 3.45,
+  "end": 3.82
+ },
+ {
+  "word": "US",
+  "start": 3.82,
+  "end": 4.17
+ },
+ {
+  "word": "intelligence",
+  "start": 4.17,
+  "end": 4.7
+ },
+ {
+  "word": "says",
+  "start": 4.7,
+  "end": 5.01
+ },
+ {
+  "word": "Russian",
+  "start": 5.01,
+  "end": 5.45
+ },
+ {
+  "word": "spies",
+  "start": 5.45,
+  "end": 5.98
+ },
+ {
+  "word": "allegedly",
+  "start": 5.98,
+  "end": 6.58
+ },
+ {
+  "word": "blew",
+  "start": 6.58,
+  "end": 6.9
+ },
+ {
+  "word": "up",
+  "start": 6.9,
+  "end": 7.01
+ },
+ {
+  "word": "a",
+  "start": 7.01,
+  "end": 7.05
+ },
+ {
+  "word": "Serbian",
+  "start": 7.05,
+  "end": 7.55
+ },
+ {
+  "word": "explosives",
+  "start": 7.55,
+  "end": 8.1
+ },
+ {
+  "word": "factory",
+  "start": 8.1,
+  "end": 8.52
+ },
+ {
+  "word": "The",
+  "start": 8.52,
+  "end": 8.75
+ },
+ {
+  "word": "blast",
+  "start": 8.75,
+  "end": 9.1
+ },
+ {
+  "word": "hit",
+  "start": 9.1,
+  "end": 9.26
+ },
+ {
+  "word": "Prva",
+  "start": 9.26,
+  "end": 9.64
+ },
+ {
+  "word": "Iskra",
+  "start": 9.64,
+  "end": 10.07
+ },
+ {
+  "word": "in",
+  "start": 10.07,
+  "end": 10.34
+ },
+ {
+  "word": "Baric",
+  "start": 10.34,
+  "end": 10.87
+ },
+ {
+  "word": "near",
+  "start": 10.87,
+  "end": 11.13
+ },
+ {
+  "word": "Belgrade",
+  "start": 11.13,
+  "end": 11.74
+ },
+ {
+  "word": "on",
+  "start": 11.74,
+  "end": 11.85
+ },
+ {
+  "word": "December",
+  "start": 11.85,
+  "end": 12.13
+ },
+ {
+  "word": "twelfth",
+  "start": 12.13,
+  "end": 12.67
+ },
+ {
+  "word": "It",
+  "start": 12.67,
+  "end": 12.77
+ },
+ {
+  "word": "is",
+  "start": 12.77,
+  "end": 12.92
+ },
+ {
+  "word": "one",
+  "start": 12.92,
+  "end": 13.06
+ },
+ {
+  "word": "of",
+  "start": 13.06,
+  "end": 13.14
+ },
+ {
+  "word": "Europe's",
+  "start": 13.14,
+  "end": 13.46
+ },
+ {
+  "word": "biggest",
+  "start": 13.46,
+  "end": 14.21
+ },
+ {
+  "word": "TNT",
+  "start": 14.21,
+  "end": 14.71
+ },
+ {
+  "word": "producers",
+  "start": 14.71,
+  "end": 15.28
+ },
+ {
+  "word": "More",
+  "start": 15.42,
+  "end": 15.52
+ },
+ {
+  "word": "than",
+  "start": 15.52,
+  "end": 15.64
+ },
+ {
+  "word": "six",
+  "start": 15.64,
+  "end": 16.07
+ },
+ {
+  "word": "thousand",
+  "start": 16.07,
+  "end": 16.53
+ },
+ {
+  "word": "residents",
+  "start": 16.53,
+  "end": 16.92
+ },
+ {
+  "word": "were",
+  "start": 16.92,
+  "end": 17.04
+ },
+ {
+  "word": "affected",
+  "start": 17.04,
+  "end": 17.42
+ },
+ {
+  "word": "including",
+  "start": 17.42,
+  "end": 17.78
+ },
+ {
+  "word": "forty-three",
+  "start": 17.78,
+  "end": 18.46
+ },
+ {
+  "word": "injured",
+  "start": 18.46,
+  "end": 18.74
+ },
+ {
+  "word": "children",
+  "start": 18.74,
+  "end": 19.2
+ },
+ {
+  "word": "in",
+  "start": 19.35,
+  "end": 19.46
+ },
+ {
+  "word": "a",
+  "start": 19.46,
+  "end": 19.5
+ },
+ {
+  "word": "disaster",
+  "start": 19.5,
+  "end": 20.03
+ },
+ {
+  "word": "Serbia",
+  "start": 20.03,
+  "end": 20.48
+ },
+ {
+  "word": "still",
+  "start": 20.48,
+  "end": 21.04
+ },
+ {
+  "word": "has",
+  "start": 21.04,
+  "end": 21.21
+ },
+ {
+  "word": "not",
+  "start": 21.21,
+  "end": 21.53
+ },
+ {
+  "word": "explained",
+  "start": 21.53,
+  "end": 22.26
+ },
+ {
+  "word": "A",
+  "start": 22.26,
+  "end": 22.33
+ },
+ {
+  "word": "US",
+  "start": 22.33,
+  "end": 22.6
+ },
+ {
+  "word": "intelligence",
+  "start": 22.6,
+  "end": 23.07
+ },
+ {
+  "word": "official",
+  "start": 23.07,
+  "end": 23.43
+ },
+ {
+  "word": "says",
+  "start": 23.43,
+  "end": 23.86
+ },
+ {
+  "word": "a",
+  "start": 23.86,
+  "end": 23.93
+ },
+ {
+  "word": "preliminary",
+  "start": 23.93,
+  "end": 24.61
+ },
+ {
+  "word": "assessment",
+  "start": 24.61,
+  "end": 25.06
+ },
+ {
+  "word": "points",
+  "start": 25.06,
+  "end": 25.33
+ },
+ {
+  "word": "to",
+  "start": 25.33,
+  "end": 25.48
+ },
+ {
+  "word": "Russia's",
+  "start": 25.48,
+  "end": 25.92
+ },
+ {
+  "word": "GRU",
+  "start": 25.92,
+  "end": 26.64
+ },
+ {
+  "word": "military",
+  "start": 26.64,
+  "end": 27.18
+ },
+ {
+  "word": "intelligence",
+  "start": 27.18,
+  "end": 27.7
+ },
+ {
+  "word": "service",
+  "start": 27.7,
+  "end": 28.08
+ },
+ {
+  "word": "allegedly",
+  "start": 28.23,
+  "end": 28.78
+ },
+ {
+  "word": "behind",
+  "start": 28.78,
+  "end": 29.18
+ },
+ {
+  "word": "the",
+  "start": 29.18,
+  "end": 29.26
+ },
+ {
+  "word": "explosion",
+  "start": 29.26,
+  "end": 29.98
+ },
+ {
+  "word": "That",
+  "start": 29.98,
+  "end": 30.21
+ },
+ {
+  "word": "assessment",
+  "start": 30.21,
+  "end": 30.64
+ },
+ {
+  "word": "was",
+  "start": 30.64,
+  "end": 30.84
+ },
+ {
+  "word": "shared",
+  "start": 30.84,
+  "end": 31.15
+ },
+ {
+  "word": "with",
+  "start": 31.15,
+  "end": 31.29
+ },
+ {
+  "word": "European",
+  "start": 31.29,
+  "end": 31.71
+ },
+ {
+  "word": "allies",
+  "start": 31.71,
+  "end": 32.2
+ },
+ {
+  "word": "But",
+  "start": 32.2,
+  "end": 32.6
+ },
+ {
+  "word": "preliminary",
+  "start": 32.6,
+  "end": 33.41
+ },
+ {
+  "word": "matters",
+  "start": 33.41,
+  "end": 33.9
+ },
+ {
+  "word": "the",
+  "start": 34.01,
+  "end": 34.12
+ },
+ {
+  "word": "evidence",
+  "start": 34.12,
+  "end": 34.43
+ },
+ {
+  "word": "has",
+  "start": 34.43,
+  "end": 34.58
+ },
+ {
+  "word": "not",
+  "start": 34.58,
+  "end": 34.94
+ },
+ {
+  "word": "been",
+  "start": 34.94,
+  "end": 35.06
+ },
+ {
+  "word": "made",
+  "start": 35.06,
+  "end": 35.25
+ },
+ {
+  "word": "public",
+  "start": 35.25,
+  "end": 35.67
+ },
+ {
+  "word": "and",
+  "start": 35.67,
+  "end": 36.05
+ },
+ {
+  "word": "no",
+  "start": 36.05,
+  "end": 36.29
+ },
+ {
+  "word": "proof",
+  "start": 36.29,
+  "end": 36.58
+ },
+ {
+  "word": "has",
+  "start": 36.58,
+  "end": 36.72
+ },
+ {
+  "word": "been",
+  "start": 36.72,
+  "end": 36.84
+ },
+ {
+  "word": "shown",
+  "start": 36.84,
+  "end": 37.17
+ },
+ {
+  "word": "Serbia",
+  "start": 37.37,
+  "end": 37.74
+ },
+ {
+  "word": "has",
+  "start": 37.74,
+  "end": 37.92
+ },
+ {
+  "word": "not",
+  "start": 37.92,
+  "end": 38.33
+ },
+ {
+  "word": "announced",
+  "start": 38.33,
+  "end": 38.64
+ },
+ {
+  "word": "a",
+  "start": 38.64,
+  "end": 38.68
+ },
+ {
+  "word": "cause",
+  "start": 38.68,
+  "end": 39.07
+ },
+ {
+  "word": "Its",
+  "start": 39.21,
+  "end": 39.42
+ },
+ {
+  "word": "organized",
+  "start": 39.42,
+  "end": 39.85
+ },
+ {
+  "word": "crime",
+  "start": 39.85,
+  "end": 40.15
+ },
+ {
+  "word": "prosecutor",
+  "start": 40.15,
+  "end": 40.68
+ },
+ {
+  "word": "is",
+  "start": 40.68,
+  "end": 40.77
+ },
+ {
+  "word": "investigating",
+  "start": 40.77,
+  "end": 41.45
+ },
+ {
+  "word": "and",
+  "start": 41.45,
+  "end": 41.82
+ },
+ {
+  "word": "officials",
+  "start": 41.82,
+  "end": 42.18
+ },
+ {
+  "word": "say",
+  "start": 42.18,
+  "end": 42.36
+ },
+ {
+  "word": "sabotage",
+  "start": 42.36,
+  "end": 43.0
+ },
+ {
+  "word": "has",
+  "start": 43.0,
+  "end": 43.15
+ },
+ {
+  "word": "not",
+  "start": 43.15,
+  "end": 43.73
+ },
+ {
+  "word": "been",
+  "start": 43.73,
+  "end": 43.89
+ },
+ {
+  "word": "ruled",
+  "start": 43.89,
+  "end": 44.2
+ },
+ {
+  "word": "out",
+  "start": 44.2,
+  "end": 44.58
+ },
+ {
+  "word": "That",
+  "start": 44.58,
+  "end": 44.73
+ },
+ {
+  "word": "is",
+  "start": 44.73,
+  "end": 44.86
+ },
+ {
+  "word": "not",
+  "start": 44.86,
+  "end": 45.3
+ },
+ {
+  "word": "confirmation",
+  "start": 45.3,
+  "end": 45.92
+ },
+ {
+  "word": "It",
+  "start": 45.92,
+  "end": 45.99
+ },
+ {
+  "word": "is",
+  "start": 45.99,
+  "end": 46.24
+ },
+ {
+  "word": "an",
+  "start": 46.24,
+  "end": 46.42
+ },
+ {
+  "word": "open",
+  "start": 46.54,
+  "end": 46.83
+ },
+ {
+  "word": "investigation",
+  "start": 46.83,
+  "end": 47.53
+ },
+ {
+  "word": "into",
+  "start": 47.53,
+  "end": 47.78
+ },
+ {
+  "word": "a",
+  "start": 47.78,
+  "end": 47.81
+ },
+ {
+  "word": "blast",
+  "start": 47.81,
+  "end": 48.29
+ },
+ {
+  "word": "that",
+  "start": 48.29,
+  "end": 48.46
+ },
+ {
+  "word": "devastated",
+  "start": 48.46,
+  "end": 49.26
+ },
+ {
+  "word": "a",
+  "start": 49.26,
+  "end": 49.3
+ },
+ {
+  "word": "town",
+  "start": 49.3,
+  "end": 49.66
+ },
+ {
+  "word": "Russia",
+  "start": 49.85,
+  "end": 50.11
+ },
+ {
+  "word": "denies",
+  "start": 50.11,
+  "end": 50.61
+ },
+ {
+  "word": "it",
+  "start": 50.61,
+  "end": 50.72
+ },
+ {
+  "word": "fiercely",
+  "start": 50.72,
+  "end": 51.4
+ },
+ {
+  "word": "calling",
+  "start": 51.4,
+  "end": 51.67
+ },
+ {
+  "word": "the",
+  "start": 51.67,
+  "end": 51.73
+ },
+ {
+  "word": "claim",
+  "start": 51.73,
+  "end": 52.01
+ },
+ {
+  "word": "quote",
+  "start": 52.01,
+  "end": 52.41
+ },
+ {
+  "word": "vile",
+  "start": 52.41,
+  "end": 52.95
+ },
+ {
+  "word": "insinuations",
+  "start": 52.95,
+  "end": 53.88
+ },
+ {
+  "word": "Its",
+  "start": 54.02,
+  "end": 54.16
+ },
+ {
+  "word": "ambassador",
+  "start": 54.16,
+  "end": 54.7
+ },
+ {
+  "word": "called",
+  "start": 54.7,
+  "end": 54.94
+ },
+ {
+  "word": "it",
+  "start": 54.94,
+  "end": 55.04
+ },
+ {
+  "word": "an",
+  "start": 55.04,
+  "end": 55.23
+ },
+ {
+  "word": "quote",
+  "start": 55.23,
+  "end": 55.62
+ },
+ {
+  "word": "absolute",
+  "start": 55.62,
+  "end": 56.27
+ },
+ {
+  "word": "lie",
+  "start": 56.27,
+  "end": 56.81
+ },
+ {
+  "word": "So",
+  "start": 56.96,
+  "end": 57.2
+ },
+ {
+  "word": "the",
+  "start": 57.2,
+  "end": 57.3
+ },
+ {
+  "word": "payoff",
+  "start": 57.3,
+  "end": 57.73
+ },
+ {
+  "word": "is",
+  "start": 57.73,
+  "end": 57.98
+ },
+ {
+  "word": "a",
+  "start": 57.98,
+  "end": 58.02
+ },
+ {
+  "word": "question",
+  "start": 58.02,
+  "end": 58.68
+ },
+ {
+  "word": "not",
+  "start": 58.68,
+  "end": 58.85
+ },
+ {
+  "word": "a",
+  "start": 58.85,
+  "end": 58.88
+ },
+ {
+  "word": "verdict",
+  "start": 58.88,
+  "end": 59.56
+ },
+ {
+  "word": "If",
+  "start": 59.56,
+  "end": 59.71
+ },
+ {
+  "word": "the",
+  "start": 59.71,
+  "end": 59.85
+ },
+ {
+  "word": "alleged",
+  "start": 59.85,
+  "end": 60.37
+ },
+ {
+  "word": "GRU",
+  "start": 60.37,
+  "end": 60.87
+ },
+ {
+  "word": "link",
+  "start": 60.87,
+  "end": 61.09
+ },
+ {
+  "word": "is",
+  "start": 61.09,
+  "end": 61.2
+ },
+ {
+  "word": "proven",
+  "start": 61.2,
+  "end": 61.73
+ },
+ {
+  "word": "this",
+  "start": 61.73,
+  "end": 62.0
+ },
+ {
+  "word": "becomes",
+  "start": 62.0,
+  "end": 62.29
+ },
+ {
+  "word": "sabotage",
+  "start": 62.29,
+  "end": 62.99
+ },
+ {
+  "word": "on",
+  "start": 62.99,
+  "end": 63.09
+ },
+ {
+  "word": "European",
+  "start": 63.09,
+  "end": 63.61
+ },
+ {
+  "word": "soil",
+  "start": 63.61,
+  "end": 64.19
+ },
+ {
+  "word": "Until",
+  "start": 64.19,
+  "end": 64.52
+ },
+ {
+  "word": "then",
+  "start": 64.52,
+  "end": 64.9
+ },
+ {
+  "word": "Baric",
+  "start": 64.9,
+  "end": 65.31
+ },
+ {
+  "word": "is",
+  "start": 65.31,
+  "end": 65.44
+ },
+ {
+  "word": "left",
+  "start": 65.44,
+  "end": 65.69
+ },
+ {
+  "word": "with",
+  "start": 65.69,
+  "end": 65.82
+ },
+ {
+  "word": "the",
+  "start": 65.82,
+  "end": 65.95
+ },
+ {
+  "word": "dead",
+  "start": 65.95,
+  "end": 66.41
+ },
+ {
+  "word": "the",
+  "start": 66.41,
+  "end": 66.69
+ },
+ {
+  "word": "injured",
+  "start": 66.69,
+  "end": 67.09
+ },
+ {
+  "word": "and",
+  "start": 67.09,
+  "end": 67.55
+ },
+ {
+  "word": "no",
+  "start": 67.55,
+  "end": 67.87
+ },
+ {
+  "word": "public",
+  "start": 67.87,
+  "end": 68.21
+ },
+ {
+  "word": "answer",
+  "start": 68.21,
+  "end": 68.7
+ }
+]
