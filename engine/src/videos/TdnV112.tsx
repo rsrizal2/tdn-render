@@ -188,7 +188,7 @@ const S7=({t,f}:Ctx)=>{const bK=seg(t,37,37.55,Easing.out(Easing.back(1.7)));con
     <Sign p={[0,0,0]} s={[1.8,1.8]} text={n} bg={t>38.6+i*1.1?"#ffd36a":"#3a4a6e"} fg="#101828" size={150} frame="#101828"/></group>)}
   {t<43.35?<group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#2e2408" frame="#ffd36a" lines={[{t:"TEVEZ ADDS THREE MORE",s:68,c:"#ffd36a"},{t:"FOUR IN HIS FAREWELL",s:68,c:"#ffffff"}]}/></group>:null}
-  {sK>0.02?<group position={[0,13.1,-9]} scale={[sK,sK,1]}>
+  {sK>0.02?<group position={[0,13.1,-8.7]} scale={[sK,sK,1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#ffd36a" lines={[{t:"TWELVE GOALS — 7-5",s:80,c:"#ffd36a"},{t:"HAT-TRICK + FOUR, ONE SHEET",s:52,c:"#8ae8ff"}]}/></group>:null}
 </>);};
 /* S8 48.96-64.11 payoff: no trophy, memory, A/B + brand */
@@ -198,9 +198,9 @@ const S8=({t,f}:Ctx)=>{const bK=seg(t,49.2,49.75,Easing.out(Easing.back(1.7)));c
   <Stadium glow="#ffd36a" confetti t={t}/><BigBall p={[0,1.9,-3.2]} r={1.5} spin={t*0.6}/><Pair f={f}/>
   {t<55.2?<group position={[0,13.1,-9]} scale={[Math.max(bK,0.01),Math.max(bK,0.01),1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#8ae8ff" lines={[{t:"NO TROPHY. NO RECORD.",s:70,c:"#8ae8ff"},{t:"JUST A GOAL FESTIVAL",s:70,c:"#ffd36a"}]}/></group>:null}
-  {mK>0.02&&t<59.45?<group position={[0,13.1,-9]} scale={[mK,mK,1]}>
+  {mK>0.02&&t<59.45?<group position={[0,13.1,-8.7]} scale={[mK,mK,1]}>
     <Board p={[0,0,0]} w={11.6} bg="#1c1030" frame="#c99aff" lines={[{t:"EVERY GOAL, A MEMORY",s:72,c:"#c99aff"},{t:"HANDED BACK TO THE FANS",s:58,c:"#ffffff"}]}/></group>:null}
-  {qK>0.02&&t<63.1?<group position={[0,13.1,-9]} scale={[qK,qK,1]}>
+  {qK>0.02&&t<63.1?<group position={[0,13.1,-8.7]} scale={[qK,qK,1]}>
     <Board p={[0,0,0]} w={11.6} bg="#0b0b18" frame="#ffd36a" lines={[{t:"WHO OWNED THE NIGHT?",s:70,c:"#ffffff"},{t:"MESSI 3  OR  TEVEZ 4?",s:74,c:"#ffd36a"}]}/></group>:null}
   {brandK>0.02?<group position={[0,10.4,-8.6]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[10.2,1.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c"/></group>:null}
 </>);};
