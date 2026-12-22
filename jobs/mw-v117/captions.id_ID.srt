@@ -1,0 +1,35 @@
+1
+00:00:00,00 --> 00:00:01,32
+Tiga ratus tiga puluh satu lawan nol.
+
+2
+00:00:01,32 --> 00:00:03,52
+Kongres baru saja menghantam Nvidia dan AMD.
+
+3
+00:00:03,52 --> 00:00:07,96
+DPR AS meloloskan pembatasan ekspor chip besar-besaran Senin malam, setelah Senat menyetujuinya dengan suara bulat.
+
+4
+00:00:07,96 --> 00:00:13,56
+Selasa tengah hari, AMD turun sekitar tujuh persen, Nvidia lebih dari empat, dan Nasdaq satu koma empat.
+
+5
+00:00:13,73 --> 00:00:19,56
+RUU ini akan memblokir chip AI tercanggih Amerika dari China dan lawan lainnya, serta melisensikan yang lebih lemah.
+
+6
+00:00:19,56 --> 00:00:21,18
+Tapi ini belum menjadi hukum.
+
+7
+00:00:21,18 --> 00:00:22,86
+Kini menunggu tanda tangan Presiden Trump.
+
+8
+00:00:23,06 --> 00:00:24,82
+Kepanikan chip, atau reaksi berlebihan?
+
+9
+00:00:24,95 --> 00:00:26,27
+Bukan nasihat keuangan.
