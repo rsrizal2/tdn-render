@@ -1,0 +1,952 @@
+[
+ {
+  "word": "First",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "time",
+  "start": 0.26,
+  "end": 0.48
+ },
+ {
+  "word": "ever",
+  "start": 0.48,
+  "end": 0.9
+ },
+ {
+  "word": "SpaceX",
+  "start": 0.9,
+  "end": 1.42
+ },
+ {
+  "word": "just",
+  "start": 1.42,
+  "end": 1.61
+ },
+ {
+  "word": "caught",
+  "start": 1.61,
+  "end": 1.89
+ },
+ {
+  "word": "its",
+  "start": 1.89,
+  "end": 2.06
+ },
+ {
+  "word": "entire",
+  "start": 2.06,
+  "end": 2.79
+ },
+ {
+  "word": "Starship",
+  "start": 2.79,
+  "end": 3.27
+ },
+ {
+  "word": "both",
+  "start": 3.27,
+  "end": 3.63
+ },
+ {
+  "word": "halves",
+  "start": 3.63,
+  "end": 4.07
+ },
+ {
+  "word": "with",
+  "start": 4.07,
+  "end": 4.24
+ },
+ {
+  "word": "one",
+  "start": 4.24,
+  "end": 4.57
+ },
+ {
+  "word": "tower",
+  "start": 4.57,
+  "end": 4.96
+ },
+ {
+  "word": "On",
+  "start": 5.1,
+  "end": 5.23
+ },
+ {
+  "word": "Monday",
+  "start": 5.23,
+  "end": 5.62
+ },
+ {
+  "word": "the",
+  "start": 5.62,
+  "end": 5.8
+ },
+ {
+  "word": "four",
+  "start": 5.8,
+  "end": 6.17
+ },
+ {
+  "word": "hundred",
+  "start": 6.17,
+  "end": 6.45
+ },
+ {
+  "word": "seven",
+  "start": 6.45,
+  "end": 6.81
+ },
+ {
+  "word": "foot",
+  "start": 6.81,
+  "end": 7.01
+ },
+ {
+  "word": "rocket",
+  "start": 7.01,
+  "end": 7.34
+ },
+ {
+  "word": "blasted",
+  "start": 7.34,
+  "end": 7.93
+ },
+ {
+  "word": "off",
+  "start": 7.93,
+  "end": 8.13
+ },
+ {
+  "word": "from",
+  "start": 8.13,
+  "end": 8.25
+ },
+ {
+  "word": "Starbase",
+  "start": 8.25,
+  "end": 8.76
+ },
+ {
+  "word": "Texas",
+  "start": 8.76,
+  "end": 9.25
+ },
+ {
+  "word": "on",
+  "start": 9.25,
+  "end": 9.48
+ },
+ {
+  "word": "Flight",
+  "start": 9.48,
+  "end": 9.75
+ },
+ {
+  "word": "sixteen",
+  "start": 9.75,
+  "end": 10.31
+ },
+ {
+  "word": "powered",
+  "start": 10.45,
+  "end": 10.7
+ },
+ {
+  "word": "by",
+  "start": 10.7,
+  "end": 10.83
+ },
+ {
+  "word": "thirty",
+  "start": 10.83,
+  "end": 11.32
+ },
+ {
+  "word": "three",
+  "start": 11.32,
+  "end": 11.66
+ },
+ {
+  "word": "Raptor",
+  "start": 11.66,
+  "end": 12.09
+ },
+ {
+  "word": "engines",
+  "start": 12.09,
+  "end": 12.55
+ },
+ {
+  "word": "Less",
+  "start": 12.71,
+  "end": 12.87
+ },
+ {
+  "word": "than",
+  "start": 12.87,
+  "end": 12.99
+ },
+ {
+  "word": "seven",
+  "start": 12.99,
+  "end": 13.41
+ },
+ {
+  "word": "minutes",
+  "start": 13.41,
+  "end": 13.65
+ },
+ {
+  "word": "later",
+  "start": 13.65,
+  "end": 13.97
+ },
+ {
+  "word": "the",
+  "start": 13.97,
+  "end": 14.19
+ },
+ {
+  "word": "giant",
+  "start": 14.19,
+  "end": 14.75
+ },
+ {
+  "word": "Super",
+  "start": 14.75,
+  "end": 15.13
+ },
+ {
+  "word": "Heavy",
+  "start": 15.13,
+  "end": 15.34
+ },
+ {
+  "word": "booster",
+  "start": 15.34,
+  "end": 15.7
+ },
+ {
+  "word": "came",
+  "start": 15.7,
+  "end": 15.89
+ },
+ {
+  "word": "screaming",
+  "start": 15.89,
+  "end": 16.59
+ },
+ {
+  "word": "back",
+  "start": 16.59,
+  "end": 16.89
+ },
+ {
+  "word": "and",
+  "start": 16.89,
+  "end": 17.12
+ },
+ {
+  "word": "the",
+  "start": 17.12,
+  "end": 17.18
+ },
+ {
+  "word": "Mechazilla",
+  "start": 17.18,
+  "end": 17.83
+ },
+ {
+  "word": "tower",
+  "start": 17.83,
+  "end": 18.15
+ },
+ {
+  "word": "grabbed",
+  "start": 18.15,
+  "end": 18.67
+ },
+ {
+  "word": "it",
+  "start": 18.67,
+  "end": 18.74
+ },
+ {
+  "word": "out",
+  "start": 18.74,
+  "end": 18.87
+ },
+ {
+  "word": "of",
+  "start": 18.87,
+  "end": 18.93
+ },
+ {
+  "word": "the",
+  "start": 18.93,
+  "end": 19.08
+ },
+ {
+  "word": "air",
+  "start": 19.08,
+  "end": 19.28
+ },
+ {
+  "word": "with",
+  "start": 19.28,
+  "end": 19.42
+ },
+ {
+  "word": "its",
+  "start": 19.42,
+  "end": 19.59
+ },
+ {
+  "word": "chopstick",
+  "start": 19.59,
+  "end": 20.18
+ },
+ {
+  "word": "arms",
+  "start": 20.18,
+  "end": 20.55
+ },
+ {
+  "word": "That",
+  "start": 20.69,
+  "end": 20.81
+ },
+ {
+  "word": "was",
+  "start": 20.81,
+  "end": 20.94
+ },
+ {
+  "word": "catch",
+  "start": 20.94,
+  "end": 21.24
+ },
+ {
+  "word": "one",
+  "start": 21.24,
+  "end": 21.76
+ },
+ {
+  "word": "But",
+  "start": 21.76,
+  "end": 22.04
+ },
+ {
+  "word": "the",
+  "start": 22.04,
+  "end": 22.17
+ },
+ {
+  "word": "real",
+  "start": 22.17,
+  "end": 22.55
+ },
+ {
+  "word": "gamble",
+  "start": 22.55,
+  "end": 22.9
+ },
+ {
+  "word": "was",
+  "start": 22.9,
+  "end": 23.02
+ },
+ {
+  "word": "still",
+  "start": 23.02,
+  "end": 23.33
+ },
+ {
+  "word": "in",
+  "start": 23.33,
+  "end": 23.41
+ },
+ {
+  "word": "orbit",
+  "start": 23.41,
+  "end": 23.88
+ },
+ {
+  "word": "Ship",
+  "start": 23.88,
+  "end": 24.11
+ },
+ {
+  "word": "forty",
+  "start": 24.11,
+  "end": 24.43
+ },
+ {
+  "word": "three",
+  "start": 24.43,
+  "end": 24.82
+ },
+ {
+  "word": "circled",
+  "start": 24.82,
+  "end": 25.2
+ },
+ {
+  "word": "Earth",
+  "start": 25.2,
+  "end": 25.45
+ },
+ {
+  "word": "for",
+  "start": 25.45,
+  "end": 25.58
+ },
+ {
+  "word": "twenty",
+  "start": 25.58,
+  "end": 26.08
+ },
+ {
+  "word": "two",
+  "start": 26.08,
+  "end": 26.3
+ },
+ {
+  "word": "hours",
+  "start": 26.3,
+  "end": 26.65
+ },
+ {
+  "word": "and",
+  "start": 26.65,
+  "end": 26.74
+ },
+ {
+  "word": "thirty",
+  "start": 26.74,
+  "end": 27.1
+ },
+ {
+  "word": "two",
+  "start": 27.1,
+  "end": 27.27
+ },
+ {
+  "word": "minutes",
+  "start": 27.27,
+  "end": 27.65
+ },
+ {
+  "word": "fourteen",
+  "start": 27.65,
+  "end": 28.22
+ },
+ {
+  "word": "laps",
+  "start": 28.22,
+  "end": 28.59
+ },
+ {
+  "word": "and",
+  "start": 28.73,
+  "end": 28.86
+ },
+ {
+  "word": "released",
+  "start": 28.86,
+  "end": 29.14
+ },
+ {
+  "word": "twenty",
+  "start": 29.14,
+  "end": 29.58
+ },
+ {
+  "word": "four",
+  "start": 29.58,
+  "end": 29.85
+ },
+ {
+  "word": "new",
+  "start": 29.85,
+  "end": 30.17
+ },
+ {
+  "word": "Starlink",
+  "start": 30.17,
+  "end": 30.62
+ },
+ {
+  "word": "satellites",
+  "start": 30.62,
+  "end": 31.28
+ },
+ {
+  "word": "Three",
+  "start": 31.28,
+  "end": 31.52
+ },
+ {
+  "word": "of",
+  "start": 31.52,
+  "end": 31.6
+ },
+ {
+  "word": "them",
+  "start": 31.6,
+  "end": 31.84
+ },
+ {
+  "word": "even",
+  "start": 31.84,
+  "end": 32.05
+ },
+ {
+  "word": "carried",
+  "start": 32.05,
+  "end": 32.35
+ },
+ {
+  "word": "cameras",
+  "start": 32.35,
+  "end": 32.87
+ },
+ {
+  "word": "to",
+  "start": 32.87,
+  "end": 32.98
+ },
+ {
+  "word": "inspect",
+  "start": 32.98,
+  "end": 33.33
+ },
+ {
+  "word": "its",
+  "start": 33.33,
+  "end": 33.44
+ },
+ {
+  "word": "heat",
+  "start": 33.44,
+  "end": 33.66
+ },
+ {
+  "word": "shield",
+  "start": 33.66,
+  "end": 34.2
+ },
+ {
+  "word": "Then",
+  "start": 34.2,
+  "end": 34.55
+ },
+ {
+  "word": "on",
+  "start": 34.55,
+  "end": 34.67
+ },
+ {
+  "word": "Tuesday",
+  "start": 34.67,
+  "end": 35.18
+ },
+ {
+  "word": "the",
+  "start": 35.18,
+  "end": 35.38
+ },
+ {
+  "word": "ship",
+  "start": 35.38,
+  "end": 35.62
+ },
+ {
+  "word": "plunged",
+  "start": 35.62,
+  "end": 36.14
+ },
+ {
+  "word": "back",
+  "start": 36.14,
+  "end": 36.37
+ },
+ {
+  "word": "through",
+  "start": 36.37,
+  "end": 36.48
+ },
+ {
+  "word": "the",
+  "start": 36.48,
+  "end": 36.6
+ },
+ {
+  "word": "atmosphere",
+  "start": 36.6,
+  "end": 37.25
+ },
+ {
+  "word": "relit",
+  "start": 37.25,
+  "end": 37.69
+ },
+ {
+  "word": "its",
+  "start": 37.69,
+  "end": 37.82
+ },
+ {
+  "word": "engines",
+  "start": 37.82,
+  "end": 38.33
+ },
+ {
+  "word": "flipped",
+  "start": 38.33,
+  "end": 38.79
+ },
+ {
+  "word": "upright",
+  "start": 38.79,
+  "end": 39.24
+ },
+ {
+  "word": "and",
+  "start": 39.24,
+  "end": 39.41
+ },
+ {
+  "word": "hovered",
+  "start": 39.41,
+  "end": 39.8
+ },
+ {
+  "word": "beside",
+  "start": 39.8,
+  "end": 40.09
+ },
+ {
+  "word": "the",
+  "start": 40.09,
+  "end": 40.16
+ },
+ {
+  "word": "same",
+  "start": 40.16,
+  "end": 40.59
+ },
+ {
+  "word": "tower",
+  "start": 40.59,
+  "end": 41.11
+ },
+ {
+  "word": "The",
+  "start": 41.11,
+  "end": 41.22
+ },
+ {
+  "word": "arms",
+  "start": 41.22,
+  "end": 41.52
+ },
+ {
+  "word": "closed",
+  "start": 41.52,
+  "end": 42.08
+ },
+ {
+  "word": "Caught",
+  "start": 42.08,
+  "end": 42.8
+ },
+ {
+  "word": "SpaceX",
+  "start": 42.8,
+  "end": 43.28
+ },
+ {
+  "word": "called",
+  "start": 43.28,
+  "end": 43.49
+ },
+ {
+  "word": "it",
+  "start": 43.49,
+  "end": 43.59
+ },
+ {
+  "word": "the",
+  "start": 43.59,
+  "end": 43.78
+ },
+ {
+  "word": "holy",
+  "start": 43.78,
+  "end": 44.28
+ },
+ {
+  "word": "grail",
+  "start": 44.28,
+  "end": 44.75
+ },
+ {
+  "word": "of",
+  "start": 44.75,
+  "end": 44.85
+ },
+ {
+  "word": "rocketry",
+  "start": 44.85,
+  "end": 45.4
+ },
+ {
+  "word": "the",
+  "start": 45.4,
+  "end": 45.57
+ },
+ {
+  "word": "first",
+  "start": 45.57,
+  "end": 45.93
+ },
+ {
+  "word": "time",
+  "start": 45.93,
+  "end": 46.15
+ },
+ {
+  "word": "an",
+  "start": 46.15,
+  "end": 46.21
+ },
+ {
+  "word": "orbital",
+  "start": 46.21,
+  "end": 46.72
+ },
+ {
+  "word": "launch",
+  "start": 46.72,
+  "end": 47.01
+ },
+ {
+  "word": "vehicle",
+  "start": 47.01,
+  "end": 47.34
+ },
+ {
+  "word": "has",
+  "start": 47.34,
+  "end": 47.44
+ },
+ {
+  "word": "been",
+  "start": 47.44,
+  "end": 47.58
+ },
+ {
+  "word": "fully",
+  "start": 47.58,
+  "end": 48.08
+ },
+ {
+  "word": "recovered",
+  "start": 48.08,
+  "end": 48.55
+ },
+ {
+  "word": "back",
+  "start": 48.55,
+  "end": 48.86
+ },
+ {
+  "word": "on",
+  "start": 48.86,
+  "end": 48.97
+ },
+ {
+  "word": "its",
+  "start": 48.97,
+  "end": 49.09
+ },
+ {
+  "word": "launch",
+  "start": 49.09,
+  "end": 49.36
+ },
+ {
+  "word": "pad",
+  "start": 49.36,
+  "end": 49.81
+ },
+ {
+  "word": "No",
+  "start": 49.81,
+  "end": 49.95
+ },
+ {
+  "word": "ship",
+  "start": 49.95,
+  "end": 50.27
+ },
+ {
+  "word": "or",
+  "start": 50.27,
+  "end": 50.47
+ },
+ {
+  "word": "booster",
+  "start": 50.47,
+  "end": 50.87
+ },
+ {
+  "word": "has",
+  "start": 50.87,
+  "end": 51.02
+ },
+ {
+  "word": "flown",
+  "start": 51.02,
+  "end": 51.26
+ },
+ {
+  "word": "twice",
+  "start": 51.26,
+  "end": 51.69
+ },
+ {
+  "word": "yet",
+  "start": 51.69,
+  "end": 52.04
+ },
+ {
+  "word": "and",
+  "start": 52.04,
+  "end": 52.35
+ },
+ {
+  "word": "SpaceX",
+  "start": 52.35,
+  "end": 52.81
+ },
+ {
+  "word": "has",
+  "start": 52.81,
+  "end": 52.93
+ },
+ {
+  "word": "not",
+  "start": 52.93,
+  "end": 53.28
+ },
+ {
+  "word": "said",
+  "start": 53.28,
+  "end": 53.54
+ },
+ {
+  "word": "if",
+  "start": 53.54,
+  "end": 53.66
+ },
+ {
+  "word": "these",
+  "start": 53.66,
+  "end": 53.98
+ },
+ {
+  "word": "will",
+  "start": 53.98,
+  "end": 54.29
+ },
+ {
+  "word": "So",
+  "start": 54.42,
+  "end": 54.81
+ },
+ {
+  "word": "is",
+  "start": 54.81,
+  "end": 54.93
+ },
+ {
+  "word": "this",
+  "start": 54.93,
+  "end": 55.06
+ },
+ {
+  "word": "the",
+  "start": 55.06,
+  "end": 55.13
+ },
+ {
+  "word": "moment",
+  "start": 55.13,
+  "end": 55.53
+ },
+ {
+  "word": "rockets",
+  "start": 55.53,
+  "end": 55.95
+ },
+ {
+  "word": "became",
+  "start": 55.95,
+  "end": 56.24
+ },
+ {
+  "word": "airplanes",
+  "start": 56.24,
+  "end": 57.08
+ },
+ {
+  "word": "or",
+  "start": 57.08,
+  "end": 57.34
+ },
+ {
+  "word": "just",
+  "start": 57.34,
+  "end": 57.63
+ },
+ {
+  "word": "the",
+  "start": 57.63,
+  "end": 57.82
+ },
+ {
+  "word": "most",
+  "start": 57.82,
+  "end": 58.24
+ },
+ {
+  "word": "expensive",
+  "start": 58.24,
+  "end": 58.85
+ },
+ {
+  "word": "party",
+  "start": 58.85,
+  "end": 59.15
+ },
+ {
+  "word": "trick",
+  "start": 59.15,
+  "end": 59.39
+ },
+ {
+  "word": "in",
+  "start": 59.39,
+  "end": 59.47
+ },
+ {
+  "word": "history",
+  "start": 59.47,
+  "end": 60.01
+ }
+]
