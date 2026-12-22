@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:00,970
+Dua juta chip.
+
+2
+00:00:01,120 --> 00:00:03,220
+Intel dilaporkan baru saja merebut China dari Nvidia.
+
+3
+00:00:03,420 --> 00:00:10,850
+Reuters menyebut ByteDance, Alibaba dan Tencent berkomitmen membeli lebih dari dua juta chip Crescent Island, berpotensi senilai 16 sampai 22 miliar dolar,
+
+4
+00:00:10,850 --> 00:00:15,420
+seharga 8 sampai 11 ribu dolar per chip, di bawah harga Nvidia sekitar 11.400 dolar.
+
+5
+00:00:15,420 --> 00:00:20,210
+Nvidia menghentikan pengiriman ke China di tengah pengawasan ekspor, dan Intel menawarkan alternatif yang lebih murah.
+
+6
+00:00:20,210 --> 00:00:21,930
+Tapi belum ada pesanan pasti,
+
+7
+00:00:21,930 --> 00:00:24,040
+produksi massal baru mulai 2027,
+
+8
+00:00:24,040 --> 00:00:27,080
+dan saham Intel tetap ditutup turun sekitar empat persen pada Selasa.
+
+9
+00:00:27,330 --> 00:00:29,120
+Kebangkitan Intel, atau kesepakatan di atas kertas?
+
+10
+00:00:29,290 --> 00:00:30,460
+Bukan nasihat keuangan.
