@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV115",
+ "durationInFrames": 1976,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v115",
+ "output": "tdn-115-19-years-nike-fires-durant.mp4",
+ "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
+ "stills": {"frames": [15, 200, 420, 650, 950, 1150, 1450, 1700, 1900], "scale": 1},
+ "video": "TDN #115 — 19 YEARS NIKE FIRES DURANT lifetime deal dead (23 Dec 2026) HQ-30 scale2",
+ "width": 720
+}
