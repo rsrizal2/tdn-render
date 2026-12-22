@@ -68,7 +68,7 @@ const Crowd = ({ t }: { t: number }) => (<>
   }))}
 </>);
 const TopBoard = ({ k, bg, frame, lines }: { k: number; bg: string; frame: string; lines: { t: string; s?: number; c?: string }[] }) => (
-  <group position={[0, 11.5, -10.4]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={10.3} bg={bg} frame={frame} lines={lines} /></group>
+  <group position={[0, 11.6, -10.4]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={8.7} bg={bg} frame={frame} lines={lines} /></group>
 );
 /* Mechazilla tower with chopstick arms; armK 0 open -> 1 closed around vehicle at x=0 */
 const Tower = ({ x = 2.9, z = -6.2, armK = 0, t = 0 }: { x?: number; z?: number; armK?: number; t?: number }) => (
@@ -139,20 +139,20 @@ const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 0, 0.35, Easing.out(Easing.bac
   <Ship t={t} flame={0.55} />
   <Person p={[-5.1, 0, -2.2]} h={4.5} look={musk} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
   <Crowd t={t} />
-  {t < 2.8 ? <TopBoard k={bK} bg="#101828" frame="#e5233a" lines={[{ t: "FIRST TIME EVER", s: 122, c: "#ffd36a" }, { t: "SPACEX CATCHES ENTIRE STARSHIP", s: 56, c: "#ffffff" }]} /> : null}
-  {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#ffd36a" lines={[{ t: "BOTH HALVES. ONE TOWER.", s: 92, c: "#ffd36a" }, { t: "FLIGHT 16 DOUBLE CATCH", s: 60, c: "#ffffff" }]} /> : null}
+  {t < 2.8 ? <TopBoard k={bK} bg="#101828" frame="#e5233a" lines={[{ t: "FIRST TIME EVER", s: 122, c: "#ffd36a" }, { t: "SPACEX CATCHES STARSHIP", s: 56, c: "#ffffff" }]} /> : null}
+  {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#ffd36a" lines={[{ t: "BOTH HALVES, ONE TOWER", s: 92, c: "#ffd36a" }, { t: "FLIGHT 16 DOUBLE CATCH", s: 60, c: "#ffffff" }]} /> : null}
 </>); };
 const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 5.45, 6.0, Easing.out(Easing.back(1.7))); const sK = seg(t, 10.6, 11.15, Easing.out(Easing.back(1.7))); const rise = seg(t, 6.2, 12.4); return (<>
   <Cam t={t} keys={camB(5.23, 12.71)} impacts={[[6.4, 0.12], [11.0, 0.09]]} /><Lights warm="#ffd9a8" />
   <Starbase wall="#241a3e" glow="#ff8a2a" t={t} />
   <Tower armK={0} t={t} />
-  <group position={[0, lerp(-1.2, 3.4, rise), 0]}>
+  <group position={[0, lerp(-1.8, 1.6, rise), 0]}>
     <Booster t={t} y={3.6} flame={1} />
-    <Ship t={t} y={10.6} sc={0.92} />
+    <Ship t={t} y={9.9} sc={0.85} />
   </group>
   <Person p={[5.0, 0, -2.0]} h={4.4} look={engineer} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
   <Crowd t={t} />
-  {t < 10.6 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "407 FEET TALL", s: 118, c: "#8ae8ff" }, { t: "MONDAY: FLIGHT 16 LIFTOFF, STARBASE", s: 52, c: "#ffffff" }]} /> : null}
+  {t < 10.6 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "407 FEET TALL", s: 118, c: "#8ae8ff" }, { t: "MONDAY FLIGHT 16, STARBASE", s: 52, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0d1b3e" frame="#ff8a2a" lines={[{ t: "33 RAPTOR ENGINES", s: 104, c: "#ffd36a" }, { t: "WORLD'S LARGEST ROCKET", s: 60, c: "#ffffff" }]} /> : null}
 </>); };
 const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 12.95, 13.5, Easing.out(Easing.back(1.7))); const sK = seg(t, 19.4, 19.95, Easing.out(Easing.back(1.7))); const drop = seg(t, 13.2, 18.6); return (<>
@@ -162,8 +162,8 @@ const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 12.95, 13.5, Easing.out(Easing
   <Booster t={t} y={lerp(9.6, 4.8, Easing.out(Easing.cubic)(drop))} flame={drop < 0.92 ? 0.9 : 0.25} />
   <Person p={[-5.0, 0, -2.0]} h={4.4} look={engineer} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4 }} />
   <Crowd t={t} />
-  {t < 19.4 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "UNDER 7 MINUTES LATER", s: 96, c: "#8ae8ff" }, { t: "THE BOOSTER COMES SCREAMING BACK", s: 54, c: "#ffffff" }]} /> : null}
-  {sK > 0.02 ? <TopBoard k={sK} bg="#0b2a18" frame="#2fd46a" lines={[{ t: "CATCH ONE: BOOSTER", s: 104, c: "#8affc1" }, { t: "GRABBED BY CHOPSTICK ARMS", s: 58, c: "#ffffff" }]} /> : null}
+  {t < 19.4 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "UNDER 7 MINUTES LATER", s: 96, c: "#8ae8ff" }, { t: "BOOSTER SCREAMS BACK", s: 54, c: "#ffffff" }]} /> : null}
+  {sK > 0.02 ? <TopBoard k={sK} bg="#0b2a18" frame="#2fd46a" lines={[{ t: "CATCH ONE: BOOSTER", s: 104, c: "#8affc1" }, { t: "CHOPSTICK ARMS GRAB IT", s: 58, c: "#ffffff" }]} /> : null}
 </>); };
 const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 22.0, 22.55, Easing.out(Easing.back(1.7))); const sK = seg(t, 27.8, 28.35, Easing.out(Easing.back(1.7))); const dK = seg(t, 31.2, 31.75, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(21.76, 34.67)} impacts={[[22.6, 0.09], [28.4, 0.09], [31.8, 0.1]]} /><Lights warm="#c9fff6" />
@@ -176,7 +176,7 @@ const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 22.0, 22.55, Easing.out(Easing
   <Person p={[5.0, 0, -2.0]} h={4.4} look={analyst} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 27.8 ? <TopBoard k={bK} bg="#06101f" frame="#ffd36a" lines={[{ t: "THE REAL GAMBLE: ORBIT", s: 92, c: "#ffd36a" }, { t: "SHIP 43 CIRCLES EARTH", s: 60, c: "#ffffff" }]} /> : null}
-  {sK > 0.02 && t < 31.2 ? <TopBoard k={sK} bg="#06101f" frame="#8ae8ff" lines={[{ t: "22 HOURS, 14 LAPS", s: 108, c: "#8ae8ff" }, { t: "24 STARLINK SATELLITES RELEASED", s: 56, c: "#ffffff" }]} /> : null}
+  {sK > 0.02 && t < 31.2 ? <TopBoard k={sK} bg="#06101f" frame="#8ae8ff" lines={[{ t: "22 HOURS, 14 LAPS", s: 108, c: "#8ae8ff" }, { t: "24 STARLINK SATS RELEASED", s: 56, c: "#ffffff" }]} /> : null}
   {dK > 0.02 ? <TopBoard k={dK} bg="#06101f" frame="#e5233a" lines={[{ t: "3 CAMERA SATELLITES", s: 100, c: "#ff8a9a" }, { t: "INSPECTING THE HEAT SHIELD", s: 58, c: "#ffffff" }]} /> : null}
 </>); };
 const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 34.9, 35.45, Easing.out(Easing.back(1.7))); const sK = seg(t, 39.6, 40.15, Easing.out(Easing.back(1.7))); const drop = seg(t, 35.2, 41.6); return (<>
@@ -187,7 +187,7 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 34.9, 35.45, Easing.out(Easing
   <Glow p={[-1.6, lerp(8.5, 3.6, drop), -5.6]} r={2.6} color="#ff5a2a" o={0.32} />
   <Person p={[-5.0, 0, -2.0]} h={4.4} look={engineer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4 }} />
   <Crowd t={t} />
-  {t < 39.6 ? <TopBoard k={bK} bg="#2e0d18" frame="#ff8a2a" lines={[{ t: "TUESDAY: IT PLUNGES BACK", s: 92, c: "#ffd36a" }, { t: "THROUGH THE ATMOSPHERE", s: 60, c: "#ffffff" }]} /> : null}
+  {t < 39.6 ? <TopBoard k={bK} bg="#2e0d18" frame="#ff8a2a" lines={[{ t: "TUESDAY: PLUNGES BACK", s: 92, c: "#ffd36a" }, { t: "THROUGH THE ATMOSPHERE", s: 60, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#ffd36a" lines={[{ t: "FLIPS UPRIGHT, HOVERS", s: 96, c: "#ffd36a" }, { t: "BESIDE THE SAME TOWER", s: 60, c: "#ffffff" }]} /> : null}
 </>); };
 const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 42.3, 42.85, Easing.out(Easing.back(1.7))); const sK = seg(t, 45.8, 46.35, Easing.out(Easing.back(1.7))); return (<>
@@ -198,8 +198,8 @@ const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 42.3, 42.85, Easing.out(Easing
   <Booster t={t} x={-4.9} y={3.9} z={-7.4} sc={0.72} />
   <Person p={[-5.1, 0, -2.2]} h={4.5} look={musk} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
   <Crowd t={t} />
-  {t < 45.8 ? <TopBoard k={bK} bg="#0b2a18" frame="#2fd46a" lines={[{ t: "CAUGHT!", s: 140, c: "#8affc1" }, { t: "THE ARMS CLOSED ON SHIP 43", s: 58, c: "#ffffff" }]} /> : null}
-  {sK > 0.02 ? <TopBoard k={sK} bg="#101828" frame="#ffd36a" lines={[{ t: "\"HOLY GRAIL OF ROCKETRY\"", s: 84, c: "#ffd36a" }, { t: "FIRST FULL RECOVERY ON THE PAD", s: 56, c: "#ffffff" }]} /> : null}
+  {t < 45.8 ? <TopBoard k={bK} bg="#0b2a18" frame="#2fd46a" lines={[{ t: "CAUGHT!", s: 140, c: "#8affc1" }, { t: "ARMS CLOSE ON SHIP 43", s: 58, c: "#ffffff" }]} /> : null}
+  {sK > 0.02 ? <TopBoard k={sK} bg="#101828" frame="#ffd36a" lines={[{ t: "\"HOLY GRAIL OF ROCKETRY\"", s: 84, c: "#ffd36a" }, { t: "FIRST FULL RECOVERY", s: 56, c: "#ffffff" }]} /> : null}
 </>); };
 const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 50.05, 50.6, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(49.81, 54.42)} impacts={[[50.7, 0.09], [53.6, 0.08]]} /><Lights warm="#c9d9ff" />
@@ -212,7 +212,7 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 50.05, 50.6, Easing.out(Easing
   <Sign p={[-4.7, 1.6, -5.88]} s={[2.9, 1.2]} text="SPACEX: NO WORD" bg="#f7efda" fg="#101828" size={58} frame="#f7efda" />
   <Person p={[5.0, 0, -2.0]} h={4.4} look={analyst} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.3, lookX: -0.4 }} />
   <Crowd t={t} />
-  <TopBoard k={bK} bg="#101828" frame="#8ae8ff" lines={[{ t: "CAUGHT IS NOT REUSED", s: 98, c: "#8ae8ff" }, { t: "NO SHIP OR BOOSTER HAS FLOWN TWICE", s: 52, c: "#ffffff" }]} />
+  <TopBoard k={bK} bg="#101828" frame="#8ae8ff" lines={[{ t: "CAUGHT IS NOT REUSED", s: 98, c: "#8ae8ff" }, { t: "NOTHING HAS FLOWN TWICE", s: 52, c: "#ffffff" }]} />
 </>); };
 const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 54.65, 55.2, Easing.out(Easing.back(1.7))); const brandK = seg(t, 58.6, 59.15, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camB(54.42, 60.81)} impacts={[[55.3, 0.1], [58.9, 0.09]]} /><Lights warm="#ffe9c9" />
@@ -222,7 +222,7 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 54.65, 55.2, Easing.out(Easing
   <Person p={[-5.0, 0, -2.2]} h={4.5} look={musk} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} />
   <Person p={[5.0, 0, -2.2]} h={4.5} look={analyst} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
-  {t < 58.6 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "ROCKETS BECAME AIRPLANES?", s: 88, c: "#8ae8ff" }, { t: "OR HISTORY'S PRICIEST PARTY TRICK?", s: 56, c: "#ff8a9a" }]} /> : null}
+  {t < 58.6 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "ROCKETS BECAME AIRPLANES?", s: 88, c: "#8ae8ff" }, { t: "OR PRICIEST PARTY TRICK?", s: 56, c: "#ff8a9a" }]} /> : null}
   {brandK > 0.02 ? <group position={[-1.4, 10.3, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[7.4, 0.85]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={68} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 5.23, 12.71, 21.76, 34.67, 42.08, 49.81, 54.42, 60.81];
