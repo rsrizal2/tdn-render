@@ -179,7 +179,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[-3.0, 0, -1.4]} h={5.2} look={prez} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: 0.4 }} />
   <Person p={[3.0, 0, -1.4]} h={5.2} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 28.9 ? <B k={pop(t, 26.48)} frame="#ffd36a" lines={[{ t: "PROOF COMING?", s: 104, c: "#ffd36a" }, { t: "OR A SECRET, NO RECEIPTS?", s: 72, c: "#ff6a4a" }]} /> : null}
-  {t >= 28.95 ? <group position={[0, 8.1, -4.4]} scale={[Math.min(pop(t, 28.95), 1), Math.min(pop(t, 28.95), 1), 1]}><Sign p={[0, 0, 0]} s={[6.0, 1.35]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
+  {t >= 28.95 ? <group position={[0, 8.1, -4.4]} scale={[Math.min(pop(t, 28.95), 1), Math.min(pop(t, 28.95), 1), 1]}><Sign p={[0, 0, 0]} s={[6.0, 1.35]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={105} frame="#e0483e" /></group> : null}
 </>);
 
 const CUTS = [0, 5.74, 13.18, 15.73, 23.26, 26.41, 29.77];
