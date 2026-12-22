@@ -115,7 +115,7 @@ const Cert = ({ p, title, sub, col, rot=0 }: { p: V3; title: string; sub: string
   <Box p={[0,3.05,0.2]} s={[5.0,0.95,0.08]} color={col} line={0} />
   <Sign p={[0,3.05,0.28]} s={[4.8,0.85]} text="SPACEX SHARE" bg={col} fg="#ffffff" size={72} frame={col} />
   <Ball p={[0,1.25,0.24]} r={1.05} color="#ffd36a" />
-  <Sign p={[0,1.25,0.32]} s={[1.9,1.1]} text="$" bg="#ffd36a" fg="#7a4a00" size={150} frame="#ffd36a" />
+  <Sign p={[0,1.25,1.38]} s={[1.9,1.1]} text="$" bg="#ffd36a" fg="#7a4a00" size={150} frame="#ffd36a" />
   <Sign p={[0,-0.55,0.26]} s={[4.9,1.25]} text={title} bg="#f7efda" fg="#101828" size={92} frame="#f7efda" />
   <Sign p={[0,-1.85,0.26]} s={[4.9,0.95]} text={sub} bg="#f7efda" fg={col} size={64} frame="#f7efda" />
   <Box p={[0,-3.05,0.22]} s={[4.4,0.16,0.06]} color="#b8a888" line={0} />
@@ -129,7 +129,7 @@ const Coin = ({ p, label, t }: { p: V3; label: string; t: number }) => (<group p
 
 const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 0, 0.35, Easing.out(Easing.back(1.7))); const sK = seg(t, 6.0, 6.55, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(0, 9.27)} impacts={[[0.15, 0.1], [6.1, 0.09]]} /><Lights warm="#ffe9c9" />
-  <Cinema wall="#0d1b3e" glow="#8ae8ff" t={t} /><Rocket t={t} sc={1.12} />
+  <Cinema wall="#0d1b3e" glow="#8ae8ff" t={t} /><group position={[0,-1.15,0]}><Rocket t={t} sc={0.88} /></group>
   <Person p={[-4.7, 0, -2.4]} h={4.4} look={usher} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} /><Person p={[4.7, 0, -2.4]} h={4.4} look={fan} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   <TopBoard k={bK} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "$2.8 BILLION", s: 118, c: "#ffd36a" }, { t: "MUSK + SPACEX", s: 78, c: "#ffffff" }]} />
@@ -139,7 +139,7 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 9.45, 10.0, Easing.out(Easing.
   <Cam t={t} keys={camB(9.27, 15.13)} impacts={[[9.6, 0.08], [13.0, 0.08]]} /><Lights warm="#c9d9ff" />
   <Cinema wall="#14264a" glow="#8ae8ff" t={t} />
   <Cert p={[-3.1, lerp(8.6, 4.7, drop), -5.6]} title="1 SHARE" sub="FROM SPACEX" col="#2456c8" rot={0.1} />
-  <Cert p={[3.1, lerp(9.4, 4.7, seg(t, 12.8, 14.3)), -5.6]} title="1 MORE" sub="MUSK MATCHES" col="#e5233a" rot={-0.1} />
+  {t > 12.7 ? <Cert p={[3.1, lerp(9.4, 4.7, seg(t, 12.8, 14.3)), -5.6]} title="1 MORE" sub="MUSK MATCHES" col="#e5233a" rot={-0.1} /> : null}
   <Crowd t={t} />
   {t < 12.9 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "ONE SHARE EACH", s: 96, c: "#8ae8ff" }, { t: "EVERY CLAIMED ACCOUNT", s: 56, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "MUSK MATCHES IT", s: 100, c: "#ffd36a" }, { t: "A SECOND SHARE", s: 62, c: "#ffffff" }]} /> : null}
@@ -179,7 +179,7 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 27.8, 28.35, Easing.out(Easing
   <group position={[0, 6.1, -6.0]} rotation={[0, Math.sin(t*0.7)*0.06, 0.02]}>
     <Box p={[0,0,0]} s={[10.4,4.9,0.35]} color="#2e7a4a" line={2} />
     <Ball p={[0,0,0.24]} r={1.55} s={[1,1,0.35]} color="#dff2e2" />
-    <Sign p={[0,0.15,0.34]} s={[6.8,1.9]} text="$1,000" bg="#2e7a4a" fg="#ffffff" size={170} frame="#2e7a4a" />
+    <Sign p={[0,0.15,0.92]} s={[6.8,1.9]} text="$1,000" bg="#2e7a4a" fg="#ffffff" size={170} frame="#2e7a4a" />
     <Sign p={[0,-1.75,0.3]} s={[9.2,0.9]} text="FEDERAL CONTRIBUTION" bg="#2e7a4a" fg="#dff2e2" size={64} frame="#2e7a4a" />
   </group>
   <Box p={[0,1.15,-4.8]} s={[5.6,1.5,2.2]} color="#8a5a8c" line={2} />
@@ -212,7 +212,7 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 39.95, 40.5, Easing.out(Easing
   {/* Dell vault vs claim gate */}
   <group position={[-3.6, 0, -5.8]}><Box p={[0,3.5,0]} s={[5.8,7.0,1.4]} color="#123a5e" line={2} />
     <Ball p={[0,4.7,0.78]} r={1.35} s={[1,1,0.4]} color="#ffd36a" />
-    <Sign p={[0,4.7,0.95]} s={[2.4,1.2]} text="$" bg="#ffd36a" fg="#7a4a00" size={150} frame="#ffd36a" />
+    <Sign p={[0,4.7,1.45]} s={[2.4,1.2]} text="$" bg="#ffd36a" fg="#7a4a00" size={150} frame="#ffd36a" />
     <Sign p={[0,2.35,0.78]} s={[5.0,1.15]} text="$6.25B DELL" bg="#123a5e" fg="#8ae8ff" size={84} frame="#8ae8ff" />
     <Sign p={[0,1.05,0.78]} s={[5.0,0.9]} text="PAID EITHER WAY" bg="#123a5e" fg="#ffffff" size={56} frame="#123a5e" /></group>
   <group position={[3.6, 0, -5.8]}>
@@ -229,7 +229,7 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 39.95, 40.5, Easing.out(Easing
 const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 47.0, 47.55, Easing.out(Easing.back(1.7))); const sK = seg(t, 53.6, 54.15, Easing.out(Easing.back(1.7))); const rise = seg(t, 47.2, 54.5); return (<>
   <Cam t={t} keys={camC(46.76, 55.69)} impacts={[[47.1, 0.09], [53.9, 0.11]]} /><Lights warm="#c9d9ff" />
   <Cinema wall="#0d1b3e" glow="#ffd36a" t={t} />
-  <group position={[0, lerp(-1.2, 1.1, rise), 0]}><Rocket t={t} sc={1.22} /></group>
+  <group position={[0, lerp(-2.3, -0.15, rise), 0]}><Rocket t={t} sc={0.95} /></group>
   {[-4.8,4.8].map((x,i)=><group key={i} position={[x,0,-3.2]}><Box p={[0,2.6,0]} s={[2.2,5.2,0.5]} color="#101828" line={1} />
     <Sign p={[0,3.9,0.32]} s={[2.0,1.5]} text="EVERY" bg="#101828" fg="#8ae8ff" size={64} frame="#8ae8ff" />
     <Sign p={[0,2.15,0.32]} s={[2.0,1.5]} text="MONTH" bg="#101828" fg="#ffd36a" size={64} frame="#ffd36a" /></group>)}
@@ -239,7 +239,7 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 47.0, 47.55, Easing.out(Easing
 </>); };
 const S9 = ({ t, f }: Ctx) => { const bK = seg(t, 55.95, 56.5, Easing.out(Easing.back(1.7))); const qK = seg(t, 58.4, 58.95, Easing.out(Easing.back(1.7))); const brandK = seg(t, 63.4, 63.95, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(55.69, 64.74)} impacts={[[56.1, 0.1], [58.7, 0.09]]} /><Lights warm="#ffe9c9" />
-  <Cinema wall="#0d1b3e" glow="#ffd36a" t={t} /><Rocket t={t} sc={1.05} />
+  <Cinema wall="#0d1b3e" glow="#ffd36a" t={t} /><group position={[0,-1.15,0]}><Rocket t={t} sc={0.85} /></group>
   <Person p={[-4.7, 0, -2.4]} h={4.4} look={usher} f={f} pose={{ mood: "happy", arms: "point", armK: 0.85, armR: [0.9, 0.5], lookX: 0.4 }} /><Person p={[4.7, 0, -2.4]} h={4.4} look={fan2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.25, lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 58.4 ? <TopBoard k={bK} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "$13B+ DEPOSITED", s: 104, c: "#ffd36a" }, { t: "ALREADY — AND CLIMBING", s: 58, c: "#ffffff" }]} /> : null}
