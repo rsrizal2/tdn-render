@@ -5,8 +5,36 @@
  "height": 1280,
  "job": "tdn-v116",
  "output": "tdn-116-fp7-ukraine-ballistic-missile.mp4",
- "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
- "stills": {"frames": [15, 180, 360, 570, 810, 960, 1200, 1440, 1620, 1800, 1890], "scale": 1},
- "video": "TDN #116 — FIRST TIME EVER Ukraine FP-7 ballistic missile Zelensky claim (23 Dec 2026) HQ-30 scale2",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 1,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   360,
+   570,
+   810,
+   960,
+   1200,
+   1440,
+   1620,
+   1800,
+   1890
+  ],
+  "scale": 1
+ },
+ "video": "TDN #116 \u2014 FIRST TIME EVER Ukraine FP-7 ballistic missile Zelensky claim (23 Dec 2026) HQ-30 scale2",
  "width": 720
 }
