@@ -68,7 +68,7 @@ const Crowd = ({ t }: { t: number }) => (<>
   }))}
 </>);
 const TopBoard = ({ k, bg, frame, lines }: { k: number; bg: string; frame: string; lines: { t: string; s?: number; c?: string }[] }) => (
-  <group position={[0, 11.6, -10.4]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={8.7} bg={bg} frame={frame} lines={lines} /></group>
+  <group position={[-0.6, 11.9, -4.6]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={8.0} bg={bg} frame={frame} lines={lines} /></group>
 );
 /* Mechazilla tower with chopstick arms; armK 0 open -> 1 closed around vehicle at x=0 */
 const Tower = ({ x = 2.9, z = -6.2, armK = 0, t = 0 }: { x?: number; z?: number; armK?: number; t?: number }) => (
