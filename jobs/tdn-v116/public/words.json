@@ -1,0 +1,932 @@
+[
+ {
+  "word": "First",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "time",
+  "start": 0.26,
+  "end": 0.46
+ },
+ {
+  "word": "ever",
+  "start": 0.46,
+  "end": 0.69
+ },
+ {
+  "word": "Ukraine",
+  "start": 0.88,
+  "end": 1.26
+ },
+ {
+  "word": "says",
+  "start": 1.26,
+  "end": 1.58
+ },
+ {
+  "word": "its",
+  "start": 1.58,
+  "end": 1.73
+ },
+ {
+  "word": "own",
+  "start": 1.83,
+  "end": 2.12
+ },
+ {
+  "word": "ballistic",
+  "start": 2.12,
+  "end": 2.48
+ },
+ {
+  "word": "missile",
+  "start": 2.48,
+  "end": 2.83
+ },
+ {
+  "word": "just",
+  "start": 2.83,
+  "end": 3.17
+ },
+ {
+  "word": "hit",
+  "start": 3.17,
+  "end": 3.32
+ },
+ {
+  "word": "Russia",
+  "start": 3.32,
+  "end": 3.68
+ },
+ {
+  "word": "and",
+  "start": 3.68,
+  "end": 4.11
+ },
+ {
+  "word": "President",
+  "start": 4.11,
+  "end": 4.48
+ },
+ {
+  "word": "Zelensky",
+  "start": 4.48,
+  "end": 4.92
+ },
+ {
+  "word": "calls",
+  "start": 4.92,
+  "end": 5.21
+ },
+ {
+  "word": "it",
+  "start": 5.21,
+  "end": 5.34
+ },
+ {
+  "word": "one",
+  "start": 5.34,
+  "end": 5.68
+ },
+ {
+  "word": "hundred",
+  "start": 5.68,
+  "end": 6.12
+ },
+ {
+  "word": "percent",
+  "start": 6.12,
+  "end": 6.46
+ },
+ {
+  "word": "effective",
+  "start": 6.46,
+  "end": 6.88
+ },
+ {
+  "word": "On",
+  "start": 7.02,
+  "end": 7.14
+ },
+ {
+  "word": "Tuesday",
+  "start": 7.14,
+  "end": 7.53
+ },
+ {
+  "word": "Zelensky",
+  "start": 7.74,
+  "end": 8.15
+ },
+ {
+  "word": "posted",
+  "start": 8.15,
+  "end": 8.6
+ },
+ {
+  "word": "infrared",
+  "start": 8.6,
+  "end": 9.03
+ },
+ {
+  "word": "video",
+  "start": 9.03,
+  "end": 9.37
+ },
+ {
+  "word": "of",
+  "start": 9.37,
+  "end": 9.45
+ },
+ {
+  "word": "the",
+  "start": 9.45,
+  "end": 9.52
+ },
+ {
+  "word": "strike",
+  "start": 9.52,
+  "end": 10.01
+ },
+ {
+  "word": "writing",
+  "start": 10.01,
+  "end": 10.28
+ },
+ {
+  "word": "that",
+  "start": 10.28,
+  "end": 10.4
+ },
+ {
+  "word": "the",
+  "start": 10.4,
+  "end": 10.54
+ },
+ {
+  "word": "FP-7",
+  "start": 10.54,
+  "end": 11.52
+ },
+ {
+  "word": "Ukraine's",
+  "start": 11.52,
+  "end": 11.97
+ },
+ {
+  "word": "homegrown",
+  "start": 11.97,
+  "end": 12.51
+ },
+ {
+  "word": "ballistic",
+  "start": 12.51,
+  "end": 12.86
+ },
+ {
+  "word": "missile",
+  "start": 12.86,
+  "end": 13.2
+ },
+ {
+  "word": "was",
+  "start": 13.4,
+  "end": 13.54
+ },
+ {
+  "word": "used",
+  "start": 13.54,
+  "end": 13.72
+ },
+ {
+  "word": "against",
+  "start": 13.72,
+  "end": 14.0
+ },
+ {
+  "word": "a",
+  "start": 14.0,
+  "end": 14.06
+ },
+ {
+  "word": "Russian",
+  "start": 14.06,
+  "end": 14.52
+ },
+ {
+  "word": "military",
+  "start": 14.52,
+  "end": 15.03
+ },
+ {
+  "word": "target",
+  "start": 15.03,
+  "end": 15.5
+ },
+ {
+  "word": "Successfully",
+  "start": 15.5,
+  "end": 16.24
+ },
+ {
+  "word": "He",
+  "start": 16.24,
+  "end": 16.32
+ },
+ {
+  "word": "named",
+  "start": 16.32,
+  "end": 16.58
+ },
+ {
+  "word": "no",
+  "start": 16.58,
+  "end": 16.84
+ },
+ {
+  "word": "target",
+  "start": 16.84,
+  "end": 17.3
+ },
+ {
+  "word": "and",
+  "start": 17.3,
+  "end": 17.53
+ },
+ {
+  "word": "gave",
+  "start": 17.53,
+  "end": 17.72
+ },
+ {
+  "word": "no",
+  "start": 17.72,
+  "end": 18.03
+ },
+ {
+  "word": "damage",
+  "start": 18.03,
+  "end": 18.36
+ },
+ {
+  "word": "figures",
+  "start": 18.36,
+  "end": 18.76
+ },
+ {
+  "word": "and",
+  "start": 18.76,
+  "end": 19.06
+ },
+ {
+  "word": "Russia",
+  "start": 19.06,
+  "end": 19.33
+ },
+ {
+  "word": "gave",
+  "start": 19.33,
+  "end": 19.52
+ },
+ {
+  "word": "no",
+  "start": 19.52,
+  "end": 19.86
+ },
+ {
+  "word": "immediate",
+  "start": 19.86,
+  "end": 20.21
+ },
+ {
+  "word": "comment",
+  "start": 20.21,
+  "end": 20.76
+ },
+ {
+  "word": "The",
+  "start": 20.76,
+  "end": 20.82
+ },
+ {
+  "word": "claim",
+  "start": 20.82,
+  "end": 21.04
+ },
+ {
+  "word": "has",
+  "start": 21.04,
+  "end": 21.18
+ },
+ {
+  "word": "not",
+  "start": 21.18,
+  "end": 21.55
+ },
+ {
+  "word": "been",
+  "start": 21.55,
+  "end": 21.75
+ },
+ {
+  "word": "independently",
+  "start": 21.75,
+  "end": 22.3
+ },
+ {
+  "word": "verified",
+  "start": 22.3,
+  "end": 22.83
+ },
+ {
+  "word": "The",
+  "start": 22.83,
+  "end": 23.16
+ },
+ {
+  "word": "FP-7",
+  "start": 23.16,
+  "end": 23.83
+ },
+ {
+  "word": "is",
+  "start": 23.83,
+  "end": 24.11
+ },
+ {
+  "word": "built",
+  "start": 24.11,
+  "end": 24.3
+ },
+ {
+  "word": "by",
+  "start": 24.3,
+  "end": 24.43
+ },
+ {
+  "word": "Fire",
+  "start": 24.43,
+  "end": 24.85
+ },
+ {
+  "word": "Point",
+  "start": 24.85,
+  "end": 25.36
+ },
+ {
+  "word": "a",
+  "start": 25.36,
+  "end": 25.53
+ },
+ {
+  "word": "private",
+  "start": 25.53,
+  "end": 26.01
+ },
+ {
+  "word": "Ukrainian",
+  "start": 26.01,
+  "end": 26.49
+ },
+ {
+  "word": "company",
+  "start": 26.49,
+  "end": 26.86
+ },
+ {
+  "word": "founded",
+  "start": 26.98,
+  "end": 27.26
+ },
+ {
+  "word": "after",
+  "start": 27.26,
+  "end": 27.5
+ },
+ {
+  "word": "Russia's",
+  "start": 27.5,
+  "end": 27.9
+ },
+ {
+  "word": "full-scale",
+  "start": 27.9,
+  "end": 28.45
+ },
+ {
+  "word": "invasion",
+  "start": 28.45,
+  "end": 29.05
+ },
+ {
+  "word": "Fire",
+  "start": 29.05,
+  "end": 29.28
+ },
+ {
+  "word": "Point",
+  "start": 29.28,
+  "end": 29.55
+ },
+ {
+  "word": "says",
+  "start": 29.55,
+  "end": 29.76
+ },
+ {
+  "word": "the",
+  "start": 29.76,
+  "end": 29.83
+ },
+ {
+  "word": "missile",
+  "start": 29.83,
+  "end": 30.13
+ },
+ {
+  "word": "flies",
+  "start": 30.13,
+  "end": 30.53
+ },
+ {
+  "word": "two",
+  "start": 30.53,
+  "end": 30.81
+ },
+ {
+  "word": "hundred",
+  "start": 30.81,
+  "end": 31.13
+ },
+ {
+  "word": "fifty",
+  "start": 31.13,
+  "end": 31.41
+ },
+ {
+  "word": "kilometers",
+  "start": 31.41,
+  "end": 31.95
+ },
+ {
+  "word": "and",
+  "start": 31.95,
+  "end": 32.17
+ },
+ {
+  "word": "carries",
+  "start": 32.17,
+  "end": 32.43
+ },
+ {
+  "word": "a",
+  "start": 32.43,
+  "end": 32.48
+ },
+ {
+  "word": "two",
+  "start": 32.48,
+  "end": 32.87
+ },
+ {
+  "word": "hundred",
+  "start": 32.87,
+  "end": 33.24
+ },
+ {
+  "word": "kilogram",
+  "start": 33.24,
+  "end": 33.72
+ },
+ {
+  "word": "warhead",
+  "start": 33.72,
+  "end": 34.31
+ },
+ {
+  "word": "Ukrainian",
+  "start": 34.31,
+  "end": 34.91
+ },
+ {
+  "word": "open-source",
+  "start": 34.91,
+  "end": 35.45
+ },
+ {
+  "word": "trackers",
+  "start": 35.45,
+  "end": 35.96
+ },
+ {
+  "word": "place",
+  "start": 35.96,
+  "end": 36.23
+ },
+ {
+  "word": "the",
+  "start": 36.23,
+  "end": 36.3
+ },
+ {
+  "word": "hit",
+  "start": 36.3,
+  "end": 36.55
+ },
+ {
+  "word": "at",
+  "start": 36.55,
+  "end": 36.86
+ },
+ {
+  "word": "resort",
+  "start": 36.86,
+  "end": 37.29
+ },
+ {
+  "word": "bases",
+  "start": 37.29,
+  "end": 37.73
+ },
+ {
+  "word": "in",
+  "start": 37.73,
+  "end": 37.97
+ },
+ {
+  "word": "occupied",
+  "start": 37.97,
+  "end": 38.44
+ },
+ {
+  "word": "Kherson",
+  "start": 38.44,
+  "end": 39.0
+ },
+ {
+  "word": "about",
+  "start": 39.0,
+  "end": 39.38
+ },
+ {
+  "word": "fifty",
+  "start": 39.38,
+  "end": 39.77
+ },
+ {
+  "word": "kilometers",
+  "start": 39.77,
+  "end": 40.24
+ },
+ {
+  "word": "behind",
+  "start": 40.24,
+  "end": 40.49
+ },
+ {
+  "word": "the",
+  "start": 40.49,
+  "end": 40.55
+ },
+ {
+  "word": "front",
+  "start": 40.55,
+  "end": 40.77
+ },
+ {
+  "word": "line",
+  "start": 40.77,
+  "end": 41.07
+ },
+ {
+  "word": "and",
+  "start": 41.07,
+  "end": 41.42
+ },
+ {
+  "word": "Fire",
+  "start": 41.42,
+  "end": 41.67
+ },
+ {
+  "word": "Point",
+  "start": 41.67,
+  "end": 41.92
+ },
+ {
+  "word": "says",
+  "start": 41.92,
+  "end": 42.12
+ },
+ {
+  "word": "it",
+  "start": 42.12,
+  "end": 42.26
+ },
+ {
+  "word": "struck",
+  "start": 42.26,
+  "end": 42.56
+ },
+ {
+  "word": "a",
+  "start": 42.56,
+  "end": 42.68
+ },
+ {
+  "word": "Russian",
+  "start": 42.68,
+  "end": 43.19
+ },
+ {
+  "word": "drone",
+  "start": 43.19,
+  "end": 43.59
+ },
+ {
+  "word": "unit's",
+  "start": 43.59,
+  "end": 43.9
+ },
+ {
+  "word": "command",
+  "start": 43.9,
+  "end": 44.34
+ },
+ {
+  "word": "post",
+  "start": 44.34,
+  "end": 44.88
+ },
+ {
+  "word": "Ukraine",
+  "start": 44.88,
+  "end": 45.24
+ },
+ {
+  "word": "first",
+  "start": 45.24,
+  "end": 45.67
+ },
+ {
+  "word": "used",
+  "start": 45.67,
+  "end": 45.93
+ },
+ {
+  "word": "the",
+  "start": 45.93,
+  "end": 46.05
+ },
+ {
+  "word": "FP-7",
+  "start": 46.05,
+  "end": 46.67
+ },
+ {
+  "word": "in",
+  "start": 46.67,
+  "end": 46.78
+ },
+ {
+  "word": "combat",
+  "start": 46.78,
+  "end": 47.29
+ },
+ {
+  "word": "back",
+  "start": 47.29,
+  "end": 47.54
+ },
+ {
+  "word": "in",
+  "start": 47.54,
+  "end": 47.61
+ },
+ {
+  "word": "October",
+  "start": 47.61,
+  "end": 48.18
+ },
+ {
+  "word": "but",
+  "start": 48.18,
+  "end": 48.53
+ },
+ {
+  "word": "never",
+  "start": 48.53,
+  "end": 48.95
+ },
+ {
+  "word": "called",
+  "start": 48.95,
+  "end": 49.21
+ },
+ {
+  "word": "it",
+  "start": 49.21,
+  "end": 49.31
+ },
+ {
+  "word": "fully",
+  "start": 49.31,
+  "end": 49.72
+ },
+ {
+  "word": "successful",
+  "start": 49.72,
+  "end": 50.35
+ },
+ {
+  "word": "Experts",
+  "start": 50.55,
+  "end": 50.89
+ },
+ {
+  "word": "warn",
+  "start": 50.89,
+  "end": 51.24
+ },
+ {
+  "word": "one",
+  "start": 51.24,
+  "end": 51.6
+ },
+ {
+  "word": "hit",
+  "start": 51.6,
+  "end": 51.84
+ },
+ {
+  "word": "is",
+  "start": 51.84,
+  "end": 52.04
+ },
+ {
+  "word": "not",
+  "start": 52.04,
+  "end": 52.47
+ },
+ {
+  "word": "mass",
+  "start": 52.47,
+  "end": 52.75
+ },
+ {
+  "word": "production",
+  "start": 52.75,
+  "end": 53.28
+ },
+ {
+  "word": "Yet",
+  "start": 53.42,
+  "end": 53.7
+ },
+ {
+  "word": "Fire",
+  "start": 53.7,
+  "end": 53.97
+ },
+ {
+  "word": "Point",
+  "start": 53.97,
+  "end": 54.22
+ },
+ {
+  "word": "is",
+  "start": 54.22,
+  "end": 54.38
+ },
+ {
+  "word": "already",
+  "start": 54.38,
+  "end": 54.87
+ },
+ {
+  "word": "building",
+  "start": 54.87,
+  "end": 55.2
+ },
+ {
+  "word": "the",
+  "start": 55.2,
+  "end": 55.34
+ },
+ {
+  "word": "FP-9",
+  "start": 55.34,
+  "end": 56.36
+ },
+ {
+  "word": "a",
+  "start": 56.36,
+  "end": 56.44
+ },
+ {
+  "word": "bigger",
+  "start": 56.44,
+  "end": 56.78
+ },
+ {
+  "word": "missile",
+  "start": 56.78,
+  "end": 57.12
+ },
+ {
+  "word": "it",
+  "start": 57.12,
+  "end": 57.21
+ },
+ {
+  "word": "says",
+  "start": 57.21,
+  "end": 57.46
+ },
+ {
+  "word": "could",
+  "start": 57.46,
+  "end": 57.67
+ },
+ {
+  "word": "reach",
+  "start": 57.67,
+  "end": 57.89
+ },
+ {
+  "word": "Moscow",
+  "start": 57.89,
+  "end": 58.52
+ },
+ {
+  "word": "So",
+  "start": 58.66,
+  "end": 59.04
+ },
+ {
+  "word": "is",
+  "start": 59.04,
+  "end": 59.17
+ },
+ {
+  "word": "this",
+  "start": 59.17,
+  "end": 59.31
+ },
+ {
+  "word": "a",
+  "start": 59.31,
+  "end": 59.38
+ },
+ {
+  "word": "turning",
+  "start": 59.38,
+  "end": 59.76
+ },
+ {
+  "word": "point",
+  "start": 59.76,
+  "end": 60.17
+ },
+ {
+  "word": "or",
+  "start": 60.17,
+  "end": 60.47
+ },
+ {
+  "word": "one",
+  "start": 60.47,
+  "end": 60.93
+ },
+ {
+  "word": "claimed",
+  "start": 60.93,
+  "end": 61.31
+ },
+ {
+  "word": "strike",
+  "start": 61.31,
+  "end": 61.69
+ },
+ {
+  "word": "still",
+  "start": 61.69,
+  "end": 62.08
+ },
+ {
+  "word": "waiting",
+  "start": 62.08,
+  "end": 62.37
+ },
+ {
+  "word": "for",
+  "start": 62.37,
+  "end": 62.48
+ },
+ {
+  "word": "proof",
+  "start": 62.48,
+  "end": 62.93
+ }
+]
