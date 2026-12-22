@@ -1,0 +1,957 @@
+[
+ {
+  "word": "Seven-five",
+  "start": 0.0,
+  "end": 0.83
+ },
+ {
+  "word": "Messi",
+  "start": 0.83,
+  "end": 1.15
+ },
+ {
+  "word": "scored",
+  "start": 1.15,
+  "end": 1.48
+ },
+ {
+  "word": "a",
+  "start": 1.48,
+  "end": 1.53
+ },
+ {
+  "word": "hat-trick",
+  "start": 1.53,
+  "end": 2.14
+ },
+ {
+  "word": "and",
+  "start": 2.14,
+  "end": 2.46
+ },
+ {
+  "word": "Carlos",
+  "start": 2.46,
+  "end": 2.82
+ },
+ {
+  "word": "Tevez",
+  "start": 2.82,
+  "end": 3.22
+ },
+ {
+  "word": "scored",
+  "start": 3.22,
+  "end": 3.47
+ },
+ {
+  "word": "four",
+  "start": 3.47,
+  "end": 3.98
+ },
+ {
+  "word": "in",
+  "start": 4.1,
+  "end": 4.3
+ },
+ {
+  "word": "one",
+  "start": 4.3,
+  "end": 4.66
+ },
+ {
+  "word": "emotional",
+  "start": 4.66,
+  "end": 5.27
+ },
+ {
+  "word": "farewell",
+  "start": 5.27,
+  "end": 5.7
+ },
+ {
+  "word": "night",
+  "start": 5.7,
+  "end": 5.93
+ },
+ {
+  "word": "at",
+  "start": 5.93,
+  "end": 6.12
+ },
+ {
+  "word": "La",
+  "start": 6.12,
+  "end": 6.32
+ },
+ {
+  "word": "Bombonera",
+  "start": 6.32,
+  "end": 6.83
+ },
+ {
+  "word": "This",
+  "start": 7.03,
+  "end": 7.2
+ },
+ {
+  "word": "was",
+  "start": 7.2,
+  "end": 7.57
+ },
+ {
+  "word": "Adios",
+  "start": 7.57,
+  "end": 8.01
+ },
+ {
+  "word": "Apache",
+  "start": 8.01,
+  "end": 8.42
+ },
+ {
+  "word": "Tevez's",
+  "start": 8.59,
+  "end": 9.07
+ },
+ {
+  "word": "goodbye",
+  "start": 9.07,
+  "end": 9.45
+ },
+ {
+  "word": "match",
+  "start": 9.45,
+  "end": 9.77
+ },
+ {
+  "word": "on",
+  "start": 9.77,
+  "end": 9.87
+ },
+ {
+  "word": "Sunday",
+  "start": 9.87,
+  "end": 10.25
+ },
+ {
+  "word": "an",
+  "start": 10.25,
+  "end": 10.53
+ },
+ {
+  "word": "exhibition",
+  "start": 10.53,
+  "end": 11.0
+ },
+ {
+  "word": "packed",
+  "start": 11.0,
+  "end": 11.46
+ },
+ {
+  "word": "with",
+  "start": 11.46,
+  "end": 11.58
+ },
+ {
+  "word": "legends",
+  "start": 11.58,
+  "end": 12.13
+ },
+ {
+  "word": "not",
+  "start": 12.13,
+  "end": 12.51
+ },
+ {
+  "word": "a",
+  "start": 12.51,
+  "end": 12.59
+ },
+ {
+  "word": "competitive",
+  "start": 12.59,
+  "end": 13.05
+ },
+ {
+  "word": "final",
+  "start": 13.05,
+  "end": 13.42
+ },
+ {
+  "word": "Messi",
+  "start": 13.59,
+  "end": 13.91
+ },
+ {
+  "word": "opened",
+  "start": 13.91,
+  "end": 14.15
+ },
+ {
+  "word": "the",
+  "start": 14.15,
+  "end": 14.21
+ },
+ {
+  "word": "scoring",
+  "start": 14.21,
+  "end": 14.84
+ },
+ {
+  "word": "then",
+  "start": 14.84,
+  "end": 15.22
+ },
+ {
+  "word": "headed",
+  "start": 15.22,
+  "end": 15.55
+ },
+ {
+  "word": "in",
+  "start": 15.55,
+  "end": 15.79
+ },
+ {
+  "word": "a",
+  "start": 15.79,
+  "end": 15.98
+ },
+ {
+  "word": "Sergio",
+  "start": 15.98,
+  "end": 16.41
+ },
+ {
+  "word": "Aguero",
+  "start": 16.41,
+  "end": 16.8
+ },
+ {
+  "word": "cross",
+  "start": 16.8,
+  "end": 17.22
+ },
+ {
+  "word": "then",
+  "start": 17.22,
+  "end": 17.59
+ },
+ {
+  "word": "chipped",
+  "start": 17.59,
+  "end": 17.91
+ },
+ {
+  "word": "home",
+  "start": 17.91,
+  "end": 18.12
+ },
+ {
+  "word": "his",
+  "start": 18.12,
+  "end": 18.28
+ },
+ {
+  "word": "third",
+  "start": 18.28,
+  "end": 18.66
+ },
+ {
+  "word": "to",
+  "start": 18.66,
+  "end": 18.73
+ },
+ {
+  "word": "make",
+  "start": 18.73,
+  "end": 18.89
+ },
+ {
+  "word": "it",
+  "start": 18.89,
+  "end": 18.96
+ },
+ {
+  "word": "five-three",
+  "start": 18.96,
+  "end": 19.57
+ },
+ {
+  "word": "Ryan",
+  "start": 19.77,
+  "end": 20.04
+ },
+ {
+  "word": "Giggs",
+  "start": 20.04,
+  "end": 20.45
+ },
+ {
+  "word": "chipped",
+  "start": 20.45,
+  "end": 20.69
+ },
+ {
+  "word": "in",
+  "start": 20.69,
+  "end": 20.83
+ },
+ {
+  "word": "too",
+  "start": 20.83,
+  "end": 21.28
+ },
+ {
+  "word": "from",
+  "start": 21.28,
+  "end": 21.52
+ },
+ {
+  "word": "a",
+  "start": 21.52,
+  "end": 21.67
+ },
+ {
+  "word": "Patrice",
+  "start": 21.67,
+  "end": 22.14
+ },
+ {
+  "word": "Evra",
+  "start": 22.14,
+  "end": 22.46
+ },
+ {
+  "word": "assist",
+  "start": 22.46,
+  "end": 23.03
+ },
+ {
+  "word": "in",
+  "start": 23.03,
+  "end": 23.14
+ },
+ {
+  "word": "a",
+  "start": 23.14,
+  "end": 23.19
+ },
+ {
+  "word": "night",
+  "start": 23.19,
+  "end": 23.44
+ },
+ {
+  "word": "that",
+  "start": 23.44,
+  "end": 23.58
+ },
+ {
+  "word": "kept",
+  "start": 23.58,
+  "end": 23.83
+ },
+ {
+  "word": "swinging",
+  "start": 23.83,
+  "end": 24.3
+ },
+ {
+  "word": "like",
+  "start": 24.3,
+  "end": 24.45
+ },
+ {
+  "word": "a",
+  "start": 24.45,
+  "end": 24.5
+ },
+ {
+  "word": "classic",
+  "start": 24.5,
+  "end": 25.18
+ },
+ {
+  "word": "Tevez",
+  "start": 25.18,
+  "end": 25.53
+ },
+ {
+  "word": "scored",
+  "start": 25.53,
+  "end": 25.79
+ },
+ {
+  "word": "early",
+  "start": 25.79,
+  "end": 26.3
+ },
+ {
+  "word": "then",
+  "start": 26.3,
+  "end": 26.6
+ },
+ {
+  "word": "pulled",
+  "start": 26.6,
+  "end": 26.87
+ },
+ {
+  "word": "on",
+  "start": 26.87,
+  "end": 27.02
+ },
+ {
+  "word": "a",
+  "start": 27.02,
+  "end": 27.16
+ },
+ {
+  "word": "Maradona",
+  "start": 27.16,
+  "end": 27.72
+ },
+ {
+  "word": "number",
+  "start": 27.72,
+  "end": 27.96
+ },
+ {
+  "word": "ten",
+  "start": 27.96,
+  "end": 28.22
+ },
+ {
+  "word": "shirt",
+  "start": 28.22,
+  "end": 28.71
+ },
+ {
+  "word": "a",
+  "start": 28.71,
+  "end": 28.75
+ },
+ {
+  "word": "tribute",
+  "start": 28.75,
+  "end": 29.11
+ },
+ {
+  "word": "that",
+  "start": 29.11,
+  "end": 29.3
+ },
+ {
+  "word": "stopped",
+  "start": 29.3,
+  "end": 29.79
+ },
+ {
+  "word": "the",
+  "start": 29.79,
+  "end": 29.87
+ },
+ {
+  "word": "stadium",
+  "start": 29.87,
+  "end": 30.32
+ },
+ {
+  "word": "Martin",
+  "start": 30.49,
+  "end": 30.79
+ },
+ {
+  "word": "Palermo",
+  "start": 30.79,
+  "end": 31.26
+ },
+ {
+  "word": "needed",
+  "start": 31.26,
+  "end": 31.55
+ },
+ {
+  "word": "three",
+  "start": 31.55,
+  "end": 32.05
+ },
+ {
+  "word": "penalty",
+  "start": 32.05,
+  "end": 32.44
+ },
+ {
+  "word": "attempts",
+  "start": 32.44,
+  "end": 32.78
+ },
+ {
+  "word": "to",
+  "start": 32.78,
+  "end": 32.87
+ },
+ {
+  "word": "finally",
+  "start": 32.87,
+  "end": 33.47
+ },
+ {
+  "word": "beat",
+  "start": 33.47,
+  "end": 33.69
+ },
+ {
+  "word": "Gianluigi",
+  "start": 33.69,
+  "end": 34.22
+ },
+ {
+  "word": "Buffon",
+  "start": 34.22,
+  "end": 34.66
+ },
+ {
+  "word": "and",
+  "start": 34.66,
+  "end": 34.91
+ },
+ {
+  "word": "the",
+  "start": 34.91,
+  "end": 34.97
+ },
+ {
+  "word": "crowd",
+  "start": 34.97,
+  "end": 35.28
+ },
+ {
+  "word": "loved",
+  "start": 35.28,
+  "end": 35.78
+ },
+ {
+  "word": "every",
+  "start": 35.89,
+  "end": 36.22
+ },
+ {
+  "word": "second",
+  "start": 36.22,
+  "end": 36.75
+ },
+ {
+  "word": "But",
+  "start": 36.75,
+  "end": 36.91
+ },
+ {
+  "word": "Tevez",
+  "start": 36.91,
+  "end": 37.27
+ },
+ {
+  "word": "was",
+  "start": 37.27,
+  "end": 37.43
+ },
+ {
+  "word": "not",
+  "start": 37.43,
+  "end": 37.83
+ },
+ {
+  "word": "done",
+  "start": 37.83,
+  "end": 38.15
+ },
+ {
+  "word": "He",
+  "start": 38.28,
+  "end": 38.4
+ },
+ {
+  "word": "added",
+  "start": 38.4,
+  "end": 38.61
+ },
+ {
+  "word": "three",
+  "start": 38.61,
+  "end": 39.08
+ },
+ {
+  "word": "more",
+  "start": 39.08,
+  "end": 39.43
+ },
+ {
+  "word": "after",
+  "start": 39.43,
+  "end": 39.69
+ },
+ {
+  "word": "half-time",
+  "start": 39.69,
+  "end": 40.31
+ },
+ {
+  "word": "finishing",
+  "start": 40.31,
+  "end": 40.71
+ },
+ {
+  "word": "with",
+  "start": 40.71,
+  "end": 40.82
+ },
+ {
+  "word": "four",
+  "start": 40.82,
+  "end": 41.26
+ },
+ {
+  "word": "goals",
+  "start": 41.26,
+  "end": 41.67
+ },
+ {
+  "word": "in",
+  "start": 41.67,
+  "end": 41.76
+ },
+ {
+  "word": "his",
+  "start": 41.76,
+  "end": 41.95
+ },
+ {
+  "word": "own",
+  "start": 41.95,
+  "end": 42.26
+ },
+ {
+  "word": "farewell",
+  "start": 42.26,
+  "end": 42.72
+ },
+ {
+  "word": "Twelve",
+  "start": 42.9,
+  "end": 43.25
+ },
+ {
+  "word": "goals",
+  "start": 43.25,
+  "end": 43.52
+ },
+ {
+  "word": "in",
+  "start": 43.52,
+  "end": 43.62
+ },
+ {
+  "word": "total",
+  "start": 43.62,
+  "end": 44.06
+ },
+ {
+  "word": "Seven-five",
+  "start": 44.06,
+  "end": 44.76
+ },
+ {
+  "word": "at",
+  "start": 44.76,
+  "end": 44.83
+ },
+ {
+  "word": "the",
+  "start": 44.83,
+  "end": 44.95
+ },
+ {
+  "word": "end",
+  "start": 44.95,
+  "end": 45.32
+ },
+ {
+  "word": "with",
+  "start": 45.32,
+  "end": 45.43
+ },
+ {
+  "word": "Messi's",
+  "start": 45.43,
+  "end": 45.79
+ },
+ {
+  "word": "hat-trick",
+  "start": 45.79,
+  "end": 46.33
+ },
+ {
+  "word": "and",
+  "start": 46.33,
+  "end": 46.59
+ },
+ {
+  "word": "Tevez's",
+  "start": 46.59,
+  "end": 47.02
+ },
+ {
+  "word": "four",
+  "start": 47.02,
+  "end": 47.43
+ },
+ {
+  "word": "sharing",
+  "start": 47.43,
+  "end": 47.79
+ },
+ {
+  "word": "the",
+  "start": 47.79,
+  "end": 47.85
+ },
+ {
+  "word": "same",
+  "start": 47.85,
+  "end": 48.22
+ },
+ {
+  "word": "scoresheet",
+  "start": 48.22,
+  "end": 48.96
+ },
+ {
+  "word": "No",
+  "start": 48.96,
+  "end": 49.09
+ },
+ {
+  "word": "trophy",
+  "start": 49.09,
+  "end": 49.73
+ },
+ {
+  "word": "no",
+  "start": 49.73,
+  "end": 49.86
+ },
+ {
+  "word": "record",
+  "start": 49.86,
+  "end": 50.48
+ },
+ {
+  "word": "just",
+  "start": 50.48,
+  "end": 50.73
+ },
+ {
+  "word": "two",
+  "start": 50.73,
+  "end": 51.19
+ },
+ {
+  "word": "Argentine",
+  "start": 51.19,
+  "end": 51.75
+ },
+ {
+  "word": "icons",
+  "start": 51.75,
+  "end": 52.27
+ },
+ {
+  "word": "turning",
+  "start": 52.27,
+  "end": 52.56
+ },
+ {
+  "word": "a",
+  "start": 52.56,
+  "end": 52.67
+ },
+ {
+  "word": "goodbye",
+  "start": 52.67,
+  "end": 53.33
+ },
+ {
+  "word": "into",
+  "start": 53.33,
+  "end": 53.63
+ },
+ {
+  "word": "a",
+  "start": 53.63,
+  "end": 53.68
+ },
+ {
+  "word": "goal",
+  "start": 53.68,
+  "end": 54.2
+ },
+ {
+  "word": "festival",
+  "start": 54.2,
+  "end": 54.74
+ },
+ {
+  "word": "And",
+  "start": 54.74,
+  "end": 55.09
+ },
+ {
+  "word": "every",
+  "start": 55.09,
+  "end": 55.49
+ },
+ {
+  "word": "goal",
+  "start": 55.49,
+  "end": 55.77
+ },
+ {
+  "word": "felt",
+  "start": 55.77,
+  "end": 55.98
+ },
+ {
+  "word": "like",
+  "start": 55.98,
+  "end": 56.12
+ },
+ {
+  "word": "a",
+  "start": 56.12,
+  "end": 56.19
+ },
+ {
+  "word": "memory",
+  "start": 56.19,
+  "end": 56.74
+ },
+ {
+  "word": "being",
+  "start": 56.74,
+  "end": 56.96
+ },
+ {
+  "word": "handed",
+  "start": 56.96,
+  "end": 57.42
+ },
+ {
+  "word": "back",
+  "start": 57.42,
+  "end": 57.66
+ },
+ {
+  "word": "to",
+  "start": 57.66,
+  "end": 57.75
+ },
+ {
+  "word": "the",
+  "start": 57.75,
+  "end": 57.83
+ },
+ {
+  "word": "fans",
+  "start": 57.83,
+  "end": 58.19
+ },
+ {
+  "word": "who",
+  "start": 58.19,
+  "end": 58.27
+ },
+ {
+  "word": "lived",
+  "start": 58.27,
+  "end": 58.66
+ },
+ {
+  "word": "it",
+  "start": 58.66,
+  "end": 58.97
+ },
+ {
+  "word": "So",
+  "start": 58.97,
+  "end": 59.21
+ },
+ {
+  "word": "who",
+  "start": 59.38,
+  "end": 59.54
+ },
+ {
+  "word": "owned",
+  "start": 59.54,
+  "end": 59.74
+ },
+ {
+  "word": "the",
+  "start": 59.74,
+  "end": 59.8
+ },
+ {
+  "word": "night",
+  "start": 59.8,
+  "end": 60.23
+ },
+ {
+  "word": "Messi's",
+  "start": 60.23,
+  "end": 60.55
+ },
+ {
+  "word": "hat-trick",
+  "start": 60.55,
+  "end": 61.15
+ },
+ {
+  "word": "or",
+  "start": 61.15,
+  "end": 61.37
+ },
+ {
+  "word": "Tevez",
+  "start": 61.37,
+  "end": 61.83
+ },
+ {
+  "word": "scoring",
+  "start": 61.83,
+  "end": 62.12
+ },
+ {
+  "word": "four",
+  "start": 62.12,
+  "end": 62.56
+ },
+ {
+  "word": "in",
+  "start": 62.56,
+  "end": 62.65
+ },
+ {
+  "word": "his",
+  "start": 62.65,
+  "end": 62.84
+ },
+ {
+  "word": "farewell",
+  "start": 62.84,
+  "end": 63.31
+ }
+]
