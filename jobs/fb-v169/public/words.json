@@ -1,0 +1,437 @@
+[
+ {
+  "word": "Ninety",
+  "start": 0.08,
+  "end": 0.48
+ },
+ {
+  "word": "days",
+  "start": 0.48,
+  "end": 0.86
+ },
+ {
+  "word": "That",
+  "start": 0.97,
+  "end": 1.19
+ },
+ {
+  "word": "is",
+  "start": 1.19,
+  "end": 1.28
+ },
+ {
+  "word": "the",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "word": "deadline",
+  "start": 1.36,
+  "end": 1.86
+ },
+ {
+  "word": "Israel's",
+  "start": 1.86,
+  "end": 2.28
+ },
+ {
+  "word": "defence",
+  "start": 2.28,
+  "end": 2.62
+ },
+ {
+  "word": "minister",
+  "start": 2.62,
+  "end": 3.03
+ },
+ {
+  "word": "Avigdor",
+  "start": 3.03,
+  "end": 3.43
+ },
+ {
+  "word": "Liberman",
+  "start": 3.43,
+  "end": 4.06
+ },
+ {
+  "word": "just",
+  "start": 4.06,
+  "end": 4.24
+ },
+ {
+  "word": "gave",
+  "start": 4.24,
+  "end": 4.4
+ },
+ {
+  "word": "Hamas",
+  "start": 4.4,
+  "end": 4.86
+ },
+ {
+  "word": "to",
+  "start": 4.86,
+  "end": 5.1
+ },
+ {
+  "word": "surrender",
+  "start": 5.1,
+  "end": 5.53
+ },
+ {
+  "word": "its",
+  "start": 5.53,
+  "end": 5.62
+ },
+ {
+  "word": "weapons",
+  "start": 5.62,
+  "end": 6.21
+ },
+ {
+  "word": "Speaking",
+  "start": 6.21,
+  "end": 6.57
+ },
+ {
+  "word": "in",
+  "start": 6.57,
+  "end": 6.65
+ },
+ {
+  "word": "Jerusalem",
+  "start": 6.65,
+  "end": 7.22
+ },
+ {
+  "word": "to",
+  "start": 7.22,
+  "end": 7.44
+ },
+ {
+  "word": "Trump's",
+  "start": 7.44,
+  "end": 7.75
+ },
+ {
+  "word": "Board",
+  "start": 7.75,
+  "end": 8.06
+ },
+ {
+  "word": "of",
+  "start": 8.06,
+  "end": 8.15
+ },
+ {
+  "word": "Peace",
+  "start": 8.15,
+  "end": 8.58
+ },
+ {
+  "word": "Liberman",
+  "start": 8.72,
+  "end": 9.06
+ },
+ {
+  "word": "warned",
+  "start": 9.06,
+  "end": 9.47
+ },
+ {
+  "word": "if",
+  "start": 9.59,
+  "end": 9.72
+ },
+ {
+  "word": "diplomacy",
+  "start": 9.72,
+  "end": 10.29
+ },
+ {
+  "word": "fails",
+  "start": 10.29,
+  "end": 10.75
+ },
+ {
+  "word": "within",
+  "start": 10.75,
+  "end": 11.01
+ },
+ {
+  "word": "ninety",
+  "start": 11.01,
+  "end": 11.41
+ },
+ {
+  "word": "days",
+  "start": 11.41,
+  "end": 11.77
+ },
+ {
+  "word": "Israel",
+  "start": 11.88,
+  "end": 12.19
+ },
+ {
+  "word": "will",
+  "start": 12.19,
+  "end": 12.35
+ },
+ {
+  "word": "act",
+  "start": 12.35,
+  "end": 12.62
+ },
+ {
+  "word": "quote",
+  "start": 12.62,
+  "end": 12.97
+ },
+ {
+  "word": "by",
+  "start": 12.97,
+  "end": 13.28
+ },
+ {
+  "word": "all",
+  "start": 13.28,
+  "end": 13.57
+ },
+ {
+  "word": "means",
+  "start": 13.57,
+  "end": 13.91
+ },
+ {
+  "word": "at",
+  "start": 13.91,
+  "end": 14.0
+ },
+ {
+  "word": "its",
+  "start": 14.0,
+  "end": 14.16
+ },
+ {
+  "word": "disposal",
+  "start": 14.16,
+  "end": 14.69
+ },
+ {
+  "word": "He",
+  "start": 14.82,
+  "end": 14.91
+ },
+ {
+  "word": "says",
+  "start": 14.91,
+  "end": 15.21
+ },
+ {
+  "word": "Gaza",
+  "start": 15.21,
+  "end": 15.56
+ },
+ {
+  "word": "reconstruction",
+  "start": 15.56,
+  "end": 16.24
+ },
+ {
+  "word": "cannot",
+  "start": 16.24,
+  "end": 16.76
+ },
+ {
+  "word": "move",
+  "start": 16.76,
+  "end": 17.07
+ },
+ {
+  "word": "before",
+  "start": 17.07,
+  "end": 17.36
+ },
+ {
+  "word": "Hamas",
+  "start": 17.36,
+  "end": 17.75
+ },
+ {
+  "word": "disarms",
+  "start": 17.75,
+  "end": 18.46
+ },
+ {
+  "word": "But",
+  "start": 18.59,
+  "end": 18.91
+ },
+ {
+  "word": "here",
+  "start": 18.91,
+  "end": 19.19
+ },
+ {
+  "word": "is",
+  "start": 19.19,
+  "end": 19.29
+ },
+ {
+  "word": "the",
+  "start": 19.29,
+  "end": 19.35
+ },
+ {
+  "word": "clash",
+  "start": 19.35,
+  "end": 19.77
+ },
+ {
+  "word": "the",
+  "start": 19.91,
+  "end": 19.98
+ },
+ {
+  "word": "Board",
+  "start": 19.98,
+  "end": 20.31
+ },
+ {
+  "word": "has",
+  "start": 20.31,
+  "end": 20.48
+ },
+ {
+  "word": "not",
+  "start": 20.48,
+  "end": 20.86
+ },
+ {
+  "word": "endorsed",
+  "start": 20.86,
+  "end": 21.26
+ },
+ {
+  "word": "his",
+  "start": 21.26,
+  "end": 21.38
+ },
+ {
+  "word": "deadline",
+  "start": 21.38,
+  "end": 21.93
+ },
+ {
+  "word": "Prime",
+  "start": 21.93,
+  "end": 22.13
+ },
+ {
+  "word": "Minister",
+  "start": 22.13,
+  "end": 22.49
+ },
+ {
+  "word": "Eisenkot",
+  "start": 22.49,
+  "end": 23.04
+ },
+ {
+  "word": "reportedly",
+  "start": 23.04,
+  "end": 23.45
+ },
+ {
+  "word": "planned",
+  "start": 23.45,
+  "end": 23.72
+ },
+ {
+  "word": "four",
+  "start": 23.72,
+  "end": 24.08
+ },
+ {
+  "word": "months",
+  "start": 24.08,
+  "end": 24.52
+ },
+ {
+  "word": "after",
+  "start": 24.52,
+  "end": 24.86
+ },
+ {
+  "word": "publicly",
+  "start": 24.86,
+  "end": 25.31
+ },
+ {
+  "word": "pledging",
+  "start": 25.31,
+  "end": 25.66
+ },
+ {
+  "word": "eighteen",
+  "start": 25.66,
+  "end": 26.27
+ },
+ {
+  "word": "months",
+  "start": 26.27,
+  "end": 26.6
+ },
+ {
+  "word": "and",
+  "start": 26.6,
+  "end": 27.07
+ },
+ {
+  "word": "Hamas",
+  "start": 27.07,
+  "end": 27.47
+ },
+ {
+  "word": "rejected",
+  "start": 27.47,
+  "end": 28.01
+ },
+ {
+  "word": "the",
+  "start": 28.01,
+  "end": 28.07
+ },
+ {
+  "word": "demand",
+  "start": 28.07,
+  "end": 28.46
+ },
+ {
+  "word": "outright",
+  "start": 28.46,
+  "end": 29.09
+ },
+ {
+  "word": "Ninety",
+  "start": 29.09,
+  "end": 29.48
+ },
+ {
+  "word": "days",
+  "start": 29.48,
+  "end": 29.91
+ },
+ {
+  "word": "then",
+  "start": 29.91,
+  "end": 30.24
+ },
+ {
+  "word": "what",
+  "start": 30.24,
+  "end": 30.58
+ }
+]
