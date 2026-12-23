@@ -204,7 +204,7 @@ const S1=({t}:Ctx)=>{const bK=seg(t,4.76,5.21,Easing.out(Easing.back(1.7)));retu
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#160f2e" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — WARNER BROS" bg="#101828" fg="#ffd36a" size={120} frame="#c9a227"/>
 {t<4.76?<Board p={[0,11.2,-10.6]} w={14.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"$108.4 BILLION",s:104,c:"#ff5a4c"},{t:"BID REJECTED AGAIN",s:88,c:"#f5f7fa"}]}/>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#ffd36a" lines={[{t:"PARAMOUNT $30 CASH",s:88,c:"#ffd36a"},{t:"FOR THE WHOLE COMPANY",s:72,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#ffd36a" lines={[{t:"PARAMOUNT $30 CASH",s:76,c:"#ffd36a"},{t:"FOR THE WHOLE COMPANY",s:72,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.12}/>
 <Tile p={[-4.4,7.6,-6.4]} w={3.3} label="HOSTILE BID" value="$108.4B" pct="REJECTED" up={false}/>
 <Tile p={[4.4,7.6,-6.4]} w={3.3} label="PARAMOUNT" value="$30" pct="CASH / SHARE" up={true}/>
