@@ -142,7 +142,7 @@ const Reel1992 = ({t=0}:{t?:number}) => (<group position={[2.9,3.3,-4.8]}>
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 3.75)} impacts={[[0.05,0.12],[1.88,0.11],[3.21,0.12]]} /><Lights warm="#ffe0b8" />
-  <Stars /><House t={t} /><Padlock t={t} />
+  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Padlock t={t} />
   <Person p={[-1.7,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.9, lookX:0.4 }} />
   <Person p={[3.3,1.15,-5.9]} h={3.4} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:-0.4 }} />
   {t < 1.88 ? <B k={1} frame="#e0483e" lines={[{t:"34 YEARS LATER",s:128,c:"#ffd36a"},{t:"KEVIN IS BACK",s:104,c:"#f5f7fa"}]} /> : null}
@@ -161,7 +161,7 @@ const S2 = ({ t, f }: Ctx) => (<>
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(12.03, 18.04)} impacts={[[12.1,0.12],[15.95,0.12],[17.57,0.11]]} /><Lights warm="#ffe0b8" />
-  <Stars /><House t={t} /><Traps t={t} /><Padlock x={-3.1} y={3.0} t={t} />
+  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Traps t={t} /><Padlock x={-3.1} y={3.0} t={t} />
   <Person p={[-1.5,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.9, lookX:0.45 }} />
   <Person p={[3.3,1.15,-5.9]} h={3.4} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:-0.45 }} />
   {t < 13.36 ? <B k={pop(t,12.1)} frame="#e0483e" lines={[{t:"THE TWIST",s:140,c:"#ff6a4a"},{t:"CULKIN PITCHED",s:100,c:"#f5f7fa"}]} /> : null}
@@ -170,7 +170,7 @@ const S3 = ({ t, f }: Ctx) => (<>
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(18.04, 21.15)} impacts={[[18.29,0.11],[20.66,0.12]]} /><Lights warm="#ffe0d8" />
-  <Stars /><House t={t} doorOpen={t>=20.66} /><Heart t={t} />
+  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} doorOpen={t>=20.66} /><Heart t={t} />
   <Person p={[-2.4,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, lookX:0.4 }} />
   <Person p={[2.5,0,-1.1]} h={3.6} look={son} f={f} pose={{ mood:"deadpan", arms:"down", lookX:-0.4 }} />
   {t < 20.38 ? <B k={pop(t,18.11)} frame="#ff8aa0" lines={[{t:"WIN HIS WAY BACK",s:96,c:"#f5f7fa"},{t:"INTO...",s:112,c:"#ff8aa0"}]} /> : null}
@@ -178,14 +178,14 @@ const S4 = ({ t, f }: Ctx) => (<>
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.15, 24.84)} impacts={[[21.46,0.11],[22.22,0.12],[23.9,0.11]]} /><Lights warm="#e8eef7" />
-  <Stars /><House t={t} /><Reel1992 t={t} />
+  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Reel1992 t={t} />
   <Person p={[-1.9,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:0.45 }} />
   {t < 22.97 ? <B k={pop(t,21.22)} frame="#ffd36a" lines={[{t:"FIRST RETURN",s:124,c:"#ffd36a"},{t:"SINCE...",s:112,c:"#f5f7fa"}]} /> : null}
   {t >= 22.97 ? <B k={pop(t,22.97)} frame="#8fd0f2" lines={[{t:"HOME ALONE 2",s:124,c:"#f5f7fa"},{t:"1992",s:140,c:"#8fd0f2"}]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(24.84, 30.1)} impacts={[[24.84,0.12],[25.52,0.11],[27.77,0.12]]} /><Lights warm="#ffe0b8" />
-  <Stars /><House t={t} /><Padlock x={0} y={2.4} z={-3.4} t={t} />
+  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Padlock x={0} y={2.4} z={-3.4} t={t} />
   <Person p={[-2.6,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, lookX:0.4 }} />
   <Person p={[2.6,0,-1.0]} h={3.8} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:-0.4 }} />
   {t < 27.77 ? <B k={pop(t,24.91)} frame="#8fd0f2" lines={[{t:"NO DIRECTOR. NO TITLE.",s:76,c:"#f5f7fa"},{t:"NO RELEASE DATE YET",s:84,c:"#8fd0f2"}]} /> : null}
