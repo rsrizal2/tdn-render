@@ -1,0 +1,452 @@
+[
+ {
+  "word": "Fourth",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "attack",
+  "start": 0.34,
+  "end": 0.68
+ },
+ {
+  "word": "on",
+  "start": 0.68,
+  "end": 0.85
+ },
+ {
+  "word": "Kuwait",
+  "start": 0.85,
+  "end": 1.28
+ },
+ {
+  "word": "since",
+  "start": 1.28,
+  "end": 1.59
+ },
+ {
+  "word": "mid-November",
+  "start": 1.59,
+  "end": 2.44
+ },
+ {
+  "word": "and",
+  "start": 2.44,
+  "end": 2.7
+ },
+ {
+  "word": "Iran",
+  "start": 2.7,
+  "end": 3.09
+ },
+ {
+  "word": "says",
+  "start": 3.09,
+  "end": 3.36
+ },
+ {
+  "word": "this",
+  "start": 3.36,
+  "end": 3.62
+ },
+ {
+  "word": "one",
+  "start": 3.62,
+  "end": 3.9
+ },
+ {
+  "word": "targeted",
+  "start": 3.9,
+  "end": 4.34
+ },
+ {
+  "word": "a",
+  "start": 4.34,
+  "end": 4.4
+ },
+ {
+  "word": "U.S",
+  "start": 4.4,
+  "end": 4.78
+ },
+ {
+  "word": "Patriot",
+  "start": 4.78,
+  "end": 5.53
+ },
+ {
+  "word": "The",
+  "start": 5.53,
+  "end": 5.71
+ },
+ {
+  "word": "Revolutionary",
+  "start": 5.71,
+  "end": 6.28
+ },
+ {
+  "word": "Guards",
+  "start": 6.28,
+  "end": 6.67
+ },
+ {
+  "word": "claim",
+  "start": 6.67,
+  "end": 7.02
+ },
+ {
+  "word": "missiles",
+  "start": 7.02,
+  "end": 7.42
+ },
+ {
+  "word": "struck",
+  "start": 7.42,
+  "end": 7.75
+ },
+ {
+  "word": "the",
+  "start": 7.75,
+  "end": 7.87
+ },
+ {
+  "word": "air-defense",
+  "start": 7.87,
+  "end": 8.51
+ },
+ {
+  "word": "site",
+  "start": 8.51,
+  "end": 8.8
+ },
+ {
+  "word": "at",
+  "start": 8.8,
+  "end": 9.11
+ },
+ {
+  "word": "Ali",
+  "start": 9.11,
+  "end": 9.41
+ },
+ {
+  "word": "Al",
+  "start": 9.41,
+  "end": 9.53
+ },
+ {
+  "word": "Salem",
+  "start": 9.53,
+  "end": 9.92
+ },
+ {
+  "word": "Air",
+  "start": 9.92,
+  "end": 10.11
+ },
+ {
+  "word": "Base",
+  "start": 10.11,
+  "end": 10.42
+ },
+ {
+  "word": "retaliation",
+  "start": 10.55,
+  "end": 11.2
+ },
+ {
+  "word": "for",
+  "start": 11.2,
+  "end": 11.38
+ },
+ {
+  "word": "what",
+  "start": 11.38,
+  "end": 11.62
+ },
+ {
+  "word": "Tehran",
+  "start": 11.62,
+  "end": 12.06
+ },
+ {
+  "word": "calls",
+  "start": 12.06,
+  "end": 12.37
+ },
+ {
+  "word": "a",
+  "start": 12.37,
+  "end": 12.54
+ },
+ {
+  "word": "U.S",
+  "start": 12.67,
+  "end": 13.07
+ },
+ {
+  "word": "airspace",
+  "start": 13.07,
+  "end": 13.59
+ },
+ {
+  "word": "violation",
+  "start": 13.59,
+  "end": 14.27
+ },
+ {
+  "word": "and",
+  "start": 14.27,
+  "end": 14.54
+ },
+ {
+  "word": "failed",
+  "start": 14.54,
+  "end": 14.87
+ },
+ {
+  "word": "attack",
+  "start": 14.87,
+  "end": 15.24
+ },
+ {
+  "word": "near",
+  "start": 15.24,
+  "end": 15.42
+ },
+ {
+  "word": "Jask",
+  "start": 15.42,
+  "end": 15.94
+ },
+ {
+  "word": "Kuwait",
+  "start": 16.11,
+  "end": 16.45
+ },
+ {
+  "word": "says",
+  "start": 16.45,
+  "end": 16.76
+ },
+ {
+  "word": "its",
+  "start": 16.76,
+  "end": 16.94
+ },
+ {
+  "word": "defenses",
+  "start": 16.94,
+  "end": 17.43
+ },
+ {
+  "word": "confronted",
+  "start": 17.43,
+  "end": 17.91
+ },
+ {
+  "word": "hostile",
+  "start": 17.91,
+  "end": 18.4
+ },
+ {
+  "word": "missiles",
+  "start": 18.4,
+  "end": 18.77
+ },
+ {
+  "word": "and",
+  "start": 18.77,
+  "end": 18.88
+ },
+ {
+  "word": "drones",
+  "start": 18.88,
+  "end": 19.51
+ },
+ {
+  "word": "sirens",
+  "start": 19.51,
+  "end": 19.98
+ },
+ {
+  "word": "sounded",
+  "start": 19.98,
+  "end": 20.49
+ },
+ {
+  "word": "and",
+  "start": 20.49,
+  "end": 20.7
+ },
+ {
+  "word": "explosions",
+  "start": 20.7,
+  "end": 21.4
+ },
+ {
+  "word": "were",
+  "start": 21.4,
+  "end": 21.6
+ },
+ {
+  "word": "interceptions",
+  "start": 21.6,
+  "end": 22.29
+ },
+ {
+  "word": "But",
+  "start": 22.42,
+  "end": 22.7
+ },
+ {
+  "word": "here",
+  "start": 22.7,
+  "end": 22.96
+ },
+ {
+  "word": "is",
+  "start": 22.96,
+  "end": 23.06
+ },
+ {
+  "word": "the",
+  "start": 23.06,
+  "end": 23.13
+ },
+ {
+  "word": "gap",
+  "start": 23.13,
+  "end": 23.62
+ },
+ {
+  "word": "neither",
+  "start": 23.62,
+  "end": 23.91
+ },
+ {
+  "word": "Kuwait",
+  "start": 23.91,
+  "end": 24.39
+ },
+ {
+  "word": "nor",
+  "start": 24.39,
+  "end": 24.78
+ },
+ {
+  "word": "U.S",
+  "start": 24.78,
+  "end": 25.12
+ },
+ {
+  "word": "Central",
+  "start": 25.12,
+  "end": 25.41
+ },
+ {
+  "word": "Command",
+  "start": 25.41,
+  "end": 25.83
+ },
+ {
+  "word": "has",
+  "start": 25.83,
+  "end": 26.02
+ },
+ {
+  "word": "confirmed",
+  "start": 26.02,
+  "end": 26.52
+ },
+ {
+  "word": "the",
+  "start": 26.52,
+  "end": 26.66
+ },
+ {
+  "word": "Patriot",
+  "start": 26.66,
+  "end": 27.19
+ },
+ {
+  "word": "was",
+  "start": 27.19,
+  "end": 27.35
+ },
+ {
+  "word": "hit",
+  "start": 27.35,
+  "end": 27.77
+ },
+ {
+  "word": "or",
+  "start": 27.77,
+  "end": 28.05
+ },
+ {
+  "word": "any",
+  "start": 28.05,
+  "end": 28.24
+ },
+ {
+  "word": "damage",
+  "start": 28.24,
+  "end": 28.86
+ },
+ {
+  "word": "Did",
+  "start": 28.86,
+  "end": 29.12
+ },
+ {
+  "word": "Iran",
+  "start": 29.12,
+  "end": 29.47
+ },
+ {
+  "word": "break",
+  "start": 29.47,
+  "end": 29.71
+ },
+ {
+  "word": "through",
+  "start": 29.71,
+  "end": 30.16
+ },
+ {
+  "word": "or",
+  "start": 30.16,
+  "end": 30.51
+ },
+ {
+  "word": "claim",
+  "start": 30.51,
+  "end": 30.84
+ },
+ {
+  "word": "a",
+  "start": 30.84,
+  "end": 30.87
+ },
+ {
+  "word": "hit",
+  "start": 30.87,
+  "end": 31.16
+ },
+ {
+  "word": "that",
+  "start": 31.16,
+  "end": 31.35
+ },
+ {
+  "word": "never",
+  "start": 31.35,
+  "end": 31.64
+ },
+ {
+  "word": "landed",
+  "start": 31.64,
+  "end": 32.18
+ }
+]
