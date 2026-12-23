@@ -1,0 +1,37 @@
+{
+ "composition": "FbV168",
+ "durationInFrames": 984,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v168",
+ "output": "fb-168-iran-patriot-kuwait.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   10,
+   100,
+   240,
+   420,
+   560,
+   720,
+   850,
+   960
+  ],
+  "scale": 1
+ },
+ "video": "FB REEL #168 - Iran Says It Hit a U.S. Patriot in Kuwait (HQ-30, 23 Dec 2026)",
+ "width": 720
+}
