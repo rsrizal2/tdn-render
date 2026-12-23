@@ -42,8 +42,8 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; const tw = c.measureText(l.t).width; const fs = tw > W - 56 ? Math.floor(s * (W - 56) / tw) : s; c.font = `900 ${fs}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, frame, lines, y = 10.9 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.9} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
+const B = ({ k, frame, lines, y = 10.55 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
@@ -79,7 +79,7 @@ const Patriot = ({ x = 0, z = -4.2, s = 1, t = 0 }: { x?: number; z?: number; s?
       <Cyl p={[dx, 0.52, 1.28]} rt={0.52} h={0.34} color="#181a16" line={1} rot={[Math.PI / 2, 0, 0]} />
       <Cyl p={[dx, 0.52, 1.47]} rt={0.22} h={0.06} color="#8a8f7a" line={0} rot={[Math.PI / 2, 0, 0]} />
     </group>))}
-    <group position={[1.45, 1.45, 0]} rotation={[0, 0, 0.62]}>
+    <group position={[1.45, 1.45, 0]} rotation={[0, -0.42, 0.62]}>
       {[[-0.78, 0.78], [0.78, 0.78], [-0.78, -0.78], [0.78, -0.78]].map(([dy, dz], i) => (
         <group key={i}>
           <Box p={[2.35, dy, dz]} s={[4.9, 1.42, 1.42]} color={i % 2 ? "#66704c" : "#59633f"} line={1} />
@@ -122,17 +122,17 @@ const Burst = ({ t, a, p }: { t: number; a: number; p: V3 }) => {
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 5.53)} impacts={[[0.05, 0.13], [2.7, 0.11], [4.4, 0.1]]} /><Lights warm="#ffe0b8" />
-  <Base /><Patriot t={t} />
-  <Person p={[-3.1, 0, -0.9]} h={5.5} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, lookX: 0.45 }} />
+  <Base /><Patriot x={0.7} s={0.84} t={t} />
+  <Person p={[-2.55, 0, -0.9]} h={5.5} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, lookX: 0.45 }} />
   {t < 2.7 ? <B k={1} frame="#e0483e" lines={[{ t: "4TH ATTACK", s: 148, c: "#ffd36a" }, { t: "IRAN vs U.S. PATRIOT", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 2.7 ? <B k={pop(t, 2.7)} frame="#ffd36a" lines={[{ t: "IRAN SAYS IT", s: 104, c: "#f5f7fa" }, { t: "TARGETED THE PATRIOT", s: 80, c: "#ff6a4a" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(5.53, 10.55)} impacts={[[6.67, 0.1], [7.42, 0.12], [9.11, 0.1]]} /><Lights warm="#e8eef7" />
   <Base night /><Patriot x={1.2} z={-4.6} s={0.92} t={t} />
-  <Missile t={t} a={6.9} from={[-9.5, 8.6, -7]} to={[2.6, 4.4, -4.8]} />
-  <Missile t={t} a={7.7} from={[-10.5, 10.2, -8]} to={[3.4, 5.0, -5.2]} color="#d8dee8" />
-  <Person p={[-3.2, 0, -1.0]} h={5.5} look={spokesman} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, lookX: 0.45 }} />
+  <Missile t={t} a={6.9} from={[-9.5, 7.0, -7]} to={[2.6, 3.8, -4.8]} />
+  <Missile t={t} a={7.7} from={[-10.5, 8.2, -8]} to={[3.4, 4.4, -5.2]} color="#d8dee8" />
+  <Person p={[-2.6, 0, -1.0]} h={5.5} look={spokesman} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, lookX: 0.45 }} />
   {t < 8.8 ? <B k={pop(t, 5.6)} frame="#e0483e" lines={[{ t: "IRGC CLAIM:", s: 104, c: "#ff6a4a" }, { t: "MISSILES STRUCK THE SITE", s: 72, c: "#f5f7fa" }]} /> : null}
   {t >= 8.8 ? <B k={pop(t, 8.8)} frame="#8fd0f2" lines={[{ t: "ALI AL SALEM AIR BASE", s: 78, c: "#f5f7fa" }, { t: "KUWAIT", s: 104, c: "#8fd0f2" }]} /> : null}
 </>);
@@ -157,12 +157,12 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(16.11, 22.42)} impacts={[[16.11, 0.12], [18.4, 0.11], [20.7, 0.12]]} /><Lights warm="#e8eef7" />
   <Base night /><Patriot x={-1.6} z={-4.8} s={0.9} t={t} />
-  <Missile t={t} a={17.6} from={[-10, 9.4, -8]} to={[-1.5, 7.6, -6.5]} />
-  <Missile t={t} a={18.3} from={[2.5, 3.2, -5.5]} to={[-1.2, 7.4, -6.4]} color="#ffe9a8" />
-  <Burst t={t} a={19.55} p={[-1.35, 7.5, -6.4]} />
-  <Missile t={t} a={19.9} from={[10, 10.4, -8]} to={[3.6, 8.2, -6.8]} color="#d8dee8" />
-  <Missile t={t} a={20.5} from={[1.8, 3.0, -5.2]} to={[3.7, 8.0, -6.7]} color="#ffe9a8" />
-  <Burst t={t} a={21.75} p={[3.65, 8.1, -6.7]} />
+  <Missile t={t} a={17.6} from={[-10, 7.6, -8]} to={[-1.5, 6.2, -6.5]} />
+  <Missile t={t} a={18.3} from={[2.5, 3.0, -5.5]} to={[-1.2, 6.0, -6.4]} color="#ffe9a8" />
+  <Burst t={t} a={19.55} p={[-1.35, 6.1, -6.4]} />
+  <Missile t={t} a={19.9} from={[10, 8.4, -8]} to={[3.6, 6.8, -6.8]} color="#d8dee8" />
+  <Missile t={t} a={20.5} from={[1.8, 2.8, -5.2]} to={[3.7, 6.6, -6.7]} color="#ffe9a8" />
+  <Burst t={t} a={21.75} p={[3.65, 6.7, -6.7]} />
   <Cyl p={[4.6, 1.9, -3.4]} rt={0.16} h={3.8} color="#5c5648" line={1} />
   <Ball p={[4.6, 4.15, -3.4]} r={0.55} color="#c9a227" />
   <Glow p={[4.6, 4.15, -3.0]} r={1.5 + Math.abs(Math.sin(t * 5)) * 1.2} color="#ffd36a" o={0.75} />
@@ -172,11 +172,11 @@ const S4 = ({ t, f }: Ctx) => (<>
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(22.42, 28.86)} impacts={[[22.42, 0.12], [24.78, 0.1], [26.66, 0.11]]} /><Lights warm="#ffe0b8" />
-  <Base /><Patriot t={t} />
-  <group position={[3.4, 6.6, -5.6]} rotation={[0, 0, 0.1]}>
+  <Base /><Patriot x={0.5} s={0.84} t={t} />
+  <group position={[3.1, 6.4, -5.6]} rotation={[0, 0, 0.1]}>
     <Sign p={[0, 0, 0]} s={[3.4, 3.4]} text="?" bg="#0c1424" fg="#ffd36a" size={520} frame="#e0483e" />
   </group>
-  <Person p={[-3.2, 0, -0.9]} h={5.5} look={spokesman} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
+  <Person p={[-2.6, 0, -0.9]} h={5.5} look={spokesman} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   {t < 25.83 ? <B k={pop(t, 22.49)} frame="#e0483e" lines={[{ t: "BUT HERE IS THE GAP", s: 88, c: "#ff6a4a" }, { t: "NO CONFIRMATION", s: 116, c: "#ffd36a" }]} /> : null}
   {t >= 25.83 ? <B k={pop(t, 25.83)} frame="#ffd36a" lines={[{ t: "PATRIOT HIT? DAMAGE?", s: 84, c: "#f5f7fa" }, { t: "NEITHER SIDE CONFIRMS", s: 78, c: "#ffd36a" }]} /> : null}
 </>);
