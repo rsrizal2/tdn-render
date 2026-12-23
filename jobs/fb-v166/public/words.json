@@ -1,0 +1,457 @@
+[
+ {
+  "word": "25",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "word": "million",
+  "start": 0.64,
+  "end": 1.09
+ },
+ {
+  "word": "dollars",
+  "start": 1.09,
+  "end": 1.49
+ },
+ {
+  "word": "for",
+  "start": 1.49,
+  "end": 1.58
+ },
+ {
+  "word": "the",
+  "start": 1.58,
+  "end": 1.65
+ },
+ {
+  "word": "Red",
+  "start": 1.65,
+  "end": 1.87
+ },
+ {
+  "word": "Cross",
+  "start": 1.87,
+  "end": 2.12
+ },
+ {
+  "word": "headquarters",
+  "start": 2.12,
+  "end": 2.76
+ },
+ {
+  "word": "But",
+  "start": 2.76,
+  "end": 2.99
+ },
+ {
+  "word": "Washington",
+  "start": 2.99,
+  "end": 3.58
+ },
+ {
+  "word": "assessed",
+  "start": 3.58,
+  "end": 3.96
+ },
+ {
+  "word": "it",
+  "start": 3.96,
+  "end": 4.06
+ },
+ {
+  "word": "above",
+  "start": 4.06,
+  "end": 4.34
+ },
+ {
+  "word": "111",
+  "start": 4.34,
+  "end": 5.5
+ },
+ {
+  "word": "million",
+  "start": 5.5,
+  "end": 5.9
+ },
+ {
+  "word": "How",
+  "start": 6.05,
+  "end": 6.34
+ },
+ {
+  "word": "The",
+  "start": 6.54,
+  "end": 6.65
+ },
+ {
+  "word": "government",
+  "start": 6.65,
+  "end": 6.98
+ },
+ {
+  "word": "agreed",
+  "start": 6.98,
+  "end": 7.33
+ },
+ {
+  "word": "to",
+  "start": 7.33,
+  "end": 7.42
+ },
+ {
+  "word": "sell",
+  "start": 7.42,
+  "end": 7.77
+ },
+ {
+  "word": "the",
+  "start": 7.77,
+  "end": 7.9
+ },
+ {
+  "word": "three-building",
+  "start": 7.9,
+  "end": 8.56
+ },
+ {
+  "word": "complex",
+  "start": 8.56,
+  "end": 9.04
+ },
+ {
+  "word": "near",
+  "start": 9.04,
+  "end": 9.14
+ },
+ {
+  "word": "the",
+  "start": 9.14,
+  "end": 9.22
+ },
+ {
+  "word": "White",
+  "start": 9.22,
+  "end": 9.46
+ },
+ {
+  "word": "House",
+  "start": 9.46,
+  "end": 9.69
+ },
+ {
+  "word": "to",
+  "start": 9.69,
+  "end": 10.0
+ },
+ {
+  "word": "Trump's",
+  "start": 10.0,
+  "end": 10.34
+ },
+ {
+  "word": "Presidential",
+  "start": 10.34,
+  "end": 10.9
+ },
+ {
+  "word": "Library",
+  "start": 10.9,
+  "end": 11.35
+ },
+ {
+  "word": "Foundation",
+  "start": 11.35,
+  "end": 12.05
+ },
+ {
+  "word": "closing",
+  "start": 12.05,
+  "end": 12.42
+ },
+ {
+  "word": "in",
+  "start": 12.42,
+  "end": 12.48
+ },
+ {
+  "word": "about",
+  "start": 12.48,
+  "end": 12.73
+ },
+ {
+  "word": "ninety",
+  "start": 12.73,
+  "end": 13.2
+ },
+ {
+  "word": "days",
+  "start": 13.2,
+  "end": 13.63
+ },
+ {
+  "word": "No",
+  "start": 13.63,
+  "end": 13.95
+ },
+ {
+  "word": "competing",
+  "start": 13.95,
+  "end": 14.35
+ },
+ {
+  "word": "bids",
+  "start": 14.35,
+  "end": 14.7
+ },
+ {
+  "word": "Critics",
+  "start": 14.89,
+  "end": 15.26
+ },
+ {
+  "word": "call",
+  "start": 15.26,
+  "end": 15.5
+ },
+ {
+  "word": "it",
+  "start": 15.5,
+  "end": 15.56
+ },
+ {
+  "word": "a",
+  "start": 15.56,
+  "end": 15.7
+ },
+ {
+  "word": "sweetheart",
+  "start": 15.7,
+  "end": 16.27
+ },
+ {
+  "word": "deal",
+  "start": 16.27,
+  "end": 16.61
+ },
+ {
+  "word": "the",
+  "start": 16.61,
+  "end": 16.8
+ },
+ {
+  "word": "government",
+  "start": 16.8,
+  "end": 17.14
+ },
+ {
+  "word": "says",
+  "start": 17.14,
+  "end": 17.37
+ },
+ {
+  "word": "the",
+  "start": 17.37,
+  "end": 17.43
+ },
+ {
+  "word": "price",
+  "start": 17.43,
+  "end": 17.73
+ },
+ {
+  "word": "is",
+  "start": 17.73,
+  "end": 17.89
+ },
+ {
+  "word": "forty-five",
+  "start": 17.89,
+  "end": 18.66
+ },
+ {
+  "word": "percent",
+  "start": 18.66,
+  "end": 19.13
+ },
+ {
+  "word": "above",
+  "start": 19.13,
+  "end": 19.35
+ },
+ {
+  "word": "a",
+  "start": 19.35,
+  "end": 19.43
+ },
+ {
+  "word": "secret",
+  "start": 19.43,
+  "end": 19.89
+ },
+ {
+  "word": "appraisal",
+  "start": 19.89,
+  "end": 20.37
+ },
+ {
+  "word": "The",
+  "start": 20.37,
+  "end": 20.6
+ },
+ {
+  "word": "Red",
+  "start": 20.6,
+  "end": 20.8
+ },
+ {
+  "word": "Cross",
+  "start": 20.8,
+  "end": 21.14
+ },
+ {
+  "word": "says",
+  "start": 21.14,
+  "end": 21.51
+ },
+ {
+  "word": "it",
+  "start": 21.51,
+  "end": 21.57
+ },
+ {
+  "word": "was",
+  "start": 21.57,
+  "end": 21.74
+ },
+ {
+  "word": "never",
+  "start": 21.74,
+  "end": 22.17
+ },
+ {
+  "word": "consulted",
+  "start": 22.17,
+  "end": 22.75
+ },
+ {
+  "word": "and",
+  "start": 22.75,
+  "end": 22.96
+ },
+ {
+  "word": "learned",
+  "start": 22.96,
+  "end": 23.23
+ },
+ {
+  "word": "from",
+  "start": 23.23,
+  "end": 23.36
+ },
+ {
+  "word": "the",
+  "start": 23.36,
+  "end": 23.43
+ },
+ {
+  "word": "media",
+  "start": 23.43,
+  "end": 23.83
+ },
+ {
+  "word": "A",
+  "start": 24.04,
+  "end": 24.09
+ },
+ {
+  "word": "1913",
+  "start": 24.09,
+  "end": 24.98
+ },
+ {
+  "word": "law",
+  "start": 24.98,
+  "end": 25.27
+ },
+ {
+  "word": "made",
+  "start": 25.27,
+  "end": 25.55
+ },
+ {
+  "word": "this",
+  "start": 25.55,
+  "end": 25.72
+ },
+ {
+  "word": "its",
+  "start": 25.72,
+  "end": 25.86
+ },
+ {
+  "word": "permanent",
+  "start": 25.86,
+  "end": 26.36
+ },
+ {
+  "word": "home",
+  "start": 26.36,
+  "end": 26.72
+ },
+ {
+  "word": "so",
+  "start": 26.72,
+  "end": 27.01
+ },
+ {
+  "word": "a",
+  "start": 27.01,
+  "end": 27.14
+ },
+ {
+  "word": "legal",
+  "start": 27.14,
+  "end": 27.56
+ },
+ {
+  "word": "fight",
+  "start": 27.56,
+  "end": 27.83
+ },
+ {
+  "word": "could",
+  "start": 27.83,
+  "end": 27.96
+ },
+ {
+  "word": "follow",
+  "start": 27.96,
+  "end": 28.35
+ },
+ {
+  "word": "Fair",
+  "start": 28.48,
+  "end": 28.7
+ },
+ {
+  "word": "price",
+  "start": 28.7,
+  "end": 29.2
+ },
+ {
+  "word": "or",
+  "start": 29.2,
+  "end": 29.69
+ },
+ {
+  "word": "a",
+  "start": 29.69,
+  "end": 29.76
+ },
+ {
+  "word": "giveaway",
+  "start": 29.76,
+  "end": 30.29
+ }
+]
