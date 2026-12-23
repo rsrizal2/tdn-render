@@ -9,7 +9,7 @@ import { Box, Ball, Cyl, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
 import { Glow } from "../style/props";
-import { Cam, Key, Stars } from "../style/extra";
+import { Cam, Key } from "../style/extra";
 import { Captions } from "../Main";
 
 const FPS = 30, LEAD = 6, TAIL = 8;
@@ -48,13 +48,12 @@ const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
 // Generic toon stand-ins, no real likenesses. Sober winter coats.
-const mother: Look = { skin: "#e8b88a", body: "#3a2a3a", outfit: "shirt", shirt: "#5a3a52", hair: "long", hairColor: "#3a2418", shoe: "#0c0c12" };
+const mother: Look = { skin: "#e8b88a", body: "#3a2a3a", outfit: "shirt", shirt: "#5a3a52", hair: "bob", hairColor: "#3a2418", shoe: "#0c0c12" };
 const father: Look = { skin: "#d9a878", body: "#22303e", outfit: "shirt", shirt: "#2e4256", hair: "short", hairColor: "#2a1c12", shoe: "#0c0c12" };
 const official: Look = { skin: "#f0c8a0", body: "#1c2432", outfit: "shirt", shirt: "#24344e", hair: "short", hairColor: "#4a4a4a", shoe: "#0c0c12" };
 
 // Kyiv night skyline in snow: apartment blocks, lit windows, church dome, river band.
 const Kyiv = ({ t = 0 }: { t?: number }) => (<>
-  <Stars />
   <Ball p={[5.8, 9.6, -12]} r={0.85} color="#e8eef7" />
   <Glow p={[5.8, 9.6, -11.4]} r={2.2} color="#cfe0f7" o={0.35} />
   {[-11, -7.5, -4, 3.5, 7, 10.5].map((x, i) => (
