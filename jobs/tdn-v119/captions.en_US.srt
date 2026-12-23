@@ -1,0 +1,39 @@
+1
+00:00:00,060 --> 00:00:03,920
+16.1 billion miles away, Voyager 1 just phoned home.
+
+2
+00:00:04,070 --> 00:00:10,790
+NASA says science data from the farthest human-made object reached Earth on December 19, after 35 days of silence.
+
+3
+00:00:10,970 --> 00:00:16,660
+The spacecraft stopped sending science and engineering data on November 14, keeping only an empty carrier signal.
+
+4
+00:00:16,790 --> 00:00:23,870
+Four days later, it crossed one light-day from Earth, so every command now takes a full day to arrive, and another day for the answer.
+
+5
+00:00:24,070 --> 00:00:31,520
+Engineers restored its health reports on December 8, using documentation from a similar failure 45 years ago, in 1981.
+
+6
+00:00:31,690 --> 00:00:35,120
+Then, on December 17, they commanded the science instruments back on.
+
+7
+00:00:35,260 --> 00:00:42,500
+Two days later, real measurements landed at the Deep Space Network, plus full memory readouts from two of its three ancient computers.
+
+8
+00:00:42,660 --> 00:00:51,120
+Launched in 1977, Voyager 1 is still racing outward at 38,000 miles per hour, alone in interstellar space since 2012.
+
+9
+00:00:51,120 --> 00:00:56,270
+But one clock is probably out of sync, and its fix waits until early 2027.
+
+10
+00:00:56,410 --> 00:01:01,060
+So is this the greatest machine humans ever built, or are we just refusing to let go?
