@@ -8,7 +8,7 @@
  "render": {
   "scale": 2,
   "gl": "swangle",
-  "concurrency": 2,
+  "concurrency": 1,
   "crf": 13,
   "x264Preset": "slow",
   "jpegQuality": 100,
