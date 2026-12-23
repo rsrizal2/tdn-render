@@ -71,16 +71,16 @@ const RedCrossHQ = ({ t = 0, tag = true }: { t?: number; tag?: boolean }) => (<g
   <Box p={[0,6.05,0.3]} s={[5.0,0.5,3.0]} color="#d8d0bc" line={1} />
   {[-1.7,-0.85,0,0.85,1.7].map((x)=><Cyl key={x} p={[x,2.6,1.75]} rt={0.2} h={5.0} color="#ffffff" line={1}/>)}
   {[1.4,2.8,4.2].map((y)=>[-3.6,3.6].map((x)=><Box key={y+x} p={[x,y,1.14]} s={[1.7,0.85,0.06]} color="#2a4a72" line={0}/>))}
-  <group position={[0,4.9,1.72]}>
+  <group position={[0,4.9,2.05]}>
     <Box p={[0,0,0]} s={[0.62,1.9,0.12]} color="#e0483e" line={1} />
     <Box p={[0,0,0]} s={[1.9,0.62,0.12]} color="#e0483e" line={1} />
     <Glow p={[0,0,0.5]} r={2.0} color="#ffb0a0" o={0.45} />
   </group>
-  {tag ? <group position={[-3.4,5.6+Math.sin(t*2.2)*0.14,1.6]} rotation={[0,0,-0.16]}>
-    <Sign p={[0,0,0]} s={[3.4,1.25]} text="$25M" bg="#1e6e3e" fg="#ffffff" size={170} frame="#ffd36a" />
+  {tag ? <group position={[-2.55,5.6+Math.sin(t*2.2)*0.14,1.9]} rotation={[0,0,-0.16]}>
+    <Sign p={[0,0,0]} s={[2.9,1.15]} text="$25M" bg="#1e6e3e" fg="#ffffff" size={170} frame="#ffd36a" />
   </group> : null}
-  {tag ? <group position={[3.4,5.6+Math.cos(t*2.2)*0.14,1.6]} rotation={[0,0,0.16]}>
-    <Sign p={[0,0,0]} s={[3.4,1.25]} text="$111M+" bg="#a83232" fg="#ffffff" size={150} frame="#f5f7fa" />
+  {tag ? <group position={[2.55,5.6+Math.cos(t*2.2)*0.14,1.9]} rotation={[0,0,0.16]}>
+    <Sign p={[0,0,0]} s={[2.9,1.15]} text="$111M+" bg="#a83232" fg="#ffffff" size={150} frame="#f5f7fa" />
   </group> : null}
 </group>);
 // Contract table with giant document + pen.
@@ -94,8 +94,8 @@ const Contract = () => (<group>
 </group>);
 // Empty auction podium + single paddle (no competing bids).
 const Auction = ({ t = 0 }: { t?: number }) => (<group position={[0,0,-4.6]}>
-  <Box p={[0,1.5,0]} s={[2.2,3.0,1.6]} color="#5a3a22" line={1} />
-  <Box p={[0,3.15,0]} s={[2.8,0.35,2.0]} color="#8a5a34" line={1} />
+  <Box p={[0,1.7,0]} s={[2.6,3.4,1.8]} color="#5a3a22" line={1} />
+  <Box p={[0,3.55,0]} s={[3.2,0.35,2.2]} color="#8a5a34" line={1} />
   <Cyl p={[0,3.7+Math.abs(Math.sin(t*3.2))*0.22,0]} rt={0.12} h={0.9} color="#3a2818" line={1} rot={[0,0,0.5]} />
   <Ball p={[0.42,4.05+Math.abs(Math.sin(t*3.2))*0.22,0]} r={0.34} color="#c9a227" />
   {[-3.6,-1.9,1.9,3.6].map((x)=><group key={x}><Box p={[x,0.55,1.2]} s={[1.15,0.18,1.0]} color="#6e5a42" line={1}/><Box p={[x,1.15,1.62]} s={[1.15,1.1,0.16]} color="#6e5a42" line={1}/></group>)}
@@ -103,26 +103,26 @@ const Auction = ({ t = 0 }: { t?: number }) => (<group position={[0,0,-4.6]}>
 </group>);
 // Balance scale hero for the closing A/B.
 const Scales = ({ t = 0 }: { t?: number }) => { const tilt = Math.sin(t * 1.6) * 0.1; return (<group position={[0,0,-4.8]}>
-  <Cyl p={[0,2.6,0]} rt={0.22} h={5.2} color="#c9a227" line={1} />
+  <Cyl p={[0,3.2,0]} rt={0.22} h={6.4} color="#c9a227" line={1} />
   <Box p={[0,0.3,0]} s={[2.6,0.6,1.8]} color="#8a6f1e" line={1} />
-  <group position={[0,5.2,0]} rotation={[0,0,tilt]}>
-    <Box p={[0,0,0]} s={[7.4,0.28,0.28]} color="#c9a227" line={1} />
-    {[-3.4,3.4].map((x)=><group key={x} position={[x,0,0]}>
+  <group position={[0,6.4,0]} rotation={[0,0,tilt]}>
+    <Box p={[0,0,0]} s={[6.0,0.28,0.28]} color="#c9a227" line={1} />
+    {[-2.7,2.7].map((x)=><group key={x} position={[x,0,0]}>
       <Cyl p={[0,-0.8,0]} rt={0.05} h={1.6} color="#3a3a3a" line={0} />
       <Cyl p={[0,-1.75,0]} rt={1.05} h={0.32} color="#e8c87a" line={1} />
     </group>)}
-    <Sign p={[-3.4,-0.9,0.55]} s={[2.3,0.95]} text="$25M" bg="#1e6e3e" fg="#ffffff" size={130} frame="#ffd36a" />
-    <Sign p={[3.4,-0.9,0.55]} s={[2.3,0.95]} text="$111M" bg="#a83232" fg="#ffffff" size={120} frame="#f5f7fa" />
+    <Sign p={[-2.7,-0.9,0.55]} s={[2.1,0.9]} text="$25M" bg="#1e6e3e" fg="#ffffff" size={130} frame="#ffd36a" />
+    <Sign p={[2.7,-0.9,0.55]} s={[2.1,0.9]} text="$111M" bg="#a83232" fg="#ffffff" size={120} frame="#f5f7fa" />
   </group>
-  <Glow p={[0,5.2,0.6]} r={2.2} color="#ffe9a8" o={0.4} />
+  <Glow p={[0,6.4,0.6]} r={2.2} color="#ffe9a8" o={0.4} />
 </group>); };
 // 1913 law pillar + scroll.
 const Law1913 = () => (<group position={[0,0,-5.0]}>
   {[-2.9,2.9].map((x)=><Cyl key={x} p={[x,2.9,0]} rt={0.55} h={5.8} color="#e8e2d4" line={1}/>)}
   <Box p={[0,6.05,0]} s={[7.6,0.55,1.8]} color="#d8d0bc" line={1} />
   <Box p={[0,0.3,0]} s={[7.6,0.6,2.2]} color="#d8d0bc" line={1} />
-  <Sign p={[0,4.35,0.55]} s={[4.9,1.55]} text="1913 LAW" bg="#101828" fg="#ffd36a" size={165} frame="#c9a227" />
-  <Sign p={[0,2.55,0.55]} s={[4.9,1.15]} text="PERMANENT HOME" bg="#101828" fg="#f5f7fa" size={92} frame="#e0483e" />
+  <Sign p={[0,4.35,0.55]} s={[4.3,1.45]} text="1913 LAW" bg="#101828" fg="#ffd36a" size={165} frame="#c9a227" />
+  <Sign p={[0,2.55,0.55]} s={[4.1,1.05]} text="PERMANENT HOME" bg="#101828" fg="#f5f7fa" size={78} frame="#e0483e" />
 </group>);
 
 const S1 = ({ t, f }: Ctx) => (<>
