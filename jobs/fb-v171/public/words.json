@@ -1,0 +1,392 @@
+[
+ {
+  "word": "Nine",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "hundred",
+  "start": 0.32,
+  "end": 0.53
+ },
+ {
+  "word": "ninety-two",
+  "start": 0.53,
+  "end": 1.0
+ },
+ {
+  "word": "Cristiano",
+  "start": 1.24,
+  "end": 1.7
+ },
+ {
+  "word": "Ronaldo",
+  "start": 1.7,
+  "end": 2.19
+ },
+ {
+  "word": "just",
+  "start": 2.19,
+  "end": 2.49
+ },
+ {
+  "word": "scored",
+  "start": 2.49,
+  "end": 2.74
+ },
+ {
+  "word": "again",
+  "start": 2.74,
+  "end": 3.12
+ },
+ {
+  "word": "and",
+  "start": 3.12,
+  "end": 3.45
+ },
+ {
+  "word": "this",
+  "start": 3.45,
+  "end": 3.64
+ },
+ {
+  "word": "time",
+  "start": 3.64,
+  "end": 3.93
+ },
+ {
+  "word": "Al",
+  "start": 4.1,
+  "end": 4.31
+ },
+ {
+  "word": "Nassr",
+  "start": 4.31,
+  "end": 4.65
+ },
+ {
+  "word": "finally",
+  "start": 4.65,
+  "end": 5.24
+ },
+ {
+  "word": "lifted",
+  "start": 5.24,
+  "end": 5.51
+ },
+ {
+  "word": "the",
+  "start": 5.51,
+  "end": 5.57
+ },
+ {
+  "word": "trophy",
+  "start": 5.57,
+  "end": 6.1
+ },
+ {
+  "word": "In",
+  "start": 6.1,
+  "end": 6.21
+ },
+ {
+  "word": "Kuwait",
+  "start": 6.21,
+  "end": 6.84
+ },
+ {
+  "word": "Rakan",
+  "start": 6.84,
+  "end": 7.29
+ },
+ {
+  "word": "Al-Ghamdi",
+  "start": 7.29,
+  "end": 7.88
+ },
+ {
+  "word": "struck",
+  "start": 7.88,
+  "end": 8.19
+ },
+ {
+  "word": "after",
+  "start": 8.19,
+  "end": 8.4
+ },
+ {
+  "word": "nine",
+  "start": 8.4,
+  "end": 8.75
+ },
+ {
+  "word": "minutes",
+  "start": 8.75,
+  "end": 9.11
+ },
+ {
+  "word": "but",
+  "start": 9.11,
+  "end": 9.41
+ },
+ {
+  "word": "Ivan",
+  "start": 9.41,
+  "end": 9.73
+ },
+ {
+  "word": "Toney's",
+  "start": 9.73,
+  "end": 10.1
+ },
+ {
+  "word": "penalty",
+  "start": 10.1,
+  "end": 10.6
+ },
+ {
+  "word": "levelled",
+  "start": 10.6,
+  "end": 11.12
+ },
+ {
+  "word": "the",
+  "start": 11.12,
+  "end": 11.31
+ },
+ {
+  "word": "Saudi",
+  "start": 11.31,
+  "end": 11.66
+ },
+ {
+  "word": "Super",
+  "start": 11.66,
+  "end": 11.92
+ },
+ {
+  "word": "Cup",
+  "start": 11.92,
+  "end": 12.11
+ },
+ {
+  "word": "final",
+  "start": 12.11,
+  "end": 12.47
+ },
+ {
+  "word": "Then",
+  "start": 12.64,
+  "end": 12.96
+ },
+ {
+  "word": "Ronaldo",
+  "start": 12.96,
+  "end": 13.4
+ },
+ {
+  "word": "stepped",
+  "start": 13.4,
+  "end": 13.72
+ },
+ {
+  "word": "up",
+  "start": 13.72,
+  "end": 13.87
+ },
+ {
+  "word": "in",
+  "start": 13.87,
+  "end": 13.95
+ },
+ {
+  "word": "the",
+  "start": 13.95,
+  "end": 14.09
+ },
+ {
+  "word": "seventy-second",
+  "start": 14.09,
+  "end": 14.82
+ },
+ {
+  "word": "minute",
+  "start": 14.82,
+  "end": 15.11
+ },
+ {
+  "word": "buried",
+  "start": 15.11,
+  "end": 15.69
+ },
+ {
+  "word": "his",
+  "start": 15.69,
+  "end": 15.84
+ },
+ {
+  "word": "penalty",
+  "start": 15.84,
+  "end": 16.32
+ },
+ {
+  "word": "and",
+  "start": 16.32,
+  "end": 16.67
+ },
+ {
+  "word": "put",
+  "start": 16.67,
+  "end": 16.83
+ },
+ {
+  "word": "Al",
+  "start": 16.83,
+  "end": 17.01
+ },
+ {
+  "word": "Nassr",
+  "start": 17.01,
+  "end": 17.32
+ },
+ {
+  "word": "back",
+  "start": 17.32,
+  "end": 17.68
+ },
+ {
+  "word": "in",
+  "start": 17.68,
+  "end": 17.79
+ },
+ {
+  "word": "front",
+  "start": 17.79,
+  "end": 18.3
+ },
+ {
+  "word": "Sadio",
+  "start": 18.3,
+  "end": 18.63
+ },
+ {
+  "word": "Mane",
+  "start": 18.63,
+  "end": 19.0
+ },
+ {
+  "word": "sealed",
+  "start": 19.0,
+  "end": 19.37
+ },
+ {
+  "word": "a",
+  "start": 19.37,
+  "end": 19.47
+ },
+ {
+  "word": "three-one",
+  "start": 19.47,
+  "end": 20.14
+ },
+ {
+  "word": "win",
+  "start": 20.14,
+  "end": 20.44
+ },
+ {
+  "word": "over",
+  "start": 20.44,
+  "end": 20.72
+ },
+ {
+  "word": "Al",
+  "start": 20.72,
+  "end": 20.96
+ },
+ {
+  "word": "Ahli",
+  "start": 20.96,
+  "end": 21.34
+ },
+ {
+  "word": "After",
+  "start": 21.52,
+  "end": 21.7
+ },
+ {
+  "word": "four",
+  "start": 21.7,
+  "end": 22.08
+ },
+ {
+  "word": "straight",
+  "start": 22.08,
+  "end": 22.44
+ },
+ {
+  "word": "final",
+  "start": 22.44,
+  "end": 22.74
+ },
+ {
+  "word": "defeats",
+  "start": 22.74,
+  "end": 23.24
+ },
+ {
+  "word": "revenge",
+  "start": 23.37,
+  "end": 23.82
+ },
+ {
+  "word": "is",
+  "start": 23.82,
+  "end": 24.02
+ },
+ {
+  "word": "complete",
+  "start": 24.02,
+  "end": 24.73
+ },
+ {
+  "word": "and",
+  "start": 24.73,
+  "end": 25.11
+ },
+ {
+  "word": "Ronaldo",
+  "start": 25.11,
+  "end": 25.53
+ },
+ {
+  "word": "is",
+  "start": 25.53,
+  "end": 25.62
+ },
+ {
+  "word": "eight",
+  "start": 25.76,
+  "end": 25.97
+ },
+ {
+  "word": "goals",
+  "start": 25.97,
+  "end": 26.33
+ },
+ {
+  "word": "from",
+  "start": 26.33,
+  "end": 26.6
+ },
+ {
+  "word": "one",
+  "start": 26.6,
+  "end": 26.76
+ },
+ {
+  "word": "thousand",
+  "start": 26.76,
+  "end": 27.33
+ }
+]
