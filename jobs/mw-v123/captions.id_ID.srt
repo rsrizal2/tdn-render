@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:04,020
+ETF Bitcoin BlackRock baru menyentuh rekor short interest 4,2%,
+
+2
+00:00:04,020 --> 00:00:07,650
+meski Bitcoin rebound ke sekitar $46.829.
+
+3
+00:00:07,800 --> 00:00:10,850
+Taruhan melawan IBIT nyaris naik tiga kali lipat dalam tiga bulan,
+
+4
+00:00:10,850 --> 00:00:14,730
+dan rasio put-to-call-nya dekat 0,9, nyaris rekor.
+
+5
+00:00:14,730 --> 00:00:18,130
+Namun Bitcoin masih turun 20,9% dalam sebulan,
+
+6
+00:00:18,130 --> 00:00:20,940
+dan Fear and Greed di angka 10, ketakutan ekstrem.
+
+7
+00:00:20,940 --> 00:00:22,550
+Short yang ramai bisa memicu squeeze,
+
+8
+00:00:22,550 --> 00:00:25,180
+tapi days to cover dekat satu membatasi tekanan itu.
+
+9
+00:00:25,340 --> 00:00:26,650
+Squeeze, atau meluncur turun?
+
+10
+00:00:26,770 --> 00:00:29,310
+Bukan nasihat keuangan.
