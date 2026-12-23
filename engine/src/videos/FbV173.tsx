@@ -62,8 +62,8 @@ const House = ({t=0,doorOpen=false}:{t?:number;doorOpen?:boolean}) => (<group po
   <Box p={[-2.6,6.7,0]} s={[6.4,0.45,1.7]} color="#5a3428" line={1} rot={[0,0,0.42]} />
   <Box p={[2.6,6.7,0]} s={[6.4,0.45,1.7]} color="#6e4030" line={1} rot={[0,0,-0.42]} />
   <Box p={[3.4,7.6,-0.2]} s={[1.0,1.9,1.0]} color="#8a4f3a" line={1} />
-  <Ball p={[3.55,8.75+Math.sin(t*1.6)*0.1,-0.2]} r={0.28} color="#f5f7fa" />
-  <Ball p={[3.85,9.15+Math.sin(t*1.6+1)*0.12,-0.2]} r={0.36} color="#e8eef4" />
+  <Ball p={[3.5,8.62+Math.sin(t*1.6)*0.08,-0.2]} r={0.2} color="#f5f7fa" />
+  <Ball p={[3.75,8.92+Math.sin(t*1.6+1)*0.1,-0.2]} r={0.25} color="#e8eef4" />
   {[-3.3,3.3].map((x)=>(<group key={x}>
     <Box p={[x,3.9,0.66]} s={[1.9,2.3,0.1]} color="#f5f0e6" line={1} />
     <Box p={[x,3.9,0.73]} s={[1.6,2.0,0.06]} color="#ffd36a" line={0} />
@@ -186,7 +186,7 @@ const S5 = ({ t, f }: Ctx) => (<>
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(24.84, 30.1)} impacts={[[24.84,0.12],[25.52,0.11],[27.77,0.12]]} /><Lights warm="#ffe0b8" />
   <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Padlock x={0} y={2.4} z={-3.4} t={t} />
-  <Person p={[-2.6,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, lookX:0.4 }} />
+  <Person p={[-2.25,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, lookX:0.4 }} />
   <Person p={[2.6,0,-1.0]} h={3.8} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:-0.4 }} />
   {t < 27.77 ? <B k={pop(t,24.91)} frame="#8fd0f2" lines={[{t:"NO DIRECTOR. NO TITLE.",s:76,c:"#f5f7fa"},{t:"NO RELEASE DATE YET",s:84,c:"#8fd0f2"}]} /> : null}
   {t >= 27.77 && t < 29.55 ? <B k={pop(t,27.77)} frame="#e0483e" lines={[{t:"TEAM KEVIN",s:124,c:"#ffd36a"},{t:"OR TEAM SON?",s:112,c:"#ff6a4a"}]} /> : null}
