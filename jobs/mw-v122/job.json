@@ -1,0 +1,39 @@
+{
+ "job": "mw-v122",
+ "video": "MARKET WIRE #122 - Brent $93.90 Tuesday, fell about 3% Wednesday to ~$91 intraday, Trump no immediate Iran plan",
+ "composition": "MwV122",
+ "durationInFrames": 874,
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "output": "market-wire-122-brent-9390-oil-reversal.mp4",
+ "stills": {
+  "frames": [
+   10,
+   90,
+   200,
+   300,
+   430,
+   560,
+   700,
+   790,
+   840,
+   868
+  ],
+  "scale": 1
+ }
+}
