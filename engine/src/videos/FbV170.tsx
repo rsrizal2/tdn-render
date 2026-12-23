@@ -147,7 +147,7 @@ const Clock48 = ({ t = 0 }: { t?: number }) => {
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 5.2)} impacts={[[0.05, 0.12], [2.15, 0.1], [3.83, 0.1]]} /><Lights warm="#ffe0b8" />
-  <Kyiv t={t} /><Trails t={t} /><WreathDoor />
+  <Kyiv t={t} /><Trails t={t} /><WreathDoor x={-2.85} />
   <Person p={[2.5, 0, -1.0]} h={5.6} look={mother} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 2.15 ? <B k={1} frame="#e0483e" lines={[{ t: "316+ WEAPONS", s: 148, c: "#ffd36a" }, { t: "RUSSIA vs UKRAINE", s: 88, c: "#f5f7fa" }]} /> : null}
   {t >= 2.15 ? <B k={pop(t, 2.15)} frame="#8fd0f2" lines={[{ t: "HOURS BEFORE THE", s: 88, c: "#f5f7fa" }, { t: "CHRISTMAS CEASEFIRE", s: 88, c: "#8fd0f2" }]} /> : null}
@@ -155,10 +155,9 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(5.2, 10.11)} impacts={[[5.2, 0.11], [6.85, 0.1], [8.46, 0.11]]} /><Lights warm="#e8eef7" />
   <Kyiv t={t} /><Trails t={t} />
-  <Pillar x={-2.85} h={2.4} color="#a83232" label="36" sub="BALLISTIC" />
-  <Pillar x={0} h={3.3} color="#c9a227" label="40" sub="CRUISE" />
-  <Pillar x={2.85} h={4.6} color="#2a4a72" label="240+" sub="DRONES" />
-  <Person p={[-1.7, 0, -0.9]} h={5.6} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, lookX: 0.4 }} />
+  <Pillar x={-2.85} h={3.4} color="#a83232" label="36" sub="BALLISTIC" />
+  <Pillar x={0} h={4.3} color="#c9a227" label="40" sub="CRUISE" />
+  <Pillar x={2.85} h={5.4} color="#2a4a72" label="240+" sub="DRONES" />
   {t < 6.85 ? <B k={pop(t, 5.27)} frame="#e0483e" lines={[{ t: "36 BALLISTIC", s: 116, c: "#ff6a4a" }, { t: "MISSILES FIRED", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 6.85 && t < 8.46 ? <B k={pop(t, 6.85)} frame="#ffd36a" lines={[{ t: "40 CRUISE MISSILES", s: 100, c: "#ffd36a" }, { t: "UKRAINE SAYS", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 8.46 ? <B k={pop(t, 8.46)} frame="#8fd0f2" lines={[{ t: "240+ DRONES", s: 132, c: "#8fd0f2" }, { t: "IN ONE BARRAGE", s: 92, c: "#f5f7fa" }]} /> : null}
@@ -166,8 +165,8 @@ const S2 = ({ t, f }: Ctx) => (<>
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(10.11, 15.87)} impacts={[[10.11, 0.12], [12.21, 0.1], [14.44, 0.1]]} /><Lights warm="#ffe0b8" />
   <Kyiv t={t} /><Candles t={t} />
-  <Person p={[-3.1, 0, -0.9]} h={5.6} look={mother} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
-  <Person p={[3.1, 0, -0.9]} h={5.6} look={father} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
+  <Person p={[-2.55, 0, -0.9]} h={5.6} look={mother} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
+  <Person p={[2.55, 0, -0.9]} h={5.6} look={father} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 12.21 ? <B k={pop(t, 10.18)} frame="#e0483e" lines={[{ t: "AT LEAST 19 KILLED", s: 104, c: "#ff6a4a" }, { t: "UKRAINIAN OFFICIALS SAY", s: 72, c: "#f5f7fa" }]} /> : null}
   {t >= 12.21 && t < 14.44 ? <B k={pop(t, 12.21)} frame="#ffd36a" lines={[{ t: "DOZENS WOUNDED", s: 112, c: "#f5f7fa" }, { t: "ACROSS UKRAINE", s: 92, c: "#ffd36a" }]} /> : null}
   {t >= 14.44 ? <B k={pop(t, 14.44)} frame="#8fd0f2" lines={[{ t: "THE TOLL IS", s: 104, c: "#f5f7fa" }, { t: "STILL RISING", s: 116, c: "#8fd0f2" }]} /> : null}
@@ -184,7 +183,7 @@ const S4 = ({ t, f }: Ctx) => (<>
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(22.86, 27.61)} impacts={[[22.86, 0.11], [23.78, 0.1], [25.62, 0.11]]} /><Lights warm="#ffe0b8" />
-  <Kyiv t={t} /><WreathDoor x={3.4} />
+  <Kyiv t={t} /><WreathDoor x={2.85} />
   <Person p={[-2.4, 0, -1.0]} h={5.6} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, lookX: 0.4 }} />
   {t < 23.78 ? <B k={pop(t, 22.93)} frame="#8fd0f2" lines={[{ t: "RUSSIA SAYS IT STRUCK", s: 84, c: "#f5f7fa" }, { t: "MILITARY TARGETS", s: 100, c: "#8fd0f2" }]} /> : null}
   {t >= 23.78 && t < 25.62 ? <B k={pop(t, 23.78)} frame="#ffd36a" lines={[{ t: "MILITARY + ENERGY", s: 100, c: "#ffd36a" }, { t: "TARGETS, MOSCOW SAYS", s: 80, c: "#f5f7fa" }]} /> : null}
@@ -193,11 +192,11 @@ const S5 = ({ t, f }: Ctx) => (<>
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(27.61, 31.59)} impacts={[[27.61, 0.12], [30.31, 0.11]]} /><Lights warm="#e8eef7" />
   <Kyiv t={t} /><Clock48 t={t} />
-  <Person p={[-2.9, 0, -1.0]} h={5.6} look={mother} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.35 }} />
-  <Person p={[2.9, 0, -1.0]} h={5.6} look={father} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.35 }} />
+  <Person p={[-2.5, 0, -1.0]} h={5.6} look={mother} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.35 }} />
+  <Person p={[2.5, 0, -1.0]} h={5.6} look={father} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.35 }} />
   {t < 30.31 ? <B k={pop(t, 27.68)} frame="#ffd36a" lines={[{ t: "48-HOUR CEASEFIRE", s: 100, c: "#ffd36a" }, { t: "DUE WEDNESDAY NIGHT", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 30.31 && t < 31.0 ? <B k={pop(t, 30.31)} frame="#e0483e" lines={[{ t: "WILL IT HOLD?", s: 140, c: "#f5f7fa" }, { t: "CHRISTMAS AT WAR", s: 84, c: "#ff6a4a" }]} /> : null}
-  {t >= 31.0 ? <group position={[0, 6.3, -5.2]}><Sign p={[0, 0, 0]} s={[8.8, 1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
+  {t >= 31.0 ? <group position={[0, 7.9, -5.2]}><Sign p={[0, 0, 0]} s={[8.8, 1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
 
 const CUTS = [0, 5.2, 10.11, 15.87, 22.86, 27.61, 31.59];
