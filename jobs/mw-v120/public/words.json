@@ -1,0 +1,467 @@
+[
+ {
+  "word": "Bitcoin",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "word": "spiked",
+  "start": 0.48,
+  "end": 0.81
+ },
+ {
+  "word": "ten",
+  "start": 0.81,
+  "end": 1.09
+ },
+ {
+  "word": "percent",
+  "start": 1.09,
+  "end": 1.51
+ },
+ {
+  "word": "to",
+  "start": 1.51,
+  "end": 1.7
+ },
+ {
+  "word": "forty-nine",
+  "start": 1.7,
+  "end": 2.18
+ },
+ {
+  "word": "thousand",
+  "start": 2.18,
+  "end": 2.49
+ },
+ {
+  "word": "five",
+  "start": 2.49,
+  "end": 2.72
+ },
+ {
+  "word": "hundred",
+  "start": 2.72,
+  "end": 2.97
+ },
+ {
+  "word": "eighty-eight",
+  "start": 2.97,
+  "end": 3.31
+ },
+ {
+  "word": "dollars",
+  "start": 3.31,
+  "end": 3.65
+ },
+ {
+  "word": "Tuesday",
+  "start": 3.65,
+  "end": 4.04
+ },
+ {
+  "word": "then",
+  "start": 4.04,
+  "end": 4.46
+ },
+ {
+  "word": "slipped",
+  "start": 4.46,
+  "end": 4.74
+ },
+ {
+  "word": "back",
+  "start": 4.74,
+  "end": 5.17
+ },
+ {
+  "word": "Traders",
+  "start": 5.17,
+  "end": 5.54
+ },
+ {
+  "word": "tied",
+  "start": 5.54,
+  "end": 5.77
+ },
+ {
+  "word": "it",
+  "start": 5.77,
+  "end": 5.91
+ },
+ {
+  "word": "to",
+  "start": 5.91,
+  "end": 6.25
+ },
+ {
+  "word": "Anthropic",
+  "start": 6.25,
+  "end": 6.91
+ },
+ {
+  "word": "quantum-defense",
+  "start": 6.91,
+  "end": 7.65
+ },
+ {
+  "word": "notes",
+  "start": 7.65,
+  "end": 7.98
+ },
+ {
+  "word": "but",
+  "start": 7.98,
+  "end": 8.32
+ },
+ {
+  "word": "causation",
+  "start": 8.32,
+  "end": 8.8
+ },
+ {
+  "word": "is",
+  "start": 8.8,
+  "end": 9.01
+ },
+ {
+  "word": "unproven",
+  "start": 9.01,
+  "end": 9.7
+ },
+ {
+  "word": "December",
+  "start": 9.7,
+  "end": 10.14
+ },
+ {
+  "word": "is",
+  "start": 10.14,
+  "end": 10.29
+ },
+ {
+  "word": "down",
+  "start": 10.29,
+  "end": 10.48
+ },
+ {
+  "word": "about",
+  "start": 10.48,
+  "end": 10.69
+ },
+ {
+  "word": "twenty",
+  "start": 10.69,
+  "end": 11.04
+ },
+ {
+  "word": "percent",
+  "start": 11.04,
+  "end": 11.6
+ },
+ {
+  "word": "after",
+  "start": 11.6,
+  "end": 11.91
+ },
+ {
+  "word": "pacing",
+  "start": 11.91,
+  "end": 12.24
+ },
+ {
+  "word": "for",
+  "start": 12.24,
+  "end": 12.36
+ },
+ {
+  "word": "its",
+  "start": 12.36,
+  "end": 12.45
+ },
+ {
+  "word": "worst",
+  "start": 12.45,
+  "end": 12.86
+ },
+ {
+  "word": "December",
+  "start": 12.86,
+  "end": 13.31
+ },
+ {
+  "word": "since",
+  "start": 13.31,
+  "end": 13.6
+ },
+ {
+  "word": "twenty",
+  "start": 13.6,
+  "end": 13.86
+ },
+ {
+  "word": "thirteen",
+  "start": 13.86,
+  "end": 14.46
+ },
+ {
+  "word": "U.S",
+  "start": 14.64,
+  "end": 14.93
+ },
+ {
+  "word": "spot",
+  "start": 14.93,
+  "end": 15.23
+ },
+ {
+  "word": "Bitcoin",
+  "start": 15.23,
+  "end": 15.61
+ },
+ {
+  "word": "ETFs",
+  "start": 15.61,
+  "end": 16.07
+ },
+ {
+  "word": "lost",
+  "start": 16.07,
+  "end": 16.47
+ },
+ {
+  "word": "two",
+  "start": 16.47,
+  "end": 16.75
+ },
+ {
+  "word": "hundred",
+  "start": 16.75,
+  "end": 16.99
+ },
+ {
+  "word": "sixteen",
+  "start": 16.99,
+  "end": 17.52
+ },
+ {
+  "word": "point",
+  "start": 17.52,
+  "end": 17.73
+ },
+ {
+  "word": "six",
+  "start": 17.73,
+  "end": 18.04
+ },
+ {
+  "word": "million",
+  "start": 18.04,
+  "end": 18.63
+ },
+ {
+  "word": "dollars",
+  "start": 18.63,
+  "end": 19.01
+ },
+ {
+  "word": "Monday",
+  "start": 19.01,
+  "end": 19.36
+ },
+ {
+  "word": "Farside",
+  "start": 19.48,
+  "end": 19.94
+ },
+ {
+  "word": "show",
+  "start": 19.94,
+  "end": 20.21
+ },
+ {
+  "word": "and",
+  "start": 20.21,
+  "end": 20.59
+ },
+ {
+  "word": "nine",
+  "start": 20.59,
+  "end": 20.94
+ },
+ {
+  "word": "hundred",
+  "start": 20.94,
+  "end": 21.22
+ },
+ {
+  "word": "two",
+  "start": 21.22,
+  "end": 21.47
+ },
+ {
+  "word": "million",
+  "start": 21.47,
+  "end": 21.91
+ },
+ {
+  "word": "in",
+  "start": 21.91,
+  "end": 22.02
+ },
+ {
+  "word": "the",
+  "start": 22.02,
+  "end": 22.08
+ },
+ {
+  "word": "week",
+  "start": 22.08,
+  "end": 22.32
+ },
+ {
+  "word": "ended",
+  "start": 22.32,
+  "end": 22.65
+ },
+ {
+  "word": "December",
+  "start": 22.65,
+  "end": 23.05
+ },
+ {
+  "word": "eighteenth",
+  "start": 23.05,
+  "end": 23.56
+ },
+ {
+  "word": "Now",
+  "start": 23.72,
+  "end": 23.96
+ },
+ {
+  "word": "about",
+  "start": 23.96,
+  "end": 24.2
+ },
+ {
+  "word": "nine",
+  "start": 24.2,
+  "end": 24.58
+ },
+ {
+  "word": "point",
+  "start": 24.58,
+  "end": 24.82
+ },
+ {
+  "word": "nine",
+  "start": 24.82,
+  "end": 25.05
+ },
+ {
+  "word": "billion",
+  "start": 25.05,
+  "end": 25.68
+ },
+ {
+  "word": "dollars",
+  "start": 25.68,
+  "end": 26.16
+ },
+ {
+  "word": "in",
+  "start": 26.16,
+  "end": 26.35
+ },
+ {
+  "word": "Bitcoin",
+  "start": 26.35,
+  "end": 26.76
+ },
+ {
+  "word": "options",
+  "start": 26.76,
+  "end": 27.12
+ },
+ {
+  "word": "expire",
+  "start": 27.12,
+  "end": 27.55
+ },
+ {
+  "word": "Christmas",
+  "start": 27.55,
+  "end": 27.93
+ },
+ {
+  "word": "Day",
+  "start": 27.93,
+  "end": 28.29
+ },
+ {
+  "word": "while",
+  "start": 28.42,
+  "end": 28.72
+ },
+ {
+  "word": "U.S",
+  "start": 28.72,
+  "end": 29.05
+ },
+ {
+  "word": "markets",
+  "start": 29.05,
+  "end": 29.5
+ },
+ {
+  "word": "and",
+  "start": 29.5,
+  "end": 29.7
+ },
+ {
+  "word": "ETFs",
+  "start": 29.7,
+  "end": 30.1
+ },
+ {
+  "word": "are",
+  "start": 30.1,
+  "end": 30.17
+ },
+ {
+  "word": "shut",
+  "start": 30.17,
+  "end": 30.67
+ },
+ {
+  "word": "Bounce",
+  "start": 30.67,
+  "end": 31.27
+ },
+ {
+  "word": "or",
+  "start": 31.27,
+  "end": 31.62
+ },
+ {
+  "word": "trap",
+  "start": 31.62,
+  "end": 32.26
+ },
+ {
+  "word": "Not",
+  "start": 32.26,
+  "end": 32.58
+ },
+ {
+  "word": "financial",
+  "start": 32.58,
+  "end": 33.01
+ },
+ {
+  "word": "advice",
+  "start": 33.01,
+  "end": 33.49
+ }
+]
