@@ -54,7 +54,7 @@ const keeper: Look = { skin: "#5a3a26", body: "#1c2432", outfit: "shirt", shirt:
 
 // Kuwait stadium at night: tiered stands, floodlights, striped pitch, goal frame.
 const Stadium = ({ t = 0 }: { t?: number }) => (<>
-  <Stars n={90} />
+  <Stars p={[0, 10, -34]} s={[110, 30]} t={t} top="#03050d" bottom="#0a1226" n={90} />
   {[0, 1, 2].map((i) => <Box key={i} p={[0, 5.4 + i * 1.5, -12.4 - i * 0.7]} s={[36, 1.45, 0.7]} color={["#1c2c4e", "#243a66", "#2c4880"][i]} line={1} />)}
   {Array.from({ length: 60 }, (_, i) => <Ball key={i} p={[-16 + (i % 20) * 1.68, 5.1 + Math.floor(i / 20) * 1.5 + Math.abs(Math.sin(t * 3 + i)) * 0.16, -11.9 - Math.floor(i / 20) * 0.7]} r={0.17} color={["#ffd36a", "#f5f7fa", "#4a90d9", "#e0483e"][i % 4]} />)}
   {[-11, 11].map((x) => <group key={x}><Cyl p={[x, 8.6, -11.4]} rt={0.14} h={5.4} color="#8a93a8" line={1} /><Box p={[x, 11.5, -11.4]} s={[2.2, 1.1, 0.3]} color="#f5f7fa" line={1} /><Glow p={[x, 11.5, -10.8]} r={2.6} color="#fff3c8" o={0.55} /></group>)}
