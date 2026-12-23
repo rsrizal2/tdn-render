@@ -62,7 +62,7 @@ const Stadium = ({ t = 0 }: { t?: number }) => (<>
     const cols = ["#f5f7fa", "#8fd0f2", "#ffd36a", "#e8b88a", "#7a1f3d"];
     return <Ball key={i} p={[x, y, -11.7]} r={0.3} color={cols[i % 5]} />;
   })}
-  <Box p={[0, 10.6, -11.6]} s={[36, 0.55, 3.2]} color="#0c1a40" line={1} rot={[0.12, 0, 0]} />
+  <Box p={[0, 10.15, -12.9]} s={[36, 0.5, 1.1]} color="#0c1a40" line={1} />
   {[-11, 11].map((x) => (<group key={x}>
     <Cyl p={[x, 7.6, -10.6]} rt={0.16} h={7.6} color="#3a4358" line={1} />
     <Box p={[x, 11.5, -10.6]} s={[2.6, 1.15, 0.3]} color="#101828" line={1} />
@@ -112,13 +112,13 @@ const VarScreen = ({ x = 0, lineColor = "#ff3b30", t = 0 }: { x?: number; lineCo
   <Box p={[0, 0.16, 0]} s={[3.4, 0.32, 1.2]} color="#23232e" line={1} />
 </group>);
 // League ladder hero: steps up to a glowing 7.
-const Ladder = ({ t = 0 }: { t?: number }) => (<group position={[-3.1, 0, -5.6]}>
+const Ladder = ({ t = 0 }: { t?: number }) => (<group position={[-4.35, 0, -6.4]}>
   {[0, 1, 2, 3, 4].map((i) => <Box key={i} p={[i * 1.15, 0.55 + i * 0.85, 0]} s={[1.5, 1.1 + i * 1.7, 1.5]} color={i === 4 ? "#7a1f3d" : "#2a3448"} line={1} />)}
   <Sign p={[4.6, 5.6 + Math.abs(Math.sin(t * 2.2)) * 0.18, 0.85]} s={[2.0, 1.7]} text="7th" bg="#7a1f3d" fg="#ffd36a" size={210} frame="#ffd36a" />
   <Glow p={[4.6, 5.6, 1.1]} r={2.4} color="#ffd36a" o={0.45} />
 </group>);
 // Christmas tree with baubles + star.
-const XmasTree = ({ x = 3.3, t = 0 }: { x?: number; t?: number }) => (<group position={[x, 0, -5.2]}>
+const XmasTree = ({ x = 4.05, t = 0 }: { x?: number; t?: number }) => (<group position={[x, 0, -5.2]}>
   <Cyl p={[0, 0.45, 0]} rt={0.34} h={0.9} color="#5a3a22" line={1} />
   {[1.9, 1.45, 0.95].map((r, i) => <Cyl key={r} p={[0, 1.7 + i * 1.25, 0]} rt={0.12} rb={r} h={2.0} color={i % 2 ? "#176b32" : "#1d7a3a"} line={1} />)}
   {Array.from({ length: 14 }, (_, i) => {
@@ -155,8 +155,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   {t < 14.82 ? <GiantCard x={-2.9} color="#e5233a" tilt={-0.1} label="RED" /> : null}
   {t >= 14.82 ? <VarScreen x={-2.6} lineColor={t < 15.66 ? "#ff3b30" : "#ffd36a"} t={t} /> : null}
   {t >= 15.66 ? <GiantCard x={3.15} color="#ffd23a" tilt={0.12} label="YELLOW" /> : null}
-  <Person p={[0.35, 0, -1.0]} h={5.6} look={ref} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, lookX: t < 14.82 ? -0.45 : 0.4 }} />
-  <Person p={[2.5, 0, -1.15]} h={5.55} look={villa} f={f} pose={{ mood: t < 15.66 ? "shock" : "grin", arms: t < 15.66 ? "head" : "up", armK: 0.9, lookX: -0.4, nerv: t < 15.66 ? 0.6 : 0 }} />
+  <Person p={[0.05, 0, -1.0]} h={5.6} look={ref} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, lookX: t < 14.82 ? -0.45 : 0.4 }} />
+  <Person p={[2.65, 0, -1.15]} h={5.55} look={villa} f={f} pose={{ mood: t < 15.66 ? "shock" : "grin", arms: t < 15.66 ? "head" : "up", armK: 0.9, lookX: -0.4, nerv: t < 15.66 ? 0.6 : 0 }} />
   {t < 13.15 ? <B k={pop(t, 11.52)} frame="#e5233a" lines={[{ t: "JOAO GOMES", s:112, c: "#f5f7fa" }, { t: "SENT OFF!", s:124, c: "#ff6a4a" }]} /> : null}
   {t >= 13.15 && t < 14.82 ? <B k={pop(t, 13.15)} frame="#e5233a" lines={[{ t: "ALYSSON SAW RED", s:100, c: "#ff6a4a" }, { t: "TOO...", s:112, c: "#f5f7fa" }]} /> : null}
   {t >= 14.82 ? <B k={pop(t, 14.82)} frame="#ffd36a" lines={[{ t: "VAR OVERTURNED IT", s:88, c: "#f5f7fa" }, { t: "RED -> YELLOW", s:112, c: "#ffd36a" }]} /> : null}
