@@ -41,8 +41,8 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; const tw = c.measureText(l.t).width; const fs = tw > W - 56 ? Math.floor(s * (W - 56) / tw) : s; c.font = `900 ${fs}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, frame, lines, y = 10.9 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.9} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
+const B = ({ k, frame, lines, y = 10.45 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.3} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
@@ -62,8 +62,8 @@ const House = ({t=0,doorOpen=false}:{t?:number;doorOpen?:boolean}) => (<group po
   <Box p={[-2.6,6.7,0]} s={[6.4,0.45,1.7]} color="#5a3428" line={1} rot={[0,0,0.42]} />
   <Box p={[2.6,6.7,0]} s={[6.4,0.45,1.7]} color="#6e4030" line={1} rot={[0,0,-0.42]} />
   <Box p={[3.4,7.6,-0.2]} s={[1.0,1.9,1.0]} color="#8a4f3a" line={1} />
-  <Ball p={[3.4,8.9+Math.sin(t*1.6)*0.12,-0.2]} r={0.42} color="#f5f7fa" />
-  <Ball p={[3.7,9.5+Math.sin(t*1.6+1)*0.14,-0.2]} r={0.55} color="#e8eef4" />
+  <Ball p={[3.55,8.75+Math.sin(t*1.6)*0.1,-0.2]} r={0.28} color="#f5f7fa" />
+  <Ball p={[3.85,9.15+Math.sin(t*1.6+1)*0.12,-0.2]} r={0.36} color="#e8eef4" />
   {[-3.3,3.3].map((x)=>(<group key={x}>
     <Box p={[x,3.9,0.66]} s={[1.9,2.3,0.1]} color="#f5f0e6" line={1} />
     <Box p={[x,3.9,0.73]} s={[1.6,2.0,0.06]} color="#ffd36a" line={0} />
@@ -133,18 +133,18 @@ const Heart = ({t=0}:{t?:number}) => { const s=1+Math.sin(t*3.2)*0.05; return (<
   <Glow p={[0,0.3,0.9]} r={2.6} color="#ff8aa0" o={0.45} />
 </group>); };
 // Calendar / film reel hero for 1992.
-const Reel1992 = ({t=0}:{t?:number}) => (<group position={[2.9,3.3,-4.8]}>
-  <Cyl p={[0,0,0]} rt={1.85} h={0.4} color="#2a2a30" line={1} />
+const Reel1992 = ({t=0}:{t?:number}) => (<group position={[2.75,3.7,-4.8]}>
+  <Cyl p={[0,0,0]} rt={1.7} h={0.4} color="#2a2a30" line={1} rot={[Math.PI/2,0,0]} />
   {[0,1.26,2.51,3.77,5.03].map((a)=><Ball key={a} p={[Math.cos(a+t*0.9)*1.05,Math.sin(a+t*0.9)*1.05,0.26]} r={0.42} color="#dfe9f2" />)}
   <Ball p={[0,0,0.28]} r={0.4} color="#c9a227" />
-  <Sign p={[0,-2.55,0.3]} s={[3.6,1.05]} text="1992" bg="#101828" fg="#ffd36a" size={190} frame="#c9a227" />
+  <Sign p={[0,-2.35,0.3]} s={[3.4,1.0]} text="1992" bg="#101828" fg="#ffd36a" size={190} frame="#c9a227" />
 </group>);
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 3.75)} impacts={[[0.05,0.12],[1.88,0.11],[3.21,0.12]]} /><Lights warm="#ffe0b8" />
-  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Padlock t={t} />
+  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Padlock x={0.25} y={2.7} t={t} />
   <Person p={[-1.7,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.9, lookX:0.4 }} />
-  <Person p={[3.3,1.15,-5.9]} h={3.4} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:-0.4 }} />
+  <Person p={[2.95,0,-1.0]} h={3.8} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:-0.4 }} />
   {t < 1.88 ? <B k={1} frame="#e0483e" lines={[{t:"34 YEARS LATER",s:128,c:"#ffd36a"},{t:"KEVIN IS BACK",s:104,c:"#f5f7fa"}]} /> : null}
   {t >= 1.88 ? <B k={pop(t,1.88)} frame="#ffd36a" lines={[{t:"LOCKED OUT...",s:124,c:"#f5f7fa"},{t:"BY HIS OWN SON!",s:104,c:"#ff6a4a"}]} /> : null}
 </>);
@@ -152,8 +152,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(3.75, 12.03)} impacts={[[3.75,0.1],[4.99,0.11],[6.29,0.11],[10.26,0.11]]} /><Lights warm="#e8eef7" />
   <Studio t={t} />
   <Person p={[0.4,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:-0.35 }} />
-  {t >= 9.14 ? <Person p={[3.0,0,-1.2]} h={5.5} look={writer} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, lookX:-0.4 }} /> : null}
-  {t >= 10.95 ? <Person p={[-3.2,0,-1.3]} h={5.5} look={exec} f={f} pose={{ mood:"deadpan", arms:"down", lookX:0.4 }} /> : null}
+  {t >= 9.14 ? <Person p={[2.65,0,-1.2]} h={5.5} look={writer} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, lookX:-0.4 }} /> : null}
+  {t >= 10.95 ? <Person p={[-2.65,0,-1.3]} h={5.5} look={exec} f={f} pose={{ mood:"deadpan", arms:"down", lookX:0.4 }} /> : null}
   {t < 4.99 ? <B k={pop(t,3.82)} frame="#8fd0f2" lines={[{t:"MACAULAY CULKIN",s:104,c:"#f5f7fa"},{t:"CONFIRMED IT",s:112,c:"#8fd0f2"}]} /> : null}
   {t >= 4.99 && t < 7.18 ? <B k={pop(t,4.99)} frame="#ffd36a" lines={[{t:"HOME ALONE SEQUEL",s:100,c:"#ffd36a"},{t:"EARLY DEVELOPMENT",s:92,c:"#f5f7fa"}]} /> : null}
   {t >= 7.18 && t < 9.14 ? <B k={pop(t,7.18)} frame="#8fd0f2" lines={[{t:"DISNEY +",s:124,c:"#f5f7fa"},{t:"20TH CENTURY",s:112,c:"#8fd0f2"}]} /> : null}
@@ -161,9 +161,9 @@ const S2 = ({ t, f }: Ctx) => (<>
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(12.03, 18.04)} impacts={[[12.1,0.12],[15.95,0.12],[17.57,0.11]]} /><Lights warm="#ffe0b8" />
-  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Traps t={t} /><Padlock x={-3.1} y={3.0} t={t} />
+  <Stars p={[0,7,-14]} s={[36,18]} t={t} top="#0a1428" bottom="#24344e" /><House t={t} /><Traps t={t} /><Padlock x={0.25} y={3.1} t={t} />
   <Person p={[-1.5,0,-1.0]} h={5.7} look={kevin} f={f} pose={{ mood:"worry", arms:"point", armK:0.9, lookX:0.45 }} />
-  <Person p={[3.3,1.15,-5.9]} h={3.4} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:-0.45 }} />
+  <Person p={[2.95,0,-1.0]} h={3.8} look={son} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:-0.45 }} />
   {t < 13.36 ? <B k={pop(t,12.1)} frame="#e0483e" lines={[{t:"THE TWIST",s:140,c:"#ff6a4a"},{t:"CULKIN PITCHED",s:100,c:"#f5f7fa"}]} /> : null}
   {t >= 13.36 && t < 15.95 ? <B k={pop(t,13.36)} frame="#ffd36a" lines={[{t:"KEVIN THE DAD",s:112,c:"#ffd36a"},{t:"DIVORCED OR WIDOWED",s:80,c:"#f5f7fa"}]} /> : null}
   {t >= 15.95 ? <B k={pop(t,15.95)} frame="#e0483e" lines={[{t:"SON LOCKS HIM OUT",s:92,c:"#f5f7fa"},{t:"AND SETS THE TRAPS!",s:88,c:"#ff6a4a"}]} /> : null}
