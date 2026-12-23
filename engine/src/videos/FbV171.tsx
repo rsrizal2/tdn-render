@@ -75,7 +75,7 @@ const Trophy = ({ x = 0, z = -4.2, t = 0, s = 1 }: { x?: number; z?: number; t?:
   {[-1.85, 1.85].map((dx) => <group key={dx}><Cyl p={[dx, 4.7, 0]} rt={0.16} h={1.7} color="#c9a227" line={1} /><Cyl p={[dx * 0.78, 5.5, 0]} rt={0.16} h={1.0} color="#c9a227" line={1} rot={[0, 0, Math.PI / 2]} /></group>)}
   <Cyl p={[0, 2.95, 0]} rt={0.42} h={1.1} color="#c9a227" line={1} />
   <Box p={[0, 2.25, 0]} s={[2.3, 0.5, 1.4]} color="#5a3a22" line={1} />
-  <Sign p={[0, 4.55, 1.58]} s={[2.2, 0.95]} text="SUPER CUP" bg="#101828" fg="#ffd36a" size={105} frame="#f5f7fa" />
+  <Sign p={[0, 4.55, 1.58]} s={[2.0, 0.85]} text="SUPER CUP" bg="#101828" fg="#ffd36a" size={80} frame="#f5f7fa" />
   <Glow p={[0, 4.6, 0.8]} r={3.0} color="#ffe9a8" o={0.45} />
   {Array.from({ length: 18 }, (_, i) => <Box key={i} p={[-3 + (i % 6) * 1.2, 6.6 - ((t * 1.4 + i * 0.37) % 3.4), 0.6]} s={[0.2, 0.3, 0.04]} color={["#ffd36a", "#e0483e", "#4a90d9", "#f5f7fa"][i % 4]} line={0} rot={[0, 0, t * 2 + i]} />)}
 </group>);
@@ -92,7 +92,7 @@ const Pillar = ({ x, h, color, label, sub }: { x: number; h: number; color: stri
   <Sign p={[0, 0.68, 0.95]} s={[2.3, 0.85]} text={sub} bg="#101828" fg="#f5f7fa" size={82} frame={color} />
 </group>);
 // 1,000-goal counter: 8 glowing dots left.
-const Counter = ({ t = 0 }: { t?: number }) => (<group position={[0, 0, -6.4]}>
+const Counter = ({ t = 0 }: { t?: number }) => (<group position={[0.8, 0, -6.4]}>
   <Box p={[0, 3.4, 0]} s={[7.6, 4.6, 0.35]} color="#0c1424" line={1} />
   <Sign p={[0, 4.75, 0.3]} s={[6.8, 1.5]} text="1,000 GOALS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" />
   {Array.from({ length: 8 }, (_, i) => <Ball key={i} p={[-2.8 + i * 0.8, 3.15, 0.35]} r={0.3} color={t > 25.9 + i * 0.14 ? "#ffd36a" : "#3a4a66"} />)}
@@ -147,7 +147,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.4, 0, -0.9]} h={5.8} look={cr7} f={f} pose={{ mood: "smile", arms: "point", armK: 0.95, lookX: 0.4 }} />
   <BallHero x={3.2} z={-2.4} t={t} bounce={0.4} />
   {t < 27.15 ? <B k={pop(t, 25.18)} frame="#e0483e" lines={[{ t: "992 DOWN", s: 128, c: "#ffd36a" }, { t: "EIGHT FROM 1,000", s: 92, c: "#f5f7fa" }]} /> : null}
-  {t >= 27.15 ? <group position={[0, 6.6, -5.2]}><Sign p={[0, 0, 0]} s={[8.8, 1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
+  {t >= 27.15 ? <group position={[0, 6.6, -5.2]}><Sign p={[0, 0, 0]} s={[8.2, 1.7]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={140} frame="#e0483e" /></group> : null}
 </>);
 
 const CUTS = [0, 6.1, 12.47, 18.3, 21.34, 25.11, 27.93];
