@@ -147,7 +147,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Person p={[0.55, 0, -1.35]} h={5.45} look={villa2} f={f} pose={{ mood: "smile", arms: "point", armK: 0.85, lookX: -0.35 }} />
   {t < 7.67 ? <B k={pop(t, 4.98)} frame="#ffd36a" lines={[{ t: "ALYSSON SCORES TWICE", s:84, c: "#f5f7fa" }, { t: "BEFORE HALF-TIME", s:96, c: "#ffd36a" }]} /> : null}
   {t >= 7.67 && t < 9.45 ? <B k={pop(t, 7.67)} frame="#8fd0f2" lines={[{ t: "7 GOALS IN 7", s:124, c: "#ffd36a" }, { t: "LEAGUE GAMES", s:96, c: "#f5f7fa" }]} /> : null}
-  {t >= 9.45 ? <B k={pop(t, 9.45)} frame="#ffd36a" lines={[{ t: "BOTH SET UP BY", s:92, c: "#f5f7fa" }, { t: "JOHAN MANZAMBI", s:100, c: "#8fd0f2" }]} /> : null}
+  {t >= 9.45 ? <B k={pop(t, 9.45)} frame="#ffd36a" lines={[{ t: "BOTH SET UP BY", s:92, c: "#f5f7fa" }, { t: "JOHAN MANZAMBI", s:82, c: "#8fd0f2" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(11.45, 16.91, 0.65)} impacts={[[12.92, 0.13], [14.43, 0.12], [15.66, 0.12]]} /><Lights warm="#e8eef7" />
