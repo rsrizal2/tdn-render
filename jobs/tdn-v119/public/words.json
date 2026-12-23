@@ -1,0 +1,947 @@
+[
+ {
+  "word": "Sixteen",
+  "start": 0.06,
+  "end": 0.53
+ },
+ {
+  "word": "point",
+  "start": 0.53,
+  "end": 0.81
+ },
+ {
+  "word": "one",
+  "start": 0.81,
+  "end": 1.07
+ },
+ {
+  "word": "billion",
+  "start": 1.07,
+  "end": 1.67
+ },
+ {
+  "word": "miles",
+  "start": 1.67,
+  "end": 2.05
+ },
+ {
+  "word": "away",
+  "start": 2.05,
+  "end": 2.47
+ },
+ {
+  "word": "Voyager",
+  "start": 2.47,
+  "end": 2.88
+ },
+ {
+  "word": "One",
+  "start": 2.88,
+  "end": 3.14
+ },
+ {
+  "word": "just",
+  "start": 3.14,
+  "end": 3.4
+ },
+ {
+  "word": "phoned",
+  "start": 3.4,
+  "end": 3.65
+ },
+ {
+  "word": "home",
+  "start": 3.65,
+  "end": 3.92
+ },
+ {
+  "word": "NASA",
+  "start": 4.07,
+  "end": 4.37
+ },
+ {
+  "word": "says",
+  "start": 4.37,
+  "end": 4.74
+ },
+ {
+  "word": "science",
+  "start": 4.74,
+  "end": 5.12
+ },
+ {
+  "word": "data",
+  "start": 5.12,
+  "end": 5.39
+ },
+ {
+  "word": "from",
+  "start": 5.39,
+  "end": 5.57
+ },
+ {
+  "word": "the",
+  "start": 5.57,
+  "end": 5.71
+ },
+ {
+  "word": "farthest",
+  "start": 5.71,
+  "end": 6.24
+ },
+ {
+  "word": "human",
+  "start": 6.24,
+  "end": 6.5
+ },
+ {
+  "word": "made",
+  "start": 6.5,
+  "end": 6.71
+ },
+ {
+  "word": "object",
+  "start": 6.71,
+  "end": 7.12
+ },
+ {
+  "word": "reached",
+  "start": 7.12,
+  "end": 7.4
+ },
+ {
+  "word": "Earth",
+  "start": 7.4,
+  "end": 7.68
+ },
+ {
+  "word": "on",
+  "start": 7.68,
+  "end": 7.97
+ },
+ {
+  "word": "December",
+  "start": 7.97,
+  "end": 8.29
+ },
+ {
+  "word": "nineteenth",
+  "start": 8.29,
+  "end": 8.83
+ },
+ {
+  "word": "after",
+  "start": 8.83,
+  "end": 9.16
+ },
+ {
+  "word": "thirty",
+  "start": 9.16,
+  "end": 9.58
+ },
+ {
+  "word": "five",
+  "start": 9.58,
+  "end": 9.91
+ },
+ {
+  "word": "days",
+  "start": 9.91,
+  "end": 10.21
+ },
+ {
+  "word": "of",
+  "start": 10.21,
+  "end": 10.28
+ },
+ {
+  "word": "silence",
+  "start": 10.28,
+  "end": 10.79
+ },
+ {
+  "word": "The",
+  "start": 10.97,
+  "end": 11.05
+ },
+ {
+  "word": "spacecraft",
+  "start": 11.05,
+  "end": 11.56
+ },
+ {
+  "word": "stopped",
+  "start": 11.56,
+  "end": 11.99
+ },
+ {
+  "word": "sending",
+  "start": 11.99,
+  "end": 12.37
+ },
+ {
+  "word": "science",
+  "start": 12.37,
+  "end": 12.82
+ },
+ {
+  "word": "and",
+  "start": 12.82,
+  "end": 12.97
+ },
+ {
+  "word": "engineering",
+  "start": 12.97,
+  "end": 13.44
+ },
+ {
+  "word": "data",
+  "start": 13.44,
+  "end": 13.68
+ },
+ {
+  "word": "on",
+  "start": 13.68,
+  "end": 13.87
+ },
+ {
+  "word": "November",
+  "start": 13.87,
+  "end": 14.21
+ },
+ {
+  "word": "fourteenth",
+  "start": 14.21,
+  "end": 14.75
+ },
+ {
+  "word": "keeping",
+  "start": 14.75,
+  "end": 15.12
+ },
+ {
+  "word": "only",
+  "start": 15.12,
+  "end": 15.35
+ },
+ {
+  "word": "an",
+  "start": 15.35,
+  "end": 15.49
+ },
+ {
+  "word": "empty",
+  "start": 15.49,
+  "end": 15.86
+ },
+ {
+  "word": "carrier",
+  "start": 15.86,
+  "end": 16.29
+ },
+ {
+  "word": "signal",
+  "start": 16.29,
+  "end": 16.66
+ },
+ {
+  "word": "Four",
+  "start": 16.79,
+  "end": 16.99
+ },
+ {
+  "word": "days",
+  "start": 16.99,
+  "end": 17.19
+ },
+ {
+  "word": "later",
+  "start": 17.19,
+  "end": 17.58
+ },
+ {
+  "word": "it",
+  "start": 17.58,
+  "end": 17.68
+ },
+ {
+  "word": "crossed",
+  "start": 17.68,
+  "end": 17.98
+ },
+ {
+  "word": "one",
+  "start": 17.98,
+  "end": 18.39
+ },
+ {
+  "word": "light",
+  "start": 18.39,
+  "end": 18.72
+ },
+ {
+  "word": "day",
+  "start": 18.72,
+  "end": 18.94
+ },
+ {
+  "word": "from",
+  "start": 18.94,
+  "end": 19.13
+ },
+ {
+  "word": "Earth",
+  "start": 19.13,
+  "end": 19.42
+ },
+ {
+  "word": "so",
+  "start": 19.42,
+  "end": 19.69
+ },
+ {
+  "word": "every",
+  "start": 19.82,
+  "end": 20.13
+ },
+ {
+  "word": "command",
+  "start": 20.13,
+  "end": 20.59
+ },
+ {
+  "word": "now",
+  "start": 20.59,
+  "end": 20.77
+ },
+ {
+  "word": "takes",
+  "start": 20.77,
+  "end": 21.03
+ },
+ {
+  "word": "a",
+  "start": 21.03,
+  "end": 21.08
+ },
+ {
+  "word": "full",
+  "start": 21.08,
+  "end": 21.53
+ },
+ {
+  "word": "day",
+  "start": 21.53,
+  "end": 21.79
+ },
+ {
+  "word": "to",
+  "start": 21.79,
+  "end": 21.93
+ },
+ {
+  "word": "arrive",
+  "start": 21.93,
+  "end": 22.39
+ },
+ {
+  "word": "and",
+  "start": 22.39,
+  "end": 22.66
+ },
+ {
+  "word": "another",
+  "start": 22.66,
+  "end": 23.06
+ },
+ {
+  "word": "day",
+  "start": 23.06,
+  "end": 23.27
+ },
+ {
+  "word": "for",
+  "start": 23.27,
+  "end": 23.38
+ },
+ {
+  "word": "the",
+  "start": 23.38,
+  "end": 23.52
+ },
+ {
+  "word": "answer",
+  "start": 23.52,
+  "end": 23.87
+ },
+ {
+  "word": "Engineers",
+  "start": 24.07,
+  "end": 24.53
+ },
+ {
+  "word": "restored",
+  "start": 24.53,
+  "end": 25.03
+ },
+ {
+  "word": "its",
+  "start": 25.03,
+  "end": 25.15
+ },
+ {
+  "word": "health",
+  "start": 25.15,
+  "end": 25.39
+ },
+ {
+  "word": "reports",
+  "start": 25.39,
+  "end": 25.8
+ },
+ {
+  "word": "on",
+  "start": 25.8,
+  "end": 26.0
+ },
+ {
+  "word": "December",
+  "start": 26.0,
+  "end": 26.41
+ },
+ {
+  "word": "eighth",
+  "start": 26.41,
+  "end": 26.87
+ },
+ {
+  "word": "using",
+  "start": 26.87,
+  "end": 27.13
+ },
+ {
+  "word": "documentation",
+  "start": 27.13,
+  "end": 27.83
+ },
+ {
+  "word": "from",
+  "start": 27.83,
+  "end": 28.09
+ },
+ {
+  "word": "a",
+  "start": 28.09,
+  "end": 28.13
+ },
+ {
+  "word": "similar",
+  "start": 28.13,
+  "end": 28.56
+ },
+ {
+  "word": "failure",
+  "start": 28.56,
+  "end": 28.96
+ },
+ {
+  "word": "forty",
+  "start": 28.96,
+  "end": 29.42
+ },
+ {
+  "word": "five",
+  "start": 29.42,
+  "end": 29.75
+ },
+ {
+  "word": "years",
+  "start": 29.75,
+  "end": 30.07
+ },
+ {
+  "word": "ago",
+  "start": 30.07,
+  "end": 30.36
+ },
+ {
+  "word": "in",
+  "start": 30.36,
+  "end": 30.56
+ },
+ {
+  "word": "nineteen",
+  "start": 30.56,
+  "end": 30.94
+ },
+ {
+  "word": "eighty",
+  "start": 30.94,
+  "end": 31.18
+ },
+ {
+  "word": "one",
+  "start": 31.18,
+  "end": 31.52
+ },
+ {
+  "word": "Then",
+  "start": 31.69,
+  "end": 31.97
+ },
+ {
+  "word": "on",
+  "start": 31.97,
+  "end": 32.18
+ },
+ {
+  "word": "December",
+  "start": 32.18,
+  "end": 32.49
+ },
+ {
+  "word": "seventeenth",
+  "start": 32.49,
+  "end": 33.09
+ },
+ {
+  "word": "they",
+  "start": 33.09,
+  "end": 33.28
+ },
+ {
+  "word": "commanded",
+  "start": 33.28,
+  "end": 33.68
+ },
+ {
+  "word": "the",
+  "start": 33.68,
+  "end": 33.81
+ },
+ {
+  "word": "science",
+  "start": 33.81,
+  "end": 34.22
+ },
+ {
+  "word": "instruments",
+  "start": 34.22,
+  "end": 34.61
+ },
+ {
+  "word": "back",
+  "start": 34.61,
+  "end": 34.85
+ },
+ {
+  "word": "on",
+  "start": 34.85,
+  "end": 35.12
+ },
+ {
+  "word": "Two",
+  "start": 35.26,
+  "end": 35.42
+ },
+ {
+  "word": "days",
+  "start": 35.42,
+  "end": 35.62
+ },
+ {
+  "word": "later",
+  "start": 35.62,
+  "end": 36.1
+ },
+ {
+  "word": "real",
+  "start": 36.1,
+  "end": 36.51
+ },
+ {
+  "word": "measurements",
+  "start": 36.51,
+  "end": 36.99
+ },
+ {
+  "word": "landed",
+  "start": 36.99,
+  "end": 37.35
+ },
+ {
+  "word": "at",
+  "start": 37.35,
+  "end": 37.45
+ },
+ {
+  "word": "the",
+  "start": 37.45,
+  "end": 37.61
+ },
+ {
+  "word": "Deep",
+  "start": 37.61,
+  "end": 37.89
+ },
+ {
+  "word": "Space",
+  "start": 37.89,
+  "end": 38.24
+ },
+ {
+  "word": "Network",
+  "start": 38.24,
+  "end": 38.69
+ },
+ {
+  "word": "plus",
+  "start": 38.69,
+  "end": 38.98
+ },
+ {
+  "word": "full",
+  "start": 38.98,
+  "end": 39.4
+ },
+ {
+  "word": "memory",
+  "start": 39.4,
+  "end": 39.79
+ },
+ {
+  "word": "readouts",
+  "start": 39.79,
+  "end": 40.22
+ },
+ {
+  "word": "from",
+  "start": 40.22,
+  "end": 40.47
+ },
+ {
+  "word": "two",
+  "start": 40.47,
+  "end": 40.76
+ },
+ {
+  "word": "of",
+  "start": 40.76,
+  "end": 40.84
+ },
+ {
+  "word": "its",
+  "start": 40.84,
+  "end": 41.0
+ },
+ {
+  "word": "three",
+  "start": 41.0,
+  "end": 41.53
+ },
+ {
+  "word": "ancient",
+  "start": 41.53,
+  "end": 41.92
+ },
+ {
+  "word": "computers",
+  "start": 41.92,
+  "end": 42.5
+ },
+ {
+  "word": "Launched",
+  "start": 42.66,
+  "end": 42.95
+ },
+ {
+  "word": "in",
+  "start": 42.95,
+  "end": 43.09
+ },
+ {
+  "word": "nineteen",
+  "start": 43.09,
+  "end": 43.52
+ },
+ {
+  "word": "seventy",
+  "start": 43.52,
+  "end": 43.87
+ },
+ {
+  "word": "seven",
+  "start": 43.87,
+  "end": 44.44
+ },
+ {
+  "word": "Voyager",
+  "start": 44.44,
+  "end": 44.76
+ },
+ {
+  "word": "One",
+  "start": 44.76,
+  "end": 44.98
+ },
+ {
+  "word": "is",
+  "start": 44.98,
+  "end": 45.12
+ },
+ {
+  "word": "still",
+  "start": 45.12,
+  "end": 45.6
+ },
+ {
+  "word": "racing",
+  "start": 45.6,
+  "end": 46.05
+ },
+ {
+  "word": "outward",
+  "start": 46.05,
+  "end": 46.43
+ },
+ {
+  "word": "at",
+  "start": 46.43,
+  "end": 46.58
+ },
+ {
+  "word": "thirty",
+  "start": 46.58,
+  "end": 46.95
+ },
+ {
+  "word": "eight",
+  "start": 46.95,
+  "end": 47.07
+ },
+ {
+  "word": "thousand",
+  "start": 47.07,
+  "end": 47.64
+ },
+ {
+  "word": "miles",
+  "start": 47.64,
+  "end": 47.95
+ },
+ {
+  "word": "per",
+  "start": 47.95,
+  "end": 48.13
+ },
+ {
+  "word": "hour",
+  "start": 48.13,
+  "end": 48.53
+ },
+ {
+  "word": "alone",
+  "start": 48.53,
+  "end": 49.02
+ },
+ {
+  "word": "in",
+  "start": 49.02,
+  "end": 49.19
+ },
+ {
+  "word": "interstellar",
+  "start": 49.19,
+  "end": 49.78
+ },
+ {
+  "word": "space",
+  "start": 49.78,
+  "end": 50.14
+ },
+ {
+  "word": "since",
+  "start": 50.14,
+  "end": 50.42
+ },
+ {
+  "word": "twenty",
+  "start": 50.42,
+  "end": 50.69
+ },
+ {
+  "word": "twelve",
+  "start": 50.69,
+  "end": 51.12
+ },
+ {
+  "word": "But",
+  "start": 51.12,
+  "end": 51.46
+ },
+ {
+  "word": "one",
+  "start": 51.46,
+  "end": 51.84
+ },
+ {
+  "word": "clock",
+  "start": 51.84,
+  "end": 52.17
+ },
+ {
+  "word": "is",
+  "start": 52.17,
+  "end": 52.3
+ },
+ {
+  "word": "probably",
+  "start": 52.3,
+  "end": 52.93
+ },
+ {
+  "word": "out",
+  "start": 52.93,
+  "end": 53.05
+ },
+ {
+  "word": "of",
+  "start": 53.05,
+  "end": 53.13
+ },
+ {
+  "word": "sync",
+  "start": 53.13,
+  "end": 53.47
+ },
+ {
+  "word": "and",
+  "start": 53.47,
+  "end": 53.76
+ },
+ {
+  "word": "its",
+  "start": 53.76,
+  "end": 53.94
+ },
+ {
+  "word": "fix",
+  "start": 53.94,
+  "end": 54.23
+ },
+ {
+  "word": "waits",
+  "start": 54.23,
+  "end": 54.57
+ },
+ {
+  "word": "until",
+  "start": 54.57,
+  "end": 55.03
+ },
+ {
+  "word": "early",
+  "start": 55.03,
+  "end": 55.35
+ },
+ {
+  "word": "twenty",
+  "start": 55.35,
+  "end": 55.64
+ },
+ {
+  "word": "twenty",
+  "start": 55.64,
+  "end": 55.89
+ },
+ {
+  "word": "seven",
+  "start": 55.89,
+  "end": 56.27
+ },
+ {
+  "word": "So",
+  "start": 56.41,
+  "end": 56.72
+ },
+ {
+  "word": "is",
+  "start": 56.72,
+  "end": 56.89
+ },
+ {
+  "word": "this",
+  "start": 56.89,
+  "end": 57.06
+ },
+ {
+  "word": "the",
+  "start": 57.06,
+  "end": 57.21
+ },
+ {
+  "word": "greatest",
+  "start": 57.21,
+  "end": 57.79
+ },
+ {
+  "word": "machine",
+  "start": 57.79,
+  "end": 58.19
+ },
+ {
+  "word": "humans",
+  "start": 58.19,
+  "end": 58.53
+ },
+ {
+  "word": "ever",
+  "start": 58.53,
+  "end": 58.67
+ },
+ {
+  "word": "built",
+  "start": 58.67,
+  "end": 59.02
+ },
+ {
+  "word": "or",
+  "start": 59.02,
+  "end": 59.37
+ },
+ {
+  "word": "are",
+  "start": 59.37,
+  "end": 59.44
+ },
+ {
+  "word": "we",
+  "start": 59.44,
+  "end": 59.54
+ },
+ {
+  "word": "just",
+  "start": 59.54,
+  "end": 59.81
+ },
+ {
+  "word": "refusing",
+  "start": 59.81,
+  "end": 60.39
+ },
+ {
+  "word": "to",
+  "start": 60.39,
+  "end": 60.48
+ },
+ {
+  "word": "let",
+  "start": 60.48,
+  "end": 60.66
+ },
+ {
+  "word": "go",
+  "start": 60.66,
+  "end": 61.06
+ }
+]
