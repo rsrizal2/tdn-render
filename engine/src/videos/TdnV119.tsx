@@ -54,7 +54,7 @@ const Space = ({ wall, glow, t }: { wall: string; glow: string; t: number }) => 
   <Glow p={[-4, 9, -10]} r={4.6} color={glow} o={0.30} />
   <Glow p={[5, 3, -10]} r={3.4} color="#7a4a8c" o={0.22} />
   {Array.from({ length: 42 }, (_, i) => {
-    const x = -10 + ((i * 37) % 20), y = 0.6 + ((i * 53) % 120) / 10, z = -10.4 + (i % 3) * 0.7;
+    const x = -10 + ((i * 37) % 20), y = 0.6 + ((i * 53) % 120) / 10, z = -10.75;
     const tw = 0.10 + 0.08 * Math.abs(Math.sin(t * 2.2 + i * 1.7));
     return <Ball key={i} p={[x, y, z]} r={tw} color={i % 5 === 0 ? "#ffd36a" : "#dfeaff"} />;
   })}
@@ -79,11 +79,14 @@ const TopBoard = ({ k, bg, frame, lines }: { k: number; bg: string; frame: strin
 /* Voyager hero: big dish, gold bus, RTG boom, magnetometer boom, science platform */
 const Voyager = ({ x = 0, y = 4.6, z = -5.6, sc = 1, t = 0, dim = false }: { x?: number; y?: number; z?: number; sc?: number; t?: number; dim?: boolean }) => (
   <group position={[x, y + Math.sin(t * 1.4) * 0.12, z]} scale={[sc, sc, sc]} rotation={[0, Math.sin(t * 0.5) * 0.10, -0.05]}>
-    <group rotation={[1.15, 0, 0]}><Cyl p={[0, 0, 0]} rt={2.75} rb={0.45} h={1.0} color={dim ? "#8a94a8" : "#f5f7fa"} line={2} /></group>
-    <Cyl p={[0, 0.15, 0.75]} rt={0.30} rb={0.30} h={0.7} color="#101828" line={1} />
-    {[0, 1, 2].map((i) => <Box key={i} p={[Math.cos(i * 2.1) * 1.15, Math.sin(i * 2.1) * 1.15, 0.45]} s={[0.10, 2.3, 0.10]} color="#2a3448" line={0} />)}
-    <Box p={[0, -1.55, -0.5]} s={[2.5, 1.5, 1.7]} color={dim ? "#8a6a2e" : "#d9a441"} line={2} />
-    {[-0.8, 0, 0.8].map((px, i) => <Box key={i} p={[px, -1.55, 0.38]} s={[0.68, 1.25, 0.06]} color={i === 1 ? "#b87f24" : "#e8bc5a"} line={1} />)}
+    <group position={[0, 0.55, 0]} rotation={[1.15, 0, 0]}><Cyl p={[0, 0, 0]} rt={2.75} rb={0.45} h={1.0} color={dim ? "#8a94a8" : "#f5f7fa"} line={2} /></group>
+    <Ball p={[0, 0.55, 0.42]} r={2.05} s={[1, 1, 0.16]} color={dim ? "#6a768c" : "#c9d4e8"} />
+    <Ball p={[0, 0.55, 0.55]} r={1.25} s={[1, 1, 0.16]} color={dim ? "#8a94a8" : "#e8eef8"} />
+    {[0, 1, 2, 3, 4, 5].map((i) => <Box key={i} p={[Math.cos(i * Math.PI / 3) * 1.55, 0.55 + Math.sin(i * Math.PI / 3) * 1.55, 0.62]} s={[0.09, 1.9, 0.05]} color="#8a94a8" line={0} />)}
+    <Cyl p={[0, 0.7, 0.85]} rt={0.30} rb={0.30} h={0.7} color="#101828" line={1} />
+    {[0, 1, 2].map((i) => <Box key={i} p={[Math.cos(i * 2.1) * 1.15, 0.55 + Math.sin(i * 2.1) * 1.15, 0.7]} s={[0.10, 2.3, 0.10]} color="#2a3448" line={0} />)}
+    <Box p={[0, -2.35, 0.1]} s={[2.5, 1.5, 1.7]} color={dim ? "#8a6a2e" : "#d9a441"} line={2} />
+    {[-0.8, 0, 0.8].map((px, i) => <Box key={i} p={[px, -2.35, 0.98]} s={[0.68, 1.25, 0.06]} color={i === 1 ? "#b87f24" : "#e8bc5a"} line={1} />)}
     <group position={[-2.9, -2.3, -0.4]} rotation={[0, 0, 0.65]}>
       <Box p={[0, 0, 0]} s={[0.16, 3.6, 0.16]} color="#2a3448" line={0} />
       {[-1.5, -0.5, 0.5].map((py, i) => <Cyl key={i} p={[0, py - 0.6, 0]} rt={0.34} rb={0.34} h={0.85} color="#3a3a4a" line={1} />)}
@@ -165,8 +168,8 @@ const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 24.3, 24.85, Easing.out(Easing
     {[-0.3, -1.2, -2.1].map((py, i) => <Box key={i} p={[0, py, 0.24]} s={[4.9 - i * 0.7, 0.20, 0.06]} color="#b8a888" line={0} />)}
     <Ball p={[2.45, -2.95, 0.3]} r={0.55} color="#ffd36a" />
   </group>
-  <Person p={[-4.9, 0, -2.0]} h={4.4} look={engA} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.7], lookX: 0.4 }} />
-  <Person p={[4.9, 0, -2.0]} h={4.4} look={engB} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
+  <Person p={[-4.15, 0, -2.0]} h={4.4} look={engA} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.7], lookX: 0.4 }} />
+  <Person p={[4.15, 0, -2.0]} h={4.4} look={engB} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
   {t < 28.2 ? <TopBoard k={bK} bg="#0d1b3e" frame="#2fd46a" lines={[{ t: "DEC 8: HEALTH REPORTS BACK", s: 72, c: "#8affc1" }, { t: "ENGINEERING DATA RESTORED", s: 54, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e1808" frame="#ffd36a" lines={[{ t: "SAVED BY 1981 RECORDS", s: 84, c: "#ffd36a" }, { t: "A 45-YEAR-OLD FAILURE, REMEMBERED", s: 52, c: "#ffffff" }]} /> : null}
 </>); };
@@ -175,21 +178,21 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 31.9, 32.45, Easing.out(Easing
   <Station wall="#0d1b3e" glow="#8ae8ff" t={t} />
   <Dsn x={-2.6} sc={1.05} t={t} />
   <Beam a={[-2.6, 6.2, -5.6]} b={[4.8, 10.2, -8.5]} t={t} col="#8ae8ff" n={6} speed={0.8} />
-  <Person p={[4.6, 0, -2.2]} h={4.5} look={engC} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [-0.9, 0.8], lookX: -0.4 }} />
+  <Person p={[4.1, 0, -2.2]} h={4.5} look={engC} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [-0.9, 0.8], lookX: -0.4 }} />
   <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "DEC 17: NASA SENT IT", s: 92, c: "#8ae8ff" }, { t: "\"SCIENCE INSTRUMENTS: ON\"", s: 58, c: "#ffffff" }]} />
 </>); };
 const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 35.5, 36.05, Easing.out(Easing.back(1.7))); const sK = seg(t, 39.2, 39.75, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camC(35.26, 42.66)} impacts={[[35.7, 0.11], [39.4, 0.09]]} /><Lights warm="#d9ffe9" />
   <Station wall="#0b2a18" glow="#2fd46a" t={t} />
-  <Dsn x={3.2} sc={0.95} t={t} />
-  <Beam a={[-5.2, 10.4, -8.5]} b={[3.2, 6.0, -5.8]} t={t} col="#ffd36a" n={7} speed={0.75} />
-  {[-4.4, -1.7, 1.0].map((x, i) => (
+  <Dsn x={4.35} sc={0.85} t={t} />
+  <Beam a={[-5.2, 10.4, -8.5]} b={[4.35, 5.6, -5.8]} t={t} col="#ffd36a" n={7} speed={0.75} />
+  {[-3.9, -1.45, 1.0].map((x, i) => (
     <group key={i} position={[x, 0, -3.4]}>
       <Box p={[0, 1.55, 0]} s={[2.3, 3.1, 1.5]} color={i < 2 ? "#14264a" : "#2a2a3e"} line={2} />
       {Array.from({ length: 4 }, (_, j) => <Ball key={j} p={[-0.7 + (j % 2) * 1.4, 0.9 + Math.floor(j / 2) * 1.1, 0.8]} r={0.17} color={i < 2 && (j + Math.floor(t * 4)) % 2 ? "#2fd46a" : "#3a4a68"} />)}
       <Sign p={[0, 2.75, 0.8]} s={[2.1, 0.72]} text={i < 2 ? "MEMORY OK" : "PENDING"} bg="#101828" fg={i < 2 ? "#8affc1" : "#ffd36a"} size={64} frame={i < 2 ? "#2fd46a" : "#ffd36a"} />
     </group>))}
-  <Person p={[-5.4, 0, -1.8]} h={4.3} look={engA} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.8], lookX: 0.4 }} />
+  <Person p={[-4.7, 0, -1.6]} h={4.3} look={engA} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.8], lookX: 0.4 }} />
   {t < 39.2 ? <TopBoard k={bK} bg="#0b2a18" frame="#2fd46a" lines={[{ t: "DEC 19: SCIENCE IS BACK", s: 86, c: "#8affc1" }, { t: "REAL MEASUREMENTS, AT LAST", s: 56, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0b2a18" frame="#ffd36a" lines={[{ t: "2 OF 3 COMPUTERS READ OUT", s: 74, c: "#ffd36a" }, { t: "FULL MEMORY, SENT HOME", s: 56, c: "#ffffff" }]} /> : null}
 </>); };
@@ -209,7 +212,7 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 51.35, 51.9, Easing.out(Easing
   <Cam t={t} keys={camB(51.12, 56.41)} impacts={[[51.6, 0.09], [54.9, 0.09]]} /><Lights warm="#ffd9d9" />
   <Space wall="#1c0d18" glow="#e5233a" t={t} />
   <group position={[-2.9, 5.2, -6.0]} rotation={[0, 0, Math.sin(t * 2.4) * 0.07]}>
-    <Cyl p={[0, 0, 0]} rt={2.5} rb={2.5} h={0.35} color="#f7efda" line={2} />
+    <Ball p={[0, 0, 0]} r={2.5} s={[1, 1, 0.18]} color="#f7efda" /><Ball p={[0, 0, 0.28]} r={2.15} s={[1, 1, 0.14]} color="#fff8e6" />
     {Array.from({ length: 12 }, (_, i) => <Ball key={i} p={[Math.cos(i * Math.PI / 6) * 2.05, Math.sin(i * Math.PI / 6) * 2.05, 0.22]} r={0.13} color="#101828" />)}
     <Box p={[0, 0.75, 0.24]} s={[0.16, 1.6, 0.07]} color="#101828" line={0} />
     <group rotation={[0, 0, -2.2 + Math.sin(t * 3.2) * 0.35]}><Box p={[0, 0.95, 0.26]} s={[0.13, 2.0, 0.07]} color="#e5233a" line={0} /></group>
@@ -226,8 +229,8 @@ const S9 = ({ t, f }: Ctx) => { const bK = seg(t, 56.65, 57.2, Easing.out(Easing
   <Voyager t={t} sc={1.05} y={4.9} />
   <Earth p={[-5.6, 1.8, -4.2]} r={1.15} t={t} />
   <Beam a={[-0.6, 5.4, -4.6]} b={[-5.0, 2.4, -4.2]} t={t} col="#ffd36a" />
-  <Person p={[-4.9, 0, -1.9]} h={4.4} look={engA} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.8], lookX: 0.4 }} />
-  <Person p={[4.9, 0, -1.9]} h={4.4} look={engB} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.9, 0.8], lookX: -0.4 }} />
+  <Person p={[-4.15, 0, -1.9]} h={4.4} look={engA} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.8], lookX: 0.4 }} />
+  <Person p={[4.15, 0, -1.9]} h={4.4} look={engB} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.9, 0.8], lookX: -0.4 }} />
   {t < 60.55 ? <TopBoard k={bK} bg="#060a1e" frame="#ffd36a" lines={[{ t: "GREATEST MACHINE EVER?", s: 88, c: "#ffd36a" }, { t: "OR REFUSING TO LET GO?", s: 64, c: "#8ae8ff" }]} /> : null}
   {brandK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
 </>); };
