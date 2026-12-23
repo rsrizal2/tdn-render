@@ -1,0 +1,447 @@
+[
+ {
+  "word": "More",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "than",
+  "start": 0.26,
+  "end": 0.42
+ },
+ {
+  "word": "three",
+  "start": 0.42,
+  "end": 0.73
+ },
+ {
+  "word": "hundred",
+  "start": 0.73,
+  "end": 1.01
+ },
+ {
+  "word": "sixteen",
+  "start": 1.01,
+  "end": 1.51
+ },
+ {
+  "word": "weapons",
+  "start": 1.51,
+  "end": 1.97
+ },
+ {
+  "word": "Hours",
+  "start": 2.15,
+  "end": 2.48
+ },
+ {
+  "word": "before",
+  "start": 2.48,
+  "end": 2.76
+ },
+ {
+  "word": "a",
+  "start": 2.76,
+  "end": 2.79
+ },
+ {
+  "word": "Christmas",
+  "start": 2.79,
+  "end": 3.15
+ },
+ {
+  "word": "ceasefire",
+  "start": 3.15,
+  "end": 3.83
+ },
+ {
+  "word": "Ukraine",
+  "start": 3.83,
+  "end": 4.31
+ },
+ {
+  "word": "says",
+  "start": 4.31,
+  "end": 4.55
+ },
+ {
+  "word": "Russia",
+  "start": 4.55,
+  "end": 4.86
+ },
+ {
+  "word": "fired",
+  "start": 4.86,
+  "end": 5.2
+ },
+ {
+  "word": "thirty-six",
+  "start": 5.2,
+  "end": 5.95
+ },
+ {
+  "word": "ballistic",
+  "start": 5.95,
+  "end": 6.35
+ },
+ {
+  "word": "missiles",
+  "start": 6.35,
+  "end": 6.85
+ },
+ {
+  "word": "forty",
+  "start": 6.85,
+  "end": 7.29
+ },
+ {
+  "word": "cruise",
+  "start": 7.29,
+  "end": 7.6
+ },
+ {
+  "word": "missiles",
+  "start": 7.6,
+  "end": 7.99
+ },
+ {
+  "word": "and",
+  "start": 7.99,
+  "end": 8.2
+ },
+ {
+  "word": "more",
+  "start": 8.2,
+  "end": 8.33
+ },
+ {
+  "word": "than",
+  "start": 8.33,
+  "end": 8.46
+ },
+ {
+  "word": "two",
+  "start": 8.46,
+  "end": 8.79
+ },
+ {
+  "word": "hundred",
+  "start": 8.79,
+  "end": 9.09
+ },
+ {
+  "word": "forty",
+  "start": 9.09,
+  "end": 9.48
+ },
+ {
+  "word": "drones",
+  "start": 9.48,
+  "end": 9.98
+ },
+ {
+  "word": "At",
+  "start": 10.11,
+  "end": 10.21
+ },
+ {
+  "word": "least",
+  "start": 10.21,
+  "end": 10.4
+ },
+ {
+  "word": "nineteen",
+  "start": 10.4,
+  "end": 10.99
+ },
+ {
+  "word": "people",
+  "start": 10.99,
+  "end": 11.24
+ },
+ {
+  "word": "were",
+  "start": 11.24,
+  "end": 11.34
+ },
+ {
+  "word": "killed",
+  "start": 11.34,
+  "end": 11.75
+ },
+ {
+  "word": "and",
+  "start": 11.75,
+  "end": 12.21
+ },
+ {
+  "word": "dozens",
+  "start": 12.21,
+  "end": 12.64
+ },
+ {
+  "word": "were",
+  "start": 12.64,
+  "end": 12.75
+ },
+ {
+  "word": "wounded",
+  "start": 12.75,
+  "end": 13.2
+ },
+ {
+  "word": "Ukrainian",
+  "start": 13.2,
+  "end": 13.63
+ },
+ {
+  "word": "officials",
+  "start": 13.63,
+  "end": 14.02
+ },
+ {
+  "word": "say",
+  "start": 14.02,
+  "end": 14.28
+ },
+ {
+  "word": "with",
+  "start": 14.44,
+  "end": 14.63
+ },
+ {
+  "word": "the",
+  "start": 14.63,
+  "end": 14.72
+ },
+ {
+  "word": "toll",
+  "start": 14.72,
+  "end": 14.96
+ },
+ {
+  "word": "still",
+  "start": 14.96,
+  "end": 15.27
+ },
+ {
+  "word": "rising",
+  "start": 15.27,
+  "end": 15.87
+ },
+ {
+  "word": "Kyiv",
+  "start": 15.87,
+  "end": 16.24
+ },
+ {
+  "word": "and",
+  "start": 16.24,
+  "end": 16.53
+ },
+ {
+  "word": "Zaporizhzhia",
+  "start": 16.53,
+  "end": 17.23
+ },
+ {
+  "word": "were",
+  "start": 17.23,
+  "end": 17.43
+ },
+ {
+  "word": "hit",
+  "start": 17.43,
+  "end": 17.73
+ },
+ {
+  "word": "as",
+  "start": 17.73,
+  "end": 17.99
+ },
+ {
+  "word": "families",
+  "start": 17.99,
+  "end": 18.39
+ },
+ {
+  "word": "sheltered",
+  "start": 18.39,
+  "end": 18.81
+ },
+ {
+  "word": "underground",
+  "start": 18.81,
+  "end": 19.53
+ },
+ {
+  "word": "President",
+  "start": 19.53,
+  "end": 19.87
+ },
+ {
+  "word": "Zelensky",
+  "start": 19.87,
+  "end": 20.31
+ },
+ {
+  "word": "called",
+  "start": 20.31,
+  "end": 20.55
+ },
+ {
+  "word": "it",
+  "start": 20.55,
+  "end": 20.64
+ },
+ {
+  "word": "quote",
+  "start": 20.64,
+  "end": 21.1
+ },
+ {
+  "word": "utterly",
+  "start": 21.1,
+  "end": 21.52
+ },
+ {
+  "word": "senseless",
+  "start": 21.52,
+  "end": 22.18
+ },
+ {
+  "word": "evil",
+  "start": 22.18,
+  "end": 22.65
+ },
+ {
+  "word": "Russia",
+  "start": 22.86,
+  "end": 23.17
+ },
+ {
+  "word": "says",
+  "start": 23.17,
+  "end": 23.4
+ },
+ {
+  "word": "it",
+  "start": 23.4,
+  "end": 23.49
+ },
+ {
+  "word": "struck",
+  "start": 23.49,
+  "end": 23.78
+ },
+ {
+  "word": "military",
+  "start": 23.78,
+  "end": 24.41
+ },
+ {
+  "word": "and",
+  "start": 24.41,
+  "end": 24.59
+ },
+ {
+  "word": "energy",
+  "start": 24.59,
+  "end": 24.93
+ },
+ {
+  "word": "targets",
+  "start": 24.93,
+  "end": 25.39
+ },
+ {
+  "word": "and",
+  "start": 25.39,
+  "end": 25.62
+ },
+ {
+  "word": "will",
+  "start": 25.62,
+  "end": 25.76
+ },
+ {
+  "word": "observe",
+  "start": 25.76,
+  "end": 26.14
+ },
+ {
+  "word": "the",
+  "start": 26.14,
+  "end": 26.21
+ },
+ {
+  "word": "truce",
+  "start": 26.21,
+  "end": 26.61
+ },
+ {
+  "word": "if",
+  "start": 26.61,
+  "end": 26.76
+ },
+ {
+  "word": "Kyiv",
+  "start": 26.76,
+  "end": 27.1
+ },
+ {
+  "word": "does",
+  "start": 27.1,
+  "end": 27.46
+ },
+ {
+  "word": "The",
+  "start": 27.61,
+  "end": 27.79
+ },
+ {
+  "word": "forty-eight-hour",
+  "start": 27.79,
+  "end": 28.44
+ },
+ {
+  "word": "ceasefire",
+  "start": 28.44,
+  "end": 28.98
+ },
+ {
+  "word": "was",
+  "start": 28.98,
+  "end": 29.18
+ },
+ {
+  "word": "due",
+  "start": 29.18,
+  "end": 29.37
+ },
+ {
+  "word": "Wednesday",
+  "start": 29.37,
+  "end": 29.83
+ },
+ {
+  "word": "night",
+  "start": 29.83,
+  "end": 30.31
+ },
+ {
+  "word": "Will",
+  "start": 30.31,
+  "end": 30.53
+ },
+ {
+  "word": "it",
+  "start": 30.53,
+  "end": 30.6
+ },
+ {
+  "word": "hold",
+  "start": 30.6,
+  "end": 30.99
+ }
+]
