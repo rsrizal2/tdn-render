@@ -45,7 +45,7 @@ const camA = (a: number, b: number): Key[] => [{ t: a, pos: [-1.2, 5.2, 16.5], l
 const camB = (a: number, b: number): Key[] => [{ t: a, pos: [1.4, 6.4, 17], look: [0, 3.8, -6], fov: 62 }, { t: b, pos: [-0.8, 4.6, 14], look: [0, 4.0, -6], fov: 57 }];
 const camC = (a: number, b: number): Key[] => [{ t: a, pos: [0, 3.4, 15], look: [0, 4.6, -6], fov: 58 }, { t: b, pos: [0, 5.8, 16.8], look: [0, 4.2, -6], fov: 61 }];
 const Mars = ({ wall, glow, t }: { wall: string; glow: string; t: number }) => (<>
-  <Floor kind="carpet" a="#8a3a1e" b="#6e2c14" unit={2.6} w={60} d={52} />
+  <Floor kind="carpet" a="#7a3418" b="#6b2d14" unit={2.6} w={60} d={52} />
   <Box p={[0, 6.2, -11]} s={[28, 12.4, 0.4]} color={wall} line={0} />
   <Glow p={[4.5, 9.4, -10]} r={3.4} color={glow} o={0.45} />
   <Ball p={[4.5, 9.4, -9.6]} r={1.15} color="#ffd9a8" />
@@ -94,13 +94,13 @@ const Earth = ({ x = 4.6, y = 7.6, t = 0 }: { x?: number; y?: number; t?: number
     <Glow p={[0, 0, 0.6]} r={2.3} color="#8ae8ff" o={0.28} />
   </group>);
 const TopBoard = ({ k, bg, frame, lines }: { k: number; bg: string; frame: string; lines: { t: string; s?: number; c?: string }[] }) => (
-  <group position={[-0.6, 11.9, -4.6]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={8.0} bg={bg} frame={frame} lines={lines} /></group>
+  <group position={[-0.3, 12.1, -4.6]} scale={[Math.max(k, 0.01), Math.max(k, 0.01), 1]}><Board p={[0, 0, 0]} w={8.7} bg={bg} frame={frame} lines={lines} /></group>
 );
 const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 0, 0.35, Easing.out(Easing.back(1.7))); const sK = seg(t, 3.9, 4.45, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camA(0, 7.21)} impacts={[[0.15, 0.12], [4.1, 0.11]]} /><Lights warm="#ffe9c9" />
   <Mars wall="#2e1408" glow="#ffd9a8" t={t} />
-  <Rover t={t} sc={1.12} y={3.1} armK={0.85} />
-  <Person p={[-4.8, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
+  <Rover t={t} sc={1.28} y={3.45} armK={0.85} />
+  <Person p={[-4.15, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
   {t < 3.9 ? <TopBoard k={bK} bg="#101828" frame="#e5233a" lines={[{ t: "5,112 DAYS", s: 128, c: "#ffd36a" }, { t: "CURIOSITY ON MARS", s: 62, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#8ae8ff" lines={[{ t: "RECORD BROKEN", s: 112, c: "#8ae8ff" }, { t: "NO SPACECRAFT EVER DID THIS", s: 52, c: "#ffffff" }]} /> : null}
 </>); };
@@ -110,7 +110,7 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 7.41, 7.96, Easing.out(Easing.
   <Rover t={t} x={-1.7} sc={0.92} y={2.9} />
   <Rover t={t + 3} x={4.1} y={1.9} z={-7.6} sc={0.58} label="OPPORTUNITY" ghost armK={0.15} />
   <Sign p={[4.1, 5.0, -6.9]} s={[3.4, 1.1]} text="5,111 SOLS" bg="#101828" fg="#8a9ab0" size={84} frame="#8a9ab0" />
-  <Person p={[4.8, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
+  <Person p={[4.15, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
   {t < 12.6 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "5,112 SOLS", s: 120, c: "#ffd36a" }, { t: "DEC 23: ONE MORE THAN OPPORTUNITY", s: 48, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "1 SOL = 24H 39M", s: 104, c: "#8ae8ff" }, { t: "LONGER THAN AN EARTH DAY", s: 54, c: "#ffffff" }]} /> : null}
 </>); };
@@ -121,7 +121,7 @@ const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 17.03, 17.58, Easing.out(Easin
   <Sign p={[-4.4, 5.7, -7.4]} s={[3.6, 1.3]} text="LANDED 2012" bg="#101828" fg="#ffffff" size={76} frame="#ffffff" />
   <Rover t={t} x={0.7} sc={1.0} y={3.0} armK={0.35} />
   <Glow p={[-2.9, 3.8, -4.4]} r={1.5} color="#ff8a2a" o={0.4} />
-  <Person p={[-4.8, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4 }} />
+  <Person p={[-4.15, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4 }} />
   {t < 22.2 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "2-YEAR MISSION", s: 108, c: "#ffd36a" }, { t: "LANDED GALE CRATER, 2012", s: 54, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e1408" frame="#ff8a2a" lines={[{ t: "14 YEARS LATER", s: 112, c: "#ffb27a" }, { t: "PLUTONIUM-POWERED, STILL GOING", s: 50, c: "#ffffff" }]} /> : null}
 </>); };
@@ -133,17 +133,17 @@ const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 27.64, 28.19, Easing.out(Easin
   <Box p={[3.9, 3.4, -6.8]} s={[0.28, 6.8, 0.28]} color="#ffd36a" line={1} />
   <Sign p={[3.9, 7.3, -6.8]} s={[2.9, 1.2]} text="1 KM UP" bg="#e5233a" fg="#ffffff" size={92} frame="#e5233a" />
   <Rover t={t} x={-0.7} y={4.3} sc={0.9} armK={0.9} />
-  <Person p={[4.8, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
+  <Person p={[4.15, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
   {t < 32.8 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "1 KM CLIMB", s: 120, c: "#ffd36a" }, { t: "AUG 2026: ANOTHER RECORD", s: 54, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#8ae8ff" lines={[{ t: "FIRST SELFIE", s: 116, c: "#8ae8ff" }, { t: "IN FIVE YEARS", s: 66, c: "#ffffff" }]} /> : null}
 </>); };
 const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 36.1, 36.65, Easing.out(Easing.back(1.7))); const sK = seg(t, 43.2, 43.75, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camB(35.9, 47.19)} impacts={[[36.3, 0.1], [43.4, 0.1]]} /><Lights warm="#ffe9c9" />
   <Mars wall="#2e1408" glow="#8ae8ff" t={t} />
-  <Rover t={t} sc={1.05} y={3.05} armK={0.65 + Math.sin(t * 1.4) * 0.3} />
+  <Rover t={t} sc={1.18} y={3.3} armK={0.65 + Math.sin(t * 1.4) * 0.3} />
   {Array.from({ length: 12 }, (_, i) => <Box key={i} p={[-5.6 + (i % 4) * 1.15, 8.6 - Math.floor(i / 4) * 1.15, -7.6]} s={[0.95, 0.95, 0.12]} color={i % 3 ? "#f7efda" : "#ffb27a"} line={1} />)}
   <Sign p={[-3.9, 5.4, -7.4]} s={[3.7, 1.2]} text="57 IMAGES" bg="#101828" fg="#8ae8ff" size={88} frame="#8ae8ff" />
-  <Person p={[-4.8, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
+  <Person p={[-4.15, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
   {t < 43.2 ? <TopBoard k={bK} bg="#101828" frame="#8ae8ff" lines={[{ t: "57 PHOTOS, DEC 11", s: 100, c: "#8ae8ff" }, { t: "7-FOOT ARM CAMERA: MAHLI", s: 52, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "MASTCAM: DEC 17", s: 104, c: "#ffd36a" }, { t: "DUSTY SKY OVER VALLE GRANDE", s: 50, c: "#ffffff" }]} /> : null}
 </>); };
@@ -153,16 +153,16 @@ const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 47.39, 47.94, Easing.out(Easin
   <Earth t={t} />
   <Rover t={t} x={-1.1} sc={1.0} y={3.0} armK={0.25} />
   <Sign p={[4.4, 4.6, -7.2]} s={[3.5, 1.3]} text="STITCHED ON EARTH" bg="#101828" fg="#8ae8ff" size={58} frame="#8ae8ff" />
-  <Person p={[4.8, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
+  <Person p={[4.15, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
   {t < 53.6 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "STITCHED ON EARTH", s: 96, c: "#8ae8ff" }, { t: "SPARING THE AGEING ARM BRAKES", s: 48, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#101828" frame="#ffd36a" lines={[{ t: "LONGEST EVER", s: 116, c: "#ffd36a" }, { t: "ON ANOTHER WORLD", s: 64, c: "#ffffff" }]} /> : null}
 </>); };
 const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 59.27, 59.82, Easing.out(Easing.back(1.7))); const brandK = seg(t, 62.9, 63.45, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camB(59.07, 64.56)} impacts={[[59.5, 0.11]]} /><Lights warm="#ffe9c9" />
   <Mars wall="#2e1408" glow="#ffd36a" t={t} />
-  <Rover t={t} sc={1.12} y={3.1} armK={0.9} />
-  <Person p={[-4.8, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} />
-  <Person p={[4.8, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
+  <Rover t={t} sc={1.28} y={3.45} armK={0.9} />
+  <Person p={[-4.15, 0, -2.0]} h={4.4} look={astro} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} />
+  <Person p={[4.15, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   {t < 62.9 ? <TopBoard k={bK} bg="#101828" frame="#e5233a" lines={[{ t: "HOW LONG MORE?", s: 108, c: "#8affc1" }, { t: "BEFORE MARS FINALLY WINS?", s: 54, c: "#ff8a9a" }]} /> : null}
   {brandK > 0.02 ? <group position={[-1.2, 11.9, -4.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[7.4, 0.85]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={68} frame="#7a4a8c" /></group> : null}
 </>); };
