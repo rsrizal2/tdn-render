@@ -85,7 +85,7 @@ const Plane = ({ x = 0, y = 6.4, z = -6.2, sc = 1, t = 0, label = "7.94M FLYING"
     <Box p={[-0.2, -0.55, 0]} s={[1.7, 0.22, 6.4]} color="#2456c8" line={2} />
     <Box p={[-3.6, 0.95, 0]} s={[1.1, 1.9, 0.22]} color="#e5233a" line={2} />
     {Array.from({ length: 7 }, (_, i) => <Ball key={i} p={[-2.7 + i * 0.85, 0.32, 0.92]} r={0.19} color="#101828" />)}
-    <Sign p={[0.3, -0.28, 0.98]} s={[4.2, 1.15]} text={label} bg="#101828" fg="#8ae8ff" size={96} frame="#8ae8ff" />
+    <Sign p={[0.3, 0.05, 1.12]} s={[4.2, 1.0]} text={label} bg="#101828" fg="#8ae8ff" size={96} frame="#8ae8ff" />
     {[-2.1, 2.1].map((wz, i) => <Cyl key={i} p={[-0.2, -1.05, wz]} rt={0.42} h={1.15} color="#2a3448" line={1} rot={[0, 0, Math.PI / 2]} />)}
   </group>);
 const Tornado = ({ x = 0, z = -6.2, t = 0 }: { x?: number; z?: number; t?: number }) => (
