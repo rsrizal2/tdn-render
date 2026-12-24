@@ -57,8 +57,8 @@ const Hall = ({ wall, glow, t }: { wall: string; glow: string; t: number }) => (
     <Box p={[x, 11.15, -8.6]} s={[1.9, 0.7, 1.9]} color="#d8cfb8" line={1} />
     <Box p={[x, 0.35, -8.6]} s={[1.9, 0.7, 1.9]} color="#d8cfb8" line={1} />
   </group>))}
-  <Ball p={[0, 13.4, -10.4]} r={2.6} s={[1.5, 0.75, 0.6]} color="#cfe4f2" />
-  <Cyl p={[0, 14.6, -10.4]} rt={0.16} rb={0.16} h={1.6} color="#ffd36a" line={0} />
+  <Ball p={[0, 15.1, -11.6]} r={2.0} s={[1.4, 0.55, 0.5]} color="#cfe4f2" />
+  <Cyl p={[0, 16.1, -11.6]} rt={0.16} rb={0.16} h={1.6} color="#ffd36a" line={0} />
   {Array.from({ length: 13 }, (_, i) => <Ball key={i} p={[-7.2 + i * 1.2, 12.35, -10.2]} r={0.2} color={(i + Math.floor(t * 3)) % 2 ? "#8ae8ff" : "#ffd36a"} />)}
   <SpotCone p={[-5.5, 12.6, -7]} h={9} r={3.2} color="#fff2c0" o={0.10} rot={[0, 0, -0.35]} />
   <SpotCone p={[5.5, 12.6, -7]} h={9} r={3.2} color="#ffe9c9" o={0.10} rot={[0, 0, 0.35]} />
@@ -209,9 +209,9 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 60.8, 61.35, Easing.out(Easing
   <Person p={[-4.4, 2.3, -5.4]} h={4.2} look={trump} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} />
   <Person p={[0, 2.3, -5.4]} h={4.2} look={lawmaker} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Person p={[4.4, 2.3, -5.4]} h={4.2} look={envoy} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
-  <Chip y={8.3} z={-7.6} sc={0.52} t={t} label="BLACKWELL" />
+  <Chip y={7.5} z={-7.6} sc={0.42} t={t} label="BLACKWELL" />
   {t < 63.15 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "WHO BLINKS FIRST?", s: 112, c: "#ffd36a" }, { t: "TRUMP · CONGRESS · CHINA", s: 60, c: "#ffffff" }]} /> : null}
-  {brandK > 0.02 ? <group position={[0, 9.9, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+  {brandK > 0.02 ? <group position={[0, 10.7, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 8.47, 17.35, 26.3, 35.23, 41.8, 52.88, 60.59, 64.4];
 export const TdnV122: React.FC = () => {
