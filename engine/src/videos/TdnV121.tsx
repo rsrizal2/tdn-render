@@ -85,7 +85,7 @@ const Plane = ({ x = 0, y = 6.4, z = -6.2, sc = 1, t = 0, label = "7.94M FLYING"
     <Box p={[-0.2, -0.55, 0]} s={[1.7, 0.22, 6.4]} color="#2456c8" line={2} />
     <Box p={[-3.6, 0.95, 0]} s={[1.1, 1.9, 0.22]} color="#e5233a" line={2} />
     {Array.from({ length: 7 }, (_, i) => <Ball key={i} p={[-2.7 + i * 0.85, 0.32, 0.92]} r={0.19} color="#101828" />)}
-    <Sign p={[0.3, -0.28, 0.98]} s={[3.4, 0.85]} text={label} bg="#101828" fg="#8ae8ff" size={64} frame="#8ae8ff" />
+    <Sign p={[0.3, -0.28, 0.98]} s={[4.2, 1.15]} text={label} bg="#101828" fg="#8ae8ff" size={96} frame="#8ae8ff" />
     {[-2.1, 2.1].map((wz, i) => <Cyl key={i} p={[-0.2, -1.05, wz]} rt={0.42} h={1.15} color="#2a3448" line={1} rot={[0, 0, Math.PI / 2]} />)}
   </group>);
 const Tornado = ({ x = 0, z = -6.2, t = 0 }: { x?: number; z?: number; t?: number }) => (
@@ -113,7 +113,7 @@ const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 0, 0.35, Easing.out(Easing.bac
   <World wall="#0d2a3e" glow="#ffd36a" t={t} /><Tree t={t} />
   <Car t={t} label="121 MILLION" />
   <Plane t={t} y={7.6} sc={0.72} label="CHRISTMAS" />
-  <Person p={[-5.4, 0, -2.2]} h={4.5} look={driver} f={f} pose={{ mood: "worry", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
+  <Person p={[-4.7, 0, -2.2]} h={4.5} look={driver} f={f} pose={{ mood: "worry", arms: "point", armK: 0.95, armR: [0.95, 0.7], lookX: 0.4 }} />
   <Crowd t={t} />
   {t < 3.0 ? <TopBoard k={bK} bg="#101828" frame="#e5233a" lines={[{ t: "121 MILLION", s: 128, c: "#ffd36a" }, { t: "AMERICANS TRAVELING", s: 60, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#8ae8ff" lines={[{ t: "STORM CRASHES", s: 112, c: "#8ae8ff" }, { t: "THE CHRISTMAS PARTY", s: 60, c: "#ffffff" }]} /> : null}
@@ -126,7 +126,7 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 6.0, 6.55, Easing.out(Easing.b
   <Sign p={[0.6, 5.1, -6.08]} s={[6.8, 1.4]} text="DEC 23 - JAN 3" bg="#f7efda" fg="#101828" size={84} frame="#f7efda" />
   <Sign p={[0.6, 3.3, -6.08]} s={[6.8, 1.4]} text="50+ MILES FROM HOME" bg="#f7efda" fg="#0b6e4f" size={66} frame="#f7efda" />
   <Sign p={[0.6, 1.7, -6.08]} s={[6.8, 1.2]} text="NEAR LAST YEAR'S RECORD" bg="#101828" fg="#ffd36a" size={58} frame="#ffd36a" />
-  <Person p={[5.4, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
+  <Person p={[4.7, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.7], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 11.2 ? <TopBoard k={bK} bg="#0b2a18" frame="#ffd36a" lines={[{ t: "AAA FORECAST", s: 116, c: "#ffd36a" }, { t: "121.46 MILLION PEOPLE", s: 58, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0b2a18" frame="#e5233a" lines={[{ t: "ALMOST A RECORD", s: 104, c: "#8affc1" }, { t: "121.52M LAST YEAR", s: 60, c: "#ffffff" }]} /> : null}
@@ -137,7 +137,7 @@ const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 15.75, 16.3, Easing.out(Easing
   <Car t={t} x={-1.8} y={1.7} label="108.4M DRIVING" />
   <Car t={t + 2} x={3.4} y={1.35} z={-7.6} sc={0.68} col="#2456c8" label="ROAD TRIP" />
   <Plane t={t} y={7.4} sc={0.8} />
-  <Person p={[5.2, 0, -2.0]} h={4.4} look={traveler} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
+  <Person p={[4.7, 0, -2.0]} h={4.4} look={traveler} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 18.9 ? <TopBoard k={bK} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "108.4M DRIVING", s: 112, c: "#ffd36a" }, { t: "MOST HIT THE ROAD", s: 60, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "7.94M FLYING", s: 116, c: "#8ae8ff" }, { t: "AIRPORTS PACKED TOO", s: 60, c: "#ffffff" }]} /> : null}
@@ -150,7 +150,7 @@ const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 21.95, 22.5, Easing.out(Easing
   <Box p={[3.8, 4.4, -6.2]} s={[3.6, 3.4, 0.4]} color="#e5233a" line={2} />
   <Sign p={[3.8, 5.2, -5.95]} s={[3.2, 1.2]} text="INTERSTATE" bg="#e5233a" fg="#ffffff" size={64} frame="#e5233a" />
   <Sign p={[3.8, 3.7, -5.95]} s={[3.2, 1.4]} text="CLOSED" bg="#101828" fg="#ffd36a" size={92} frame="#ffd36a" />
-  <Person p={[-5.4, 0, -2.0]} h={4.4} look={driver} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4, nerv: 0.4 }} />
+  <Person p={[-4.7, 0, -2.0]} h={4.4} look={driver} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4, nerv: 0.4 }} />
   <Crowd t={t} />
   {t < 26.4 ? <TopBoard k={bK} bg="#101828" frame="#8ae8ff" lines={[{ t: "BLIZZARD: IOWA", s: 112, c: "#8ae8ff" }, { t: "BUSIEST DAY TURNED BRUTAL", s: 52, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#101828" frame="#e5233a" lines={[{ t: "TRAVEL NEARLY", s: 104, c: "#ffffff" }, { t: "IMPOSSIBLE", s: 84, c: "#ff8a9a" }]} /> : null}
@@ -163,7 +163,7 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 31.15, 31.7, Easing.out(Easing
   <Box p={[4.2, 4.7, -6.6]} s={[3.9, 0.6, 2.4]} color="#2a3448" line={1} />
   <Sign p={[4.2, 3.2, -5.55]} s={[3.0, 1.2]} text="TEXAS" bg="#101828" fg="#ffd36a" size={84} frame="#ffd36a" />
   <Sign p={[4.2, 1.6, -5.55]} s={[3.0, 1.2]} text="JASPER COUNTY" bg="#101828" fg="#ffffff" size={56} frame="#101828" />
-  <Person p={[5.4, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.3, lookX: -0.4 }} />
+  <Person p={[4.7, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.3, lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 34.8 ? <TopBoard k={bK} bg="#1c1f26" frame="#ffd36a" lines={[{ t: "TORNADO: TEXAS", s: 104, c: "#ffd36a" }, { t: "ONE PERSON KILLED", s: 62, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#1c1f26" frame="#8ae8ff" lines={[{ t: "100,000+ HOMES", s: 104, c: "#8ae8ff" }, { t: "WITHOUT POWER", s: 66, c: "#ffffff" }]} /> : null}
@@ -173,10 +173,10 @@ const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 37.76, 38.31, Easing.out(Easin
   <World wall="#241a3e" glow="#ff8a2a" t={t} />
   <Plane t={t} y={7.8} sc={0.85} label="DELAYED" />
   <Box p={[0, 3.4, -6.6]} s={[8.2, 4.6, 0.5]} color="#101828" line={2} />
-  <Sign p={[0, 4.9, -6.3]} s={[7.4, 1.3]} text="8,006 DELAYED" bg="#101828" fg="#ffd36a" size={92} frame="#101828" />
-  <Sign p={[0, 3.2, -6.3]} s={[7.4, 1.3]} text="413 CANCELLED" bg="#101828" fg="#ff8a9a" size={92} frame="#101828" />
+  <Sign p={[0, 4.9, -6.3]} s={[7.6, 1.5]} text="8,006 DELAYED" bg="#101828" fg="#ffd36a" size={110} frame="#101828" />
+  <Sign p={[0, 3.2, -6.3]} s={[7.6, 1.5]} text="413 CANCELLED" bg="#101828" fg="#ff8a9a" size={110} frame="#101828" />
   <Sign p={[0, 1.7, -6.3]} s={[7.4, 1.1]} text="WEDNESDAY EVENING, FLIGHTAWARE" bg="#101828" fg="#8ae8ff" size={52} frame="#101828" />
-  <Person p={[-5.4, 0, -2.0]} h={4.4} look={traveler} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4, nerv: 0.4 }} />
+  <Person p={[-4.7, 0, -2.0]} h={4.4} look={traveler} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4, nerv: 0.4 }} />
   <Crowd t={t} />
   {t < 41.6 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "8,006 FLIGHTS DELAYED", s: 88, c: "#ffd36a" }, { t: "ACROSS AMERICA", s: 62, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#e5233a" lines={[{ t: "413 CANCELLED", s: 112, c: "#ff8a9a" }, { t: "CHRISTMAS PLANS GROUNDED", s: 54, c: "#ffffff" }]} /> : null}
@@ -188,7 +188,7 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 45.24, 45.79, Easing.out(Easin
     {Array.from({ length: 6 }, (_, j) => <Box key={j} p={[x - 0.6 + (j % 2) * 1.2, 1.6 + Math.floor(j / 2) * 1.7, -5.95]} s={[0.7, 0.9, 0.08]} color="#ffd36a" line={0} />)}</group>))}
   <Box p={[0, 0.75, -3.6]} s={[15, 1.5, 3.2]} color="#1d7ac8" line={1} />
   <Car t={t} x={-1.2} y={2.15} z={-4.4} sc={0.85} col="#0b6e4f" label="FLOOD WATCH" />
-  <Person p={[5.4, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
+  <Person p={[4.7, 0, -2.0]} h={4.4} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.9, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 50.2 ? <TopBoard k={bK} bg="#0d1b3e" frame="#8ae8ff" lines={[{ t: "NOW: FLOODS EAST", s: 104, c: "#8ae8ff" }, { t: "VIRGINIA TO MAINE", s: 62, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#0d1b3e" frame="#ffd36a" lines={[{ t: "3-6 INCHES OF RAIN", s: 96, c: "#ffd36a" }, { t: "NYC, PHILLY, BOSTON", s: 62, c: "#ffffff" }]} /> : null}
@@ -199,8 +199,8 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 54.91, 55.46, Easing.out(Easin
   <Car t={t} x={-2.2} y={1.7} label="121 MILLION" />
   <Tornado t={t} x={4.6} z={-7.4} />
   <Plane t={t} y={8.2} sc={0.62} label="CHRISTMAS EVE" />
-  <Person p={[-5.4, 0, -2.2]} h={4.5} look={driver} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} />
-  <Person p={[5.2, 0, -2.2]} h={4.5} look={traveler} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
+  <Person p={[-4.7, 0, -2.2]} h={4.5} look={driver} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} />
+  <Person p={[4.7, 0, -2.2]} h={4.5} look={traveler} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
   <Crowd t={t} />
   {t < 60.4 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "CHASING CHRISTMAS", s: 100, c: "#ffd36a" }, { t: "STORM CHASING THEM", s: 62, c: "#8ae8ff" }]} /> : null}
   {sK > 0.02 && t < 62.8 ? <TopBoard k={sK} bg="#101828" frame="#e5233a" lines={[{ t: "BRAVE IT HOME?", s: 112, c: "#8affc1" }, { t: "OR STAY PUT?", s: 72, c: "#ff8a9a" }]} /> : null}
