@@ -1,0 +1,36 @@
+{
+ "composition": "TdnV125",
+ "durationInFrames": 1828,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v125",
+ "output": "tdn-125-no-steering-wheel-tesla-cybercab-29990.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   300,
+   750,
+   1050,
+   1400,
+   1600,
+   1800
+  ],
+  "scale": 1
+ },
+ "video": "TDN #125 \u2014 NO STEERING WHEEL Tesla Cybercab $29,990 first private customer (25 Dec 2026) HQ-30 scale2",
+ "width": 720
+}
