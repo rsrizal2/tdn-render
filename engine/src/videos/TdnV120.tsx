@@ -73,18 +73,18 @@ const TopBoard = ({ k, bg, frame, lines }: { k: number; bg: string; frame: strin
 );
 /* Giant white dire-wolf hero: body, head, snout, ears, legs, tail, eyes */
 const Wolf = ({ x = 0, y = 0, z = -5.5, sc = 1, t = 0, fur = "#f5f7fa", flip = 1 }: { x?: number; y?: number; z?: number; sc?: number; t?: number; fur?: string; flip?: number }) => (
-  <group position={[x, y + Math.abs(Math.sin(t * 2.2)) * 0.12, z]} scale={[sc * flip, sc, sc]} rotation={[0, Math.sin(t * 0.6) * 0.08, 0]}>
+  <group position={[x, y + Math.abs(Math.sin(t * 2.2)) * 0.12, z]} scale={[sc * flip, sc, sc]} rotation={[0, -0.38 + Math.sin(t * 0.6) * 0.08, 0]}>
     <Ball p={[0, 3.1, 0]} r={1.55} s={[1.65, 1.05, 0.95]} color={fur} />
-    <Ball p={[2.15, 4.15, 0]} r={1.05} s={[1.05, 1.0, 0.9]} color={fur} />
-    <Box p={[3.15, 3.75, 0]} s={[1.25, 0.72, 0.82]} color={fur} line={2} />
-    <Ball p={[3.82, 3.9, 0]} r={0.24} color="#14181f" />
-    {[-0.42, 0.42].map((zz, i) => <Ball key={i} p={[2.62, 4.5, zz]} r={0.17} color="#14181f" />)}
+    <Ball p={[2.3, 4.35, 0]} r={1.0} s={[1.0, 1.0, 0.92]} color={fur} />
+    <Box p={[3.3, 3.95, 0]} s={[1.15, 0.66, 0.78]} color={fur} line={2} />
+    <Ball p={[3.92, 4.08, 0]} r={0.26} color="#14181f" />
+    {[-0.5, 0.5].map((zz, i) => <Ball key={i} p={[3.05, 4.72, zz]} r={0.19} color="#14181f" />)}
     {[-0.45, 0.45].map((zz, i) => <Cyl key={i} p={[1.85, 5.35, zz]} rt={0.02} rb={0.34} h={0.95} color={fur} line={1} rot={[zz > 0 ? 0.18 : -0.18, 0, -0.12]} />)}
     {[[-1.65, -0.62], [-1.65, 0.62], [1.45, -0.62], [1.45, 0.62]].map(([lx, lz], i) => (
       <group key={i}><Cyl p={[lx, 1.35, lz]} rt={0.34} rb={0.28} h={2.7} color={fur} line={1} />
       <Box p={[lx + 0.22, 0.16, lz]} s={[0.95, 0.32, 0.55]} color={fur} line={1} /></group>))}
     <Cyl p={[-2.85, 3.9, 0]} rt={0.16} rb={0.42} h={2.2} color={fur} line={1} rot={[0, 0, 0.95 + Math.sin(t * 3.2) * 0.14]} />
-    <Box p={[0.2, 4.45, 0.98]} s={[2.6, 0.5, 0.14]} color="#ffd36a" line={0} />
+    <Cyl p={[1.72, 3.95, 0]} rt={0.95} rb={0.95} h={0.42} color="#e5233a" line={1} rot={[0, 0, 1.25]} />
   </group>);
 const Helix = ({ x = 0, y = 4.6, z = -6, t = 0, n = 12, colA = "#8ae8ff", colB = "#ffd36a" }: { x?: number; y?: number; z?: number; t?: number; n?: number; colA?: string; colB?: string }) => (
   <group position={[x, y, z]} rotation={[0, t * 0.7, 0]}>
