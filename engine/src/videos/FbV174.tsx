@@ -102,7 +102,7 @@ const Clock48 = ({x=-3.1,z=-4.2,t=0}:{x?:number;z?:number;t?:number}) => (<group
 const Tally = ({x=3.0,z=-5.2,lit=0}:{x?:number;z?:number;lit?:number}) => (<group position={[x,0,z]}>
   <Box p={[0,3.15,0]} s={[4.3,5.3,0.35]} color="#f0e8d8" line={1} />
   <Box p={[0,5.42,0.22]} s={[4.3,0.78,0.1]} color="#24344e" line={0} />
-  <Sign p={[0,5.42,0.34]} s={[4.05,0.72]} text="CLAIMED: 346" bg="#24344e" fg="#ffd36a" size={88} frame="#c9a227" />
+  <Sign p={[0,5.42,0.34]} s={[4.05,0.72]} text="CLAIMED: 346" bg="#24344e" fg="#ffd36a" size={76} frame="#c9a227" />
   {Array.from({length:60},(_,i)=>{
     const on=i<lit;
     return <Box key={i} p={[-1.72+(i%10)*0.38,4.55-Math.floor(i/10)*0.62,0.24]} s={[0.1,0.46,0.06]} color={on?"#a83232":"#cbbfa8"} line={0} rot={[0,0,(i%5===4)?0.7:0.12]}/>;
@@ -135,15 +135,15 @@ const Pillar = ({x,h,color,label,sub}:{x:number;h:number;color:string;label:stri
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 4.2)} impacts={[[0.05,0.12],[2.51,0.1]]} /><Lights warm="#ffe0b8" />
-  <Snowfield t={t} /><Tree x={2.55} z={-4.9} t={t} /><Clock48 t={t} />
-  <Person p={[-0.7,0,-0.9]} h={5.7} look={coatA} f={f} pose={{ mood:"worry", arms:"down", lookX:0.35 }} />
+  <Snowfield t={t} /><Tree x={2.7} z={-5.2} t={t} /><Clock48 x={-2.55} z={-4.6} t={t} />
+  <Person p={[-1.05,0,-0.9]} h={5.7} look={coatA} f={f} pose={{ mood:"worry", arms:"down", lookX:0.35 }} />
   <Person p={[1.15,0,-1.15]} h={5.5} look={coatB} f={f} pose={{ mood:"worry", arms:"down", lookX:-0.35 }} />
   {t < 2.51 ? <B k={1} frame="#e0483e" lines={[{t:"346 CLAIMED",s:138,c:"#ffd36a"},{t:"CHRISTMAS TRUCE",s:92,c:"#f5f7fa"}]} /> : null}
   {t >= 2.51 ? <B k={pop(t,2.51)} frame="#ffd36a" lines={[{t:"48 HOURS",s:150,c:"#ffd36a"},{t:"OF SILENCE?",s:104,c:"#f5f7fa"}]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(4.2, 10.01)} impacts={[[4.2,0.11],[6.23,0.12],[8.07,0.12]]} /><Lights warm="#e8eef7" />
-  <Snowfield t={t} /><Tally lit={Math.floor(Math.max(0,t-6.23)*16)} /><Tree x={-3.4} z={-6.2} t={t} />
+  <Snowfield t={t} /><Tally x={2.65} lit={Math.floor(Math.max(0,t-6.23)*16)} /><Tree x={-3.4} z={-6.2} t={t} />
   <Person p={[-1.9,0,-0.95]} h={5.7} look={coatB} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:0.45 }} />
   {t >= 8.07 ? <group position={[0.4,5.1,-3.1]} rotation={[0,0,-0.13]}><Sign p={[0,0,0]} s={[7.6,1.55]} text="NOT INDEPENDENTLY VERIFIED" bg="#a83232" fg="#f5f7fa" size={96} frame="#f5f7fa" /></group> : null}
   {t < 6.23 ? <B k={pop(t,4.27)} frame="#8fd0f2" lines={[{t:"RUSSIA SAYS:",s:112,c:"#f5f7fa"},{t:"UKRAINE BROKE IT",s:100,c:"#8fd0f2"}]} /> : null}
@@ -172,7 +172,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.15,0,-0.95]} h={5.7} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:0.4 }} />
   <Person p={[2.35,0,-1.1]} h={5.5} look={coatB} f={f} pose={{ mood:"worry", arms:"down", lookX:-0.4 }} />
   {t < 20.31 ? <B k={pop(t,18.32)} frame="#8fd0f2" lines={[{t:"ZELENSKYY + EUROPE:",s:88,c:"#f5f7fa"},{t:"MAKE IT LONGER",s:104,c:"#8fd0f2"}]} /> : null}
-  {t >= 20.31 ? <B k={pop(t,20.31)} frame="#ffd36a" lines={[{t:"ONE CONTINUOUS TRUCE",s:84,c:"#ffd36a"},{t:"THROUGH ORTHODOX CHRISTMAS",s:68,c:"#f5f7fa"}]} /> : null}
+  {t >= 20.31 ? <B k={pop(t,20.31)} frame="#ffd36a" lines={[{t:"ONE CONTINUOUS TRUCE",s:76,c:"#ffd36a"},{t:"THROUGH ORTHODOX CHRISTMAS",s:62,c:"#f5f7fa"}]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(23.12, 28.44)} impacts={[[23.12,0.12],[25.6,0.11],[27.76,0.1]]} /><Lights warm="#ffe0b8" />
@@ -182,15 +182,15 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Pillar x={2.85} h={3.1} color="#a83232" label="ORTHODOX" sub="48 HOURS" />
   <Person p={[-1.55,0,-0.9]} h={5.6} look={coatB} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, lookX:0.4 }} />
   {t < 25.6 ? <B k={pop(t,23.19)} frame="#e0483e" lines={[{t:"THE KREMLIN:",s:112,c:"#f5f7fa"},{t:"NO SUCH DECISION",s:100,c:"#ff6a4a"}]} /> : null}
-  {t >= 25.6 ? <B k={pop(t,25.6)} frame="#ffd36a" lines={[{t:"THREE SHORT PAUSES",s:88,c:"#ffd36a"},{t:"OR ONE LONG SILENCE?",s:84,c:"#f5f7fa"}]} /> : null}
+  {t >= 25.6 ? <B k={pop(t,25.6)} frame="#ffd36a" lines={[{t:"3 SHORT PAUSES",s:104,c:"#ffd36a"},{t:"OR 1 LONG SILENCE?",s:92,c:"#f5f7fa"}]} /> : null}
 </>);
 const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(28.44, 32.24)} impacts={[[28.44,0.12],[29.67,0.1]]} /><Lights warm="#e8eef7" />
   <Snowfield t={t} /><Tree x={0} z={-4.8} t={t} />
   <Person p={[-2.3,0,-1.0]} h={5.6} look={coatA} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, lookX:0.35 }} />
   <Person p={[2.3,0,-1.0]} h={5.5} look={coatB} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, lookX:-0.35 }} />
-  <Sign p={[-2.3,6.15,-2.6]} s={[3.6,1.25]} text="A: EXTEND IT" bg="#1e5a3a" fg="#f5f7fa" size={92} frame="#7fe0a8" />
-  <Sign p={[2.3,6.15,-2.6]} s={[3.9,1.25]} text="B: 3 PAUSES ONLY" bg="#24344e" fg="#f5f7fa" size={84} frame="#8fd0f2" />
+  <Sign p={[-2.0,6.15,-2.6]} s={[3.3,1.25]} text="A: EXTEND IT" bg="#1e5a3a" fg="#f5f7fa" size={92} frame="#7fe0a8" />
+  <Sign p={[2.0,6.15,-2.6]} s={[3.3,1.25]} text="B: 3 PAUSES ONLY" bg="#24344e" fg="#f5f7fa" size={72} frame="#8fd0f2" />
   {t < 30.9 ? <B k={pop(t,28.51)} frame="#ffd36a" lines={[{t:"TEAM A OR TEAM B?",s:100,c:"#ffd36a"},{t:"346 CLAIMED - NOT VERIFIED",s:68,c:"#f5f7fa"}]} /> : null}
   {t >= 30.9 ? <group position={[0,6.9,-5.4]}><Sign p={[0,0,0]} s={[8.8,1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
