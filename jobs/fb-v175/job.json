@@ -1,0 +1,38 @@
+{
+ "composition": "FbV175",
+ "durationInFrames": 983,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v175",
+ "output": "fb-175-kane-61-goals-worlds-best-2026.mp4",
+ "render": {
+  "concurrency": 2,
+  "crf": 13,
+  "deliver": {
+   "crf": 17,
+   "height": 1920,
+   "preset": "medium",
+   "width": 1080
+  },
+  "gl": "swangle",
+  "jpegQuality": 100,
+  "scale": 2,
+  "x264Preset": "slow"
+ },
+ "stills": {
+  "frames": [
+   5,
+   55,
+   180,
+   320,
+   455,
+   575,
+   680,
+   825,
+   960
+  ],
+  "scale": 1
+ },
+ "video": "FB REEL #175 - #1 Kane 61 Goals World's Best for 2026 (HQ-30, 25 Dec 2026)",
+ "width": 720
+}
