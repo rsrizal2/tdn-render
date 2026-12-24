@@ -50,7 +50,7 @@ const camB = (a: number, b: number): Key[] => [{ t: a, pos: [1.4, 6.4, 17], look
 const camC = (a: number, b: number): Key[] => [{ t: a, pos: [0, 3.4, 15], look: [0, 4.6, -6], fov: 58 }, { t: b, pos: [0, 5.8, 16.8], look: [0, 4.2, -6], fov: 61 }];
 /* Austin residential street world: houses, road, lamps, trees, skyline depth */
 const Street = ({ wall, glow, t }: { wall: string; glow: string; t: number }) => (<>
-  <Floor kind="plain" a="#3d7a44" b="#356b3b" unit={2.6} w={60} d={52} />
+  <Floor kind="plain" a="#2c5e34" b="#254f2c" unit={2.6} w={60} d={52} />
   <Box p={[0, 6.2, -11.5]} s={[30, 12.4, 0.4]} color={wall} line={0} />
   <Glow p={[0, 9, -10]} r={4.8} color={glow} o={0.3} />
   <Box p={[0, 0.07, -3.4]} s={[26, 0.14, 6.4]} color="#2a2f3a" line={1} />
@@ -69,6 +69,12 @@ const Street = ({ wall, glow, t }: { wall: string; glow: string; t: number }) =>
     <Ball p={[0, 6.4, 0]} r={0.42} color={(i + Math.floor(t * 2)) % 2 ? "#ffd36a" : "#fff3c9"} />
   </group>))}
   <Plant p={[-6.8, 0, -1.2]} s={1.15} /><Plant p={[6.8, 0, -1.2]} s={1.0} />
+  <Box p={[0, 0.09, 2.6]} s={[26, 0.18, 2.2]} color="#9aa0a8" line={1} />
+  <Box p={[3.4, 0.08, 4.6]} s={[6.4, 0.16, 3.4]} color="#6b7078" line={1} />
+  {Array.from({ length: 11 }, (_, i) => <Box key={i} p={[-10 + i * 2, 0.75, 3.9]} s={[0.28, 1.5, 0.18]} color="#f2e3c9" line={1} />)}
+  <Box p={[0, 1.05, 3.9]} s={[21, 0.2, 0.14]} color="#e8d5b0" line={0} />
+  {[-8.6, -5.4, -2.2, 1.0, 6.8, 9.4].map((x, i) => <Ball key={i} p={[x, 0.55, 3.1]} r={0.85} s={[1.25, 0.72, 0.8]} color={i % 2 ? "#2c8a4a" : "#35a85a"} />)}
+  <group position={[-6.4, 0, 2.2]}><Box p={[0, 0.8, 0]} s={[0.18, 1.6, 0.18]} color="#5a3a22" line={1} /><Box p={[0, 1.85, 0]} s={[1.25, 0.7, 0.7]} color="#2456c8" line={2} /><Box p={[0.68, 2.15, 0]} s={[0.14, 0.55, 0.14]} color="#e5233a" line={0} /></group>
   <SpotCone p={[-5.5, 12.6, -7]} h={9} r={3.2} color="#fff2c0" o={0.09} rot={[0, 0, -0.35]} />
   <SpotCone p={[5.5, 12.6, -7]} h={9} r={3.2} color="#ffe9c9" o={0.09} rot={[0, 0, 0.35]} />
 </>);
@@ -147,8 +153,8 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 34.05, 34.6, Easing.out(Easing
   <Street wall="#2e1420" glow="#e5233a" t={t} />
   <Cybercab sc={0.88} t={t} y={0.15} x={-1.2} />
   <Person p={[5.1, 0, -1.8]} h={4.7} look={reg} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [-0.95, 0.6], lookX: -0.4 }} />
-  <Sign p={[4.7, 7.3, -7.6]} s={[4.2, 1.15]} text="NHTSA" bg="#2e0d18" fg="#ff8a9a" size={110} frame="#e5233a" />
-  <Sign p={[4.7, 5.95, -7.6]} s={[4.2, 1.0]} text="SEPTEMBER PROBE" bg="#2e0d18" fg="#ffffff" size={72} frame="#e5233a" />
+  <Sign p={[4.1, 7.3, -7.6]} s={[4.2, 1.15]} text="NHTSA" bg="#2e0d18" fg="#ff8a9a" size={110} frame="#e5233a" />
+  <Sign p={[4.1, 5.95, -7.6]} s={[4.2, 1.0]} text="SEPT PROBE" bg="#2e0d18" fg="#ffffff" size={72} frame="#e5233a" />
   {t < 38.6 ? <TopBoard k={bK} bg="#2e0d18" frame="#e5233a" lines={[{ t: "A FEDERAL QUESTION", s: 100, c: "#ff8a9a" }, { t: "HANGS OVER EVERY MILE", s: 62, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#2e0d18" frame="#e5233a" lines={[{ t: "HOW WAS IT CERTIFIED?", s: 92, c: "#ffffff" }, { t: "NO WHEEL · NO BRAKE PEDAL · NO MIRRORS", s: 50, c: "#ff8a9a" }]} /> : null}
 </>); };
@@ -168,13 +174,13 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 49.15, 49.7, Easing.out(Easing
   {t < 52.0 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "THE FUTURE PARKED ITSELF", s: 84, c: "#ffd36a" }, { t: "IN A PRIVATE DRIVEWAY", s: 62, c: "#ffffff" }]} /> : null}
   {sK > 0.02 ? <TopBoard k={sK} bg="#101828" frame="#ffd36a" lines={[{ t: "$29,990", s: 150, c: "#ffd36a" }, { t: "+ $299 EVERY MONTH FOR AUTONOMY", s: 56, c: "#ffffff" }]} /> : null}
 </>); };
-const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 57.95, 58.5, Easing.out(Easing.back(1.7))); const brandK = seg(t, 59.9, 60.4, Easing.out(Easing.back(1.7))); return (<>
+const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 57.95, 58.5, Easing.out(Easing.back(1.7))); const brandK = seg(t, 59.45, 59.95, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={camB(57.8, 60.94)} impacts={[[58.3, 0.1]]} /><Lights warm="#ffe9c9" />
   <Street wall="#101828" glow="#ffd36a" t={t} />
   <Cybercab sc={0.92} t={t} y={0.15} />
   <Person p={[-5.1, 0, -1.8]} h={4.4} look={fan} f={f} pose={{ mood: "happy", arms: "point", armK: 0.9, armR: [0.95, 0.6], lookX: 0.4 }} />
   <Person p={[5.1, 0, -1.8]} h={4.4} look={reg} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.95, 0.6], lookX: -0.4 }} />
-  {t < 59.9 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "WOULD YOU BUY IT?", s: 104, c: "#ffd36a" }, { t: "A CAR YOU CAN NEVER DRIVE", s: 60, c: "#ffffff" }]} /> : null}
+  {t < 59.45 ? <TopBoard k={bK} bg="#101828" frame="#ffd36a" lines={[{ t: "WOULD YOU BUY IT?", s: 104, c: "#ffd36a" }, { t: "A CAR YOU CAN NEVER DRIVE", s: 60, c: "#ffffff" }]} /> : null}
   {brandK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#0d1b3e" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 5.84, 17.2, 24.3, 33.9, 43.6, 49.0, 57.8, 60.94];
