@@ -43,12 +43,12 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; const tw = c.measureText(l.t).width; const fs = tw > W - 56 ? Math.floor(s * (W - 56) / tw) : s; c.font = `900 ${fs}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, frame, lines, y = 10.9 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+const B = ({ k, frame, lines, y = 12.35 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
   k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.9} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
-const senator: Look = { skin: "#f0c8a0", body: "#24344e", outfit: "blazer", shirt: "#2a4a72", hair: "bob", hairColor: "#6a4a2a", shoe: "#0c0c12" };
+const senator: Look = { skin: "#f0c8a0", body: "#24344e", outfit: "blazer", shirt: "#2a4a72", hair: "swept", hairColor: "#4a3220", shoe: "#0c0c12" };
 const justice: Look = { skin: "#e8b88a", body: "#14141c", outfit: "suit", shirt: "#1c1c28", hair: "grey", shoe: "#0c0c12" };
 const justice2: Look = { skin: "#8a5a3a", body: "#14141c", outfit: "suit", shirt: "#1c1c28", hair: "grey", shoe: "#0c0c12" };
 
@@ -66,10 +66,10 @@ const Court = ({ t = 0 }: { t?: number }) => (<>
   <Box p={[0, 8.55, -8.2]} s={[17.5, 0.55, 2.2]} color="#e8e2d4" line={1} />
   <Box p={[0, 9.35, -8.2]} s={[11.5, 1.1, 1.9]} color="#f0eadd" line={1} rot={[0, 0, 0]} />
   <Ball p={[0, 9.35, -7.1]} r={0.62} color="#c9a227" />
-  <Cyl p={[8.6, 6.2, -7.4]} rt={0.09} h={9.5} color="#8a93a8" line={0} />
-  <Box p={[9.85, 10.15 + Math.sin(t * 2.2) * 0.08, -7.4]} s={[2.4, 1.25, 0.08]} color="#a83232" line={1} />
-  <Box p={[9.85, 10.55 + Math.sin(t * 2.2) * 0.08, -7.34]} s={[2.4, 0.42, 0.08]} color="#f5f7fa" line={0} />
-  <Box p={[9.15, 10.4 + Math.sin(t * 2.2) * 0.08, -7.3]} s={[0.95, 0.72, 0.08]} color="#2a4a72" line={0} />
+  <Cyl p={[-5.3, 6.2, -7.4]} rt={0.09} h={9.5} color="#8a93a8" line={0} />
+  <Box p={[-4.15, 10.15 + Math.sin(t * 2.2) * 0.08, -7.4]} s={[2.2, 1.25, 0.08]} color="#a83232" line={1} />
+  <Box p={[-4.15, 10.55 + Math.sin(t * 2.2) * 0.08, -7.34]} s={[2.2, 0.42, 0.08]} color="#f5f7fa" line={0} />
+  <Box p={[-4.85, 10.4 + Math.sin(t * 2.2) * 0.08, -7.3]} s={[0.95, 0.72, 0.08]} color="#2a4a72" line={0} />
   <Glow p={[0, 9.35, -6.4]} r={2.0} color="#ffe9a8" o={0.45} />
 </>);
 // Gilded justice chair with year counter sign.
@@ -81,7 +81,7 @@ const Chair = ({ x, years, name, drop = 0 }: { x: number; years: string; name: s
     <Box p={[0, 1.35, 0.25]} s={[2.2, 0.45, 1.9]} color="#7a3434" line={1} />
     {[-0.9, 0.9].map((dx) => <Cyl key={dx} p={[dx, 0.55, 0.95]} rt={0.16} h={1.1} color="#4a3421" line={1} />)}
     <Sign p={[0, 4.35, -0.12]} s={[1.95, 1.25]} text={years} bg="#101828" fg="#ffd36a" size={150} frame="#c9a227" />
-    <Sign p={[0, 0.62, 1.32]} s={[2.15, 0.85]} text={name} bg="#101828" fg="#f5f7fa" size={105} frame="#c9a227" />
+    <Sign p={[0, 2.1, 1.05]} s={[2.15, 0.85]} text={name} bg="#101828" fg="#f5f7fa" size={105} frame="#c9a227" />
   </group>
 );
 // Giant bill scroll hero.
@@ -89,7 +89,7 @@ const Bill = ({ x = 2.9, t = 0 }: { x?: number; t?: number }) => (<group positio
   <Box p={[0, 3.2, 0]} s={[3.4, 5.6, 0.28]} color="#f5f0e6" line={1} />
   <Cyl p={[0, 6.15, 0]} rt={0.34} h={3.9} color="#c9a227" line={1} rot={[0, 0, Math.PI / 2]} />
   <Cyl p={[0, 0.25, 0]} rt={0.34} h={3.9} color="#c9a227" line={1} rot={[0, 0, Math.PI / 2]} />
-  <Sign p={[0, 5.15, 0.22]} s={[3.0, 0.95]} text="REFORM ACT" bg="#2a4a72" fg="#f5f7fa" size={120} frame="#c9a227" />
+  <Sign p={[0, 5.15, 0.22]} s={[3.0, 0.95]} text="REFORM ACT" bg="#2a4a72" fg="#f5f7fa" size={92} frame="#c9a227" />
   {[4.15, 3.6, 3.05, 2.5].map((y, i) => <Box key={y} p={[0, y, 0.2]} s={[2.6 - i * 0.35, 0.2, 0.06]} color="#8a93a8" line={0} />)}
   <Ball p={[0.95, 1.35, 0.28]} r={0.52} color="#a83232" />
   <Glow p={[0, 3.4, 0.8]} r={2.4} color="#ffe9a8" o={0.35} />
@@ -102,11 +102,11 @@ const Scale63 = ({ t = 0 }: { t?: number }) => {
     <Cyl p={[0, 0.3, 0]} rt={1.5} h={0.6} color="#8a6f1e" line={1} />
     <Ball p={[0, 6.55, 0]} r={0.45} color="#ffd36a" />
     <group position={[0, 6.1, 0]} rotation={[0, 0, tilt]}>
-      <Box p={[0, 0, 0]} s={[9.6, 0.28, 0.28]} color="#c9a227" line={1} />
-      {[-4.4, 4.4].map((dx, side) => <group key={dx} position={[dx, 0, 0]}>
+      <Box p={[0, 0, 0]} s={[7.6, 0.28, 0.28]} color="#c9a227" line={1} />
+      {[-3.5, 3.5].map((dx, side) => <group key={dx} position={[dx, 0, 0]}>
         <Cyl p={[-0.8, -1.0, 0]} rt={0.05} h={2.1} color="#8a93a8" line={0} rot={[0, 0, 0.38]} />
         <Cyl p={[0.8, -1.0, 0]} rt={0.05} h={2.1} color="#8a93a8" line={0} rot={[0, 0, -0.38]} />
-        <Cyl p={[0, -2.05, 0]} rt={1.55} h={0.32} color="#8a6f1e" line={1} />
+        <Cyl p={[0, -2.05, 0]} rt={1.35} h={0.32} color="#8a6f1e" line={1} />
         {Array.from({ length: side === 0 ? 6 : 3 }, (_, i) => (
           <Ball key={i} p={[-0.85 + (i % 3) * 0.85, -1.55 + Math.floor(i / 3) * 0.72, 0]} r={0.42} color={side === 0 ? "#a83232" : "#2a4a72"} />
         ))}
@@ -144,8 +144,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Chair x={-3.1} years="35 YRS" name="THOMAS" drop={t > 16.62 ? Math.min(1.1, (t - 16.62) * 0.8) : 0} />
   <Chair x={0} years="21 YRS" name="ROBERTS" drop={t > 17.1 ? Math.min(0.8, (t - 17.1) * 0.8) : 0} />
   <Chair x={3.1} years="20 YRS" name="ALITO" drop={t > 17.55 ? Math.min(0.55, (t - 17.55) * 0.8) : 0} />
-  <Person p={[-1.55, 0, -1.6]} h={5.4} look={justice2} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3 }} />
-  <Person p={[1.55, 0, -1.6]} h={5.4} look={justice} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.3 }} />
+  <Person p={[-4.35, 0, -2.6]} h={4.5} look={justice2} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3 }} />
   {t < 12.02 ? <B k={pop(t, 8.97)} frame="#e0483e" lines={[{ t: "FIRST IN LINE", s: 116, c: "#ff6a4a" }, { t: "THOMAS — 35 YEARS", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 12.02 && t < 14.35 ? <B k={pop(t, 12.02)} frame="#ffd36a" lines={[{ t: "ROBERTS — 21 YEARS", s: 92, c: "#f5f7fa" }, { t: "CHIEF JUSTICE", s: 92, c: "#ffd36a" }]} /> : null}
   {t >= 14.35 && t < 16.29 ? <B k={pop(t, 14.35)} frame="#ffd36a" lines={[{ t: "ALITO — 20 YEARS", s: 100, c: "#f5f7fa" }, { t: "ALL PAST 18", s: 100, c: "#ff6a4a" }]} /> : null}
@@ -161,8 +160,8 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.44, 28.03)} impacts={[[21.44, 0.12], [22.65, 0.12], [24.43, 0.11], [26.78, 0.11]]} /><Lights warm="#e8eef7" />
   <Court t={t} /><Scale63 t={t} />
-  <Person p={[-3.3, 0, -1.0]} h={5.5} look={justice} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, lookX: 0.4 }} />
-  <Person p={[3.3, 0, -1.0]} h={5.5} look={senator} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
+  <Person p={[-3.15, 0, -1.8]} h={4.4} look={justice} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, lookX: 0.4 }} />
+  <Person p={[3.15, 0, -1.8]} h={4.4} look={senator} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 24.09 ? <B k={pop(t, 21.51)} frame="#e0483e" lines={[{ t: "BUT CONSERVATIVES HOLD", s: 80, c: "#f5f7fa" }, { t: "6-TO-3 MAJORITY", s: 112, c: "#ff6a4a" }]} /> : null}
   {t >= 24.09 && t < 26.4 ? <B k={pop(t, 24.09)} frame="#ffd36a" lines={[{ t: "ARTICLE III", s: 128, c: "#ffd36a" }, { t: "LIFETIME TENURE", s: 100, c: "#f5f7fa" }]} /> : null}
   {t >= 26.4 ? <B k={pop(t, 26.4)} frame="#e0483e" lines={[{ t: "COULD TRIGGER A", s: 100, c: "#f5f7fa" }, { t: "CONSTITUTIONAL FIGHT", s: 84, c: "#ff6a4a" }]} /> : null}
