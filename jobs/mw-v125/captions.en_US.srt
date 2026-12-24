@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:06,710
+Anthropic just rocketed 10.9% to $152.91, reclaiming a $2 trillion market value.
+
+2
+00:00:06,820 --> 00:00:11,360
+Wednesday's close erased most of an 11% two-day slide, its worst since listing.
+
+3
+00:00:11,360 --> 00:00:16,800
+The spark? Claude Opus and Sonnet 5.6, launched December 21 at unchanged prices,
+
+4
+00:00:16,800 --> 00:00:19,360
+with far cheaper compute per task, analysts say.
+
+5
+00:00:19,560 --> 00:00:24,050
+Jefferies kept Anthropic its top pick: Buy, target $165.
+
+6
+00:00:24,050 --> 00:00:27,670
+Thursday, shares pushed past $160 intraday, a record high.
+
+7
+00:00:27,820 --> 00:00:29,170
+Momentum, or mania?
+
+8
+00:00:29,380 --> 00:00:30,500
+Not financial advice.
