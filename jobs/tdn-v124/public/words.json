@@ -1,0 +1,962 @@
+[
+ {
+  "word": "For",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "the",
+  "start": 0.14,
+  "end": 0.2
+ },
+ {
+  "word": "first",
+  "start": 0.2,
+  "end": 0.59
+ },
+ {
+  "word": "time",
+  "start": 0.59,
+  "end": 0.8
+ },
+ {
+  "word": "in",
+  "start": 0.8,
+  "end": 0.88
+ },
+ {
+  "word": "history",
+  "start": 0.88,
+  "end": 1.34
+ },
+ {
+  "word": "a",
+  "start": 1.34,
+  "end": 1.41
+ },
+ {
+  "word": "woman",
+  "start": 1.41,
+  "end": 2.11
+ },
+ {
+  "word": "will",
+  "start": 2.11,
+  "end": 2.25
+ },
+ {
+  "word": "lead",
+  "start": 2.25,
+  "end": 2.53
+ },
+ {
+  "word": "the",
+  "start": 2.53,
+  "end": 2.62
+ },
+ {
+  "word": "United",
+  "start": 2.62,
+  "end": 2.96
+ },
+ {
+  "word": "Nations",
+  "start": 2.96,
+  "end": 3.43
+ },
+ {
+  "word": "But",
+  "start": 3.54,
+  "end": 3.91
+ },
+ {
+  "word": "she",
+  "start": 3.91,
+  "end": 4.07
+ },
+ {
+  "word": "only",
+  "start": 4.07,
+  "end": 4.24
+ },
+ {
+  "word": "gets",
+  "start": 4.24,
+  "end": 4.44
+ },
+ {
+  "word": "fifty",
+  "start": 4.44,
+  "end": 4.71
+ },
+ {
+  "word": "nine",
+  "start": 4.71,
+  "end": 4.95
+ },
+ {
+  "word": "days",
+  "start": 4.95,
+  "end": 5.32
+ },
+ {
+  "word": "The",
+  "start": 5.44,
+  "end": 5.54
+ },
+ {
+  "word": "Security",
+  "start": 5.54,
+  "end": 5.91
+ },
+ {
+  "word": "Council",
+  "start": 5.91,
+  "end": 6.29
+ },
+ {
+  "word": "spent",
+  "start": 6.29,
+  "end": 6.58
+ },
+ {
+  "word": "months",
+  "start": 6.58,
+  "end": 7.11
+ },
+ {
+  "word": "deadlocked",
+  "start": 7.11,
+  "end": 7.76
+ },
+ {
+  "word": "over",
+  "start": 7.76,
+  "end": 7.99
+ },
+ {
+  "word": "who",
+  "start": 7.99,
+  "end": 8.16
+ },
+ {
+  "word": "should",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "word": "replace",
+  "start": 8.32,
+  "end": 8.8
+ },
+ {
+  "word": "Antonio",
+  "start": 8.8,
+  "end": 9.27
+ },
+ {
+  "word": "Guterres",
+  "start": 9.27,
+  "end": 9.82
+ },
+ {
+  "word": "whose",
+  "start": 9.82,
+  "end": 10.22
+ },
+ {
+  "word": "ten",
+  "start": 10.22,
+  "end": 10.48
+ },
+ {
+  "word": "year",
+  "start": 10.48,
+  "end": 10.64
+ },
+ {
+  "word": "term",
+  "start": 10.64,
+  "end": 10.98
+ },
+ {
+  "word": "ends",
+  "start": 10.98,
+  "end": 11.31
+ },
+ {
+  "word": "on",
+  "start": 11.31,
+  "end": 11.5
+ },
+ {
+  "word": "December",
+  "start": 11.5,
+  "end": 11.92
+ },
+ {
+  "word": "thirty",
+  "start": 11.92,
+  "end": 12.16
+ },
+ {
+  "word": "first",
+  "start": 12.16,
+  "end": 12.73
+ },
+ {
+  "word": "Eleven",
+  "start": 12.73,
+  "end": 13.35
+ },
+ {
+  "word": "straw",
+  "start": 13.35,
+  "end": 13.69
+ },
+ {
+  "word": "polls",
+  "start": 13.69,
+  "end": 14.08
+ },
+ {
+  "word": "failed",
+  "start": 14.08,
+  "end": 14.54
+ },
+ {
+  "word": "to",
+  "start": 14.54,
+  "end": 14.62
+ },
+ {
+  "word": "break",
+  "start": 14.62,
+  "end": 14.84
+ },
+ {
+  "word": "the",
+  "start": 14.84,
+  "end": 14.91
+ },
+ {
+  "word": "stalemate",
+  "start": 14.91,
+  "end": 15.49
+ },
+ {
+  "word": "because",
+  "start": 15.49,
+  "end": 15.76
+ },
+ {
+  "word": "no",
+  "start": 15.76,
+  "end": 16.12
+ },
+ {
+  "word": "candidate",
+  "start": 16.12,
+  "end": 16.59
+ },
+ {
+  "word": "could",
+  "start": 16.59,
+  "end": 16.71
+ },
+ {
+  "word": "win",
+  "start": 16.71,
+  "end": 16.96
+ },
+ {
+  "word": "support",
+  "start": 16.96,
+  "end": 17.37
+ },
+ {
+  "word": "from",
+  "start": 17.37,
+  "end": 17.59
+ },
+ {
+  "word": "all",
+  "start": 17.59,
+  "end": 17.9
+ },
+ {
+  "word": "five",
+  "start": 17.9,
+  "end": 18.33
+ },
+ {
+  "word": "permanent",
+  "start": 18.33,
+  "end": 18.72
+ },
+ {
+  "word": "members",
+  "start": 18.72,
+  "end": 19.1
+ },
+ {
+  "word": "without",
+  "start": 19.1,
+  "end": 19.37
+ },
+ {
+  "word": "facing",
+  "start": 19.37,
+  "end": 19.69
+ },
+ {
+  "word": "a",
+  "start": 19.69,
+  "end": 19.73
+ },
+ {
+  "word": "veto",
+  "start": 19.73,
+  "end": 20.16
+ },
+ {
+  "word": "So",
+  "start": 20.34,
+  "end": 20.7
+ },
+ {
+  "word": "the",
+  "start": 20.7,
+  "end": 20.78
+ },
+ {
+  "word": "Council",
+  "start": 20.78,
+  "end": 21.11
+ },
+ {
+  "word": "did",
+  "start": 21.11,
+  "end": 21.27
+ },
+ {
+  "word": "something",
+  "start": 21.27,
+  "end": 21.64
+ },
+ {
+  "word": "it",
+  "start": 21.64,
+  "end": 21.78
+ },
+ {
+  "word": "has",
+  "start": 21.78,
+  "end": 21.92
+ },
+ {
+  "word": "not",
+  "start": 21.92,
+  "end": 22.3
+ },
+ {
+  "word": "done",
+  "start": 22.3,
+  "end": 22.61
+ },
+ {
+  "word": "since",
+  "start": 22.61,
+  "end": 22.84
+ },
+ {
+  "word": "nineteen",
+  "start": 22.84,
+  "end": 23.44
+ },
+ {
+  "word": "sixty",
+  "start": 23.44,
+  "end": 23.78
+ },
+ {
+  "word": "one",
+  "start": 23.78,
+  "end": 24.11
+ },
+ {
+  "word": "It",
+  "start": 24.25,
+  "end": 24.36
+ },
+ {
+  "word": "picked",
+  "start": 24.36,
+  "end": 24.56
+ },
+ {
+  "word": "a",
+  "start": 24.56,
+  "end": 24.61
+ },
+ {
+  "word": "caretaker",
+  "start": 24.61,
+  "end": 25.59
+ },
+ {
+  "word": "From",
+  "start": 25.59,
+  "end": 25.89
+ },
+ {
+  "word": "January",
+  "start": 25.89,
+  "end": 26.33
+ },
+ {
+  "word": "first",
+  "start": 26.33,
+  "end": 26.72
+ },
+ {
+  "word": "to",
+  "start": 26.72,
+  "end": 26.88
+ },
+ {
+  "word": "February",
+  "start": 26.88,
+  "end": 27.33
+ },
+ {
+  "word": "twenty",
+  "start": 27.33,
+  "end": 27.64
+ },
+ {
+  "word": "eighth",
+  "start": 27.64,
+  "end": 27.87
+ },
+ {
+  "word": "twenty",
+  "start": 27.87,
+  "end": 28.1
+ },
+ {
+  "word": "twenty",
+  "start": 28.1,
+  "end": 28.34
+ },
+ {
+  "word": "seven",
+  "start": 28.34,
+  "end": 28.69
+ },
+ {
+  "word": "the",
+  "start": 28.69,
+  "end": 28.89
+ },
+ {
+  "word": "world's",
+  "start": 28.89,
+  "end": 29.21
+ },
+ {
+  "word": "top",
+  "start": 29.21,
+  "end": 29.57
+ },
+ {
+  "word": "diplomat",
+  "start": 29.57,
+  "end": 30.09
+ },
+ {
+  "word": "will",
+  "start": 30.09,
+  "end": 30.22
+ },
+ {
+  "word": "be",
+  "start": 30.22,
+  "end": 30.36
+ },
+ {
+  "word": "an",
+  "start": 30.36,
+  "end": 30.43
+ },
+ {
+  "word": "insider",
+  "start": 30.43,
+  "end": 31.17
+ },
+ {
+  "word": "who",
+  "start": 31.17,
+  "end": 31.38
+ },
+ {
+  "word": "joined",
+  "start": 31.38,
+  "end": 31.77
+ },
+ {
+  "word": "the",
+  "start": 31.77,
+  "end": 31.87
+ },
+ {
+  "word": "UN",
+  "start": 31.87,
+  "end": 32.21
+ },
+ {
+  "word": "back",
+  "start": 32.21,
+  "end": 32.42
+ },
+ {
+  "word": "in",
+  "start": 32.42,
+  "end": 32.51
+ },
+ {
+  "word": "nineteen",
+  "start": 32.51,
+  "end": 33.07
+ },
+ {
+  "word": "eighty",
+  "start": 33.07,
+  "end": 33.4
+ },
+ {
+  "word": "nine",
+  "start": 33.4,
+  "end": 33.81
+ },
+ {
+  "word": "and",
+  "start": 33.81,
+  "end": 34.12
+ },
+ {
+  "word": "knows",
+  "start": 34.12,
+  "end": 34.45
+ },
+ {
+  "word": "the",
+  "start": 34.45,
+  "end": 34.52
+ },
+ {
+  "word": "building",
+  "start": 34.52,
+  "end": 34.9
+ },
+ {
+  "word": "inside",
+  "start": 34.99,
+  "end": 35.49
+ },
+ {
+  "word": "out",
+  "start": 35.49,
+  "end": 35.69
+ },
+ {
+  "word": "But",
+  "start": 35.69,
+  "end": 36.05
+ },
+ {
+  "word": "here",
+  "start": 36.05,
+  "end": 36.36
+ },
+ {
+  "word": "is",
+  "start": 36.36,
+  "end": 36.45
+ },
+ {
+  "word": "the",
+  "start": 36.45,
+  "end": 36.54
+ },
+ {
+  "word": "twist",
+  "start": 36.54,
+  "end": 37.24
+ },
+ {
+  "word": "Under",
+  "start": 37.24,
+  "end": 37.46
+ },
+ {
+  "word": "the",
+  "start": 37.46,
+  "end": 37.54
+ },
+ {
+  "word": "deal",
+  "start": 37.54,
+  "end": 37.99
+ },
+ {
+  "word": "she",
+  "start": 37.99,
+  "end": 38.19
+ },
+ {
+  "word": "is",
+  "start": 38.19,
+  "end": 38.3
+ },
+ {
+  "word": "barred",
+  "start": 38.3,
+  "end": 38.86
+ },
+ {
+  "word": "from",
+  "start": 38.86,
+  "end": 39.03
+ },
+ {
+  "word": "becoming",
+  "start": 39.03,
+  "end": 39.4
+ },
+ {
+  "word": "the",
+  "start": 39.4,
+  "end": 39.48
+ },
+ {
+  "word": "permanent",
+  "start": 39.48,
+  "end": 40.11
+ },
+ {
+  "word": "secretary",
+  "start": 40.11,
+  "end": 40.61
+ },
+ {
+  "word": "general",
+  "start": 40.61,
+  "end": 41.02
+ },
+ {
+  "word": "so",
+  "start": 41.13,
+  "end": 41.43
+ },
+ {
+  "word": "the",
+  "start": 41.43,
+  "end": 41.55
+ },
+ {
+  "word": "fight",
+  "start": 41.55,
+  "end": 41.81
+ },
+ {
+  "word": "for",
+  "start": 41.81,
+  "end": 41.92
+ },
+ {
+  "word": "the",
+  "start": 41.92,
+  "end": 41.99
+ },
+ {
+  "word": "real",
+  "start": 41.99,
+  "end": 42.39
+ },
+ {
+  "word": "job",
+  "start": 42.39,
+  "end": 42.69
+ },
+ {
+  "word": "continues",
+  "start": 42.69,
+  "end": 43.39
+ },
+ {
+  "word": "while",
+  "start": 43.39,
+  "end": 43.69
+ },
+ {
+  "word": "she",
+  "start": 43.69,
+  "end": 43.89
+ },
+ {
+  "word": "holds",
+  "start": 43.89,
+  "end": 44.12
+ },
+ {
+  "word": "the",
+  "start": 44.12,
+  "end": 44.18
+ },
+ {
+  "word": "fort",
+  "start": 44.18,
+  "end": 44.73
+ },
+ {
+  "word": "Guterres",
+  "start": 44.73,
+  "end": 45.22
+ },
+ {
+  "word": "says",
+  "start": 45.22,
+  "end": 45.53
+ },
+ {
+  "word": "the",
+  "start": 45.53,
+  "end": 45.72
+ },
+ {
+  "word": "highest",
+  "start": 45.72,
+  "end": 46.25
+ },
+ {
+  "word": "glass",
+  "start": 46.25,
+  "end": 46.6
+ },
+ {
+  "word": "ceiling",
+  "start": 46.6,
+  "end": 47.0
+ },
+ {
+  "word": "in",
+  "start": 47.0,
+  "end": 47.15
+ },
+ {
+  "word": "global",
+  "start": 47.15,
+  "end": 47.51
+ },
+ {
+  "word": "diplomacy",
+  "start": 47.51,
+  "end": 48.02
+ },
+ {
+  "word": "has",
+  "start": 48.02,
+  "end": 48.16
+ },
+ {
+  "word": "shattered",
+  "start": 48.16,
+  "end": 48.99
+ },
+ {
+  "word": "and",
+  "start": 48.99,
+  "end": 49.08
+ },
+ {
+  "word": "the",
+  "start": 49.08,
+  "end": 49.15
+ },
+ {
+  "word": "world",
+  "start": 49.15,
+  "end": 49.47
+ },
+ {
+  "word": "can",
+  "start": 49.47,
+  "end": 49.63
+ },
+ {
+  "word": "finally",
+  "start": 49.63,
+  "end": 50.27
+ },
+ {
+  "word": "say",
+  "start": 50.27,
+  "end": 50.58
+ },
+ {
+  "word": "Madame",
+  "start": 50.71,
+  "end": 51.23
+ },
+ {
+  "word": "Secretary",
+  "start": 51.23,
+  "end": 51.79
+ },
+ {
+  "word": "General",
+  "start": 51.79,
+  "end": 52.17
+ },
+ {
+  "word": "Her",
+  "start": 52.34,
+  "end": 52.44
+ },
+ {
+  "word": "name",
+  "start": 52.44,
+  "end": 52.67
+ },
+ {
+  "word": "is",
+  "start": 52.67,
+  "end": 52.84
+ },
+ {
+  "word": "Catherine",
+  "start": 52.84,
+  "end": 53.35
+ },
+ {
+  "word": "Pollard",
+  "start": 53.35,
+  "end": 53.83
+ },
+ {
+  "word": "of",
+  "start": 53.83,
+  "end": 53.98
+ },
+ {
+  "word": "Guyana",
+  "start": 53.98,
+  "end": 54.43
+ },
+ {
+  "word": "Should",
+  "start": 54.7,
+  "end": 54.92
+ },
+ {
+  "word": "the",
+  "start": 54.92,
+  "end": 55.06
+ },
+ {
+  "word": "first",
+  "start": 55.06,
+  "end": 55.4
+ },
+ {
+  "word": "woman",
+  "start": 55.4,
+  "end": 55.69
+ },
+ {
+  "word": "to",
+  "start": 55.69,
+  "end": 55.79
+ },
+ {
+  "word": "lead",
+  "start": 55.79,
+  "end": 56.08
+ },
+ {
+  "word": "the",
+  "start": 56.08,
+  "end": 56.15
+ },
+ {
+  "word": "UN",
+  "start": 56.15,
+  "end": 56.57
+ },
+ {
+  "word": "be",
+  "start": 56.57,
+  "end": 56.86
+ },
+ {
+  "word": "allowed",
+  "start": 56.86,
+  "end": 57.24
+ },
+ {
+  "word": "to",
+  "start": 57.24,
+  "end": 57.32
+ },
+ {
+  "word": "keep",
+  "start": 57.32,
+  "end": 57.6
+ },
+ {
+  "word": "the",
+  "start": 57.6,
+  "end": 57.67
+ },
+ {
+  "word": "job",
+  "start": 57.67,
+  "end": 58.01
+ },
+ {
+  "word": "or",
+  "start": 58.01,
+  "end": 58.43
+ },
+ {
+  "word": "should",
+  "start": 58.43,
+  "end": 58.64
+ },
+ {
+  "word": "the",
+  "start": 58.64,
+  "end": 58.86
+ },
+ {
+  "word": "two",
+  "start": 58.98,
+  "end": 59.16
+ },
+ {
+  "word": "month",
+  "start": 59.16,
+  "end": 59.4
+ },
+ {
+  "word": "limit",
+  "start": 59.4,
+  "end": 59.72
+ },
+ {
+  "word": "stand",
+  "start": 59.72,
+  "end": 60.27
+ }
+]
