@@ -1,0 +1,40 @@
+{
+ "composition": "TdnV120",
+ "durationInFrames": 2051,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v120",
+ "output": "tdn-120-10-billion-dire-wolf-colossal.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   270,
+   520,
+   800,
+   1080,
+   1290,
+   1440,
+   1620,
+   1800,
+   2000
+  ],
+  "scale": 1
+ },
+ "video": "TDN #120 \u2014 $10 BILLION DIRE WOLF? Colossal alleged misrepresentation, denial included (24 Dec 2026) HQ-30 scale2",
+ "width": 720
+}
