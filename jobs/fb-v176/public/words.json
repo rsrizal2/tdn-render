@@ -1,0 +1,452 @@
+[
+ {
+  "word": "Sixty",
+  "start": 0.05,
+  "end": 0.44
+ },
+ {
+  "word": "one",
+  "start": 0.44,
+  "end": 0.65
+ },
+ {
+  "word": "dead",
+  "start": 0.65,
+  "end": 1.11
+ },
+ {
+  "word": "Sixty",
+  "start": 1.11,
+  "end": 1.6
+ },
+ {
+  "word": "still",
+  "start": 1.6,
+  "end": 2.02
+ },
+ {
+  "word": "missing",
+  "start": 2.02,
+  "end": 2.46
+ },
+ {
+  "word": "in",
+  "start": 2.46,
+  "end": 2.58
+ },
+ {
+  "word": "Peru",
+  "start": 2.58,
+  "end": 2.98
+ },
+ {
+  "word": "On",
+  "start": 3.13,
+  "end": 3.33
+ },
+ {
+  "word": "Monday",
+  "start": 3.33,
+  "end": 3.6
+ },
+ {
+  "word": "night",
+  "start": 3.6,
+  "end": 3.91
+ },
+ {
+  "word": "a",
+  "start": 3.91,
+  "end": 4.03
+ },
+ {
+  "word": "mudslide",
+  "start": 4.03,
+  "end": 4.7
+ },
+ {
+  "word": "swept",
+  "start": 4.7,
+  "end": 5.06
+ },
+ {
+  "word": "two",
+  "start": 5.06,
+  "end": 5.4
+ },
+ {
+  "word": "buses",
+  "start": 5.4,
+  "end": 5.84
+ },
+ {
+  "word": "off",
+  "start": 5.84,
+  "end": 5.99
+ },
+ {
+  "word": "a",
+  "start": 5.99,
+  "end": 6.03
+ },
+ {
+  "word": "highway",
+  "start": 6.03,
+  "end": 6.48
+ },
+ {
+  "word": "near",
+  "start": 6.48,
+  "end": 6.81
+ },
+ {
+  "word": "San",
+  "start": 6.81,
+  "end": 7.13
+ },
+ {
+  "word": "Gaban",
+  "start": 7.13,
+  "end": 7.59
+ },
+ {
+  "word": "in",
+  "start": 7.59,
+  "end": 7.75
+ },
+ {
+  "word": "Puno",
+  "start": 7.75,
+  "end": 8.17
+ },
+ {
+  "word": "Nineteen",
+  "start": 8.36,
+  "end": 8.85
+ },
+ {
+  "word": "homes",
+  "start": 8.85,
+  "end": 9.14
+ },
+ {
+  "word": "were",
+  "start": 9.14,
+  "end": 9.23
+ },
+ {
+  "word": "destroyed",
+  "start": 9.23,
+  "end": 9.79
+ },
+ {
+  "word": "and",
+  "start": 9.79,
+  "end": 10.17
+ },
+ {
+  "word": "two",
+  "start": 10.17,
+  "end": 10.49
+ },
+ {
+  "word": "kilometers",
+  "start": 10.49,
+  "end": 11.15
+ },
+ {
+  "word": "of",
+  "start": 11.15,
+  "end": 11.26
+ },
+ {
+  "word": "road",
+  "start": 11.26,
+  "end": 11.55
+ },
+ {
+  "word": "were",
+  "start": 11.55,
+  "end": 11.67
+ },
+ {
+  "word": "knocked",
+  "start": 11.67,
+  "end": 12.03
+ },
+ {
+  "word": "out",
+  "start": 12.03,
+  "end": 12.44
+ },
+ {
+  "word": "Rescue",
+  "start": 12.44,
+  "end": 12.74
+ },
+ {
+  "word": "teams",
+  "start": 12.74,
+  "end": 12.99
+ },
+ {
+  "word": "are",
+  "start": 12.99,
+  "end": 13.1
+ },
+ {
+  "word": "still",
+  "start": 13.21,
+  "end": 13.57
+ },
+ {
+  "word": "searching",
+  "start": 13.57,
+  "end": 13.97
+ },
+ {
+  "word": "through",
+  "start": 13.97,
+  "end": 14.11
+ },
+ {
+  "word": "mud",
+  "start": 14.11,
+  "end": 14.53
+ },
+ {
+  "word": "and",
+  "start": 14.53,
+  "end": 14.65
+ },
+ {
+  "word": "rock",
+  "start": 14.65,
+  "end": 15.27
+ },
+ {
+  "word": "The",
+  "start": 15.27,
+  "end": 15.34
+ },
+ {
+  "word": "rain",
+  "start": 15.34,
+  "end": 15.65
+ },
+ {
+  "word": "is",
+  "start": 15.65,
+  "end": 15.86
+ },
+ {
+  "word": "linked",
+  "start": 15.86,
+  "end": 16.17
+ },
+ {
+  "word": "to",
+  "start": 16.17,
+  "end": 16.42
+ },
+ {
+  "word": "El",
+  "start": 16.42,
+  "end": 16.55
+ },
+ {
+  "word": "Nino",
+  "start": 16.55,
+  "end": 16.97
+ },
+ {
+  "word": "which",
+  "start": 16.97,
+  "end": 17.43
+ },
+ {
+  "word": "the",
+  "start": 17.43,
+  "end": 17.59
+ },
+ {
+  "word": "WMO",
+  "start": 17.59,
+  "end": 18.2
+ },
+ {
+  "word": "says",
+  "start": 18.2,
+  "end": 18.53
+ },
+ {
+  "word": "is",
+  "start": 18.53,
+  "end": 18.67
+ },
+ {
+  "word": "the",
+  "start": 18.67,
+  "end": 18.78
+ },
+ {
+  "word": "strongest",
+  "start": 18.78,
+  "end": 19.53
+ },
+ {
+  "word": "since",
+  "start": 19.53,
+  "end": 19.74
+ },
+ {
+  "word": "records",
+  "start": 19.74,
+  "end": 20.13
+ },
+ {
+  "word": "began",
+  "start": 20.13,
+  "end": 20.52
+ },
+ {
+  "word": "in",
+  "start": 20.52,
+  "end": 20.68
+ },
+ {
+  "word": "nineteen",
+  "start": 20.68,
+  "end": 21.1
+ },
+ {
+  "word": "fifty",
+  "start": 21.1,
+  "end": 21.68
+ },
+ {
+  "word": "President",
+  "start": 21.68,
+  "end": 22.2
+ },
+ {
+  "word": "Keiko",
+  "start": 22.2,
+  "end": 22.55
+ },
+ {
+  "word": "Fujimori",
+  "start": 22.55,
+  "end": 23.16
+ },
+ {
+  "word": "cancelled",
+  "start": 23.16,
+  "end": 23.79
+ },
+ {
+  "word": "her",
+  "start": 23.79,
+  "end": 23.99
+ },
+ {
+  "word": "December",
+  "start": 23.99,
+  "end": 24.4
+ },
+ {
+  "word": "twenty",
+  "start": 24.4,
+  "end": 24.67
+ },
+ {
+  "word": "ninth",
+  "start": 24.67,
+  "end": 24.96
+ },
+ {
+  "word": "trip",
+  "start": 24.96,
+  "end": 25.23
+ },
+ {
+  "word": "to",
+  "start": 25.23,
+  "end": 25.32
+ },
+ {
+  "word": "the",
+  "start": 25.32,
+  "end": 25.39
+ },
+ {
+  "word": "United",
+  "start": 25.39,
+  "end": 25.73
+ },
+ {
+  "word": "States",
+  "start": 25.73,
+  "end": 26.1
+ },
+ {
+  "word": "to",
+  "start": 26.1,
+  "end": 26.25
+ },
+ {
+  "word": "lead",
+  "start": 26.25,
+  "end": 26.52
+ },
+ {
+  "word": "the",
+  "start": 26.52,
+  "end": 26.59
+ },
+ {
+  "word": "response",
+  "start": 26.59,
+  "end": 27.17
+ },
+ {
+  "word": "Our",
+  "start": 27.35,
+  "end": 27.47
+ },
+ {
+  "word": "thoughts",
+  "start": 27.47,
+  "end": 27.91
+ },
+ {
+  "word": "are",
+  "start": 27.91,
+  "end": 28.06
+ },
+ {
+  "word": "with",
+  "start": 28.06,
+  "end": 28.22
+ },
+ {
+  "word": "the",
+  "start": 28.22,
+  "end": 28.29
+ },
+ {
+  "word": "families",
+  "start": 28.29,
+  "end": 28.76
+ },
+ {
+  "word": "still",
+  "start": 28.76,
+  "end": 29.16
+ },
+ {
+  "word": "waiting",
+  "start": 29.16,
+  "end": 29.57
+ }
+]
