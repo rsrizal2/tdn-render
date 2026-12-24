@@ -6,18 +6,12 @@
  "job": "tdn-v122",
  "output": "tdn-122-331-0-trump-vs-chip-bill.mp4",
  "render": {
-  "scale": 2,
+  "scale": 1.5,
   "gl": "swangle",
-  "concurrency": 2,
-  "crf": 13,
-  "x264Preset": "slow",
-  "jpegQuality": 100,
-  "deliver": {
-   "width": 1080,
-   "height": 1920,
-   "crf": 17,
-   "preset": "medium"
-  }
+  "concurrency": 3,
+  "crf": 16,
+  "x264Preset": "medium",
+  "jpegQuality": 100
  },
  "stills": {
   "frames": [
@@ -33,6 +27,6 @@
   ],
   "scale": 1
  },
- "video": "TDN #122 - 331-0 TRUMP vs chip export bill (25 Dec 2026) HQ-30 scale2",
+ "video": "TDN #122 - 331-0 TRUMP vs chip export bill (25 Dec 2026) HQ-FALLBACK scale1.5 after scale2 crash + slot",
  "width": 720
 }
