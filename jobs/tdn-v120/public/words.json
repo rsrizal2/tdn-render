@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Ten",
+  "start": 0.0,
+  "end": 0.44
+ },
+ {
+  "word": "billion",
+  "start": 0.44,
+  "end": 0.81
+ },
+ {
+  "word": "dollars",
+  "start": 0.81,
+  "end": 1.36
+ },
+ {
+  "word": "That",
+  "start": 1.36,
+  "end": 1.59
+ },
+ {
+  "word": "is",
+  "start": 1.59,
+  "end": 1.7
+ },
+ {
+  "word": "what",
+  "start": 1.7,
+  "end": 1.82
+ },
+ {
+  "word": "investors",
+  "start": 1.82,
+  "end": 2.25
+ },
+ {
+  "word": "say",
+  "start": 2.25,
+  "end": 2.41
+ },
+ {
+  "word": "Colossal",
+  "start": 2.41,
+  "end": 2.92
+ },
+ {
+  "word": "Biosciences",
+  "start": 2.92,
+  "end": 3.7
+ },
+ {
+  "word": "is",
+  "start": 3.7,
+  "end": 3.81
+ },
+ {
+  "word": "worth",
+  "start": 3.81,
+  "end": 4.15
+ },
+ {
+  "word": "after",
+  "start": 4.15,
+  "end": 4.63
+ },
+ {
+  "word": "it",
+  "start": 4.63,
+  "end": 4.72
+ },
+ {
+  "word": "claimed",
+  "start": 4.72,
+  "end": 5.03
+ },
+ {
+  "word": "to",
+  "start": 5.03,
+  "end": 5.15
+ },
+ {
+  "word": "bring",
+  "start": 5.15,
+  "end": 5.36
+ },
+ {
+  "word": "the",
+  "start": 5.36,
+  "end": 5.43
+ },
+ {
+  "word": "dire",
+  "start": 5.43,
+  "end": 5.81
+ },
+ {
+  "word": "wolf",
+  "start": 5.81,
+  "end": 6.09
+ },
+ {
+  "word": "back",
+  "start": 6.09,
+  "end": 6.33
+ },
+ {
+  "word": "from",
+  "start": 6.33,
+  "end": 6.46
+ },
+ {
+  "word": "extinction",
+  "start": 6.46,
+  "end": 7.09
+ },
+ {
+  "word": "In",
+  "start": 7.09,
+  "end": 7.23
+ },
+ {
+  "word": "April",
+  "start": 7.23,
+  "end": 7.57
+ },
+ {
+  "word": "twenty",
+  "start": 7.57,
+  "end": 7.81
+ },
+ {
+  "word": "twenty-five",
+  "start": 7.81,
+  "end": 8.49
+ },
+ {
+  "word": "Colossal",
+  "start": 8.49,
+  "end": 8.99
+ },
+ {
+  "word": "unveiled",
+  "start": 8.99,
+  "end": 9.29
+ },
+ {
+  "word": "three",
+  "start": 9.29,
+  "end": 9.71
+ },
+ {
+  "word": "white",
+  "start": 9.71,
+  "end": 9.97
+ },
+ {
+  "word": "wolves",
+  "start": 9.97,
+  "end": 10.4
+ },
+ {
+  "word": "Romulus",
+  "start": 10.51,
+  "end": 11.06
+ },
+ {
+  "word": "Remus",
+  "start": 11.06,
+  "end": 11.59
+ },
+ {
+  "word": "and",
+  "start": 11.59,
+  "end": 11.8
+ },
+ {
+  "word": "Khaleesi",
+  "start": 11.8,
+  "end": 12.35
+ },
+ {
+  "word": "It",
+  "start": 12.51,
+  "end": 12.61
+ },
+ {
+  "word": "said",
+  "start": 12.61,
+  "end": 12.89
+ },
+ {
+  "word": "twenty",
+  "start": 12.89,
+  "end": 13.37
+ },
+ {
+  "word": "precision",
+  "start": 13.37,
+  "end": 13.86
+ },
+ {
+  "word": "gene",
+  "start": 13.86,
+  "end": 14.13
+ },
+ {
+  "word": "edits",
+  "start": 14.13,
+  "end": 14.55
+ },
+ {
+  "word": "including",
+  "start": 14.55,
+  "end": 14.93
+ },
+ {
+  "word": "fifteen",
+  "start": 14.93,
+  "end": 15.56
+ },
+ {
+  "word": "from",
+  "start": 15.56,
+  "end": 15.73
+ },
+ {
+  "word": "ancient",
+  "start": 15.81,
+  "end": 16.19
+ },
+ {
+  "word": "dire",
+  "start": 16.19,
+  "end": 16.5
+ },
+ {
+  "word": "wolf",
+  "start": 16.5,
+  "end": 16.71
+ },
+ {
+  "word": "DNA",
+  "start": 16.71,
+  "end": 17.32
+ },
+ {
+  "word": "had",
+  "start": 17.32,
+  "end": 17.63
+ },
+ {
+  "word": "resurrected",
+  "start": 17.63,
+  "end": 18.24
+ },
+ {
+  "word": "a",
+  "start": 18.24,
+  "end": 18.28
+ },
+ {
+  "word": "species",
+  "start": 18.28,
+  "end": 18.78
+ },
+ {
+  "word": "gone",
+  "start": 18.78,
+  "end": 19.0
+ },
+ {
+  "word": "for",
+  "start": 19.0,
+  "end": 19.16
+ },
+ {
+  "word": "over",
+  "start": 19.16,
+  "end": 19.33
+ },
+ {
+  "word": "twelve",
+  "start": 19.33,
+  "end": 19.84
+ },
+ {
+  "word": "thousand",
+  "start": 19.84,
+  "end": 20.31
+ },
+ {
+  "word": "years",
+  "start": 20.31,
+  "end": 20.68
+ },
+ {
+  "word": "But",
+  "start": 20.68,
+  "end": 21.11
+ },
+ {
+  "word": "a",
+  "start": 21.11,
+  "end": 21.18
+ },
+ {
+  "word": "New",
+  "start": 21.18,
+  "end": 21.29
+ },
+ {
+  "word": "York",
+  "start": 21.29,
+  "end": 21.49
+ },
+ {
+  "word": "Times",
+  "start": 21.49,
+  "end": 21.79
+ },
+ {
+  "word": "investigation",
+  "start": 21.79,
+  "end": 22.42
+ },
+ {
+  "word": "now",
+  "start": 22.42,
+  "end": 22.72
+ },
+ {
+  "word": "alleges",
+  "start": 22.72,
+  "end": 23.12
+ },
+ {
+  "word": "a",
+  "start": 23.12,
+  "end": 23.24
+ },
+ {
+  "word": "very",
+  "start": 23.24,
+  "end": 23.69
+ },
+ {
+  "word": "different",
+  "start": 23.69,
+  "end": 23.99
+ },
+ {
+  "word": "story",
+  "start": 23.99,
+  "end": 24.37
+ },
+ {
+  "word": "Reportedly",
+  "start": 24.5,
+  "end": 25.0
+ },
+ {
+  "word": "patent",
+  "start": 25.0,
+  "end": 25.47
+ },
+ {
+  "word": "filings",
+  "start": 25.47,
+  "end": 26.08
+ },
+ {
+  "word": "company",
+  "start": 26.08,
+  "end": 26.4
+ },
+ {
+  "word": "documents",
+  "start": 26.4,
+  "end": 26.93
+ },
+ {
+  "word": "and",
+  "start": 26.93,
+  "end": 27.09
+ },
+ {
+  "word": "people",
+  "start": 27.09,
+  "end": 27.37
+ },
+ {
+  "word": "involved",
+  "start": 27.37,
+  "end": 27.95
+ },
+ {
+  "word": "suggest",
+  "start": 27.95,
+  "end": 28.27
+ },
+ {
+  "word": "Romulus",
+  "start": 28.27,
+  "end": 28.77
+ },
+ {
+  "word": "and",
+  "start": 28.77,
+  "end": 28.9
+ },
+ {
+  "word": "Remus",
+  "start": 28.9,
+  "end": 29.25
+ },
+ {
+  "word": "carry",
+  "start": 29.25,
+  "end": 29.54
+ },
+ {
+  "word": "only",
+  "start": 29.54,
+  "end": 29.75
+ },
+ {
+  "word": "five",
+  "start": 29.75,
+  "end": 30.3
+ },
+ {
+  "word": "edits",
+  "start": 30.3,
+  "end": 30.75
+ },
+ {
+  "word": "all",
+  "start": 30.85,
+  "end": 31.1
+ },
+ {
+  "word": "drawn",
+  "start": 31.1,
+  "end": 31.38
+ },
+ {
+  "word": "from",
+  "start": 31.38,
+  "end": 31.53
+ },
+ {
+  "word": "dog",
+  "start": 31.53,
+  "end": 31.82
+ },
+ {
+  "word": "genetics",
+  "start": 31.82,
+  "end": 32.33
+ },
+ {
+  "word": "to",
+  "start": 32.33,
+  "end": 32.42
+ },
+ {
+  "word": "make",
+  "start": 32.42,
+  "end": 32.58
+ },
+ {
+  "word": "them",
+  "start": 32.58,
+  "end": 32.75
+ },
+ {
+  "word": "big",
+  "start": 32.87,
+  "end": 33.29
+ },
+ {
+  "word": "muscular",
+  "start": 33.29,
+  "end": 33.84
+ },
+ {
+  "word": "and",
+  "start": 33.84,
+  "end": 33.93
+ },
+ {
+  "word": "white",
+  "start": 33.93,
+  "end": 34.41
+ },
+ {
+  "word": "with",
+  "start": 34.41,
+  "end": 34.58
+ },
+ {
+  "word": "none",
+  "start": 34.58,
+  "end": 35.16
+ },
+ {
+  "word": "based",
+  "start": 35.16,
+  "end": 35.46
+ },
+ {
+  "word": "on",
+  "start": 35.46,
+  "end": 35.68
+ },
+ {
+  "word": "ancient",
+  "start": 35.68,
+  "end": 36.07
+ },
+ {
+  "word": "dire",
+  "start": 36.07,
+  "end": 36.32
+ },
+ {
+  "word": "wolf",
+  "start": 36.32,
+  "end": 36.54
+ },
+ {
+  "word": "DNA",
+  "start": 36.54,
+  "end": 37.0
+ },
+ {
+  "word": "The",
+  "start": 37.15,
+  "end": 37.23
+ },
+ {
+  "word": "third",
+  "start": 37.23,
+  "end": 37.46
+ },
+ {
+  "word": "wolf",
+  "start": 37.46,
+  "end": 37.86
+ },
+ {
+  "word": "reportedly",
+  "start": 37.86,
+  "end": 38.34
+ },
+ {
+  "word": "did",
+  "start": 38.34,
+  "end": 38.73
+ },
+ {
+  "word": "receive",
+  "start": 38.73,
+  "end": 39.13
+ },
+ {
+  "word": "dire",
+  "start": 39.13,
+  "end": 39.4
+ },
+ {
+  "word": "wolf",
+  "start": 39.4,
+  "end": 39.63
+ },
+ {
+  "word": "inspired",
+  "start": 39.63,
+  "end": 40.05
+ },
+ {
+  "word": "edits",
+  "start": 40.05,
+  "end": 40.39
+ },
+ {
+  "word": "but",
+  "start": 40.39,
+  "end": 40.63
+ },
+ {
+  "word": "the",
+  "start": 40.63,
+  "end": 40.7
+ },
+ {
+  "word": "Times",
+  "start": 40.7,
+  "end": 41.02
+ },
+ {
+  "word": "says",
+  "start": 41.02,
+  "end": 41.28
+ },
+ {
+  "word": "her",
+  "start": 41.28,
+  "end": 41.49
+ },
+ {
+  "word": "sex",
+  "start": 41.58,
+  "end": 41.94
+ },
+ {
+  "word": "reversal",
+  "start": 41.94,
+  "end": 42.47
+ },
+ {
+  "word": "and",
+  "start": 42.47,
+  "end": 42.59
+ },
+ {
+  "word": "skin",
+  "start": 42.59,
+  "end": 42.94
+ },
+ {
+  "word": "sores",
+  "start": 42.94,
+  "end": 43.33
+ },
+ {
+  "word": "were",
+  "start": 43.33,
+  "end": 43.58
+ },
+ {
+  "word": "not",
+  "start": 43.58,
+  "end": 43.96
+ },
+ {
+  "word": "disclosed",
+  "start": 43.96,
+  "end": 44.44
+ },
+ {
+  "word": "at",
+  "start": 44.44,
+  "end": 44.52
+ },
+ {
+  "word": "launch",
+  "start": 44.52,
+  "end": 44.91
+ },
+ {
+  "word": "Then",
+  "start": 45.08,
+  "end": 45.42
+ },
+ {
+  "word": "on",
+  "start": 45.42,
+  "end": 45.72
+ },
+ {
+  "word": "December",
+  "start": 45.72,
+  "end": 46.06
+ },
+ {
+  "word": "twenty-third",
+  "start": 46.06,
+  "end": 46.81
+ },
+ {
+  "word": "a",
+  "start": 46.81,
+  "end": 46.86
+ },
+ {
+  "word": "former",
+  "start": 46.86,
+  "end": 47.23
+ },
+ {
+  "word": "senior",
+  "start": 47.23,
+  "end": 47.61
+ },
+ {
+  "word": "researcher",
+  "start": 47.61,
+  "end": 48.11
+ },
+ {
+  "word": "told",
+  "start": 48.11,
+  "end": 48.35
+ },
+ {
+  "word": "Gizmodo",
+  "start": 48.35,
+  "end": 48.89
+ },
+ {
+  "word": "the",
+  "start": 49.01,
+  "end": 49.07
+ },
+ {
+  "word": "Times",
+  "start": 49.07,
+  "end": 49.39
+ },
+ {
+  "word": "has",
+  "start": 49.39,
+  "end": 49.58
+ },
+ {
+  "word": "it",
+  "start": 49.58,
+  "end": 49.82
+ },
+ {
+  "word": "quote",
+  "start": 49.82,
+  "end": 50.16
+ },
+ {
+  "word": "one",
+  "start": 50.16,
+  "end": 50.58
+ },
+ {
+  "word": "hundred",
+  "start": 50.58,
+  "end": 51.12
+ },
+ {
+  "word": "percent",
+  "start": 51.12,
+  "end": 51.5
+ },
+ {
+  "word": "correct",
+  "start": 51.5,
+  "end": 51.99
+ },
+ {
+  "word": "Colossal",
+  "start": 51.99,
+  "end": 52.64
+ },
+ {
+  "word": "denies",
+  "start": 52.64,
+  "end": 53.11
+ },
+ {
+  "word": "misleading",
+  "start": 53.11,
+  "end": 53.62
+ },
+ {
+  "word": "anyone",
+  "start": 53.62,
+  "end": 54.12
+ },
+ {
+  "word": "It",
+  "start": 54.12,
+  "end": 54.22
+ },
+ {
+  "word": "says",
+  "start": 54.22,
+  "end": 54.42
+ },
+ {
+  "word": "the",
+  "start": 54.42,
+  "end": 54.57
+ },
+ {
+  "word": "five-edit",
+  "start": 54.57,
+  "end": 55.2
+ },
+ {
+  "word": "claim",
+  "start": 55.2,
+  "end": 55.47
+ },
+ {
+  "word": "is",
+  "start": 55.47,
+  "end": 55.58
+ },
+ {
+  "word": "wrong",
+  "start": 55.58,
+  "end": 56.16
+ },
+ {
+  "word": "its",
+  "start": 56.16,
+  "end": 56.29
+ },
+ {
+  "word": "wolves",
+  "start": 56.29,
+  "end": 56.59
+ },
+ {
+  "word": "carry",
+  "start": 56.59,
+  "end": 56.84
+ },
+ {
+  "word": "nine",
+  "start": 56.84,
+  "end": 57.29
+ },
+ {
+  "word": "to",
+  "start": 57.29,
+  "end": 57.41
+ },
+ {
+  "word": "twenty-eight",
+  "start": 57.41,
+  "end": 58.02
+ },
+ {
+  "word": "edits",
+  "start": 58.02,
+  "end": 58.42
+ },
+ {
+  "word": "and",
+  "start": 58.42,
+  "end": 58.66
+ },
+ {
+  "word": "its",
+  "start": 58.66,
+  "end": 58.77
+ },
+ {
+  "word": "patents",
+  "start": 58.77,
+  "end": 59.17
+ },
+ {
+  "word": "do",
+  "start": 59.17,
+  "end": 59.3
+ },
+ {
+  "word": "not",
+  "start": 59.3,
+  "end": 59.72
+ },
+ {
+  "word": "list",
+  "start": 59.72,
+  "end": 60.05
+ },
+ {
+  "word": "every",
+  "start": 60.16,
+  "end": 60.53
+ },
+ {
+  "word": "edit",
+  "start": 60.53,
+  "end": 60.99
+ },
+ {
+  "word": "So",
+  "start": 60.99,
+  "end": 61.28
+ },
+ {
+  "word": "is",
+  "start": 61.43,
+  "end": 61.56
+ },
+ {
+  "word": "this",
+  "start": 61.56,
+  "end": 61.72
+ },
+ {
+  "word": "de-extinction",
+  "start": 61.72,
+  "end": 62.74
+ },
+ {
+  "word": "or",
+  "start": 62.74,
+  "end": 63.07
+ },
+ {
+  "word": "a",
+  "start": 63.07,
+  "end": 63.16
+ },
+ {
+  "word": "ten-billion-dollar",
+  "start": 63.16,
+  "end": 64.05
+ },
+ {
+  "word": "costume",
+  "start": 64.05,
+  "end": 64.55
+ },
+ {
+  "word": "A",
+  "start": 64.72,
+  "end": 65.02
+ },
+ {
+  "word": "breakthrough",
+  "start": 65.02,
+  "end": 65.6
+ },
+ {
+  "word": "B",
+  "start": 65.73,
+  "end": 66.13
+ },
+ {
+  "word": "allegedly",
+  "start": 66.28,
+  "end": 66.92
+ },
+ {
+  "word": "oversold",
+  "start": 66.92,
+  "end": 67.56
+ }
+]
