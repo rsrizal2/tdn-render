@@ -1,0 +1,957 @@
+[
+ {
+  "word": "No",
+  "start": 0.05,
+  "end": 0.27
+ },
+ {
+  "word": "steering",
+  "start": 0.27,
+  "end": 0.61
+ },
+ {
+  "word": "wheel",
+  "start": 0.61,
+  "end": 1.03
+ },
+ {
+  "word": "No",
+  "start": 1.03,
+  "end": 1.26
+ },
+ {
+  "word": "pedals",
+  "start": 1.26,
+  "end": 1.82
+ },
+ {
+  "word": "No",
+  "start": 1.82,
+  "end": 2.06
+ },
+ {
+  "word": "driver",
+  "start": 2.06,
+  "end": 2.44
+ },
+ {
+  "word": "Tesla",
+  "start": 2.56,
+  "end": 2.9
+ },
+ {
+  "word": "just",
+  "start": 2.9,
+  "end": 3.29
+ },
+ {
+  "word": "sold",
+  "start": 3.29,
+  "end": 3.53
+ },
+ {
+  "word": "this",
+  "start": 3.53,
+  "end": 3.69
+ },
+ {
+  "word": "car",
+  "start": 3.69,
+  "end": 3.94
+ },
+ {
+  "word": "to",
+  "start": 3.94,
+  "end": 4.07
+ },
+ {
+  "word": "a",
+  "start": 4.07,
+  "end": 4.1
+ },
+ {
+  "word": "private",
+  "start": 4.1,
+  "end": 4.53
+ },
+ {
+  "word": "customer",
+  "start": 4.53,
+  "end": 4.88
+ },
+ {
+  "word": "for",
+  "start": 4.88,
+  "end": 5.0
+ },
+ {
+  "word": "the",
+  "start": 5.0,
+  "end": 5.06
+ },
+ {
+  "word": "first",
+  "start": 5.06,
+  "end": 5.44
+ },
+ {
+  "word": "time",
+  "start": 5.44,
+  "end": 5.7
+ },
+ {
+  "word": "On",
+  "start": 5.84,
+  "end": 5.96
+ },
+ {
+  "word": "December",
+  "start": 5.96,
+  "end": 6.24
+ },
+ {
+  "word": "twenty",
+  "start": 6.24,
+  "end": 6.46
+ },
+ {
+  "word": "third",
+  "start": 6.46,
+  "end": 6.83
+ },
+ {
+  "word": "a",
+  "start": 6.83,
+  "end": 6.9
+ },
+ {
+  "word": "gold",
+  "start": 6.9,
+  "end": 7.29
+ },
+ {
+  "word": "Cybercab",
+  "start": 7.29,
+  "end": 8.07
+ },
+ {
+  "word": "rolled",
+  "start": 8.07,
+  "end": 8.37
+ },
+ {
+  "word": "up",
+  "start": 8.37,
+  "end": 8.46
+ },
+ {
+  "word": "to",
+  "start": 8.46,
+  "end": 8.56
+ },
+ {
+  "word": "Matt",
+  "start": 8.56,
+  "end": 8.84
+ },
+ {
+  "word": "Holm's",
+  "start": 8.84,
+  "end": 9.14
+ },
+ {
+  "word": "Austin",
+  "start": 9.14,
+  "end": 9.59
+ },
+ {
+  "word": "home",
+  "start": 9.59,
+  "end": 9.88
+ },
+ {
+  "word": "entirely",
+  "start": 9.88,
+  "end": 10.55
+ },
+ {
+  "word": "on",
+  "start": 10.55,
+  "end": 10.66
+ },
+ {
+  "word": "its",
+  "start": 10.66,
+  "end": 10.79
+ },
+ {
+  "word": "own",
+  "start": 10.79,
+  "end": 11.0
+ },
+ {
+  "word": "Holm",
+  "start": 11.18,
+  "end": 11.46
+ },
+ {
+  "word": "leads",
+  "start": 11.46,
+  "end": 11.89
+ },
+ {
+  "word": "the",
+  "start": 11.89,
+  "end": 12.06
+ },
+ {
+  "word": "Tesla",
+  "start": 12.06,
+  "end": 12.41
+ },
+ {
+  "word": "Owners",
+  "start": 12.41,
+  "end": 12.72
+ },
+ {
+  "word": "Club",
+  "start": 12.72,
+  "end": 12.92
+ },
+ {
+  "word": "of",
+  "start": 12.92,
+  "end": 13.0
+ },
+ {
+  "word": "Austin",
+  "start": 13.0,
+  "end": 13.39
+ },
+ {
+  "word": "and",
+  "start": 13.39,
+  "end": 13.81
+ },
+ {
+  "word": "Elon",
+  "start": 13.81,
+  "end": 14.07
+ },
+ {
+  "word": "Musk",
+  "start": 14.07,
+  "end": 14.4
+ },
+ {
+  "word": "called",
+  "start": 14.4,
+  "end": 14.63
+ },
+ {
+  "word": "it",
+  "start": 14.63,
+  "end": 14.71
+ },
+ {
+  "word": "the",
+  "start": 14.71,
+  "end": 14.79
+ },
+ {
+  "word": "first",
+  "start": 14.79,
+  "end": 15.2
+ },
+ {
+  "word": "delivery",
+  "start": 15.2,
+  "end": 15.64
+ },
+ {
+  "word": "to",
+  "start": 15.64,
+  "end": 15.77
+ },
+ {
+  "word": "an",
+  "start": 15.77,
+  "end": 15.86
+ },
+ {
+  "word": "external",
+  "start": 16.0,
+  "end": 16.48
+ },
+ {
+  "word": "customer",
+  "start": 16.48,
+  "end": 17.08
+ },
+ {
+  "word": "This",
+  "start": 17.08,
+  "end": 17.31
+ },
+ {
+  "word": "two",
+  "start": 17.31,
+  "end": 17.6
+ },
+ {
+  "word": "seat",
+  "start": 17.6,
+  "end": 17.91
+ },
+ {
+  "word": "electric",
+  "start": 17.91,
+  "end": 18.36
+ },
+ {
+  "word": "robotaxi",
+  "start": 18.36,
+  "end": 19.06
+ },
+ {
+  "word": "was",
+  "start": 19.06,
+  "end": 19.3
+ },
+ {
+  "word": "unveiled",
+  "start": 19.3,
+  "end": 19.79
+ },
+ {
+  "word": "in",
+  "start": 19.79,
+  "end": 19.88
+ },
+ {
+  "word": "twenty",
+  "start": 19.88,
+  "end": 20.12
+ },
+ {
+  "word": "twenty",
+  "start": 20.12,
+  "end": 20.33
+ },
+ {
+  "word": "four",
+  "start": 20.33,
+  "end": 20.76
+ },
+ {
+  "word": "and",
+  "start": 20.76,
+  "end": 20.88
+ },
+ {
+  "word": "until",
+  "start": 20.88,
+  "end": 21.21
+ },
+ {
+  "word": "now",
+  "start": 21.21,
+  "end": 21.53
+ },
+ {
+  "word": "lived",
+  "start": 21.53,
+  "end": 21.87
+ },
+ {
+  "word": "inside",
+  "start": 21.87,
+  "end": 22.22
+ },
+ {
+  "word": "Tesla's",
+  "start": 22.22,
+  "end": 22.57
+ },
+ {
+  "word": "own",
+  "start": 22.57,
+  "end": 23.03
+ },
+ {
+  "word": "ride",
+  "start": 23.03,
+  "end": 23.32
+ },
+ {
+  "word": "hailing",
+  "start": 23.32,
+  "end": 23.64
+ },
+ {
+  "word": "fleet",
+  "start": 23.64,
+  "end": 24.1
+ },
+ {
+  "word": "Now",
+  "start": 24.1,
+  "end": 24.46
+ },
+ {
+  "word": "invited",
+  "start": 24.59,
+  "end": 24.96
+ },
+ {
+  "word": "buyers",
+  "start": 24.96,
+  "end": 25.27
+ },
+ {
+  "word": "can",
+  "start": 25.27,
+  "end": 25.41
+ },
+ {
+  "word": "own",
+  "start": 25.54,
+  "end": 25.82
+ },
+ {
+  "word": "one",
+  "start": 25.82,
+  "end": 26.15
+ },
+ {
+  "word": "but",
+  "start": 26.15,
+  "end": 26.46
+ },
+ {
+  "word": "there",
+  "start": 26.46,
+  "end": 26.65
+ },
+ {
+  "word": "is",
+  "start": 26.65,
+  "end": 26.79
+ },
+ {
+  "word": "a",
+  "start": 26.79,
+  "end": 26.82
+ },
+ {
+  "word": "catch",
+  "start": 26.82,
+  "end": 27.34
+ },
+ {
+  "word": "you",
+  "start": 27.34,
+  "end": 27.47
+ },
+ {
+  "word": "cannot",
+  "start": 27.47,
+  "end": 28.04
+ },
+ {
+  "word": "drive",
+  "start": 28.04,
+  "end": 28.28
+ },
+ {
+  "word": "around",
+  "start": 28.28,
+  "end": 28.76
+ },
+ {
+  "word": "It",
+  "start": 28.76,
+  "end": 28.94
+ },
+ {
+  "word": "only",
+  "start": 28.94,
+  "end": 29.24
+ },
+ {
+  "word": "works",
+  "start": 29.24,
+  "end": 29.57
+ },
+ {
+  "word": "in",
+  "start": 29.57,
+  "end": 29.69
+ },
+ {
+  "word": "approved",
+  "start": 29.69,
+  "end": 30.27
+ },
+ {
+  "word": "Tesla",
+  "start": 30.27,
+  "end": 30.59
+ },
+ {
+  "word": "robotaxi",
+  "start": 30.59,
+  "end": 31.37
+ },
+ {
+  "word": "areas",
+  "start": 31.37,
+  "end": 31.8
+ },
+ {
+  "word": "including",
+  "start": 31.8,
+  "end": 32.12
+ },
+ {
+  "word": "Austin",
+  "start": 32.12,
+  "end": 32.68
+ },
+ {
+  "word": "Dallas",
+  "start": 32.68,
+  "end": 33.15
+ },
+ {
+  "word": "and",
+  "start": 33.15,
+  "end": 33.24
+ },
+ {
+  "word": "Miami",
+  "start": 33.24,
+  "end": 33.72
+ },
+ {
+  "word": "A",
+  "start": 33.9,
+  "end": 33.96
+ },
+ {
+  "word": "federal",
+  "start": 33.96,
+  "end": 34.27
+ },
+ {
+  "word": "question",
+  "start": 34.27,
+  "end": 34.64
+ },
+ {
+  "word": "also",
+  "start": 34.79,
+  "end": 35.16
+ },
+ {
+  "word": "hangs",
+  "start": 35.16,
+  "end": 35.46
+ },
+ {
+  "word": "over",
+  "start": 35.46,
+  "end": 35.67
+ },
+ {
+  "word": "every",
+  "start": 35.77,
+  "end": 36.11
+ },
+ {
+  "word": "mile",
+  "start": 36.11,
+  "end": 36.63
+ },
+ {
+  "word": "In",
+  "start": 36.63,
+  "end": 36.72
+ },
+ {
+  "word": "September",
+  "start": 36.72,
+  "end": 37.37
+ },
+ {
+  "word": "America's",
+  "start": 37.37,
+  "end": 37.74
+ },
+ {
+  "word": "road",
+  "start": 37.74,
+  "end": 38.03
+ },
+ {
+  "word": "safety",
+  "start": 38.03,
+  "end": 38.39
+ },
+ {
+  "word": "agency",
+  "start": 38.39,
+  "end": 38.79
+ },
+ {
+  "word": "investigated",
+  "start": 38.79,
+  "end": 39.42
+ },
+ {
+  "word": "how",
+  "start": 39.42,
+  "end": 39.74
+ },
+ {
+  "word": "Tesla",
+  "start": 39.74,
+  "end": 40.13
+ },
+ {
+  "word": "certified",
+  "start": 40.13,
+  "end": 40.64
+ },
+ {
+  "word": "a",
+  "start": 40.64,
+  "end": 40.67
+ },
+ {
+  "word": "car",
+  "start": 40.67,
+  "end": 40.95
+ },
+ {
+  "word": "with",
+  "start": 40.95,
+  "end": 41.12
+ },
+ {
+  "word": "no",
+  "start": 41.12,
+  "end": 41.45
+ },
+ {
+  "word": "steering",
+  "start": 41.45,
+  "end": 41.81
+ },
+ {
+  "word": "wheel",
+  "start": 41.81,
+  "end": 42.07
+ },
+ {
+  "word": "brake",
+  "start": 42.07,
+  "end": 42.49
+ },
+ {
+  "word": "pedal",
+  "start": 42.49,
+  "end": 42.82
+ },
+ {
+  "word": "or",
+  "start": 42.82,
+  "end": 42.93
+ },
+ {
+  "word": "mirrors",
+  "start": 42.93,
+  "end": 43.49
+ },
+ {
+  "word": "The",
+  "start": 43.62,
+  "end": 43.71
+ },
+ {
+  "word": "probe",
+  "start": 43.71,
+  "end": 43.99
+ },
+ {
+  "word": "covers",
+  "start": 43.99,
+  "end": 44.31
+ },
+ {
+  "word": "an",
+  "start": 44.31,
+  "end": 44.5
+ },
+ {
+  "word": "estimated",
+  "start": 44.5,
+  "end": 44.92
+ },
+ {
+  "word": "one",
+  "start": 44.92,
+  "end": 45.28
+ },
+ {
+  "word": "thousand",
+  "start": 45.28,
+  "end": 45.78
+ },
+ {
+  "word": "vehicles",
+  "start": 45.78,
+  "end": 46.23
+ },
+ {
+  "word": "but",
+  "start": 46.23,
+  "end": 46.51
+ },
+ {
+  "word": "is",
+  "start": 46.51,
+  "end": 46.66
+ },
+ {
+  "word": "not",
+  "start": 46.66,
+  "end": 46.96
+ },
+ {
+  "word": "a",
+  "start": 46.96,
+  "end": 47.0
+ },
+ {
+  "word": "finding",
+  "start": 47.0,
+  "end": 47.44
+ },
+ {
+  "word": "that",
+  "start": 47.44,
+  "end": 47.56
+ },
+ {
+  "word": "Tesla",
+  "start": 47.56,
+  "end": 47.85
+ },
+ {
+  "word": "broke",
+  "start": 47.85,
+  "end": 48.21
+ },
+ {
+  "word": "the",
+  "start": 48.21,
+  "end": 48.27
+ },
+ {
+  "word": "rules",
+  "start": 48.27,
+  "end": 48.87
+ },
+ {
+  "word": "So",
+  "start": 48.87,
+  "end": 49.16
+ },
+ {
+  "word": "the",
+  "start": 49.26,
+  "end": 49.35
+ },
+ {
+  "word": "future",
+  "start": 49.35,
+  "end": 49.79
+ },
+ {
+  "word": "just",
+  "start": 49.79,
+  "end": 50.04
+ },
+ {
+  "word": "parked",
+  "start": 50.04,
+  "end": 50.44
+ },
+ {
+  "word": "itself",
+  "start": 50.44,
+  "end": 50.83
+ },
+ {
+  "word": "in",
+  "start": 50.83,
+  "end": 50.9
+ },
+ {
+  "word": "a",
+  "start": 50.9,
+  "end": 50.95
+ },
+ {
+  "word": "private",
+  "start": 50.95,
+  "end": 51.43
+ },
+ {
+  "word": "driveway",
+  "start": 51.43,
+  "end": 51.87
+ },
+ {
+  "word": "The",
+  "start": 52.01,
+  "end": 52.08
+ },
+ {
+  "word": "price",
+  "start": 52.08,
+  "end": 52.44
+ },
+ {
+  "word": "Twenty",
+  "start": 52.44,
+  "end": 52.89
+ },
+ {
+  "word": "nine",
+  "start": 52.89,
+  "end": 53.1
+ },
+ {
+  "word": "thousand",
+  "start": 53.1,
+  "end": 53.54
+ },
+ {
+  "word": "nine",
+  "start": 53.54,
+  "end": 53.8
+ },
+ {
+  "word": "hundred",
+  "start": 53.8,
+  "end": 54.03
+ },
+ {
+  "word": "ninety",
+  "start": 54.03,
+  "end": 54.45
+ },
+ {
+  "word": "dollars",
+  "start": 54.45,
+  "end": 54.86
+ },
+ {
+  "word": "plus",
+  "start": 54.86,
+  "end": 55.11
+ },
+ {
+  "word": "two",
+  "start": 55.11,
+  "end": 55.41
+ },
+ {
+  "word": "hundred",
+  "start": 55.41,
+  "end": 55.63
+ },
+ {
+  "word": "ninety",
+  "start": 55.63,
+  "end": 55.99
+ },
+ {
+  "word": "nine",
+  "start": 55.99,
+  "end": 56.17
+ },
+ {
+  "word": "dollars",
+  "start": 56.17,
+  "end": 56.47
+ },
+ {
+  "word": "monthly",
+  "start": 56.47,
+  "end": 57.0
+ },
+ {
+  "word": "for",
+  "start": 57.0,
+  "end": 57.18
+ },
+ {
+  "word": "autonomy",
+  "start": 57.18,
+  "end": 57.67
+ },
+ {
+  "word": "Would",
+  "start": 57.83,
+  "end": 57.94
+ },
+ {
+  "word": "you",
+  "start": 57.94,
+  "end": 58.17
+ },
+ {
+  "word": "buy",
+  "start": 58.17,
+  "end": 58.35
+ },
+ {
+  "word": "a",
+  "start": 58.35,
+  "end": 58.39
+ },
+ {
+  "word": "car",
+  "start": 58.39,
+  "end": 58.67
+ },
+ {
+  "word": "you",
+  "start": 58.67,
+  "end": 58.8
+ },
+ {
+  "word": "can",
+  "start": 58.8,
+  "end": 59.0
+ },
+ {
+  "word": "never",
+  "start": 59.0,
+  "end": 59.37
+ },
+ {
+  "word": "drive",
+  "start": 59.37,
+  "end": 59.63
+ },
+ {
+  "word": "yourself",
+  "start": 59.63,
+  "end": 60.14
+ }
+]
