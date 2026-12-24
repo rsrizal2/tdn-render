@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Five",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "thousand",
+  "start": 0.31,
+  "end": 0.77
+ },
+ {
+  "word": "one",
+  "start": 0.77,
+  "end": 0.97
+ },
+ {
+  "word": "hundred",
+  "start": 0.97,
+  "end": 1.28
+ },
+ {
+  "word": "twelve",
+  "start": 1.28,
+  "end": 1.7
+ },
+ {
+  "word": "days",
+  "start": 1.7,
+  "end": 2.01
+ },
+ {
+  "word": "on",
+  "start": 2.01,
+  "end": 2.13
+ },
+ {
+  "word": "Mars",
+  "start": 2.13,
+  "end": 2.59
+ },
+ {
+  "word": "and",
+  "start": 2.59,
+  "end": 2.95
+ },
+ {
+  "word": "NASA's",
+  "start": 2.95,
+  "end": 3.39
+ },
+ {
+  "word": "Curiosity",
+  "start": 3.39,
+  "end": 4.02
+ },
+ {
+  "word": "just",
+  "start": 4.02,
+  "end": 4.43
+ },
+ {
+  "word": "broke",
+  "start": 4.43,
+  "end": 4.68
+ },
+ {
+  "word": "a",
+  "start": 4.68,
+  "end": 4.71
+ },
+ {
+  "word": "record",
+  "start": 4.71,
+  "end": 5.1
+ },
+ {
+  "word": "no",
+  "start": 5.1,
+  "end": 5.5
+ },
+ {
+  "word": "spacecraft",
+  "start": 5.5,
+  "end": 6.08
+ },
+ {
+  "word": "had",
+  "start": 6.08,
+  "end": 6.25
+ },
+ {
+  "word": "ever",
+  "start": 6.39,
+  "end": 6.66
+ },
+ {
+  "word": "touched",
+  "start": 6.66,
+  "end": 7.21
+ },
+ {
+  "word": "On",
+  "start": 7.21,
+  "end": 7.35
+ },
+ {
+  "word": "December",
+  "start": 7.35,
+  "end": 7.64
+ },
+ {
+  "word": "twenty",
+  "start": 7.64,
+  "end": 7.85
+ },
+ {
+  "word": "third",
+  "start": 7.85,
+  "end": 8.24
+ },
+ {
+  "word": "the",
+  "start": 8.24,
+  "end": 8.42
+ },
+ {
+  "word": "rover",
+  "start": 8.42,
+  "end": 8.7
+ },
+ {
+  "word": "reached",
+  "start": 8.7,
+  "end": 8.98
+ },
+ {
+  "word": "five",
+  "start": 8.98,
+  "end": 9.35
+ },
+ {
+  "word": "thousand",
+  "start": 9.35,
+  "end": 9.69
+ },
+ {
+  "word": "one",
+  "start": 9.69,
+  "end": 9.91
+ },
+ {
+  "word": "hundred",
+  "start": 9.91,
+  "end": 10.16
+ },
+ {
+  "word": "twelve",
+  "start": 10.16,
+  "end": 10.47
+ },
+ {
+  "word": "sols",
+  "start": 10.47,
+  "end": 11.07
+ },
+ {
+  "word": "Martian",
+  "start": 11.07,
+  "end": 11.43
+ },
+ {
+  "word": "days",
+  "start": 11.43,
+  "end": 11.79
+ },
+ {
+  "word": "of",
+  "start": 11.79,
+  "end": 11.92
+ },
+ {
+  "word": "twenty",
+  "start": 11.92,
+  "end": 12.19
+ },
+ {
+  "word": "four",
+  "start": 12.19,
+  "end": 12.39
+ },
+ {
+  "word": "hours",
+  "start": 12.39,
+  "end": 12.68
+ },
+ {
+  "word": "and",
+  "start": 12.68,
+  "end": 12.83
+ },
+ {
+  "word": "thirty",
+  "start": 12.83,
+  "end": 13.13
+ },
+ {
+  "word": "nine",
+  "start": 13.13,
+  "end": 13.36
+ },
+ {
+  "word": "minutes",
+  "start": 13.36,
+  "end": 13.7
+ },
+ {
+  "word": "one",
+  "start": 13.87,
+  "end": 14.08
+ },
+ {
+  "word": "more",
+  "start": 14.08,
+  "end": 14.48
+ },
+ {
+  "word": "than",
+  "start": 14.48,
+  "end": 14.75
+ },
+ {
+  "word": "Opportunity",
+  "start": 14.75,
+  "end": 15.3
+ },
+ {
+  "word": "managed",
+  "start": 15.3,
+  "end": 15.7
+ },
+ {
+  "word": "before",
+  "start": 15.7,
+  "end": 15.99
+ },
+ {
+  "word": "its",
+  "start": 15.99,
+  "end": 16.1
+ },
+ {
+  "word": "mission",
+  "start": 16.1,
+  "end": 16.36
+ },
+ {
+  "word": "ended",
+  "start": 16.36,
+  "end": 16.62
+ },
+ {
+  "word": "Curiosity",
+  "start": 16.83,
+  "end": 17.37
+ },
+ {
+  "word": "landed",
+  "start": 17.37,
+  "end": 17.71
+ },
+ {
+  "word": "in",
+  "start": 17.71,
+  "end": 17.91
+ },
+ {
+  "word": "Gale",
+  "start": 17.91,
+  "end": 18.24
+ },
+ {
+  "word": "Crater",
+  "start": 18.24,
+  "end": 18.63
+ },
+ {
+  "word": "in",
+  "start": 18.63,
+  "end": 18.76
+ },
+ {
+  "word": "twenty",
+  "start": 18.76,
+  "end": 19.08
+ },
+ {
+  "word": "twelve",
+  "start": 19.08,
+  "end": 19.51
+ },
+ {
+  "word": "on",
+  "start": 19.51,
+  "end": 19.71
+ },
+ {
+  "word": "a",
+  "start": 19.71,
+  "end": 19.74
+ },
+ {
+  "word": "planned",
+  "start": 19.74,
+  "end": 20.18
+ },
+ {
+  "word": "two",
+  "start": 20.18,
+  "end": 20.48
+ },
+ {
+  "word": "year",
+  "start": 20.48,
+  "end": 20.66
+ },
+ {
+  "word": "mission",
+  "start": 20.66,
+  "end": 21.11
+ },
+ {
+  "word": "Fourteen",
+  "start": 21.11,
+  "end": 21.8
+ },
+ {
+  "word": "years",
+  "start": 21.8,
+  "end": 22.04
+ },
+ {
+  "word": "later",
+  "start": 22.04,
+  "end": 22.47
+ },
+ {
+  "word": "this",
+  "start": 22.47,
+  "end": 22.59
+ },
+ {
+  "word": "plutonium",
+  "start": 22.59,
+  "end": 23.22
+ },
+ {
+  "word": "powered",
+  "start": 23.22,
+  "end": 23.52
+ },
+ {
+  "word": "laboratory",
+  "start": 23.52,
+  "end": 24.11
+ },
+ {
+  "word": "is",
+  "start": 24.11,
+  "end": 24.23
+ },
+ {
+  "word": "still",
+  "start": 24.23,
+  "end": 24.74
+ },
+ {
+  "word": "driving",
+  "start": 24.74,
+  "end": 25.44
+ },
+ {
+  "word": "drilling",
+  "start": 25.44,
+  "end": 26.01
+ },
+ {
+  "word": "and",
+  "start": 26.01,
+  "end": 26.22
+ },
+ {
+  "word": "climbing",
+  "start": 26.22,
+  "end": 26.67
+ },
+ {
+  "word": "Mount",
+  "start": 26.67,
+  "end": 26.91
+ },
+ {
+  "word": "Sharp",
+  "start": 26.91,
+  "end": 27.44
+ },
+ {
+  "word": "In",
+  "start": 27.44,
+  "end": 27.57
+ },
+ {
+  "word": "August",
+  "start": 27.57,
+  "end": 28.06
+ },
+ {
+  "word": "twenty",
+  "start": 28.06,
+  "end": 28.33
+ },
+ {
+  "word": "twenty",
+  "start": 28.33,
+  "end": 28.53
+ },
+ {
+  "word": "six",
+  "start": 28.53,
+  "end": 28.96
+ },
+ {
+  "word": "its",
+  "start": 28.96,
+  "end": 29.19
+ },
+ {
+  "word": "climb",
+  "start": 29.19,
+  "end": 29.51
+ },
+ {
+  "word": "reached",
+  "start": 29.51,
+  "end": 29.77
+ },
+ {
+  "word": "one",
+  "start": 29.77,
+  "end": 30.19
+ },
+ {
+  "word": "kilometer",
+  "start": 30.19,
+  "end": 30.82
+ },
+ {
+  "word": "above",
+  "start": 30.82,
+  "end": 31.03
+ },
+ {
+  "word": "the",
+  "start": 31.03,
+  "end": 31.09
+ },
+ {
+  "word": "crater",
+  "start": 31.09,
+  "end": 31.37
+ },
+ {
+  "word": "floor",
+  "start": 31.37,
+  "end": 31.8
+ },
+ {
+  "word": "another",
+  "start": 31.8,
+  "end": 32.25
+ },
+ {
+  "word": "record",
+  "start": 32.25,
+  "end": 32.63
+ },
+ {
+  "word": "And",
+  "start": 32.63,
+  "end": 32.9
+ },
+ {
+  "word": "to",
+  "start": 32.9,
+  "end": 32.96
+ },
+ {
+  "word": "celebrate",
+  "start": 32.96,
+  "end": 33.52
+ },
+ {
+  "word": "it",
+  "start": 33.52,
+  "end": 33.66
+ },
+ {
+  "word": "took",
+  "start": 33.66,
+  "end": 33.79
+ },
+ {
+  "word": "its",
+  "start": 33.79,
+  "end": 33.93
+ },
+ {
+  "word": "first",
+  "start": 33.93,
+  "end": 34.29
+ },
+ {
+  "word": "selfie",
+  "start": 34.29,
+  "end": 34.72
+ },
+ {
+  "word": "in",
+  "start": 34.72,
+  "end": 34.83
+ },
+ {
+  "word": "five",
+  "start": 34.83,
+  "end": 35.28
+ },
+ {
+  "word": "years",
+  "start": 35.28,
+  "end": 35.9
+ },
+ {
+  "word": "On",
+  "start": 35.9,
+  "end": 36.02
+ },
+ {
+  "word": "December",
+  "start": 36.02,
+  "end": 36.33
+ },
+ {
+  "word": "eleventh",
+  "start": 36.33,
+  "end": 36.83
+ },
+ {
+  "word": "the",
+  "start": 36.83,
+  "end": 36.94
+ },
+ {
+  "word": "camera",
+  "start": 36.94,
+  "end": 37.28
+ },
+ {
+  "word": "on",
+  "start": 37.28,
+  "end": 37.41
+ },
+ {
+  "word": "its",
+  "start": 37.41,
+  "end": 37.63
+ },
+ {
+  "word": "seven",
+  "start": 37.63,
+  "end": 37.9
+ },
+ {
+  "word": "foot",
+  "start": 37.9,
+  "end": 38.09
+ },
+ {
+  "word": "robotic",
+  "start": 38.09,
+  "end": 38.5
+ },
+ {
+  "word": "arm",
+  "start": 38.5,
+  "end": 38.75
+ },
+ {
+  "word": "snapped",
+  "start": 38.75,
+  "end": 39.12
+ },
+ {
+  "word": "fifty",
+  "start": 39.12,
+  "end": 39.56
+ },
+ {
+  "word": "seven",
+  "start": 39.56,
+  "end": 39.96
+ },
+ {
+  "word": "images",
+  "start": 39.96,
+  "end": 40.54
+ },
+ {
+  "word": "each",
+  "start": 40.54,
+  "end": 40.79
+ },
+ {
+  "word": "needing",
+  "start": 40.79,
+  "end": 41.01
+ },
+ {
+  "word": "its",
+  "start": 41.01,
+  "end": 41.16
+ },
+ {
+  "word": "own",
+  "start": 41.16,
+  "end": 41.44
+ },
+ {
+  "word": "careful",
+  "start": 41.44,
+  "end": 41.97
+ },
+ {
+  "word": "arm",
+  "start": 41.97,
+  "end": 42.24
+ },
+ {
+  "word": "movement",
+  "start": 42.24,
+  "end": 42.74
+ },
+ {
+  "word": "Six",
+  "start": 42.74,
+  "end": 43.04
+ },
+ {
+  "word": "days",
+  "start": 43.04,
+  "end": 43.24
+ },
+ {
+  "word": "later",
+  "start": 43.24,
+  "end": 43.68
+ },
+ {
+  "word": "its",
+  "start": 43.68,
+  "end": 43.84
+ },
+ {
+  "word": "mast",
+  "start": 43.84,
+  "end": 44.24
+ },
+ {
+  "word": "camera",
+  "start": 44.24,
+  "end": 44.57
+ },
+ {
+  "word": "filled",
+  "start": 44.57,
+  "end": 44.95
+ },
+ {
+  "word": "in",
+  "start": 44.95,
+  "end": 45.09
+ },
+ {
+  "word": "the",
+  "start": 45.09,
+  "end": 45.16
+ },
+ {
+  "word": "dusty",
+  "start": 45.16,
+  "end": 45.62
+ },
+ {
+  "word": "sky",
+  "start": 45.62,
+  "end": 45.98
+ },
+ {
+  "word": "above",
+  "start": 45.98,
+  "end": 46.23
+ },
+ {
+  "word": "Valle",
+  "start": 46.23,
+  "end": 46.54
+ },
+ {
+  "word": "Grande",
+  "start": 46.54,
+  "end": 47.19
+ },
+ {
+  "word": "Engineers",
+  "start": 47.19,
+  "end": 47.68
+ },
+ {
+  "word": "stitched",
+  "start": 47.68,
+  "end": 48.15
+ },
+ {
+  "word": "everything",
+  "start": 48.15,
+  "end": 48.61
+ },
+ {
+  "word": "together",
+  "start": 48.61,
+  "end": 48.96
+ },
+ {
+  "word": "on",
+  "start": 48.96,
+  "end": 49.09
+ },
+ {
+  "word": "Earth",
+  "start": 49.09,
+  "end": 49.38
+ },
+ {
+  "word": "sparing",
+  "start": 49.38,
+  "end": 49.91
+ },
+ {
+  "word": "the",
+  "start": 49.91,
+  "end": 50.09
+ },
+ {
+  "word": "ageing",
+  "start": 50.09,
+  "end": 50.47
+ },
+ {
+  "word": "arm",
+  "start": 50.47,
+  "end": 50.72
+ },
+ {
+  "word": "brakes",
+  "start": 50.72,
+  "end": 50.99
+ },
+ {
+  "word": "wherever",
+  "start": 50.99,
+  "end": 51.42
+ },
+ {
+  "word": "possible",
+  "start": 51.42,
+  "end": 51.88
+ },
+ {
+  "word": "Dust",
+  "start": 52.08,
+  "end": 52.39
+ },
+ {
+  "word": "covered",
+  "start": 52.39,
+  "end": 52.86
+ },
+ {
+  "word": "wheels",
+  "start": 52.86,
+  "end": 53.23
+ },
+ {
+  "word": "scarred",
+  "start": 53.23,
+  "end": 53.75
+ },
+ {
+  "word": "by",
+  "start": 53.75,
+  "end": 53.88
+ },
+ {
+  "word": "Martian",
+  "start": 53.88,
+  "end": 54.27
+ },
+ {
+  "word": "rocks",
+  "start": 54.27,
+  "end": 54.65
+ },
+ {
+  "word": "Curiosity",
+  "start": 54.65,
+  "end": 55.39
+ },
+ {
+  "word": "is",
+  "start": 55.39,
+  "end": 55.49
+ },
+ {
+  "word": "still",
+  "start": 55.49,
+  "end": 55.96
+ },
+ {
+  "word": "collecting",
+  "start": 55.96,
+  "end": 56.39
+ },
+ {
+  "word": "science",
+  "start": 56.39,
+  "end": 56.78
+ },
+ {
+  "word": "longer",
+  "start": 56.78,
+  "end": 57.21
+ },
+ {
+  "word": "than",
+  "start": 57.21,
+  "end": 57.34
+ },
+ {
+  "word": "any",
+  "start": 57.52,
+  "end": 57.82
+ },
+ {
+  "word": "mission",
+  "start": 57.82,
+  "end": 58.17
+ },
+ {
+  "word": "on",
+  "start": 58.17,
+  "end": 58.29
+ },
+ {
+  "word": "another",
+  "start": 58.29,
+  "end": 58.54
+ },
+ {
+  "word": "world",
+  "start": 58.54,
+  "end": 59.07
+ },
+ {
+  "word": "So",
+  "start": 59.07,
+  "end": 59.33
+ },
+ {
+  "word": "how",
+  "start": 59.44,
+  "end": 59.57
+ },
+ {
+  "word": "long",
+  "start": 59.57,
+  "end": 59.88
+ },
+ {
+  "word": "can",
+  "start": 59.88,
+  "end": 60.18
+ },
+ {
+  "word": "this",
+  "start": 60.18,
+  "end": 60.31
+ },
+ {
+  "word": "nuclear",
+  "start": 60.31,
+  "end": 60.74
+ },
+ {
+  "word": "powered",
+  "start": 60.74,
+  "end": 61.05
+ },
+ {
+  "word": "rover",
+  "start": 61.05,
+  "end": 61.34
+ },
+ {
+  "word": "keep",
+  "start": 61.34,
+  "end": 61.61
+ },
+ {
+  "word": "going",
+  "start": 61.61,
+  "end": 61.95
+ },
+ {
+  "word": "before",
+  "start": 61.95,
+  "end": 62.32
+ },
+ {
+  "word": "Mars",
+  "start": 62.32,
+  "end": 62.74
+ },
+ {
+  "word": "finally",
+  "start": 62.74,
+  "end": 63.21
+ },
+ {
+  "word": "wins",
+  "start": 63.21,
+  "end": 63.76
+ }
+]
