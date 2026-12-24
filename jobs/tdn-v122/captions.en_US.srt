@@ -1,0 +1,67 @@
+1
+00:00:00,00 --> 00:00:01,63
+Three hundred thirty one to zero.
+
+2
+00:00:01,63 --> 00:00:08,47
+Congress just passed a chip bill unanimously, and Trump may veto it anyway, while China is reportedly ready to strike back.
+
+3
+00:00:08,47 --> 00:00:12,75
+The Senate passed the Export Controls Modernization Act without a single objection.
+
+4
+00:00:12,90 --> 00:00:15,35
+Then the House voted three hundred thirty one to zero.
+
+5
+00:00:15,35 --> 00:00:17,05
+Not one lawmaker said no.
+
+6
+00:00:17,35 --> 00:00:26,30
+The bill would block China from advanced American AI chips and chipmaking equipment, force companies to track chips against smuggling, and pressure allies to match US curbs.
+
+7
+00:00:26,30 --> 00:00:27,94
+But Trump has not signed it.
+
+8
+00:00:27,94 --> 00:00:30,69
+Asked if he would, he said, quote, we will see.
+
+9
+00:00:30,69 --> 00:00:35,08
+He reportedly warned the bill would likely cause a large scale trade war, and worse.
+
+10
+00:00:35,23 --> 00:00:39,65
+Trump says America should only shield Nvidia Blackwell and future elite chips.
+
+11
+00:00:39,65 --> 00:00:41,62
+Quote: sell them everything else.
+
+12
+00:00:41,80 --> 00:00:48,58
+Now Beijing is reportedly weighing broad rare earth export restrictions, possibly an outright ban, if the bill becomes law.
+
+13
+00:00:48,58 --> 00:00:52,71
+Rare earth magnets sit inside phones, cars and F thirty five jets.
+
+14
+00:00:52,88 --> 00:00:54,76
+Trump must decide by January first.
+
+15
+00:00:54,76 --> 00:00:57,41
+Do nothing, and it becomes law without his signature.
+
+16
+00:00:57,59 --> 00:01:00,59
+Veto it, and a unanimous Congress could override him.
+
+17
+00:01:00,59 --> 00:01:03,60
+So who blinks first: Trump, Congress, or China?
