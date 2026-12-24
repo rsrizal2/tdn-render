@@ -1,0 +1,422 @@
+[
+ {
+  "word": "Eighteen",
+  "start": 0.09,
+  "end": 0.44
+ },
+ {
+  "word": "years",
+  "start": 0.44,
+  "end": 0.86
+ },
+ {
+  "word": "or",
+  "start": 0.86,
+  "end": 1.21
+ },
+ {
+  "word": "age",
+  "start": 1.21,
+  "end": 1.5
+ },
+ {
+  "word": "seventy-five",
+  "start": 1.5,
+  "end": 2.18
+ },
+ {
+  "word": "whichever",
+  "start": 2.36,
+  "end": 2.64
+ },
+ {
+  "word": "comes",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "word": "first",
+  "start": 2.88,
+  "end": 3.3
+ },
+ {
+  "word": "That",
+  "start": 3.3,
+  "end": 3.55
+ },
+ {
+  "word": "is",
+  "start": 3.55,
+  "end": 3.78
+ },
+ {
+  "word": "Senator",
+  "start": 3.78,
+  "end": 4.25
+ },
+ {
+  "word": "Elissa",
+  "start": 4.25,
+  "end": 4.59
+ },
+ {
+  "word": "Slotkin's",
+  "start": 4.59,
+  "end": 5.14
+ },
+ {
+  "word": "Reform",
+  "start": 5.14,
+  "end": 5.77
+ },
+ {
+  "word": "the",
+  "start": 5.77,
+  "end": 5.84
+ },
+ {
+  "word": "Court",
+  "start": 5.84,
+  "end": 6.16
+ },
+ {
+  "word": "Act",
+  "start": 6.16,
+  "end": 6.47
+ },
+ {
+  "word": "and",
+  "start": 6.47,
+  "end": 6.81
+ },
+ {
+  "word": "it",
+  "start": 6.81,
+  "end": 6.92
+ },
+ {
+  "word": "would",
+  "start": 6.92,
+  "end": 7.04
+ },
+ {
+  "word": "end",
+  "start": 7.04,
+  "end": 7.33
+ },
+ {
+  "word": "lifetime",
+  "start": 7.33,
+  "end": 7.8
+ },
+ {
+  "word": "seats",
+  "start": 7.8,
+  "end": 8.1
+ },
+ {
+  "word": "on",
+  "start": 8.1,
+  "end": 8.18
+ },
+ {
+  "word": "the",
+  "start": 8.18,
+  "end": 8.24
+ },
+ {
+  "word": "Supreme",
+  "start": 8.24,
+  "end": 8.55
+ },
+ {
+  "word": "Court",
+  "start": 8.55,
+  "end": 8.9
+ },
+ {
+  "word": "First",
+  "start": 8.9,
+  "end": 9.15
+ },
+ {
+  "word": "in",
+  "start": 9.15,
+  "end": 9.22
+ },
+ {
+  "word": "line",
+  "start": 9.22,
+  "end": 9.48
+ },
+ {
+  "word": "Clarence",
+  "start": 9.62,
+  "end": 10.0
+ },
+ {
+  "word": "Thomas",
+  "start": 10.0,
+  "end": 10.43
+ },
+ {
+  "word": "after",
+  "start": 10.43,
+  "end": 10.69
+ },
+ {
+  "word": "thirty-five",
+  "start": 10.69,
+  "end": 11.34
+ },
+ {
+  "word": "years",
+  "start": 11.34,
+  "end": 11.81
+ },
+ {
+  "word": "Chief",
+  "start": 11.81,
+  "end": 12.02
+ },
+ {
+  "word": "Justice",
+  "start": 12.02,
+  "end": 12.38
+ },
+ {
+  "word": "John",
+  "start": 12.38,
+  "end": 12.61
+ },
+ {
+  "word": "Roberts",
+  "start": 12.61,
+  "end": 13.04
+ },
+ {
+  "word": "after",
+  "start": 13.04,
+  "end": 13.23
+ },
+ {
+  "word": "twenty-one",
+  "start": 13.23,
+  "end": 13.82
+ },
+ {
+  "word": "and",
+  "start": 13.82,
+  "end": 14.35
+ },
+ {
+  "word": "Samuel",
+  "start": 14.35,
+  "end": 14.85
+ },
+ {
+  "word": "Alito",
+  "start": 14.85,
+  "end": 15.24
+ },
+ {
+  "word": "after",
+  "start": 15.24,
+  "end": 15.47
+ },
+ {
+  "word": "twenty",
+  "start": 15.47,
+  "end": 16.05
+ },
+ {
+  "word": "each",
+  "start": 16.05,
+  "end": 16.29
+ },
+ {
+  "word": "phased",
+  "start": 16.29,
+  "end": 16.62
+ },
+ {
+  "word": "off",
+  "start": 16.62,
+  "end": 16.89
+ },
+ {
+  "word": "once",
+  "start": 16.89,
+  "end": 17.21
+ },
+ {
+  "word": "a",
+  "start": 17.21,
+  "end": 17.24
+ },
+ {
+  "word": "replacement",
+  "start": 17.24,
+  "end": 17.76
+ },
+ {
+  "word": "is",
+  "start": 17.76,
+  "end": 17.85
+ },
+ {
+  "word": "confirmed",
+  "start": 17.85,
+  "end": 18.44
+ },
+ {
+  "word": "Slotkin",
+  "start": 18.44,
+  "end": 18.86
+ },
+ {
+  "word": "promises",
+  "start": 18.86,
+  "end": 19.33
+ },
+ {
+  "word": "regular",
+  "start": 19.33,
+  "end": 19.79
+ },
+ {
+  "word": "turnover",
+  "start": 19.79,
+  "end": 20.27
+ },
+ {
+  "word": "about",
+  "start": 20.27,
+  "end": 20.62
+ },
+ {
+  "word": "every",
+  "start": 20.62,
+  "end": 20.81
+ },
+ {
+  "word": "two",
+  "start": 20.81,
+  "end": 21.06
+ },
+ {
+  "word": "years",
+  "start": 21.06,
+  "end": 21.44
+ },
+ {
+  "word": "But",
+  "start": 21.44,
+  "end": 21.8
+ },
+ {
+  "word": "conservatives",
+  "start": 21.8,
+  "end": 22.39
+ },
+ {
+  "word": "hold",
+  "start": 22.39,
+  "end": 22.62
+ },
+ {
+  "word": "a",
+  "start": 22.62,
+  "end": 22.65
+ },
+ {
+  "word": "six-to-three",
+  "start": 22.65,
+  "end": 23.45
+ },
+ {
+  "word": "majority",
+  "start": 23.45,
+  "end": 24.09
+ },
+ {
+  "word": "and",
+  "start": 24.09,
+  "end": 24.43
+ },
+ {
+  "word": "Article",
+  "start": 24.43,
+  "end": 24.79
+ },
+ {
+  "word": "Three's",
+  "start": 24.79,
+  "end": 25.12
+ },
+ {
+  "word": "lifetime",
+  "start": 25.12,
+  "end": 25.69
+ },
+ {
+  "word": "tenure",
+  "start": 25.69,
+  "end": 26.09
+ },
+ {
+  "word": "could",
+  "start": 26.09,
+  "end": 26.4
+ },
+ {
+  "word": "trigger",
+  "start": 26.4,
+  "end": 26.75
+ },
+ {
+  "word": "a",
+  "start": 26.75,
+  "end": 26.78
+ },
+ {
+  "word": "constitutional",
+  "start": 26.78,
+  "end": 27.51
+ },
+ {
+  "word": "fight",
+  "start": 27.51,
+  "end": 28.03
+ },
+ {
+  "word": "Reform",
+  "start": 28.03,
+  "end": 28.62
+ },
+ {
+  "word": "or",
+  "start": 28.62,
+  "end": 29.0
+ },
+ {
+  "word": "court-packing",
+  "start": 29.0,
+  "end": 29.81
+ },
+ {
+  "word": "by",
+  "start": 29.81,
+  "end": 29.94
+ },
+ {
+  "word": "another",
+  "start": 29.94,
+  "end": 30.2
+ },
+ {
+  "word": "name",
+  "start": 30.2,
+  "end": 30.64
+ }
+]
