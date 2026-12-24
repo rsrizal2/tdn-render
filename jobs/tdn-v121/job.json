@@ -1,0 +1,39 @@
+{
+ "composition": "TdnV121",
+ "durationInFrames": 1945,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v121",
+ "output": "tdn-121-121-million-americans-vs-christmas-storm.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   300,
+   560,
+   800,
+   1020,
+   1250,
+   1500,
+   1750,
+   1920
+  ],
+  "scale": 1
+ },
+ "video": "TDN #121 \u2014 121 MILLION Americans vs Christmas storm blizzard tornado floods (24 Dec 2026) HQ-30 scale2",
+ "width": 720
+}
