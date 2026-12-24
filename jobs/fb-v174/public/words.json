@@ -1,0 +1,457 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "hundred",
+  "start": 0.23,
+  "end": 0.51
+ },
+ {
+  "word": "forty",
+  "start": 0.51,
+  "end": 0.87
+ },
+ {
+  "word": "six",
+  "start": 0.87,
+  "end": 1.13
+ },
+ {
+  "word": "violations",
+  "start": 1.13,
+  "end": 1.73
+ },
+ {
+  "word": "claimed",
+  "start": 1.73,
+  "end": 2.14
+ },
+ {
+  "word": "in",
+  "start": 2.14,
+  "end": 2.34
+ },
+ {
+  "word": "a",
+  "start": 2.34,
+  "end": 2.51
+ },
+ {
+  "word": "forty",
+  "start": 2.51,
+  "end": 2.9
+ },
+ {
+  "word": "eight",
+  "start": 2.9,
+  "end": 3.03
+ },
+ {
+  "word": "hour",
+  "start": 3.03,
+  "end": 3.26
+ },
+ {
+  "word": "Christmas",
+  "start": 3.26,
+  "end": 3.66
+ },
+ {
+  "word": "truce",
+  "start": 3.66,
+  "end": 4.02
+ },
+ {
+  "word": "Russia",
+  "start": 4.2,
+  "end": 4.56
+ },
+ {
+  "word": "says",
+  "start": 4.56,
+  "end": 4.91
+ },
+ {
+  "word": "Ukraine",
+  "start": 4.91,
+  "end": 5.36
+ },
+ {
+  "word": "broke",
+  "start": 5.36,
+  "end": 5.64
+ },
+ {
+  "word": "the",
+  "start": 5.64,
+  "end": 5.71
+ },
+ {
+  "word": "ceasefire",
+  "start": 5.71,
+  "end": 6.23
+ },
+ {
+  "word": "three",
+  "start": 6.23,
+  "end": 6.58
+ },
+ {
+  "word": "hundred",
+  "start": 6.58,
+  "end": 6.87
+ },
+ {
+  "word": "forty",
+  "start": 6.87,
+  "end": 7.22
+ },
+ {
+  "word": "six",
+  "start": 7.22,
+  "end": 7.45
+ },
+ {
+  "word": "times",
+  "start": 7.45,
+  "end": 7.96
+ },
+ {
+  "word": "a",
+  "start": 7.96,
+  "end": 8.07
+ },
+ {
+  "word": "claim",
+  "start": 8.07,
+  "end": 8.49
+ },
+ {
+  "word": "not",
+  "start": 8.49,
+  "end": 8.85
+ },
+ {
+  "word": "independently",
+  "start": 8.85,
+  "end": 9.36
+ },
+ {
+  "word": "verified",
+  "start": 9.36,
+  "end": 10.01
+ },
+ {
+  "word": "Ukraine",
+  "start": 10.01,
+  "end": 10.45
+ },
+ {
+  "word": "says",
+  "start": 10.45,
+  "end": 10.69
+ },
+ {
+  "word": "Russia",
+  "start": 10.69,
+  "end": 10.97
+ },
+ {
+  "word": "also",
+  "start": 10.97,
+  "end": 11.47
+ },
+ {
+  "word": "violated",
+  "start": 11.47,
+  "end": 11.98
+ },
+ {
+  "word": "it",
+  "start": 11.98,
+  "end": 12.2
+ },
+ {
+  "word": "with",
+  "start": 12.2,
+  "end": 12.5
+ },
+ {
+  "word": "F",
+  "start": 12.5,
+  "end": 12.66
+ },
+ {
+  "word": "P",
+  "start": 12.66,
+  "end": 12.82
+ },
+ {
+  "word": "V",
+  "start": 12.82,
+  "end": 13.02
+ },
+ {
+  "word": "drones",
+  "start": 13.02,
+  "end": 13.5
+ },
+ {
+  "word": "and",
+  "start": 13.5,
+  "end": 13.67
+ },
+ {
+  "word": "artillery",
+  "start": 13.67,
+  "end": 14.24
+ },
+ {
+  "word": "Yet",
+  "start": 14.38,
+  "end": 14.63
+ },
+ {
+  "word": "the",
+  "start": 14.63,
+  "end": 14.76
+ },
+ {
+  "word": "guns",
+  "start": 14.76,
+  "end": 15.1
+ },
+ {
+  "word": "largely",
+  "start": 15.1,
+  "end": 15.64
+ },
+ {
+  "word": "fell",
+  "start": 15.64,
+  "end": 15.86
+ },
+ {
+  "word": "silent",
+  "start": 15.86,
+  "end": 16.31
+ },
+ {
+  "word": "with",
+  "start": 16.31,
+  "end": 16.47
+ },
+ {
+  "word": "no",
+  "start": 16.47,
+  "end": 16.72
+ },
+ {
+  "word": "long",
+  "start": 16.72,
+  "end": 17.05
+ },
+ {
+  "word": "range",
+  "start": 17.05,
+  "end": 17.31
+ },
+ {
+  "word": "strikes",
+  "start": 17.31,
+  "end": 17.63
+ },
+ {
+  "word": "reported",
+  "start": 17.63,
+  "end": 18.25
+ },
+ {
+  "word": "Zelenskyy",
+  "start": 18.25,
+  "end": 18.81
+ },
+ {
+  "word": "and",
+  "start": 18.81,
+  "end": 19.0
+ },
+ {
+  "word": "European",
+  "start": 19.0,
+  "end": 19.44
+ },
+ {
+  "word": "partners",
+  "start": 19.44,
+  "end": 19.84
+ },
+ {
+  "word": "now",
+  "start": 19.84,
+  "end": 20.05
+ },
+ {
+  "word": "want",
+  "start": 20.05,
+  "end": 20.31
+ },
+ {
+  "word": "one",
+  "start": 20.31,
+  "end": 20.76
+ },
+ {
+  "word": "continuous",
+  "start": 20.76,
+  "end": 21.49
+ },
+ {
+  "word": "truce",
+  "start": 21.49,
+  "end": 21.87
+ },
+ {
+  "word": "through",
+  "start": 21.87,
+  "end": 22.1
+ },
+ {
+  "word": "Orthodox",
+  "start": 22.1,
+  "end": 22.54
+ },
+ {
+  "word": "Christmas",
+  "start": 22.54,
+  "end": 22.98
+ },
+ {
+  "word": "The",
+  "start": 23.12,
+  "end": 23.31
+ },
+ {
+  "word": "Kremlin",
+  "start": 23.31,
+  "end": 23.68
+ },
+ {
+  "word": "says",
+  "start": 23.68,
+  "end": 23.95
+ },
+ {
+  "word": "no",
+  "start": 23.95,
+  "end": 24.3
+ },
+ {
+  "word": "such",
+  "start": 24.3,
+  "end": 24.54
+ },
+ {
+  "word": "decision",
+  "start": 24.54,
+  "end": 24.91
+ },
+ {
+  "word": "has",
+  "start": 24.91,
+  "end": 25.04
+ },
+ {
+  "word": "been",
+  "start": 25.04,
+  "end": 25.14
+ },
+ {
+  "word": "made",
+  "start": 25.14,
+  "end": 25.6
+ },
+ {
+  "word": "Three",
+  "start": 25.6,
+  "end": 25.9
+ },
+ {
+  "word": "short",
+  "start": 25.9,
+  "end": 26.21
+ },
+ {
+  "word": "pauses",
+  "start": 26.21,
+  "end": 26.75
+ },
+ {
+  "word": "or",
+  "start": 26.75,
+  "end": 27.03
+ },
+ {
+  "word": "one",
+  "start": 27.03,
+  "end": 27.42
+ },
+ {
+  "word": "long",
+  "start": 27.42,
+  "end": 27.76
+ },
+ {
+  "word": "silence",
+  "start": 27.76,
+  "end": 28.3
+ },
+ {
+  "word": "Team",
+  "start": 28.44,
+  "end": 28.68
+ },
+ {
+  "word": "A",
+  "start": 28.68,
+  "end": 29.08
+ },
+ {
+  "word": "extend",
+  "start": 29.08,
+  "end": 29.49
+ },
+ {
+  "word": "it",
+  "start": 29.49,
+  "end": 29.67
+ },
+ {
+  "word": "Team",
+  "start": 29.67,
+  "end": 29.99
+ },
+ {
+  "word": "B",
+  "start": 29.99,
+  "end": 30.34
+ },
+ {
+  "word": "three",
+  "start": 30.44,
+  "end": 30.82
+ },
+ {
+  "word": "pauses",
+  "start": 30.82,
+  "end": 31.27
+ },
+ {
+  "word": "only",
+  "start": 31.27,
+  "end": 31.64
+ }
+]
