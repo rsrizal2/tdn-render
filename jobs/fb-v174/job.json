@@ -1,0 +1,12 @@
+{
+ "composition": "FbV174",
+ "durationInFrames": 967,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v174",
+ "output": "fb-174-346-claimed-christmas-truce.mp4",
+ "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
+ "stills": {"frames": [10, 90, 200, 330, 470, 620, 780, 900, 955], "scale": 1},
+ "video": "FB REEL #174 - 346 Claimed in a 48-Hour Christmas Truce (HQ-30, 25 Dec 2026)",
+ "width": 720
+}
