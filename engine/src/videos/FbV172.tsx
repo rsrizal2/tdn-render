@@ -66,10 +66,6 @@ const Court = ({ t = 0 }: { t?: number }) => (<>
   <Box p={[0, 8.55, -8.2]} s={[17.5, 0.55, 2.2]} color="#e8e2d4" line={1} />
   <Box p={[0, 9.35, -8.2]} s={[11.5, 1.1, 1.9]} color="#f0eadd" line={1} rot={[0, 0, 0]} />
   <Ball p={[0, 9.35, -7.1]} r={0.62} color="#c9a227" />
-  <Cyl p={[-5.3, 6.2, -7.4]} rt={0.09} h={9.5} color="#8a93a8" line={0} />
-  <Box p={[-4.15, 10.15 + Math.sin(t * 2.2) * 0.08, -7.4]} s={[2.2, 1.25, 0.08]} color="#a83232" line={1} />
-  <Box p={[-4.15, 10.55 + Math.sin(t * 2.2) * 0.08, -7.34]} s={[2.2, 0.42, 0.08]} color="#f5f7fa" line={0} />
-  <Box p={[-4.85, 10.4 + Math.sin(t * 2.2) * 0.08, -7.3]} s={[0.95, 0.72, 0.08]} color="#2a4a72" line={0} />
   <Glow p={[0, 9.35, -6.4]} r={2.0} color="#ffe9a8" o={0.45} />
 </>);
 // Gilded justice chair with year counter sign.
@@ -144,7 +140,6 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Chair x={-3.1} years="35 YRS" name="THOMAS" drop={t > 16.62 ? Math.min(1.1, (t - 16.62) * 0.8) : 0} />
   <Chair x={0} years="21 YRS" name="ROBERTS" drop={t > 17.1 ? Math.min(0.8, (t - 17.1) * 0.8) : 0} />
   <Chair x={3.1} years="20 YRS" name="ALITO" drop={t > 17.55 ? Math.min(0.55, (t - 17.55) * 0.8) : 0} />
-  <Person p={[-4.35, 0, -2.6]} h={4.5} look={justice2} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3 }} />
   {t < 12.02 ? <B k={pop(t, 8.97)} frame="#e0483e" lines={[{ t: "FIRST IN LINE", s: 116, c: "#ff6a4a" }, { t: "THOMAS — 35 YEARS", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 12.02 && t < 14.35 ? <B k={pop(t, 12.02)} frame="#ffd36a" lines={[{ t: "ROBERTS — 21 YEARS", s: 92, c: "#f5f7fa" }, { t: "CHIEF JUSTICE", s: 92, c: "#ffd36a" }]} /> : null}
   {t >= 14.35 && t < 16.29 ? <B k={pop(t, 14.35)} frame="#ffd36a" lines={[{ t: "ALITO — 20 YEARS", s: 100, c: "#f5f7fa" }, { t: "ALL PAST 18", s: 100, c: "#ff6a4a" }]} /> : null}
