@@ -169,10 +169,10 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(18.25, 23.12)} impacts={[[18.25,0.11],[20.76,0.12],[22.1,0.1]]} /><Lights warm="#e8eef7" />
   <Snowfield t={t} /><Bridge t={t} />
-  <Person p={[-2.15,0,-0.95]} h={5.7} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:0.4 }} />
-  <Person p={[2.35,0,-1.1]} h={5.5} look={coatB} f={f} pose={{ mood:"worry", arms:"down", lookX:-0.4 }} />
+  <Person p={[-2.65,0,-0.95]} h={5.7} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, lookX:0.4 }} />
+  <Person p={[2.65,0,-1.1]} h={5.5} look={coatB} f={f} pose={{ mood:"worry", arms:"down", lookX:-0.4 }} />
   {t < 20.31 ? <B k={pop(t,18.32)} frame="#8fd0f2" lines={[{t:"ZELENSKYY + EUROPE:",s:88,c:"#f5f7fa"},{t:"MAKE IT LONGER",s:104,c:"#8fd0f2"}]} /> : null}
-  {t >= 20.31 ? <B k={pop(t,20.31)} frame="#ffd36a" lines={[{t:"ONE CONTINUOUS TRUCE",s:76,c:"#ffd36a"},{t:"THROUGH ORTHODOX CHRISTMAS",s:62,c:"#f5f7fa"}]} /> : null}
+  {t >= 20.31 ? <B k={pop(t,20.31)} frame="#ffd36a" lines={[{t:"ONE LONG TRUCE",s:104,c:"#ffd36a"},{t:"TO ORTHODOX CHRISTMAS",s:72,c:"#f5f7fa"}]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(23.12, 28.44)} impacts={[[23.12,0.12],[25.6,0.11],[27.76,0.1]]} /><Lights warm="#ffe0b8" />
@@ -191,7 +191,7 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Person p={[2.3,0,-1.0]} h={5.5} look={coatB} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, lookX:-0.35 }} />
   <Sign p={[-2.0,6.15,-2.6]} s={[3.3,1.25]} text="A: EXTEND IT" bg="#1e5a3a" fg="#f5f7fa" size={92} frame="#7fe0a8" />
   <Sign p={[2.0,6.15,-2.6]} s={[3.3,1.25]} text="B: 3 PAUSES ONLY" bg="#24344e" fg="#f5f7fa" size={72} frame="#8fd0f2" />
-  {t < 30.9 ? <B k={pop(t,28.51)} frame="#ffd36a" lines={[{t:"TEAM A OR TEAM B?",s:100,c:"#ffd36a"},{t:"346 CLAIMED - NOT VERIFIED",s:68,c:"#f5f7fa"}]} /> : null}
+  {t < 30.9 ? <B k={pop(t,28.51)} frame="#ffd36a" lines={[{t:"TEAM A OR B?",s:116,c:"#ffd36a"},{t:"346 CLAIMED, NOT VERIFIED",s:66,c:"#f5f7fa"}]} /> : null}
   {t >= 30.9 ? <group position={[0,6.9,-5.4]}><Sign p={[0,0,0]} s={[8.8,1.8]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#ffd36a" size={170} frame="#e0483e" /></group> : null}
 </>);
 
