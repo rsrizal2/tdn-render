@@ -212,7 +212,7 @@ const S1=({t}:Ctx)=>{const bK=seg(t,4.31,4.76,Easing.out(Easing.back(1.7)));retu
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#160f2e" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — ANTHROPIC" bg="#101828" fg="#ffd36a" size={120} frame="#d97757"/>
 {t<4.31?<Board p={[0,11.2,-10.6]} w={14.2} bg="#0d2a16" frame="#2fd46a" lines={[{t:"+10.9% TO $152.91",s:96,c:"#2fd46a"},{t:"ANTHROPIC ROCKETS",s:88,c:"#f5f7fa"}]}/>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#ffd36a" lines={[{t:"BACK ABOVE $2 TRILLION",s:80,c:"#ffd36a"},{t:"MARKET VALUE RECLAIMED",s:72,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#ffd36a" lines={[{t:"BACK ABOVE $2 TRILLION",s:72,c:"#ffd36a"},{t:"MARKET VALUE RECLAIMED",s:72,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#d97757" o={0.12}/>
 <Tile p={[-4.4,7.6,-6.4]} w={3.3} label="ANTHROPIC" value="$152.91" pct="+10.9% WED" up={true}/>
 <Tile p={[4.4,7.6,-6.4]} w={3.3} label="MARKET CAP" value="$2T+" pct="RECLAIMED" up={true}/>
@@ -225,7 +225,7 @@ const S2=({t}:Ctx)=>{const aK=seg(t,6.82,7.27,Easing.out(Easing.back(1.7)));retu
 <Floor kind="tile" a="#2a0c14" b="#1c0810" unit={2.4} w={60} d={52}/><CircuitWall accent="#e5233a"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#200a12" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="THE COMEBACK CLOSE" bg="#101828" fg="#ffd36a" size={140} frame="#2fd46a"/>
-{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"11% TWO-DAY SLIDE",s:92,c:"#ff5a4c"},{t:"MOSTLY ERASED WEDNESDAY",s:68,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"11% TWO-DAY SLIDE",s:92,c:"#ff5a4c"},{t:"MOSTLY ERASED WEDNESDAY",s:58,c:"#f5f7fa"}]}/></group>:null}
 <Tile p={[-4.4,7.6,-6.4]} w={3.3} label="MON-TUE" value="-11.1%" pct="WORST SLIDE" up={false}/>
 <Tile p={[4.4,7.6,-6.4]} w={3.3} label="WEDNESDAY" value="+10.9%" pct="REBOUND" up={true}/>
 <AiHero x={-1.9} t={t} s={1.2} accent="#e5233a" tag1="-11.1%" tag2="2-DAY SLIDE" chipL="$137.85" chipS="TUE" chip2L="$152.91" chip2S="WED"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
@@ -250,7 +250,7 @@ const S4=({t}:Ctx)=>{const aK=seg(t,19.56,20.01,Easing.out(Easing.back(1.7)));re
 <Floor kind="tile" a="#101c2a" b="#0a1420" unit={2.4} w={60} d={52}/><CircuitWall accent="#38b6d9"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#0e1a28" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="WALL STREET BACKS IT" bg="#101828" fg="#ffd36a" size={135} frame="#38b6d9"/>
-{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"JEFFERIES: BUY, TOP PICK",s:76,c:"#8ae8ff"},{t:"TARGET $165",s:100,c:"#ffd36a"}]}/></group>:null}
+{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"JEFFERIES: BUY, TOP PICK",s:62,c:"#8ae8ff"},{t:"TARGET $165",s:100,c:"#ffd36a"}]}/></group>:null}
 <Tile p={[-4.4,7.6,-6.4]} w={3.3} label="JEFFERIES" value="BUY" pct="TOP PICK" up={true}/>
 <Tile p={[4.4,7.6,-6.4]} w={3.3} label="TARGET" value="$165" pct="ANALYST VIEW" up={true}/>
 <AiHero x={-1.9} t={t} s={1.2} accent="#38b6d9" tag1="TOP PICK" tag2="JEFFERIES" chipL="$165" chipS="TARGET" chip2L="BUY" chip2S="RATING"/><Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.9}/><Plant p={[-6.6,0,-4.5]}/></>);};
@@ -262,7 +262,7 @@ const S5=({t}:Ctx)=>{const aK=seg(t,24.05,24.5,Easing.out(Easing.back(1.7)));con
 <Floor kind="tile" a="#12240f" b="#0c1a0a" unit={2.4} w={60} d={52}/><CircuitWall accent="#2fd46a"/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#0e2010" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="THURSDAY: RECORD HIGH" bg="#101828" fg="#ffd36a" size={135} frame="#2fd46a"/>
-{aK>0.02&&t<27.82?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#0d2a16" frame="#2fd46a" lines={[{t:"PAST $160 INTRADAY",s:92,c:"#2fd46a"},{t:"A RECORD HIGH THURSDAY",s:72,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<27.82?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.2} bg="#0d2a16" frame="#2fd46a" lines={[{t:"PAST $160 INTRADAY",s:92,c:"#2fd46a"},{t:"A RECORD HIGH THURSDAY",s:62,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.2} bg="#101828" frame="#ffd36a" lines={[{t:"MOMENTUM,",s:100,c:"#ffd36a"},{t:"OR MANIA?",s:100,c:"#ff9a8a"}]}/></group>:null}
 <Tile p={[-4.4,7.6,-6.4]} w={3.3} label="THURSDAY" value="$160+" pct="INTRADAY" up={true}/>
 <Tile p={[4.4,7.6,-6.4]} w={3.3} label="RECORD" value="ALL-TIME" pct="HIGH" up={true}/>
