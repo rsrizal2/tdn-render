@@ -43,8 +43,8 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; const tw = c.measureText(l.t).width; const fs = tw > W - 56 ? Math.floor(s * (W - 56) / tw) : s; c.font = `900 ${fs}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, frame, lines, y = 12.35 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.9} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
+const B = ({ k, frame, lines, y = 12.65 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
@@ -80,8 +80,8 @@ const Chair = ({ x, years, name, drop = 0 }: { x: number; years: string; name: s
     <Ball p={[0, 6.05, -0.5]} r={0.42} color="#c9a227" />
     <Box p={[0, 1.35, 0.25]} s={[2.2, 0.45, 1.9]} color="#7a3434" line={1} />
     {[-0.9, 0.9].map((dx) => <Cyl key={dx} p={[dx, 0.55, 0.95]} rt={0.16} h={1.1} color="#4a3421" line={1} />)}
-    <Sign p={[0, 4.35, -0.12]} s={[1.95, 1.25]} text={years} bg="#101828" fg="#ffd36a" size={150} frame="#c9a227" />
-    <Sign p={[0, 2.1, 1.05]} s={[2.15, 0.85]} text={name} bg="#101828" fg="#f5f7fa" size={105} frame="#c9a227" />
+    <Sign p={[0, 4.35, -0.12]} s={[1.95, 1.25]} text={years} bg="#101828" fg="#ffd36a" size={105} frame="#c9a227" />
+    <Sign p={[0, 2.1, 1.05]} s={[2.15, 0.85]} text={name} bg="#101828" fg="#f5f7fa" size={88} frame="#c9a227" />
   </group>
 );
 // Giant bill scroll hero.
@@ -116,7 +116,7 @@ const Scale63 = ({ t = 0 }: { t?: number }) => {
   </group>);
 };
 // Two-year turnover clock hero.
-const Clock2 = ({ t = 0 }: { t?: number }) => (<group position={[2.7, 0, -5.4]}>
+const Clock2 = ({ t = 0 }: { t?: number }) => (<group position={[2.25, 0, -5.4]}>
   <Cyl p={[0, 3.6, 0]} rt={2.55} h={0.4} color="#f5f0e6" line={1} rot={[Math.PI / 2, 0, 0]} />
   <Cyl p={[0, 3.6, -0.12]} rt={2.8} h={0.3} color="#c9a227" line={1} rot={[Math.PI / 2, 0, 0]} />
   {Array.from({ length: 12 }, (_, i) => {
@@ -152,7 +152,7 @@ const S2 = ({ t, f }: Ctx) => (<>
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(18.44, 21.44)} impacts={[[18.44, 0.11], [20.62, 0.1]]} /><Lights warm="#ffe0b8" />
-  <Court t={t} /><Bill x={-3.0} t={t} /><Clock2 t={t} />
+  <Court t={t} /><Bill x={-2.55} t={t} /><Clock2 t={t} />
   <Person p={[0.2, 0, -0.9]} h={5.6} look={senator} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, lookX: 0.45 }} />
   {t < 20.27 ? <B k={pop(t, 18.51)} frame="#8fd0f2" lines={[{ t: "REGULAR TURNOVER", s: 100, c: "#f5f7fa" }, { t: "PROMISED", s: 104, c: "#8fd0f2" }]} /> : null}
   {t >= 20.27 ? <B k={pop(t, 20.27)} frame="#ffd36a" lines={[{ t: "ABOUT EVERY", s: 104, c: "#f5f7fa" }, { t: "2 YEARS", s: 140, c: "#ffd36a" }]} /> : null}
@@ -160,8 +160,8 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.44, 28.03)} impacts={[[21.44, 0.12], [22.65, 0.12], [24.43, 0.11], [26.78, 0.11]]} /><Lights warm="#e8eef7" />
   <Court t={t} /><Scale63 t={t} />
-  <Person p={[-3.15, 0, -1.8]} h={4.4} look={justice} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, lookX: 0.4 }} />
-  <Person p={[3.15, 0, -1.8]} h={4.4} look={senator} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
+  <Person p={[-1.55, 0, -1.8]} h={4.0} look={justice} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, lookX: 0.4 }} />
+  <Person p={[1.55, 0, -1.8]} h={4.0} look={senator} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 24.09 ? <B k={pop(t, 21.51)} frame="#e0483e" lines={[{ t: "BUT CONSERVATIVES HOLD", s: 80, c: "#f5f7fa" }, { t: "6-TO-3 MAJORITY", s: 112, c: "#ff6a4a" }]} /> : null}
   {t >= 24.09 && t < 26.4 ? <B k={pop(t, 24.09)} frame="#ffd36a" lines={[{ t: "ARTICLE III", s: 128, c: "#ffd36a" }, { t: "LIFETIME TENURE", s: 100, c: "#f5f7fa" }]} /> : null}
   {t >= 26.4 ? <B k={pop(t, 26.4)} frame="#e0483e" lines={[{ t: "COULD TRIGGER A", s: 100, c: "#f5f7fa" }, { t: "CONSTITUTIONAL FIGHT", s: 84, c: "#ff6a4a" }]} /> : null}
