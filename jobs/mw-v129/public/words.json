@@ -1,0 +1,417 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "hundred",
+  "start": 0.25,
+  "end": 0.49
+ },
+ {
+  "word": "fifty",
+  "start": 0.49,
+  "end": 0.82
+ },
+ {
+  "word": "billion",
+  "start": 0.82,
+  "end": 1.38
+ },
+ {
+  "word": "dollars",
+  "start": 1.38,
+  "end": 1.98
+ },
+ {
+  "word": "SpaceX",
+  "start": 1.98,
+  "end": 2.49
+ },
+ {
+  "word": "is",
+  "start": 2.49,
+  "end": 2.62
+ },
+ {
+  "word": "reportedly",
+  "start": 2.62,
+  "end": 3.18
+ },
+ {
+  "word": "on",
+  "start": 3.18,
+  "end": 3.3
+ },
+ {
+  "word": "track",
+  "start": 3.3,
+  "end": 3.55
+ },
+ {
+  "word": "to",
+  "start": 3.55,
+  "end": 3.63
+ },
+ {
+  "word": "buy",
+  "start": 3.63,
+  "end": 3.8
+ },
+ {
+  "word": "that",
+  "start": 3.8,
+  "end": 4.15
+ },
+ {
+  "word": "much",
+  "start": 4.15,
+  "end": 4.52
+ },
+ {
+  "word": "in",
+  "start": 4.52,
+  "end": 4.73
+ },
+ {
+  "word": "Nvidia",
+  "start": 4.73,
+  "end": 5.11
+ },
+ {
+  "word": "chips",
+  "start": 5.11,
+  "end": 5.41
+ },
+ {
+  "word": "in",
+  "start": 5.41,
+  "end": 5.56
+ },
+ {
+  "word": "twenty",
+  "start": 5.56,
+  "end": 5.81
+ },
+ {
+  "word": "twenty-seven",
+  "start": 5.81,
+  "end": 6.34
+ },
+ {
+  "word": "That",
+  "start": 6.34,
+  "end": 6.59
+ },
+ {
+  "word": "is",
+  "start": 6.59,
+  "end": 6.75
+ },
+ {
+  "word": "roughly",
+  "start": 6.94,
+  "end": 7.29
+ },
+ {
+  "word": "one",
+  "start": 7.29,
+  "end": 7.69
+ },
+ {
+  "word": "third",
+  "start": 7.69,
+  "end": 8.15
+ },
+ {
+  "word": "of",
+  "start": 8.15,
+  "end": 8.39
+ },
+ {
+  "word": "Nvidia's",
+  "start": 8.39,
+  "end": 8.79
+ },
+ {
+  "word": "projected",
+  "start": 8.79,
+  "end": 9.23
+ },
+ {
+  "word": "seven",
+  "start": 9.23,
+  "end": 9.62
+ },
+ {
+  "word": "hundred",
+  "start": 9.62,
+  "end": 9.98
+ },
+ {
+  "word": "billion",
+  "start": 9.98,
+  "end": 10.36
+ },
+ {
+  "word": "dollars",
+  "start": 10.36,
+  "end": 10.69
+ },
+ {
+  "word": "in",
+  "start": 10.69,
+  "end": 10.77
+ },
+ {
+  "word": "sales",
+  "start": 10.77,
+  "end": 11.1
+ },
+ {
+  "word": "that",
+  "start": 11.1,
+  "end": 11.27
+ },
+ {
+  "word": "year",
+  "start": 11.27,
+  "end": 11.48
+ },
+ {
+  "word": "SpaceX",
+  "start": 11.74,
+  "end": 12.17
+ },
+ {
+  "word": "already",
+  "start": 12.17,
+  "end": 12.57
+ },
+ {
+  "word": "runs",
+  "start": 12.57,
+  "end": 12.84
+ },
+ {
+  "word": "about",
+  "start": 12.84,
+  "end": 13.14
+ },
+ {
+  "word": "two",
+  "start": 13.14,
+  "end": 13.45
+ },
+ {
+  "word": "million",
+  "start": 13.45,
+  "end": 14.03
+ },
+ {
+  "word": "advanced",
+  "start": 14.03,
+  "end": 14.51
+ },
+ {
+  "word": "Nvidia",
+  "start": 14.51,
+  "end": 14.82
+ },
+ {
+  "word": "chips",
+  "start": 14.82,
+  "end": 15.14
+ },
+ {
+  "word": "But",
+  "start": 15.14,
+  "end": 15.48
+ },
+ {
+  "word": "neither",
+  "start": 15.48,
+  "end": 15.8
+ },
+ {
+  "word": "company",
+  "start": 15.8,
+  "end": 16.08
+ },
+ {
+  "word": "has",
+  "start": 16.08,
+  "end": 16.21
+ },
+ {
+  "word": "confirmed",
+  "start": 16.21,
+  "end": 16.69
+ },
+ {
+  "word": "the",
+  "start": 16.69,
+  "end": 16.76
+ },
+ {
+  "word": "number",
+  "start": 16.76,
+  "end": 17.12
+ },
+ {
+  "word": "and",
+  "start": 17.12,
+  "end": 17.28
+ },
+ {
+  "word": "no",
+  "start": 17.28,
+  "end": 17.48
+ },
+ {
+  "word": "signed",
+  "start": 17.48,
+  "end": 17.88
+ },
+ {
+  "word": "order",
+  "start": 17.88,
+  "end": 18.22
+ },
+ {
+  "word": "has",
+  "start": 18.22,
+  "end": 18.33
+ },
+ {
+  "word": "been",
+  "start": 18.33,
+  "end": 18.45
+ },
+ {
+  "word": "disclosed",
+  "start": 18.45,
+  "end": 19.11
+ },
+ {
+  "word": "Nvidia",
+  "start": 19.11,
+  "end": 19.43
+ },
+ {
+  "word": "still",
+  "start": 19.43,
+  "end": 19.79
+ },
+ {
+  "word": "closed",
+  "start": 19.79,
+  "end": 20.15
+ },
+ {
+  "word": "December",
+  "start": 20.15,
+  "end": 20.46
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 20.46,
+  "end": 21.11
+ },
+ {
+  "word": "at",
+  "start": 21.11,
+  "end": 21.33
+ },
+ {
+  "word": "one",
+  "start": 21.33,
+  "end": 21.58
+ },
+ {
+  "word": "hundred",
+  "start": 21.58,
+  "end": 21.8
+ },
+ {
+  "word": "forty-one",
+  "start": 21.8,
+  "end": 22.32
+ },
+ {
+  "word": "eighty-three",
+  "start": 22.32,
+  "end": 23.02
+ },
+ {
+  "word": "up",
+  "start": 23.15,
+  "end": 23.3
+ },
+ {
+  "word": "zero",
+  "start": 23.3,
+  "end": 23.64
+ },
+ {
+  "word": "point",
+  "start": 23.64,
+  "end": 23.87
+ },
+ {
+  "word": "seven",
+  "start": 23.87,
+  "end": 24.14
+ },
+ {
+  "word": "two",
+  "start": 24.14,
+  "end": 24.3
+ },
+ {
+  "word": "percent",
+  "start": 24.3,
+  "end": 24.88
+ },
+ {
+  "word": "Genius",
+  "start": 24.88,
+  "end": 25.25
+ },
+ {
+  "word": "bet",
+  "start": 25.25,
+  "end": 25.56
+ },
+ {
+  "word": "or",
+  "start": 25.56,
+  "end": 25.81
+ },
+ {
+  "word": "concentration",
+  "start": 25.81,
+  "end": 26.55
+ },
+ {
+  "word": "risk",
+  "start": 26.55,
+  "end": 26.98
+ },
+ {
+  "word": "Not",
+  "start": 26.98,
+  "end": 27.25
+ },
+ {
+  "word": "financial",
+  "start": 27.25,
+  "end": 27.7
+ },
+ {
+  "word": "advice",
+  "start": 27.7,
+  "end": 28.12
+ }
+]
