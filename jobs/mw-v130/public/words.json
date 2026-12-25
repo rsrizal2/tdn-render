@@ -1,0 +1,477 @@
+[
+ {
+  "word": "Down",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "word": "eighty-four",
+  "start": 0.57,
+  "end": 1.05
+ },
+ {
+  "word": "percent",
+  "start": 1.05,
+  "end": 1.37
+ },
+ {
+  "word": "this",
+  "start": 1.37,
+  "end": 1.53
+ },
+ {
+  "word": "year",
+  "start": 1.53,
+  "end": 1.87
+ },
+ {
+  "word": "Trump",
+  "start": 1.87,
+  "end": 2.09
+ },
+ {
+  "word": "Media",
+  "start": 2.09,
+  "end": 2.43
+ },
+ {
+  "word": "ticker",
+  "start": 2.43,
+  "end": 2.86
+ },
+ {
+  "word": "D",
+  "start": 2.86,
+  "end": 3.13
+ },
+ {
+  "word": "J",
+  "start": 3.13,
+  "end": 3.38
+ },
+ {
+  "word": "T",
+  "start": 3.38,
+  "end": 3.7
+ },
+ {
+  "word": "fell",
+  "start": 3.83,
+  "end": 4.12
+ },
+ {
+  "word": "twelve",
+  "start": 4.12,
+  "end": 4.52
+ },
+ {
+  "word": "point",
+  "start": 4.52,
+  "end": 4.75
+ },
+ {
+  "word": "four",
+  "start": 4.75,
+  "end": 5.02
+ },
+ {
+  "word": "percent",
+  "start": 5.02,
+  "end": 5.42
+ },
+ {
+  "word": "December",
+  "start": 5.42,
+  "end": 5.73
+ },
+ {
+  "word": "twenty-third",
+  "start": 5.73,
+  "end": 6.3
+ },
+ {
+  "word": "to",
+  "start": 6.3,
+  "end": 6.54
+ },
+ {
+  "word": "two",
+  "start": 6.54,
+  "end": 6.8
+ },
+ {
+  "word": "twelve",
+  "start": 6.8,
+  "end": 7.31
+ },
+ {
+  "word": "a",
+  "start": 7.31,
+  "end": 7.46
+ },
+ {
+  "word": "record",
+  "start": 7.46,
+  "end": 7.89
+ },
+ {
+  "word": "low",
+  "start": 7.89,
+  "end": 8.16
+ },
+ {
+  "word": "In",
+  "start": 8.3,
+  "end": 8.43
+ },
+ {
+  "word": "five",
+  "start": 8.43,
+  "end": 8.78
+ },
+ {
+  "word": "sessions",
+  "start": 8.78,
+  "end": 9.22
+ },
+ {
+  "word": "it",
+  "start": 9.22,
+  "end": 9.33
+ },
+ {
+  "word": "lost",
+  "start": 9.33,
+  "end": 9.62
+ },
+ {
+  "word": "thirty",
+  "start": 9.62,
+  "end": 10.05
+ },
+ {
+  "word": "point",
+  "start": 10.05,
+  "end": 10.3
+ },
+ {
+  "word": "three",
+  "start": 10.3,
+  "end": 10.57
+ },
+ {
+  "word": "percent",
+  "start": 10.57,
+  "end": 11.03
+ },
+ {
+  "word": "even",
+  "start": 11.03,
+  "end": 11.23
+ },
+ {
+  "word": "as",
+  "start": 11.23,
+  "end": 11.37
+ },
+ {
+  "word": "the",
+  "start": 11.37,
+  "end": 11.66
+ },
+ {
+  "word": "S",
+  "start": 11.66,
+  "end": 11.85
+ },
+ {
+  "word": "and",
+  "start": 11.85,
+  "end": 11.95
+ },
+ {
+  "word": "P",
+  "start": 11.95,
+  "end": 12.15
+ },
+ {
+  "word": "rose",
+  "start": 12.15,
+  "end": 12.64
+ },
+ {
+  "word": "December",
+  "start": 12.64,
+  "end": 12.93
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 12.93,
+  "end": 13.51
+ },
+ {
+  "word": "it",
+  "start": 13.51,
+  "end": 13.64
+ },
+ {
+  "word": "closed",
+  "start": 13.64,
+  "end": 13.93
+ },
+ {
+  "word": "at",
+  "start": 13.93,
+  "end": 14.1
+ },
+ {
+  "word": "two",
+  "start": 14.1,
+  "end": 14.29
+ },
+ {
+  "word": "oh",
+  "start": 14.29,
+  "end": 14.39
+ },
+ {
+  "word": "seven",
+  "start": 14.39,
+  "end": 14.9
+ },
+ {
+  "word": "after",
+  "start": 14.9,
+  "end": 15.26
+ },
+ {
+  "word": "touching",
+  "start": 15.26,
+  "end": 15.63
+ },
+ {
+  "word": "two",
+  "start": 15.63,
+  "end": 15.85
+ },
+ {
+  "word": "oh",
+  "start": 15.85,
+  "end": 15.95
+ },
+ {
+  "word": "one",
+  "start": 15.95,
+  "end": 16.27
+ },
+ {
+  "word": "Context",
+  "start": 16.43,
+  "end": 17.09
+ },
+ {
+  "word": "not",
+  "start": 17.09,
+  "end": 17.33
+ },
+ {
+  "word": "a",
+  "start": 17.33,
+  "end": 17.37
+ },
+ {
+  "word": "proven",
+  "start": 17.37,
+  "end": 17.74
+ },
+ {
+  "word": "cause",
+  "start": 17.74,
+  "end": 18.23
+ },
+ {
+  "word": "its",
+  "start": 18.23,
+  "end": 18.56
+ },
+ {
+  "word": "T",
+  "start": 18.56,
+  "end": 18.85
+ },
+ {
+  "word": "A",
+  "start": 18.85,
+  "end": 18.95
+ },
+ {
+  "word": "E",
+  "start": 18.95,
+  "end": 19.22
+ },
+ {
+  "word": "fusion",
+  "start": 19.22,
+  "end": 19.63
+ },
+ {
+  "word": "merger",
+  "start": 19.63,
+  "end": 20.06
+ },
+ {
+  "word": "closed",
+  "start": 20.06,
+  "end": 20.52
+ },
+ {
+  "word": "December",
+  "start": 20.52,
+  "end": 20.86
+ },
+ {
+  "word": "sixteenth",
+  "start": 20.86,
+  "end": 21.4
+ },
+ {
+  "word": "the",
+  "start": 21.4,
+  "end": 21.62
+ },
+ {
+  "word": "board",
+  "start": 21.62,
+  "end": 21.84
+ },
+ {
+  "word": "is",
+  "start": 21.84,
+  "end": 21.94
+ },
+ {
+  "word": "reviewing",
+  "start": 21.94,
+  "end": 22.34
+ },
+ {
+  "word": "a",
+  "start": 22.34,
+  "end": 22.49
+ },
+ {
+  "word": "Truth",
+  "start": 22.49,
+  "end": 22.8
+ },
+ {
+  "word": "Social",
+  "start": 22.8,
+  "end": 23.21
+ },
+ {
+  "word": "spin-off",
+  "start": 23.21,
+  "end": 23.77
+ },
+ {
+  "word": "or",
+  "start": 23.77,
+  "end": 23.85
+ },
+ {
+  "word": "sale",
+  "start": 23.85,
+  "end": 24.31
+ },
+ {
+  "word": "and",
+  "start": 24.31,
+  "end": 24.65
+ },
+ {
+  "word": "a",
+  "start": 24.65,
+  "end": 24.79
+ },
+ {
+  "word": "four",
+  "start": 24.79,
+  "end": 25.07
+ },
+ {
+  "word": "hundred",
+  "start": 25.07,
+  "end": 25.27
+ },
+ {
+  "word": "fifty",
+  "start": 25.27,
+  "end": 25.61
+ },
+ {
+  "word": "million",
+  "start": 25.61,
+  "end": 26.04
+ },
+ {
+  "word": "dollar",
+  "start": 26.04,
+  "end": 26.32
+ },
+ {
+  "word": "bitcoin-backed",
+  "start": 26.32,
+  "end": 27.07
+ },
+ {
+  "word": "loan",
+  "start": 27.07,
+  "end": 27.36
+ },
+ {
+  "word": "was",
+  "start": 27.36,
+  "end": 27.5
+ },
+ {
+  "word": "reported",
+  "start": 27.5,
+  "end": 28.06
+ },
+ {
+  "word": "Record",
+  "start": 28.06,
+  "end": 28.32
+ },
+ {
+  "word": "low",
+  "start": 28.32,
+  "end": 28.68
+ },
+ {
+  "word": "or",
+  "start": 28.68,
+  "end": 28.95
+ },
+ {
+  "word": "reset",
+  "start": 28.95,
+  "end": 29.66
+ },
+ {
+  "word": "Not",
+  "start": 29.66,
+  "end": 29.98
+ },
+ {
+  "word": "financial",
+  "start": 29.98,
+  "end": 30.41
+ },
+ {
+  "word": "advice",
+  "start": 30.41,
+  "end": 30.87
+ }
+]
