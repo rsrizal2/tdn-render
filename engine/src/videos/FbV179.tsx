@@ -43,6 +43,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     const total = lines.reduce((a, l) => a + (l.s ?? 92), 0); let y = (H - total) / 2;
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
+);
 
 const Stadium: React.FC<{t:number;wall?:string}> = ({t,wall="#0e2a1a"}) => (<>
   <Stars p={[0,11,-11.5]} s={[28,10]} t={t}/>
