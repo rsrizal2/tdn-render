@@ -168,9 +168,9 @@ const K1: Key[] = [{ t: 0, pos: [0, 4.6, 18.4], look: [0, 4.5, -6], fov: 60 }, {
 const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 9.12, 9.57, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={K1} impacts={[[0.15, 0.1], [2.6, 0.08], [9.25, 0.09]]} /><Lights warm="#ffe9c4" />
   <Shell sign="THE DAILY TOON NEWS" floorA="#2e4a34" floorB="#223a28" wall="#2a4432" />
-  {t < 9.12 ? <Board p={[0, 11.2, -10.6]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "DEATH SENTENCE", s: 104, c: "#ff5a4c" }, { t: "HASINA RETURNS?", s: 92, c: "#ffffff" }, { t: "10,000 TROOPS WAIT", s: 84, c: "#ffd36a" }]} /> : null}
-  {bK > 0.02 ? <group position={[0, 11.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#ffd36a" lines={[{ t: "MONDAY DEC 28", s: 100, c: "#ffd36a" }, { t: "PARTY SAYS: BENAPOLE GATE", s: 66, c: "#ffffff" }]} /></group> : null}
-  <GateHero x={1.7} t={t} s={1.3} />
+  {t < 9.12 ? <Board p={[0, 11.9, -10.6]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "DEATH SENTENCE", s: 104, c: "#ff5a4c" }, { t: "HASINA RETURNS?", s: 92, c: "#ffffff" }, { t: "10,000 TROOPS WAIT", s: 84, c: "#ffd36a" }]} /> : null}
+  {bK > 0.02 ? <group position={[0, 11.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#ffd36a" lines={[{ t: "MONDAY DEC 28", s: 100, c: "#ffd36a" }, { t: "PARTY SAYS: BENAPOLE GATE", s: 66, c: "#ffffff" }]} /></group> : null}
+  <GateHero x={1.7} t={t} s={1.12} />
   <Person p={[-5.1, 0, -1.7]} h={5.4} look={anc} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
   <Person p={[-3.1, 0, -2.6]} h={4.6} look={guard} f={f} pose={{ mood: "flat", arms: "chest", lookX: 0.4 }} />
   <Barrier p={[5.9, 0, -2.4]} w={3.0} rotY={-0.35} /><Plant p={[6.7, 0, -4.8]} />
@@ -181,11 +181,11 @@ const K2: Key[] = [{ t: 12.56, pos: [2.2, 4.8, 17.8], look: [-0.3, 4.3, -6], fov
 const S2 = ({ t, f }: Ctx) => { const aK = seg(t, 12.56, 13.01, Easing.out(Easing.back(1.7))); const bK = seg(t, 18.23, 18.68, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={K2} impacts={[[12.7, 0.09], [18.4, 0.1]]} /><Lights warm="#d8e9ff" />
   <Shell sign="EXILE SINCE AUGUST 2024" signFg="#8ae8ff" floorA="#26384e" floorB="#1c2c40" wall="#24384e" />
-  {aK > 0.02 && t < 18.23 ? <group position={[0, 11.2, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#0f1e2a" frame="#38b6d9" lines={[{ t: "15 YEARS IN POWER", s: 88, c: "#8ae8ff" }, { t: "ENDED BY AN UPRISING", s: 76, c: "#ffffff" }]} /></group> : null}
-  {bK > 0.02 ? <group position={[0, 11.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "SHE DENIES ORDERING IT", s: 76, c: "#ff9a8a" }, { t: "\"POLITICALLY MOTIVATED\"", s: 70, c: "#ffffff" }]} /></group> : null}
-  <GateHero x={-1.8} t={t} s={1.26} arm={0.55} tag="TRIBUNAL" />
+  {aK > 0.02 && t < 18.23 ? <group position={[0, 11.9, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#0f1e2a" frame="#38b6d9" lines={[{ t: "15 YEARS IN POWER", s: 88, c: "#8ae8ff" }, { t: "ENDED BY AN UPRISING", s: 76, c: "#ffffff" }]} /></group> : null}
+  {bK > 0.02 ? <group position={[0, 11.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "SHE DENIES ORDERING IT", s: 76, c: "#ff9a8a" }, { t: "\"POLITICALLY MOTIVATED\"", s: 70, c: "#ffffff" }]} /></group> : null}
+  <GateHero x={-1.8} t={t} s={1.08} arm={0.55} tag="TRIBUNAL" />
   <Person p={[5.1, 0, -1.7]} h={5.4} look={anc} f={f} pose={{ mood: "flat", arms: "point", lookX: -0.7 }} />
-  <Drone t={t} x={-5.6} y={7.4} /><Plant p={[-6.7, 0, -4.8]} />
+  <Drone t={t} x={-5.6} y={6.7} /><Plant p={[-6.7, 0, -4.8]} />
 </>); };
 
 /* S3 passport/extradite 23.18-36.96 */
@@ -193,8 +193,8 @@ const K3: Key[] = [{ t: 23.18, pos: [-2.2, 4.7, 17.8], look: [0.3, 4.3, -6], fov
 const S3 = ({ t, f }: Ctx) => { const aK = seg(t, 23.18, 23.63, Easing.out(Easing.back(1.7))); const bK = seg(t, 32.56, 33.01, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={K3} impacts={[[23.35, 0.09], [26.7, 0.1], [33.8, 0.09]]} /><Lights warm="#ffe9c4" />
   <Shell sign="NO PASSPORT, NO PERMIT" floorA="#40321c" floorB="#2e2412" wall="#382c18" />
-  {aK > 0.02 && t < 32.56 ? <group position={[0, 11.2, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "PASSPORT REVOKED", s: 96, c: "#ff5a4c" }, { t: "REPLACEMENT REJECTED", s: 76, c: "#ffffff" }]} /></group> : null}
-  {bK > 0.02 ? <group position={[0, 11.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#ffd36a" lines={[{ t: "EXTRADITE HER", s: 100, c: "#ffd36a" }, { t: "AS A CONVICT, DHAKA SAYS", s: 66, c: "#ffffff" }]} /></group> : null}
+  {aK > 0.02 && t < 32.56 ? <group position={[0, 11.9, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "PASSPORT REVOKED", s: 96, c: "#ff5a4c" }, { t: "REPLACEMENT REJECTED", s: 76, c: "#ffffff" }]} /></group> : null}
+  {bK > 0.02 ? <group position={[0, 11.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#ffd36a" lines={[{ t: "EXTRADITE HER", s: 100, c: "#ffd36a" }, { t: "AS A CONVICT, DHAKA SAYS", s: 66, c: "#ffffff" }]} /></group> : null}
   <PassportHero x={1.9} t={t} s={1.22} />
   <Person p={[-5.1, 0, -1.7]} h={5.4} look={anc} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
   <Sandbags x={-2.2} z={-2.2} rows={3} cols={6} s={0.85} /><Plant p={[6.7, 0, -4.8]} />
@@ -205,10 +205,10 @@ const K4: Key[] = [{ t: 36.96, pos: [2.0, 4.7, 17.8], look: [-0.3, 4.4, -6], fov
 const S4 = ({ t, f }: Ctx) => { const aK = seg(t, 36.96, 37.41, Easing.out(Easing.back(1.7))); const bK = seg(t, 39.66, 40.11, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={K4} impacts={[[37.15, 0.1], [42.4, 0.09]]} /><Lights warm="#e8ffd8" />
   <Shell sign="A WALL OF SANDBAGS" signFg="#a6e34d" floorA="#2a4432" floorB="#1e3424" wall="#14241a" />
-  {aK > 0.02 && t < 39.66 ? <group position={[0, 11.2, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#0c2a10" frame="#76b900" lines={[{ t: "BORDER = SANDBAG WALL", s: 82, c: "#a6e34d" }, { t: "BENAPOLE CROSSING", s: 80, c: "#ffffff" }]} /></group> : null}
-  {bK > 0.02 ? <group position={[0, 11.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#8ae8ff" lines={[{ t: "135 PLATOONS", s: 108, c: "#8ae8ff" }, { t: "ACROSS 11 DISTRICTS", s: 80, c: "#ffffff" }]} /></group> : null}
-  <GateHero x={-1.7} t={t} s={1.28} arm={0.05} />
-  <Drone t={t} x={5.4} y={7.6} />
+  {aK > 0.02 && t < 39.66 ? <group position={[0, 11.9, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#0c2a10" frame="#76b900" lines={[{ t: "BORDER = SANDBAG WALL", s: 82, c: "#a6e34d" }, { t: "BENAPOLE CROSSING", s: 80, c: "#ffffff" }]} /></group> : null}
+  {bK > 0.02 ? <group position={[0, 11.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#8ae8ff" lines={[{ t: "135 PLATOONS", s: 108, c: "#8ae8ff" }, { t: "ACROSS 11 DISTRICTS", s: 80, c: "#ffffff" }]} /></group> : null}
+  <GateHero x={-1.7} t={t} s={1.1} arm={0.05} />
+  <Drone t={t} x={5.4} y={6.9} />
   <Person p={[5.2, 0, -1.8]} h={5.2} look={guard} f={f} pose={{ mood: "flat", arms: "chest", lookX: -0.5 }} />
   <Person p={[3.4, 0, -2.8]} h={4.6} look={guard} f={f} pose={{ mood: "flat", arms: "point", lookX: -0.6 }} />
 </>); };
@@ -218,9 +218,9 @@ const K5: Key[] = [{ t: 46.03, pos: [-2.0, 4.7, 17.8], look: [0.3, 4.3, -6], fov
 const S5 = ({ t, f }: Ctx) => { const aK = seg(t, 46.03, 46.48, Easing.out(Easing.back(1.7))); const bK = seg(t, 50.8, 51.25, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={K5} impacts={[[47.65, 0.09], [51.25, 0.08]]} /><Lights warm="#d8e9ff" />
   <Shell sign="DHAKA AIRPORT ON ALERT" signFg="#8ae8ff" floorA="#26384e" floorB="#1c2c40" wall="#24384e" />
-  {aK > 0.02 && t < 50.8 ? <group position={[0, 11.2, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#0f1e2a" frame="#38b6d9" lines={[{ t: "4 PRISON VANS", s: 108, c: "#8ae8ff" }, { t: "UP TO 300 DETAINEES", s: 80, c: "#ffffff" }]} /></group> : null}
-  {bK > 0.02 ? <group position={[0, 11.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#181c26" frame="#8a96b8" lines={[{ t: "CLASHES LAST WEEK", s: 84, c: "#c9d8ee" }, { t: "AT LEAST 10 KILLED, ~100 HURT", s: 62, c: "#ffffff" }]} /></group> : null}
-  <VanHero x={1.5} t={t} s={1.3} />
+  {aK > 0.02 && t < 50.8 ? <group position={[0, 11.9, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#0f1e2a" frame="#38b6d9" lines={[{ t: "4 PRISON VANS", s: 108, c: "#8ae8ff" }, { t: "UP TO 300 DETAINEES", s: 80, c: "#ffffff" }]} /></group> : null}
+  {bK > 0.02 ? <group position={[0, 11.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#181c26" frame="#8a96b8" lines={[{ t: "CLASHES LAST WEEK", s: 84, c: "#c9d8ee" }, { t: "AT LEAST 10 KILLED, ~100 HURT", s: 62, c: "#ffffff" }]} /></group> : null}
+  <VanHero x={1.5} t={t} s={1.12} />
   <Person p={[-5.1, 0, -1.7]} h={5.4} look={anc} f={f} pose={{ mood: "flat", arms: "point", lookX: 0.7 }} />
   <Barrier p={[-5.9, 0, -2.2]} w={2.8} rotY={0.35} /><Plant p={[6.7, 0, -4.8]} />
 </>); };
@@ -230,11 +230,11 @@ const K6: Key[] = [{ t: 55.54, pos: [2.0, 4.8, 17.8], look: [-0.3, 4.4, -6], fov
 const S6 = ({ t, f }: Ctx) => { const aK = seg(t, 55.54, 55.99, Easing.out(Easing.back(1.7))); const bK = seg(t, 59.58, 60.03, Easing.out(Easing.back(1.7))); return (<>
   <Cam t={t} keys={K6} impacts={[[55.7, 0.09], [60.55, 0.1]]} /><Lights warm="#ffe9c4" />
   <Shell sign="IF SHE REACHES THAT GATE" floorA="#2e4a34" floorB="#223a28" wall="#2a4432" />
-  {aK > 0.02 && t < 59.58 ? <group position={[0, 11.2, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#ffd36a" lines={[{ t: "DATES ALREADY SHIFTED", s: 82, c: "#ffd36a" }, { t: "DEC 25-27  ->  MONDAY 28", s: 76, c: "#ffffff" }]} /></group> : null}
-  {bK > 0.02 ? <group position={[0, 11.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ARREST HER?", s: 108, c: "#ff5a4c" }, { t: "OR A CRISIS AT THE GATE?", s: 72, c: "#ffffff" }]} /></group> : null}
-  <GateHero x={1.7} t={t} s={1.3} arm={0.3} />
+  {aK > 0.02 && t < 59.58 ? <group position={[0, 11.9, -10.6]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#101828" frame="#ffd36a" lines={[{ t: "DATES ALREADY SHIFTED", s: 82, c: "#ffd36a" }, { t: "DEC 25-27  ->  MONDAY 28", s: 76, c: "#ffffff" }]} /></group> : null}
+  {bK > 0.02 ? <group position={[0, 11.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ARREST HER?", s: 108, c: "#ff5a4c" }, { t: "OR A CRISIS AT THE GATE?", s: 72, c: "#ffffff" }]} /></group> : null}
+  <GateHero x={1.7} t={t} s={1.12} arm={0.3} />
   <Person p={[-5.1, 0, -1.7]} h={5.4} look={anc} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
-  <Drone t={t} x={-5.6} y={7.4} /><Barrier p={[5.9, 0, -2.4]} w={3.0} rotY={-0.35} />
+  <Drone t={t} x={-5.6} y={6.7} /><Barrier p={[5.9, 0, -2.4]} w={3.0} rotY={-0.35} />
 </>); };
 
 const CUTS = [0, 12.56, 23.18, 36.96, 46.03, 55.54, 64.82];
