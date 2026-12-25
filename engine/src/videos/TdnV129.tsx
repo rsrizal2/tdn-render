@@ -146,7 +146,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Astro p={[-4.9, 0.4, -4]} h={4.1} look={suitA} f={f} t={t} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [1, 0.35], lookX: 0.5 }} />
     <Astro p={[0.4, 0.2, -3.8]} h={4.1} look={suitB} f={f} t={t} stripe="#1d4a7a" pose={{ mood: "worry", arms: "up", lookX: 0.3, nerv: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#0a1428" frame="#8ae8ff" lines={[{ t: "MENON + KUTRYK", s: 108, c: "#f5f7fa" }, { t: "OUT AT 7:22 AM EST", s: 78, c: "#ffd36a" }]} />
-    {bK > 0.02 ? <group position={[0, 8.5, -8.6]} scale={[bK, bK, 1]}><Strip text="FAILED AMMONIA PUMP" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="FAILED AMMONIA PUMP" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S3 12.56-22.05 Loop B down, 3/19 dark */
@@ -161,7 +161,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Astro p={[-5, 0.4, -4]} h={4} look={suitA} f={f} t={t} pose={{ mood: "worry", arms: "head", lookX: 0.4, nerv: 0.5 }} />
     <Glow p={[0, 4.8, -7]} r={4.6} color="#ff5a4a" o={0.26} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#160a10" frame="#ff5a4a" lines={[{ t: "LOOP B SHUT DOWN", s: 104, c: "#ff9a8a" }, { t: "DEC 21 · ONE LOOP LEFT", s: 74, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 8.5, -8.6]} scale={[bK, bK, 1]}><Strip text="3 OF 19 MODULES POWERED DOWN" bg="#101828" fg="#ffd36a" frame="#ffd36a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="3 OF 19 MODULES POWERED DOWN" bg="#101828" fg="#ffd36a" frame="#ffd36a" /></group> : null}
   </>);
 };
 /* S4 22.05-29.99 crew safe, 780lb */
@@ -175,7 +175,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Astro p={[-5.2, 5.6, -4.6]} h={3.6} look={suitA} f={f} t={t} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [1, 0.2], lookX: 0.5 }} />
     <Astro p={[5.2, 5.6, -4.6]} h={3.6} look={suitB} f={f} t={t} stripe="#1d4a7a" pose={{ mood: "deadpan", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#0a2018" frame="#38d9a9" lines={[{ t: "ALL 7 CREW SAFE", s: 108, c: "#38d9a9" }, { t: "BACKUP MUST COME BACK", s: 72, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 8.5, -8.6]} scale={[bK, bK, 1]}><Strip text="780-POUND PUMP" bg="#2a0e14" fg="#ffd36a" frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="780-POUND PUMP" bg="#2a0e14" fg="#ffd36a" frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S5 29.99-38.06 disconnect plan, 287th */
@@ -188,7 +188,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Astro p={[-4.8, 0.8, -4]} h={4.2} look={suitA} f={f} t={t} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [1, 0.6], lookX: 0.5 }} />
     <Astro p={[4.8, 0.8, -4]} h={4.2} look={suitB} f={f} t={t} stripe="#1d4a7a" pose={{ mood: "worry", arms: "point", armK: 0.95, armR: [1, 0.6], lookX: -0.5, nerv: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#0a1428" frame="#8ae8ff" lines={[{ t: "4 AMMONIA LINES", s: 104, c: "#8ae8ff" }, { t: "5 ELECTRICAL CONNECTORS", s: 68, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 8.5, -8.6]} scale={[bK, bK, 1]}><Strip text="287TH SPACEWALK EVER" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="287TH SPACEWALK EVER" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
   </>);
 };
 /* S6 38.06-44.79 progress then clamp */
@@ -201,7 +201,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Astro p={[-4.8, 0.8, -4]} h={4.2} look={suitA} f={f} t={t} pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Astro p={[4.8, 0.8, -4]} h={4.2} look={suitB} f={f} t={t} stripe="#1d4a7a" pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#0a2018" frame="#38d9a9" lines={[{ t: "2 OF 4 LINES OFF", s: 104, c: "#38d9a9" }, { t: "3 OF 5 CONNECTORS OFF", s: 70, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 8.5, -8.6]} scale={[bK, bK, 1]}><Strip text="THEN: ONE STUCK CLAMP" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="THEN: ONE STUCK CLAMP" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S7 44.79-54.28 wrench/crowbar fail, payoff */
@@ -223,7 +223,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Astro p={[-4.9, 0.6, -4]} h={4.2} look={suitA} f={f} t={t} pose={{ mood: "shock", arms: "up", lookX: 0.5, nerv: 0.4 }} />
     <Astro p={[4.9, 0.6, -4]} h={4.2} look={suitB} f={f} t={t} stripe="#1d4a7a" pose={{ mood: "shock", arms: "point", armK: 0.95, armR: [1, 0.7], lookX: -0.5, nerv: 0.4 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#160a10" frame="#ff5a4a" lines={[{ t: "WRENCH. CROWBAR.", s: 104, c: "#ffd36a" }, { t: "CLAMP WOULD NOT MOVE", s: 74, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 8.5, -8.6]} scale={[bK, bK, 1]}><Strip text="DEAD PUMP STILL ATTACHED" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="DEAD PUMP STILL ATTACHED" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S8 54.28-58.53 next try */
@@ -248,8 +248,8 @@ const S9 = ({ t, f }: Ctx) => {
     <Astro p={[-4.9, 0.5, -4]} h={4.2} look={suitA} f={f} t={t} pose={{ mood: "shock", arms: "head", lookX: 0.4, nerv: 0.4 }} />
     <Astro p={[0.2, 0.3, -3.8]} h={4.2} look={suitB} f={f} t={t} stripe="#1d4a7a" pose={{ mood: "shock", arms: "up", lookX: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160a10" frame="#ff5a4a" lines={[{ t: "SAME FAILURE: 2013", s: 104, c: "#ff9a8a" }, { t: "CHRISTMAS WEEK AGAIN", s: 76, c: "#f5f7fa" }]} />
-    {qK > 0.02 && t < 66.4 ? <group position={[0, 8.5, -8.6]} scale={[qK, qK, 1]}><Strip text="CHRISTMAS OUTSIDE THE ISS?" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 8.5, -8.6]} scale={[brandK, brandK, 1]}><Strip text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" frame="#7a4a8c" /></group> : null}
+    {qK > 0.02 && t < 66.4 ? <group position={[0, 8.5, -3.2]} scale={[qK, qK, 1]}><Strip text="CHRISTMAS OUTSIDE THE ISS?" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[brandK, brandK, 1]}><Strip text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" frame="#7a4a8c" /></group> : null}
   </>);
 };
 const CUTS = [0, 4.37, 12.56, 22.05, 29.99, 38.06, 44.79, 54.28, 58.53, 67.53];
