@@ -5,8 +5,34 @@
  "height": 1280,
  "job": "fb-v180",
  "output": "fb-180-meta-glasses-banned-100k-a-day.mp4",
- "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
- "stills": {"frames": [10, 60, 150, 300, 450, 560, 700, 830, 930], "scale": 1},
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 1,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   10,
+   60,
+   150,
+   300,
+   450,
+   560,
+   700,
+   830,
+   930
+  ],
+  "scale": 1
+ },
  "video": "FB REEL #180 - Meta Glasses Banned: 100,000 Euros a Day (HQ-30, 26 Dec 2026)",
  "width": 720
 }
