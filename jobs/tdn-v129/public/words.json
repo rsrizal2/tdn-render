@@ -1,0 +1,987 @@
+[
+ {
+  "word": "Six",
+  "start": 0.05,
+  "end": 0.31
+ },
+ {
+  "word": "hours",
+  "start": 0.31,
+  "end": 0.69
+ },
+ {
+  "word": "twenty",
+  "start": 0.69,
+  "end": 0.96
+ },
+ {
+  "word": "minutes",
+  "start": 0.96,
+  "end": 1.47
+ },
+ {
+  "word": "Christmas",
+  "start": 1.47,
+  "end": 1.82
+ },
+ {
+  "word": "Eve",
+  "start": 1.82,
+  "end": 2.04
+ },
+ {
+  "word": "Outside",
+  "start": 2.21,
+  "end": 2.74
+ },
+ {
+  "word": "the",
+  "start": 2.74,
+  "end": 3.0
+ },
+ {
+  "word": "International",
+  "start": 3.0,
+  "end": 3.45
+ },
+ {
+  "word": "Space",
+  "start": 3.45,
+  "end": 3.75
+ },
+ {
+  "word": "Station",
+  "start": 3.75,
+  "end": 4.16
+ },
+ {
+  "word": "NASA",
+  "start": 4.37,
+  "end": 4.68
+ },
+ {
+  "word": "astronaut",
+  "start": 4.68,
+  "end": 5.26
+ },
+ {
+  "word": "Anil",
+  "start": 5.26,
+  "end": 5.57
+ },
+ {
+  "word": "Menon",
+  "start": 5.57,
+  "end": 6.03
+ },
+ {
+  "word": "and",
+  "start": 6.03,
+  "end": 6.42
+ },
+ {
+  "word": "Canada's",
+  "start": 6.42,
+  "end": 6.98
+ },
+ {
+  "word": "Joshua",
+  "start": 6.98,
+  "end": 7.41
+ },
+ {
+  "word": "Kutryk",
+  "start": 7.41,
+  "end": 7.98
+ },
+ {
+  "word": "floated",
+  "start": 7.98,
+  "end": 8.35
+ },
+ {
+  "word": "out",
+  "start": 8.35,
+  "end": 8.54
+ },
+ {
+  "word": "at",
+  "start": 8.54,
+  "end": 8.77
+ },
+ {
+  "word": "seven",
+  "start": 8.77,
+  "end": 9.17
+ },
+ {
+  "word": "twenty",
+  "start": 9.17,
+  "end": 9.46
+ },
+ {
+  "word": "two",
+  "start": 9.46,
+  "end": 9.71
+ },
+ {
+  "word": "Eastern",
+  "start": 9.71,
+  "end": 10.3
+ },
+ {
+  "word": "to",
+  "start": 10.3,
+  "end": 10.38
+ },
+ {
+  "word": "replace",
+  "start": 10.38,
+  "end": 10.75
+ },
+ {
+  "word": "a",
+  "start": 10.75,
+  "end": 10.87
+ },
+ {
+  "word": "failed",
+  "start": 10.87,
+  "end": 11.28
+ },
+ {
+  "word": "ammonia",
+  "start": 11.28,
+  "end": 11.72
+ },
+ {
+  "word": "cooling",
+  "start": 11.72,
+  "end": 12.1
+ },
+ {
+  "word": "pump",
+  "start": 12.1,
+  "end": 12.56
+ },
+ {
+  "word": "Three",
+  "start": 12.56,
+  "end": 12.74
+ },
+ {
+  "word": "days",
+  "start": 12.74,
+  "end": 12.94
+ },
+ {
+  "word": "earlier",
+  "start": 12.94,
+  "end": 13.4
+ },
+ {
+  "word": "cooling",
+  "start": 13.4,
+  "end": 13.78
+ },
+ {
+  "word": "Loop",
+  "start": 13.78,
+  "end": 14.0
+ },
+ {
+  "word": "B",
+  "start": 14.0,
+  "end": 14.4
+ },
+ {
+  "word": "had",
+  "start": 14.4,
+  "end": 14.56
+ },
+ {
+  "word": "shut",
+  "start": 14.56,
+  "end": 14.84
+ },
+ {
+  "word": "down",
+  "start": 14.84,
+  "end": 15.34
+ },
+ {
+  "word": "That",
+  "start": 15.34,
+  "end": 15.47
+ },
+ {
+  "word": "left",
+  "start": 15.47,
+  "end": 15.64
+ },
+ {
+  "word": "the",
+  "start": 15.64,
+  "end": 15.7
+ },
+ {
+  "word": "station",
+  "start": 15.7,
+  "end": 16.08
+ },
+ {
+  "word": "on",
+  "start": 16.08,
+  "end": 16.31
+ },
+ {
+  "word": "one",
+  "start": 16.31,
+  "end": 16.71
+ },
+ {
+  "word": "cooling",
+  "start": 16.71,
+  "end": 17.06
+ },
+ {
+  "word": "loop",
+  "start": 17.06,
+  "end": 17.45
+ },
+ {
+  "word": "so",
+  "start": 17.45,
+  "end": 17.74
+ },
+ {
+  "word": "ground",
+  "start": 17.74,
+  "end": 18.05
+ },
+ {
+  "word": "teams",
+  "start": 18.05,
+  "end": 18.35
+ },
+ {
+  "word": "switched",
+  "start": 18.35,
+  "end": 18.7
+ },
+ {
+  "word": "off",
+  "start": 18.7,
+  "end": 18.87
+ },
+ {
+  "word": "nonessential",
+  "start": 18.87,
+  "end": 19.51
+ },
+ {
+  "word": "equipment",
+  "start": 19.51,
+  "end": 19.99
+ },
+ {
+  "word": "in",
+  "start": 19.99,
+  "end": 20.17
+ },
+ {
+  "word": "three",
+  "start": 20.17,
+  "end": 20.64
+ },
+ {
+  "word": "of",
+  "start": 20.64,
+  "end": 20.71
+ },
+ {
+  "word": "its",
+  "start": 20.71,
+  "end": 20.86
+ },
+ {
+  "word": "nineteen",
+  "start": 20.86,
+  "end": 21.32
+ },
+ {
+  "word": "modules",
+  "start": 21.32,
+  "end": 21.85
+ },
+ {
+  "word": "All",
+  "start": 22.05,
+  "end": 22.24
+ },
+ {
+  "word": "seven",
+  "start": 22.24,
+  "end": 22.61
+ },
+ {
+  "word": "crew",
+  "start": 22.61,
+  "end": 22.88
+ },
+ {
+  "word": "stayed",
+  "start": 22.88,
+  "end": 23.16
+ },
+ {
+  "word": "safe",
+  "start": 23.16,
+  "end": 23.53
+ },
+ {
+  "word": "but",
+  "start": 23.53,
+  "end": 23.94
+ },
+ {
+  "word": "NASA",
+  "start": 23.94,
+  "end": 24.23
+ },
+ {
+  "word": "wanted",
+  "start": 24.23,
+  "end": 24.5
+ },
+ {
+  "word": "the",
+  "start": 24.5,
+  "end": 24.69
+ },
+ {
+  "word": "backup",
+  "start": 24.69,
+  "end": 25.13
+ },
+ {
+  "word": "restored",
+  "start": 25.13,
+  "end": 25.77
+ },
+ {
+  "word": "The",
+  "start": 25.77,
+  "end": 25.86
+ },
+ {
+  "word": "target",
+  "start": 25.86,
+  "end": 26.26
+ },
+ {
+  "word": "was",
+  "start": 26.26,
+  "end": 26.45
+ },
+ {
+  "word": "a",
+  "start": 26.45,
+  "end": 26.64
+ },
+ {
+  "word": "seven",
+  "start": 26.64,
+  "end": 27.08
+ },
+ {
+  "word": "hundred",
+  "start": 27.08,
+  "end": 27.4
+ },
+ {
+  "word": "eighty",
+  "start": 27.4,
+  "end": 27.83
+ },
+ {
+  "word": "pound",
+  "start": 27.83,
+  "end": 28.18
+ },
+ {
+  "word": "pump",
+  "start": 28.18,
+  "end": 28.56
+ },
+ {
+  "word": "on",
+  "start": 28.56,
+  "end": 28.76
+ },
+ {
+  "word": "the",
+  "start": 28.76,
+  "end": 28.92
+ },
+ {
+  "word": "station's",
+  "start": 28.92,
+  "end": 29.38
+ },
+ {
+  "word": "truss",
+  "start": 29.38,
+  "end": 29.83
+ },
+ {
+  "word": "To",
+  "start": 29.99,
+  "end": 30.1
+ },
+ {
+  "word": "free",
+  "start": 30.1,
+  "end": 30.37
+ },
+ {
+  "word": "it",
+  "start": 30.37,
+  "end": 30.58
+ },
+ {
+  "word": "they",
+  "start": 30.58,
+  "end": 30.7
+ },
+ {
+  "word": "had",
+  "start": 30.7,
+  "end": 30.82
+ },
+ {
+  "word": "to",
+  "start": 30.82,
+  "end": 30.89
+ },
+ {
+  "word": "disconnect",
+  "start": 30.89,
+  "end": 31.39
+ },
+ {
+  "word": "four",
+  "start": 31.39,
+  "end": 31.89
+ },
+ {
+  "word": "ammonia",
+  "start": 31.89,
+  "end": 32.29
+ },
+ {
+  "word": "lines",
+  "start": 32.29,
+  "end": 32.73
+ },
+ {
+  "word": "and",
+  "start": 32.73,
+  "end": 32.88
+ },
+ {
+  "word": "five",
+  "start": 32.88,
+  "end": 33.36
+ },
+ {
+  "word": "electrical",
+  "start": 33.36,
+  "end": 33.83
+ },
+ {
+  "word": "connectors",
+  "start": 33.83,
+  "end": 34.38
+ },
+ {
+  "word": "This",
+  "start": 34.54,
+  "end": 34.7
+ },
+ {
+  "word": "was",
+  "start": 34.7,
+  "end": 34.86
+ },
+ {
+  "word": "the",
+  "start": 34.86,
+  "end": 35.09
+ },
+ {
+  "word": "two",
+  "start": 35.09,
+  "end": 35.5
+ },
+ {
+  "word": "hundred",
+  "start": 35.5,
+  "end": 35.81
+ },
+ {
+  "word": "eighty",
+  "start": 35.81,
+  "end": 36.26
+ },
+ {
+  "word": "seventh",
+  "start": 36.26,
+  "end": 36.76
+ },
+ {
+  "word": "spacewalk",
+  "start": 36.76,
+  "end": 37.4
+ },
+ {
+  "word": "ever",
+  "start": 37.4,
+  "end": 37.91
+ },
+ {
+  "word": "They",
+  "start": 37.91,
+  "end": 38.03
+ },
+ {
+  "word": "removed",
+  "start": 38.03,
+  "end": 38.52
+ },
+ {
+  "word": "two",
+  "start": 38.52,
+  "end": 38.74
+ },
+ {
+  "word": "fluid",
+  "start": 38.74,
+  "end": 39.04
+ },
+ {
+  "word": "lines",
+  "start": 39.04,
+  "end": 39.52
+ },
+ {
+  "word": "and",
+  "start": 39.52,
+  "end": 39.81
+ },
+ {
+  "word": "three",
+  "start": 39.81,
+  "end": 40.15
+ },
+ {
+  "word": "electrical",
+  "start": 40.15,
+  "end": 40.58
+ },
+ {
+  "word": "connectors",
+  "start": 40.58,
+  "end": 41.11
+ },
+ {
+  "word": "and",
+  "start": 41.11,
+  "end": 41.49
+ },
+ {
+  "word": "loosened",
+  "start": 41.49,
+  "end": 41.88
+ },
+ {
+  "word": "the",
+  "start": 41.88,
+  "end": 41.96
+ },
+ {
+  "word": "bolts",
+  "start": 41.96,
+  "end": 42.4
+ },
+ {
+  "word": "Then",
+  "start": 42.58,
+  "end": 42.87
+ },
+ {
+  "word": "one",
+  "start": 42.87,
+  "end": 43.26
+ },
+ {
+  "word": "clamp",
+  "start": 43.26,
+  "end": 43.64
+ },
+ {
+  "word": "refused",
+  "start": 43.64,
+  "end": 44.26
+ },
+ {
+  "word": "to",
+  "start": 44.26,
+  "end": 44.33
+ },
+ {
+  "word": "move",
+  "start": 44.33,
+  "end": 44.68
+ },
+ {
+  "word": "They",
+  "start": 44.79,
+  "end": 44.9
+ },
+ {
+  "word": "pushed",
+  "start": 44.9,
+  "end": 45.47
+ },
+ {
+  "word": "twisted",
+  "start": 45.47,
+  "end": 46.1
+ },
+ {
+  "word": "whacked",
+  "start": 46.1,
+  "end": 46.55
+ },
+ {
+  "word": "it",
+  "start": 46.55,
+  "end": 46.62
+ },
+ {
+  "word": "with",
+  "start": 46.62,
+  "end": 46.75
+ },
+ {
+  "word": "a",
+  "start": 46.75,
+  "end": 46.78
+ },
+ {
+  "word": "wrench",
+  "start": 46.78,
+  "end": 47.25
+ },
+ {
+  "word": "and",
+  "start": 47.25,
+  "end": 47.47
+ },
+ {
+  "word": "tried",
+  "start": 47.47,
+  "end": 47.68
+ },
+ {
+  "word": "a",
+  "start": 47.68,
+  "end": 47.71
+ },
+ {
+  "word": "crowbar",
+  "start": 47.71,
+  "end": 48.32
+ },
+ {
+  "word": "Nothing",
+  "start": 48.49,
+  "end": 48.97
+ },
+ {
+  "word": "worked",
+  "start": 48.97,
+  "end": 49.43
+ },
+ {
+  "word": "After",
+  "start": 49.43,
+  "end": 49.71
+ },
+ {
+  "word": "six",
+  "start": 49.71,
+  "end": 50.08
+ },
+ {
+  "word": "hours",
+  "start": 50.08,
+  "end": 50.45
+ },
+ {
+  "word": "and",
+  "start": 50.45,
+  "end": 50.56
+ },
+ {
+  "word": "twenty",
+  "start": 50.56,
+  "end": 50.86
+ },
+ {
+  "word": "minutes",
+  "start": 50.86,
+  "end": 51.22
+ },
+ {
+  "word": "they",
+  "start": 51.35,
+  "end": 51.44
+ },
+ {
+  "word": "came",
+  "start": 51.44,
+  "end": 51.68
+ },
+ {
+  "word": "back",
+  "start": 51.68,
+  "end": 51.96
+ },
+ {
+  "word": "inside",
+  "start": 51.96,
+  "end": 52.4
+ },
+ {
+  "word": "with",
+  "start": 52.4,
+  "end": 52.53
+ },
+ {
+  "word": "the",
+  "start": 52.53,
+  "end": 52.6
+ },
+ {
+  "word": "dead",
+  "start": 52.6,
+  "end": 52.94
+ },
+ {
+  "word": "pump",
+  "start": 52.94,
+  "end": 53.19
+ },
+ {
+  "word": "still",
+  "start": 53.19,
+  "end": 53.56
+ },
+ {
+  "word": "attached",
+  "start": 53.56,
+  "end": 54.21
+ },
+ {
+  "word": "The",
+  "start": 54.21,
+  "end": 54.28
+ },
+ {
+  "word": "next",
+  "start": 54.28,
+  "end": 54.47
+ },
+ {
+  "word": "try",
+  "start": 54.47,
+  "end": 54.74
+ },
+ {
+  "word": "is",
+  "start": 54.74,
+  "end": 55.03
+ },
+ {
+  "word": "no",
+  "start": 55.03,
+  "end": 55.43
+ },
+ {
+  "word": "earlier",
+  "start": 55.43,
+  "end": 55.82
+ },
+ {
+  "word": "than",
+  "start": 55.82,
+  "end": 56.05
+ },
+ {
+  "word": "December",
+  "start": 56.05,
+  "end": 56.46
+ },
+ {
+  "word": "twenty",
+  "start": 56.46,
+  "end": 56.74
+ },
+ {
+  "word": "seventh",
+  "start": 56.74,
+  "end": 57.35
+ },
+ {
+  "word": "And",
+  "start": 57.35,
+  "end": 57.63
+ },
+ {
+  "word": "the",
+  "start": 57.63,
+  "end": 57.73
+ },
+ {
+  "word": "eerie",
+  "start": 57.73,
+  "end": 57.95
+ },
+ {
+  "word": "part",
+  "start": 57.95,
+  "end": 58.4
+ },
+ {
+  "word": "The",
+  "start": 58.4,
+  "end": 58.53
+ },
+ {
+  "word": "same",
+  "start": 58.53,
+  "end": 58.98
+ },
+ {
+  "word": "cooling",
+  "start": 58.98,
+  "end": 59.33
+ },
+ {
+  "word": "system",
+  "start": 59.33,
+  "end": 59.69
+ },
+ {
+  "word": "failed",
+  "start": 59.69,
+  "end": 60.05
+ },
+ {
+  "word": "during",
+  "start": 60.05,
+  "end": 60.29
+ },
+ {
+  "word": "Christmas",
+  "start": 60.29,
+  "end": 60.76
+ },
+ {
+  "word": "week",
+  "start": 60.76,
+  "end": 61.02
+ },
+ {
+  "word": "in",
+  "start": 61.02,
+  "end": 61.12
+ },
+ {
+  "word": "twenty",
+  "start": 61.12,
+  "end": 61.41
+ },
+ {
+  "word": "thirteen",
+  "start": 61.41,
+  "end": 62.21
+ },
+ {
+  "word": "forcing",
+  "start": 62.21,
+  "end": 62.51
+ },
+ {
+  "word": "another",
+  "start": 62.51,
+  "end": 63.02
+ },
+ {
+  "word": "Christmas",
+  "start": 63.02,
+  "end": 63.43
+ },
+ {
+  "word": "Eve",
+  "start": 63.43,
+  "end": 63.58
+ },
+ {
+  "word": "spacewalk",
+  "start": 63.58,
+  "end": 64.38
+ },
+ {
+  "word": "Would",
+  "start": 64.38,
+  "end": 64.52
+ },
+ {
+  "word": "you",
+  "start": 64.52,
+  "end": 64.76
+ },
+ {
+  "word": "spend",
+  "start": 64.76,
+  "end": 65.1
+ },
+ {
+  "word": "Christmas",
+  "start": 65.1,
+  "end": 65.56
+ },
+ {
+  "word": "outside",
+  "start": 65.56,
+  "end": 65.92
+ },
+ {
+  "word": "a",
+  "start": 65.92,
+  "end": 65.95
+ },
+ {
+  "word": "space",
+  "start": 65.95,
+  "end": 66.25
+ },
+ {
+  "word": "station",
+  "start": 66.25,
+  "end": 66.73
+ }
+]
