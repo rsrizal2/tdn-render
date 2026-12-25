@@ -1,0 +1,967 @@
+[
+ {
+  "word": "Death",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "sentence",
+  "start": 0.33,
+  "end": 0.82
+ },
+ {
+  "word": "Ten",
+  "start": 0.82,
+  "end": 1.11
+ },
+ {
+  "word": "thousand",
+  "start": 1.11,
+  "end": 1.45
+ },
+ {
+  "word": "troops",
+  "start": 1.45,
+  "end": 1.87
+ },
+ {
+  "word": "And",
+  "start": 1.87,
+  "end": 2.28
+ },
+ {
+  "word": "Sheikh",
+  "start": 2.28,
+  "end": 2.6
+ },
+ {
+  "word": "Hasina",
+  "start": 2.6,
+  "end": 3.08
+ },
+ {
+  "word": "says",
+  "start": 3.08,
+  "end": 3.35
+ },
+ {
+  "word": "she",
+  "start": 3.35,
+  "end": 3.56
+ },
+ {
+  "word": "is",
+  "start": 3.56,
+  "end": 3.67
+ },
+ {
+  "word": "coming",
+  "start": 3.67,
+  "end": 4.02
+ },
+ {
+  "word": "home",
+  "start": 4.02,
+  "end": 4.26
+ },
+ {
+  "word": "anyway",
+  "start": 4.26,
+  "end": 4.63
+ },
+ {
+  "word": "Her",
+  "start": 4.81,
+  "end": 5.08
+ },
+ {
+  "word": "Awami",
+  "start": 5.08,
+  "end": 5.47
+ },
+ {
+  "word": "League",
+  "start": 5.47,
+  "end": 5.73
+ },
+ {
+  "word": "party",
+  "start": 5.73,
+  "end": 6.07
+ },
+ {
+  "word": "says",
+  "start": 6.07,
+  "end": 6.36
+ },
+ {
+  "word": "the",
+  "start": 6.36,
+  "end": 6.54
+ },
+ {
+  "word": "seventy",
+  "start": 6.54,
+  "end": 7.0
+ },
+ {
+  "word": "nine",
+  "start": 7.0,
+  "end": 7.25
+ },
+ {
+  "word": "year",
+  "start": 7.25,
+  "end": 7.43
+ },
+ {
+  "word": "old",
+  "start": 7.43,
+  "end": 7.61
+ },
+ {
+  "word": "will",
+  "start": 7.61,
+  "end": 7.79
+ },
+ {
+  "word": "try",
+  "start": 7.79,
+  "end": 8.07
+ },
+ {
+  "word": "to",
+  "start": 8.07,
+  "end": 8.14
+ },
+ {
+  "word": "enter",
+  "start": 8.14,
+  "end": 8.42
+ },
+ {
+  "word": "Bangladesh",
+  "start": 8.42,
+  "end": 8.97
+ },
+ {
+  "word": "on",
+  "start": 8.97,
+  "end": 9.12
+ },
+ {
+  "word": "Monday",
+  "start": 9.12,
+  "end": 9.56
+ },
+ {
+  "word": "morning",
+  "start": 9.56,
+  "end": 9.97
+ },
+ {
+  "word": "December",
+  "start": 9.97,
+  "end": 10.33
+ },
+ {
+  "word": "twenty",
+  "start": 10.33,
+  "end": 10.63
+ },
+ {
+  "word": "eighth",
+  "start": 10.63,
+  "end": 11.01
+ },
+ {
+  "word": "through",
+  "start": 11.01,
+  "end": 11.28
+ },
+ {
+  "word": "Benapole",
+  "start": 11.28,
+  "end": 11.86
+ },
+ {
+  "word": "from",
+  "start": 11.86,
+  "end": 12.15
+ },
+ {
+  "word": "India",
+  "start": 12.15,
+  "end": 12.56
+ },
+ {
+  "word": "Hasina",
+  "start": 12.74,
+  "end": 13.11
+ },
+ {
+  "word": "fled",
+  "start": 13.11,
+  "end": 13.47
+ },
+ {
+  "word": "there",
+  "start": 13.47,
+  "end": 13.74
+ },
+ {
+  "word": "in",
+  "start": 13.74,
+  "end": 13.96
+ },
+ {
+  "word": "August",
+  "start": 13.96,
+  "end": 14.35
+ },
+ {
+  "word": "twenty",
+  "start": 14.35,
+  "end": 14.58
+ },
+ {
+  "word": "twenty",
+  "start": 14.58,
+  "end": 14.79
+ },
+ {
+  "word": "four",
+  "start": 14.79,
+  "end": 15.2
+ },
+ {
+  "word": "after",
+  "start": 15.2,
+  "end": 15.58
+ },
+ {
+  "word": "an",
+  "start": 15.58,
+  "end": 15.65
+ },
+ {
+  "word": "uprising",
+  "start": 15.65,
+  "end": 16.29
+ },
+ {
+  "word": "ended",
+  "start": 16.29,
+  "end": 16.52
+ },
+ {
+  "word": "her",
+  "start": 16.52,
+  "end": 16.64
+ },
+ {
+  "word": "fifteen",
+  "start": 16.64,
+  "end": 17.26
+ },
+ {
+  "word": "years",
+  "start": 17.26,
+  "end": 17.54
+ },
+ {
+  "word": "in",
+  "start": 17.54,
+  "end": 17.65
+ },
+ {
+  "word": "power",
+  "start": 17.65,
+  "end": 18.01
+ },
+ {
+  "word": "Last",
+  "start": 18.23,
+  "end": 18.5
+ },
+ {
+  "word": "year",
+  "start": 18.5,
+  "end": 18.78
+ },
+ {
+  "word": "a",
+  "start": 18.78,
+  "end": 18.95
+ },
+ {
+  "word": "tribunal",
+  "start": 18.95,
+  "end": 19.48
+ },
+ {
+  "word": "sentenced",
+  "start": 19.48,
+  "end": 19.96
+ },
+ {
+  "word": "her",
+  "start": 19.96,
+  "end": 20.04
+ },
+ {
+  "word": "to",
+  "start": 20.04,
+  "end": 20.13
+ },
+ {
+  "word": "death",
+  "start": 20.13,
+  "end": 20.58
+ },
+ {
+  "word": "in",
+  "start": 20.58,
+  "end": 20.72
+ },
+ {
+  "word": "absentia",
+  "start": 20.72,
+  "end": 21.49
+ },
+ {
+  "word": "over",
+  "start": 21.49,
+  "end": 21.66
+ },
+ {
+  "word": "the",
+  "start": 21.66,
+  "end": 21.72
+ },
+ {
+  "word": "crackdown",
+  "start": 21.72,
+  "end": 22.24
+ },
+ {
+  "word": "on",
+  "start": 22.24,
+  "end": 22.36
+ },
+ {
+  "word": "protesters",
+  "start": 22.36,
+  "end": 23.18
+ },
+ {
+  "word": "She",
+  "start": 23.18,
+  "end": 23.35
+ },
+ {
+  "word": "denies",
+  "start": 23.35,
+  "end": 23.82
+ },
+ {
+  "word": "ordering",
+  "start": 23.82,
+  "end": 24.22
+ },
+ {
+  "word": "it",
+  "start": 24.22,
+  "end": 24.43
+ },
+ {
+  "word": "and",
+  "start": 24.43,
+  "end": 24.62
+ },
+ {
+  "word": "calls",
+  "start": 24.62,
+  "end": 24.89
+ },
+ {
+  "word": "the",
+  "start": 24.89,
+  "end": 24.95
+ },
+ {
+  "word": "verdict",
+  "start": 24.95,
+  "end": 25.31
+ },
+ {
+  "word": "politically",
+  "start": 25.31,
+  "end": 25.82
+ },
+ {
+  "word": "motivated",
+  "start": 25.82,
+  "end": 26.55
+ },
+ {
+  "word": "Her",
+  "start": 26.55,
+  "end": 26.64
+ },
+ {
+  "word": "passport",
+  "start": 26.64,
+  "end": 27.13
+ },
+ {
+  "word": "was",
+  "start": 27.13,
+  "end": 27.27
+ },
+ {
+  "word": "revoked",
+  "start": 27.27,
+  "end": 27.99
+ },
+ {
+  "word": "a",
+  "start": 27.99,
+  "end": 28.02
+ },
+ {
+  "word": "replacement",
+  "start": 28.02,
+  "end": 28.56
+ },
+ {
+  "word": "was",
+  "start": 28.56,
+  "end": 28.69
+ },
+ {
+  "word": "rejected",
+  "start": 28.69,
+  "end": 29.45
+ },
+ {
+  "word": "and",
+  "start": 29.45,
+  "end": 29.79
+ },
+ {
+  "word": "officials",
+  "start": 29.79,
+  "end": 30.17
+ },
+ {
+  "word": "say",
+  "start": 30.17,
+  "end": 30.28
+ },
+ {
+  "word": "no",
+  "start": 30.28,
+  "end": 30.55
+ },
+ {
+  "word": "travel",
+  "start": 30.55,
+  "end": 31.0
+ },
+ {
+  "word": "permit",
+  "start": 31.0,
+  "end": 31.31
+ },
+ {
+  "word": "was",
+  "start": 31.31,
+  "end": 31.45
+ },
+ {
+  "word": "even",
+  "start": 31.45,
+  "end": 31.59
+ },
+ {
+  "word": "applied",
+  "start": 31.59,
+  "end": 32.04
+ },
+ {
+  "word": "for",
+  "start": 32.04,
+  "end": 32.34
+ },
+ {
+  "word": "Dhaka",
+  "start": 32.56,
+  "end": 32.93
+ },
+ {
+  "word": "wants",
+  "start": 32.93,
+  "end": 33.25
+ },
+ {
+  "word": "India",
+  "start": 33.25,
+  "end": 33.64
+ },
+ {
+  "word": "to",
+  "start": 33.64,
+  "end": 33.79
+ },
+ {
+  "word": "extradite",
+  "start": 33.79,
+  "end": 34.41
+ },
+ {
+  "word": "her",
+  "start": 34.41,
+  "end": 34.55
+ },
+ {
+  "word": "as",
+  "start": 34.55,
+  "end": 34.65
+ },
+ {
+  "word": "a",
+  "start": 34.65,
+  "end": 34.69
+ },
+ {
+  "word": "convict",
+  "start": 34.69,
+  "end": 35.48
+ },
+ {
+  "word": "not",
+  "start": 35.48,
+  "end": 35.79
+ },
+ {
+  "word": "let",
+  "start": 35.79,
+  "end": 36.01
+ },
+ {
+  "word": "her",
+  "start": 36.01,
+  "end": 36.12
+ },
+ {
+  "word": "return",
+  "start": 36.12,
+  "end": 36.49
+ },
+ {
+  "word": "freely",
+  "start": 36.49,
+  "end": 36.96
+ },
+ {
+  "word": "So",
+  "start": 37.1,
+  "end": 37.4
+ },
+ {
+  "word": "the",
+  "start": 37.4,
+  "end": 37.5
+ },
+ {
+  "word": "border",
+  "start": 37.5,
+  "end": 37.86
+ },
+ {
+  "word": "is",
+  "start": 37.86,
+  "end": 37.96
+ },
+ {
+  "word": "now",
+  "start": 37.96,
+  "end": 38.21
+ },
+ {
+  "word": "a",
+  "start": 38.21,
+  "end": 38.24
+ },
+ {
+  "word": "wall",
+  "start": 38.24,
+  "end": 38.75
+ },
+ {
+  "word": "of",
+  "start": 38.75,
+  "end": 38.82
+ },
+ {
+  "word": "sandbags",
+  "start": 38.82,
+  "end": 39.53
+ },
+ {
+  "word": "Border",
+  "start": 39.66,
+  "end": 39.95
+ },
+ {
+  "word": "Guard",
+  "start": 39.95,
+  "end": 40.18
+ },
+ {
+  "word": "Bangladesh",
+  "start": 40.18,
+  "end": 40.69
+ },
+ {
+  "word": "says",
+  "start": 40.69,
+  "end": 40.96
+ },
+ {
+  "word": "one",
+  "start": 40.96,
+  "end": 41.24
+ },
+ {
+  "word": "hundred",
+  "start": 41.24,
+  "end": 41.59
+ },
+ {
+  "word": "thirty",
+  "start": 41.59,
+  "end": 42.02
+ },
+ {
+  "word": "five",
+  "start": 42.02,
+  "end": 42.35
+ },
+ {
+  "word": "platoons",
+  "start": 42.35,
+  "end": 42.99
+ },
+ {
+  "word": "are",
+  "start": 42.99,
+  "end": 43.09
+ },
+ {
+  "word": "deployed",
+  "start": 43.09,
+  "end": 43.51
+ },
+ {
+  "word": "across",
+  "start": 43.51,
+  "end": 43.8
+ },
+ {
+  "word": "eleven",
+  "start": 43.8,
+  "end": 44.34
+ },
+ {
+  "word": "districts",
+  "start": 44.34,
+  "end": 44.88
+ },
+ {
+  "word": "with",
+  "start": 44.88,
+  "end": 45.06
+ },
+ {
+  "word": "drones",
+  "start": 45.06,
+  "end": 45.57
+ },
+ {
+  "word": "watching",
+  "start": 45.57,
+  "end": 46.03
+ },
+ {
+  "word": "At",
+  "start": 46.03,
+  "end": 46.35
+ },
+ {
+  "word": "Dhaka",
+  "start": 46.35,
+  "end": 46.53
+ },
+ {
+  "word": "airport",
+  "start": 46.53,
+  "end": 47.19
+ },
+ {
+  "word": "four",
+  "start": 47.19,
+  "end": 47.6
+ },
+ {
+  "word": "prison",
+  "start": 47.6,
+  "end": 48.02
+ },
+ {
+  "word": "vans",
+  "start": 48.02,
+  "end": 48.35
+ },
+ {
+  "word": "can",
+  "start": 48.35,
+  "end": 48.49
+ },
+ {
+  "word": "carry",
+  "start": 48.49,
+  "end": 48.74
+ },
+ {
+  "word": "up",
+  "start": 48.74,
+  "end": 48.83
+ },
+ {
+  "word": "to",
+  "start": 48.83,
+  "end": 48.94
+ },
+ {
+  "word": "three",
+  "start": 48.94,
+  "end": 49.4
+ },
+ {
+  "word": "hundred",
+  "start": 49.4,
+  "end": 49.93
+ },
+ {
+  "word": "detainees",
+  "start": 49.93,
+  "end": 50.8
+ },
+ {
+  "word": "This",
+  "start": 50.8,
+  "end": 50.92
+ },
+ {
+  "word": "follows",
+  "start": 50.92,
+  "end": 51.21
+ },
+ {
+  "word": "clashes",
+  "start": 51.21,
+  "end": 51.72
+ },
+ {
+  "word": "last",
+  "start": 51.72,
+  "end": 52.0
+ },
+ {
+  "word": "week",
+  "start": 52.0,
+  "end": 52.21
+ },
+ {
+  "word": "that",
+  "start": 52.21,
+  "end": 52.37
+ },
+ {
+  "word": "killed",
+  "start": 52.37,
+  "end": 52.66
+ },
+ {
+  "word": "at",
+  "start": 52.66,
+  "end": 52.72
+ },
+ {
+  "word": "least",
+  "start": 52.72,
+  "end": 53.11
+ },
+ {
+  "word": "ten",
+  "start": 53.11,
+  "end": 53.4
+ },
+ {
+  "word": "people",
+  "start": 53.4,
+  "end": 53.83
+ },
+ {
+  "word": "and",
+  "start": 53.83,
+  "end": 54.08
+ },
+ {
+  "word": "injured",
+  "start": 54.08,
+  "end": 54.36
+ },
+ {
+  "word": "nearly",
+  "start": 54.36,
+  "end": 54.61
+ },
+ {
+  "word": "one",
+  "start": 54.61,
+  "end": 54.87
+ },
+ {
+  "word": "hundred",
+  "start": 54.87,
+  "end": 55.54
+ },
+ {
+  "word": "Dates",
+  "start": 55.54,
+  "end": 55.8
+ },
+ {
+  "word": "already",
+  "start": 55.8,
+  "end": 56.03
+ },
+ {
+  "word": "shifted",
+  "start": 56.03,
+  "end": 56.54
+ },
+ {
+  "word": "from",
+  "start": 56.54,
+  "end": 56.84
+ },
+ {
+  "word": "December",
+  "start": 56.84,
+  "end": 57.22
+ },
+ {
+  "word": "twenty",
+  "start": 57.22,
+  "end": 57.48
+ },
+ {
+  "word": "fifth",
+  "start": 57.48,
+  "end": 57.87
+ },
+ {
+  "word": "to",
+  "start": 57.87,
+  "end": 58.09
+ },
+ {
+  "word": "twenty",
+  "start": 58.09,
+  "end": 58.33
+ },
+ {
+  "word": "seventh",
+  "start": 58.33,
+  "end": 58.8
+ },
+ {
+  "word": "to",
+  "start": 58.8,
+  "end": 58.91
+ },
+ {
+  "word": "Monday",
+  "start": 58.91,
+  "end": 59.38
+ },
+ {
+  "word": "If",
+  "start": 59.58,
+  "end": 59.69
+ },
+ {
+  "word": "she",
+  "start": 59.69,
+  "end": 59.87
+ },
+ {
+  "word": "reaches",
+  "start": 59.87,
+  "end": 60.3
+ },
+ {
+  "word": "that",
+  "start": 60.3,
+  "end": 60.5
+ },
+ {
+  "word": "gate",
+  "start": 60.5,
+  "end": 61.13
+ },
+ {
+  "word": "will",
+  "start": 61.13,
+  "end": 61.38
+ },
+ {
+  "word": "Bangladesh",
+  "start": 61.38,
+  "end": 61.92
+ },
+ {
+  "word": "arrest",
+  "start": 61.92,
+  "end": 62.33
+ },
+ {
+  "word": "her",
+  "start": 62.33,
+  "end": 62.61
+ },
+ {
+  "word": "or",
+  "start": 62.61,
+  "end": 62.92
+ },
+ {
+  "word": "force",
+  "start": 63.06,
+  "end": 63.27
+ },
+ {
+  "word": "a",
+  "start": 63.27,
+  "end": 63.32
+ },
+ {
+  "word": "crisis",
+  "start": 63.32,
+  "end": 64.02
+ }
+]
