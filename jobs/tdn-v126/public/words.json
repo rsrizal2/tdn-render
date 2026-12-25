@@ -1,0 +1,947 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "hundred",
+  "start": 0.29,
+  "end": 0.57
+ },
+ {
+  "word": "fifty",
+  "start": 0.57,
+  "end": 0.99
+ },
+ {
+  "word": "kilograms",
+  "start": 0.99,
+  "end": 1.73
+ },
+ {
+  "word": "of",
+  "start": 1.73,
+  "end": 1.8
+ },
+ {
+  "word": "explosives",
+  "start": 1.8,
+  "end": 2.52
+ },
+ {
+  "word": "Finland",
+  "start": 2.52,
+  "end": 2.87
+ },
+ {
+  "word": "says",
+  "start": 2.87,
+  "end": 3.08
+ },
+ {
+  "word": "it",
+  "start": 3.08,
+  "end": 3.21
+ },
+ {
+  "word": "shot",
+  "start": 3.21,
+  "end": 3.51
+ },
+ {
+  "word": "down",
+  "start": 3.51,
+  "end": 3.75
+ },
+ {
+  "word": "a",
+  "start": 3.75,
+  "end": 3.83
+ },
+ {
+  "word": "likely",
+  "start": 3.83,
+  "end": 4.32
+ },
+ {
+  "word": "Russian",
+  "start": 4.32,
+  "end": 4.71
+ },
+ {
+  "word": "missile",
+  "start": 4.71,
+  "end": 5.08
+ },
+ {
+  "word": "and",
+  "start": 5.08,
+  "end": 5.3
+ },
+ {
+  "word": "the",
+  "start": 5.3,
+  "end": 5.39
+ },
+ {
+  "word": "unanswered",
+  "start": 5.39,
+  "end": 5.81
+ },
+ {
+  "word": "question",
+  "start": 5.81,
+  "end": 6.22
+ },
+ {
+  "word": "is",
+  "start": 6.22,
+  "end": 6.36
+ },
+ {
+  "word": "why",
+  "start": 6.36,
+  "end": 6.66
+ },
+ {
+  "word": "it",
+  "start": 6.66,
+  "end": 6.73
+ },
+ {
+  "word": "was",
+  "start": 6.73,
+  "end": 6.92
+ },
+ {
+  "word": "there",
+  "start": 6.92,
+  "end": 7.42
+ },
+ {
+  "word": "President",
+  "start": 7.42,
+  "end": 7.84
+ },
+ {
+  "word": "Alexander",
+  "start": 7.84,
+  "end": 8.31
+ },
+ {
+  "word": "Stubb",
+  "start": 8.31,
+  "end": 8.73
+ },
+ {
+  "word": "said",
+  "start": 8.73,
+  "end": 8.95
+ },
+ {
+  "word": "on",
+  "start": 8.95,
+  "end": 9.15
+ },
+ {
+  "word": "December",
+  "start": 9.15,
+  "end": 9.48
+ },
+ {
+  "word": "twenty",
+  "start": 9.48,
+  "end": 9.7
+ },
+ {
+  "word": "fifth",
+  "start": 9.7,
+  "end": 10.08
+ },
+ {
+  "word": "the",
+  "start": 10.08,
+  "end": 10.25
+ },
+ {
+  "word": "object",
+  "start": 10.25,
+  "end": 10.55
+ },
+ {
+  "word": "was",
+  "start": 10.55,
+  "end": 10.81
+ },
+ {
+  "word": "highly",
+  "start": 10.81,
+  "end": 11.41
+ },
+ {
+  "word": "likely",
+  "start": 11.41,
+  "end": 11.88
+ },
+ {
+  "word": "a",
+  "start": 11.88,
+  "end": 11.98
+ },
+ {
+  "word": "Russian",
+  "start": 11.98,
+  "end": 12.45
+ },
+ {
+  "word": "Kh",
+  "start": 12.45,
+  "end": 12.9
+ },
+ {
+  "word": "one",
+  "start": 12.9,
+  "end": 13.15
+ },
+ {
+  "word": "zero",
+  "start": 13.15,
+  "end": 13.42
+ },
+ {
+  "word": "one",
+  "start": 13.42,
+  "end": 13.67
+ },
+ {
+  "word": "cruise",
+  "start": 13.67,
+  "end": 14.0
+ },
+ {
+  "word": "missile",
+  "start": 14.0,
+  "end": 14.33
+ },
+ {
+  "word": "carrying",
+  "start": 14.33,
+  "end": 14.76
+ },
+ {
+  "word": "explosives",
+  "start": 14.76,
+  "end": 15.57
+ },
+ {
+  "word": "It",
+  "start": 15.57,
+  "end": 15.67
+ },
+ {
+  "word": "crossed",
+  "start": 15.67,
+  "end": 16.0
+ },
+ {
+  "word": "Finland's",
+  "start": 16.0,
+  "end": 16.39
+ },
+ {
+  "word": "eastern",
+  "start": 16.39,
+  "end": 16.83
+ },
+ {
+  "word": "border",
+  "start": 16.83,
+  "end": 17.22
+ },
+ {
+  "word": "at",
+  "start": 17.22,
+  "end": 17.28
+ },
+ {
+  "word": "about",
+  "start": 17.28,
+  "end": 17.67
+ },
+ {
+  "word": "eleven",
+  "start": 17.67,
+  "end": 18.0
+ },
+ {
+  "word": "eighteen",
+  "start": 18.0,
+  "end": 18.52
+ },
+ {
+  "word": "on",
+  "start": 18.52,
+  "end": 18.68
+ },
+ {
+  "word": "December",
+  "start": 18.68,
+  "end": 19.0
+ },
+ {
+  "word": "twenty",
+  "start": 19.0,
+  "end": 19.23
+ },
+ {
+  "word": "third",
+  "start": 19.23,
+  "end": 19.67
+ },
+ {
+  "word": "and",
+  "start": 19.67,
+  "end": 19.82
+ },
+ {
+  "word": "Finnish",
+  "start": 19.82,
+  "end": 20.18
+ },
+ {
+  "word": "F",
+  "start": 20.18,
+  "end": 20.39
+ },
+ {
+  "word": "A",
+  "start": 20.39,
+  "end": 20.43
+ },
+ {
+  "word": "eighteen",
+  "start": 20.43,
+  "end": 20.87
+ },
+ {
+  "word": "Hornets",
+  "start": 20.87,
+  "end": 21.39
+ },
+ {
+  "word": "tracked",
+  "start": 21.39,
+  "end": 21.72
+ },
+ {
+  "word": "it",
+  "start": 21.72,
+  "end": 21.82
+ },
+ {
+  "word": "for",
+  "start": 21.82,
+  "end": 21.97
+ },
+ {
+  "word": "roughly",
+  "start": 21.97,
+  "end": 22.44
+ },
+ {
+  "word": "thirty",
+  "start": 22.44,
+  "end": 22.8
+ },
+ {
+  "word": "five",
+  "start": 22.8,
+  "end": 23.07
+ },
+ {
+  "word": "minutes",
+  "start": 23.07,
+  "end": 23.47
+ },
+ {
+  "word": "They",
+  "start": 23.47,
+  "end": 23.73
+ },
+ {
+  "word": "brought",
+  "start": 23.73,
+  "end": 23.92
+ },
+ {
+  "word": "it",
+  "start": 23.92,
+  "end": 23.99
+ },
+ {
+  "word": "down",
+  "start": 23.99,
+  "end": 24.22
+ },
+ {
+  "word": "over",
+  "start": 24.22,
+  "end": 24.56
+ },
+ {
+  "word": "sparsely",
+  "start": 24.56,
+  "end": 25.11
+ },
+ {
+  "word": "populated",
+  "start": 25.11,
+  "end": 25.61
+ },
+ {
+  "word": "forest",
+  "start": 25.61,
+  "end": 26.06
+ },
+ {
+  "word": "near",
+  "start": 26.06,
+  "end": 26.26
+ },
+ {
+  "word": "Pihtipudas",
+  "start": 26.26,
+  "end": 27.12
+ },
+ {
+  "word": "about",
+  "start": 27.12,
+  "end": 27.43
+ },
+ {
+  "word": "thirty",
+  "start": 27.43,
+  "end": 27.77
+ },
+ {
+  "word": "kilometres",
+  "start": 27.77,
+  "end": 28.29
+ },
+ {
+  "word": "from",
+  "start": 28.29,
+  "end": 28.43
+ },
+ {
+  "word": "the",
+  "start": 28.43,
+  "end": 28.57
+ },
+ {
+  "word": "Haapajarvi",
+  "start": 28.57,
+  "end": 29.25
+ },
+ {
+  "word": "ammunition",
+  "start": 29.25,
+  "end": 29.72
+ },
+ {
+  "word": "depot",
+  "start": 29.72,
+  "end": 30.12
+ },
+ {
+  "word": "Nobody",
+  "start": 30.26,
+  "end": 30.48
+ },
+ {
+  "word": "was",
+  "start": 30.48,
+  "end": 30.61
+ },
+ {
+  "word": "injured",
+  "start": 30.61,
+  "end": 31.13
+ },
+ {
+  "word": "Finnish",
+  "start": 31.13,
+  "end": 31.4
+ },
+ {
+  "word": "officials",
+  "start": 31.4,
+  "end": 31.8
+ },
+ {
+  "word": "say",
+  "start": 31.8,
+  "end": 32.09
+ },
+ {
+  "word": "it",
+  "start": 32.09,
+  "end": 32.17
+ },
+ {
+  "word": "was",
+  "start": 32.17,
+  "end": 32.31
+ },
+ {
+  "word": "the",
+  "start": 32.31,
+  "end": 32.39
+ },
+ {
+  "word": "first",
+  "start": 32.39,
+  "end": 32.91
+ },
+ {
+  "word": "object",
+  "start": 32.91,
+  "end": 33.34
+ },
+ {
+  "word": "Finland",
+  "start": 33.34,
+  "end": 33.65
+ },
+ {
+  "word": "had",
+  "start": 33.65,
+  "end": 33.76
+ },
+ {
+  "word": "shot",
+  "start": 33.76,
+  "end": 34.05
+ },
+ {
+  "word": "down",
+  "start": 34.05,
+  "end": 34.3
+ },
+ {
+  "word": "in",
+  "start": 34.3,
+  "end": 34.38
+ },
+ {
+  "word": "its",
+  "start": 34.38,
+  "end": 34.57
+ },
+ {
+  "word": "own",
+  "start": 34.57,
+  "end": 34.86
+ },
+ {
+  "word": "airspace",
+  "start": 34.86,
+  "end": 35.38
+ },
+ {
+  "word": "since",
+  "start": 35.38,
+  "end": 35.6
+ },
+ {
+  "word": "the",
+  "start": 35.6,
+  "end": 35.67
+ },
+ {
+  "word": "Second",
+  "start": 35.67,
+  "end": 36.09
+ },
+ {
+  "word": "World",
+  "start": 36.09,
+  "end": 36.29
+ },
+ {
+  "word": "War",
+  "start": 36.29,
+  "end": 36.72
+ },
+ {
+  "word": "But",
+  "start": 36.72,
+  "end": 37.0
+ },
+ {
+  "word": "Stubb",
+  "start": 37.0,
+  "end": 37.32
+ },
+ {
+  "word": "was",
+  "start": 37.32,
+  "end": 37.44
+ },
+ {
+  "word": "careful",
+  "start": 37.44,
+  "end": 38.01
+ },
+ {
+  "word": "for",
+  "start": 38.01,
+  "end": 38.11
+ },
+ {
+  "word": "now",
+  "start": 38.11,
+  "end": 38.54
+ },
+ {
+  "word": "there",
+  "start": 38.54,
+  "end": 38.76
+ },
+ {
+  "word": "are",
+  "start": 38.76,
+  "end": 38.84
+ },
+ {
+  "word": "no",
+  "start": 38.84,
+  "end": 39.26
+ },
+ {
+  "word": "grounds",
+  "start": 39.26,
+  "end": 39.64
+ },
+ {
+  "word": "to",
+  "start": 39.64,
+  "end": 39.71
+ },
+ {
+  "word": "call",
+  "start": 39.71,
+  "end": 39.94
+ },
+ {
+  "word": "it",
+  "start": 39.94,
+  "end": 40.01
+ },
+ {
+  "word": "a",
+  "start": 40.01,
+  "end": 40.05
+ },
+ {
+  "word": "deliberate",
+  "start": 40.05,
+  "end": 40.68
+ },
+ {
+  "word": "act",
+  "start": 40.68,
+  "end": 40.94
+ },
+ {
+  "word": "against",
+  "start": 40.94,
+  "end": 41.23
+ },
+ {
+  "word": "Finland",
+  "start": 41.23,
+  "end": 41.71
+ },
+ {
+  "word": "and",
+  "start": 41.71,
+  "end": 41.86
+ },
+ {
+  "word": "the",
+  "start": 41.86,
+  "end": 41.92
+ },
+ {
+  "word": "investigation",
+  "start": 41.92,
+  "end": 42.5
+ },
+ {
+  "word": "continues",
+  "start": 42.5,
+  "end": 43.13
+ },
+ {
+  "word": "Kremlin",
+  "start": 43.13,
+  "end": 43.63
+ },
+ {
+  "word": "spokesman",
+  "start": 43.63,
+  "end": 44.2
+ },
+ {
+  "word": "Dmitry",
+  "start": 44.2,
+  "end": 44.6
+ },
+ {
+  "word": "Peskov",
+  "start": 44.6,
+  "end": 45.15
+ },
+ {
+  "word": "said",
+  "start": 45.15,
+  "end": 45.49
+ },
+ {
+  "word": "it",
+  "start": 45.49,
+  "end": 45.62
+ },
+ {
+  "word": "could",
+  "start": 45.62,
+  "end": 45.94
+ },
+ {
+  "word": "have",
+  "start": 45.94,
+  "end": 46.05
+ },
+ {
+  "word": "come",
+  "start": 46.05,
+  "end": 46.25
+ },
+ {
+  "word": "from",
+  "start": 46.25,
+  "end": 46.4
+ },
+ {
+  "word": "anywhere",
+  "start": 46.51,
+  "end": 47.05
+ },
+ {
+  "word": "NATO",
+  "start": 47.22,
+  "end": 47.48
+ },
+ {
+  "word": "chief",
+  "start": 47.48,
+  "end": 47.74
+ },
+ {
+  "word": "Mark",
+  "start": 47.74,
+  "end": 48.01
+ },
+ {
+  "word": "Rutte",
+  "start": 48.01,
+  "end": 48.43
+ },
+ {
+  "word": "called",
+  "start": 48.43,
+  "end": 48.69
+ },
+ {
+  "word": "it",
+  "start": 48.69,
+  "end": 48.87
+ },
+ {
+  "word": "another",
+  "start": 48.87,
+  "end": 49.32
+ },
+ {
+  "word": "dangerous",
+  "start": 49.32,
+  "end": 50.0
+ },
+ {
+  "word": "incident",
+  "start": 50.0,
+  "end": 50.43
+ },
+ {
+  "word": "from",
+  "start": 50.43,
+  "end": 50.66
+ },
+ {
+  "word": "Russia's",
+  "start": 50.66,
+  "end": 50.99
+ },
+ {
+  "word": "war",
+  "start": 50.99,
+  "end": 51.24
+ },
+ {
+  "word": "on",
+  "start": 51.24,
+  "end": 51.35
+ },
+ {
+  "word": "Ukraine",
+  "start": 51.35,
+  "end": 51.84
+ },
+ {
+  "word": "and",
+  "start": 51.98,
+  "end": 52.08
+ },
+ {
+  "word": "promised",
+  "start": 52.08,
+  "end": 52.46
+ },
+ {
+  "word": "stronger",
+  "start": 52.46,
+  "end": 53.09
+ },
+ {
+  "word": "eastern",
+  "start": 53.09,
+  "end": 53.43
+ },
+ {
+  "word": "defences",
+  "start": 53.43,
+  "end": 54.01
+ },
+ {
+  "word": "Finland",
+  "start": 54.15,
+  "end": 54.56
+ },
+ {
+  "word": "summoned",
+  "start": 54.56,
+  "end": 54.99
+ },
+ {
+  "word": "Russia's",
+  "start": 54.99,
+  "end": 55.34
+ },
+ {
+  "word": "ambassador",
+  "start": 55.34,
+  "end": 56.01
+ },
+ {
+  "word": "and",
+  "start": 56.01,
+  "end": 56.21
+ },
+ {
+  "word": "demanded",
+  "start": 56.21,
+  "end": 56.76
+ },
+ {
+  "word": "an",
+  "start": 56.76,
+  "end": 56.85
+ },
+ {
+  "word": "explanation",
+  "start": 56.85,
+  "end": 57.52
+ },
+ {
+  "word": "So",
+  "start": 57.7,
+  "end": 57.92
+ },
+ {
+  "word": "was",
+  "start": 57.92,
+  "end": 58.26
+ },
+ {
+  "word": "this",
+  "start": 58.26,
+  "end": 58.4
+ },
+ {
+  "word": "a",
+  "start": 58.4,
+  "end": 58.64
+ },
+ {
+  "word": "stray",
+  "start": 58.64,
+  "end": 59.02
+ },
+ {
+  "word": "missile",
+  "start": 59.02,
+  "end": 59.62
+ },
+ {
+  "word": "a",
+  "start": 59.62,
+  "end": 59.65
+ },
+ {
+  "word": "warning",
+  "start": 59.65,
+  "end": 60.22
+ },
+ {
+  "word": "or",
+  "start": 60.22,
+  "end": 60.41
+ },
+ {
+  "word": "something",
+  "start": 60.57,
+  "end": 60.9
+ },
+ {
+  "word": "Finland",
+  "start": 60.9,
+  "end": 61.33
+ },
+ {
+  "word": "still",
+  "start": 61.33,
+  "end": 61.76
+ },
+ {
+  "word": "cannot",
+  "start": 61.76,
+  "end": 62.17
+ },
+ {
+  "word": "prove",
+  "start": 62.17,
+  "end": 62.73
+ }
+]
