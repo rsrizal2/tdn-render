@@ -44,7 +44,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 );
 
 const Strip: React.FC<{ text: string; bg: string; fg: string; frame: string }> = ({ text, bg, fg, frame }) => (
-  <CanvasPlane p={[0, 0, 0]} s={[12.6, 1.35]} px={[1280, 140]} frame={frame} draw={(c, W, H) => {
+  <CanvasPlane p={[0, 0, 0]} s={[9.2, 1.1]} px={[1280, 140]} frame={frame} draw={(c, W, H) => {
     c.fillStyle = bg; c.fillRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
     let fs = 92; c.font = `900 ${fs}px Inter, Arial`;
     const tw = c.measureText(text).width; if (tw > W - 56) { fs = Math.floor(fs * (W - 56) / tw); c.font = `900 ${fs}px Inter, Arial`; }
