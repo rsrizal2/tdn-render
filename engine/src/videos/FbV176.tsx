@@ -60,9 +60,10 @@ const Rain = ({t=0,n=40}:{t?:number;n?:number}) => (<group>
 // Mountain highway hero: slope, road, mud/rock spill, river below, rain. Sober, no victims.
 const Mountain = ({t=0,mud=1}:{t?:number;mud?:number}) => (<group>
   <Box p={[0,-0.06,-2]} s={[38,0.12,26]} color="#33413a" line={0} />
-  <Box p={[-7.5,2.6,-13]} s={[13,7,3]} color="#2e4638" line={1} rot={[0,0,0.5]} />
-  <Box p={[8,2.4,-13.5]} s={[12,6.5,3]} color="#24382e" line={1} rot={[0,0,-0.45]} />
-  <Box p={[0,3.4,-14]} s={[11,6,2.5]} color="#1e2e28" line={1} rot={[0,0,0.12]} />
+  {/* backdrop slabs kept low/far (peaks ~y7.2 max, z<=-13) so they never cover the hook board at y10.45/z-10.2 */}
+  <Box p={[-7.5,1.7,-13]} s={[12,6,3]} color="#2e4638" line={1} rot={[0,0,0.5]} />
+  <Box p={[8,1.5,-13.5]} s={[11,5.5,3]} color="#24382e" line={1} rot={[0,0,-0.45]} />
+  <Box p={[0,2.2,-14]} s={[11,5,2.5]} color="#1e2e28" line={1} rot={[0,0,0.12]} />
   {[-8,-5.5,5.5,8.5].map((x,i)=>(<group key={x}><Cyl p={[x,1.4,-6.5]} rt={0.18} h={2.8} color="#3a2c1e" line={1}/><Ball p={[x,3.4,-6.5]} r={1.25} color={i%2?"#2e5a3e":"#35684a"}/></group>))}
   <Box p={[0,0.28,-3.4]} s={[24,0.28,3.4]} color="#2c2f36" line={1} />
   {Array.from({length:9},(_,i)=><Box key={i} p={[-10+i*2.5,0.45,-3.4]} s={[1.3,0.06,0.24]} color="#e8d98a" line={0}/>)}
