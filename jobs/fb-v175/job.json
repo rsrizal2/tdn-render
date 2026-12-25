@@ -6,7 +6,7 @@
  "job": "fb-v175",
  "output": "fb-175-kane-61-goals-worlds-best-2026.mp4",
  "render": {
-  "concurrency": 2,
+  "concurrency": 1,
   "crf": 13,
   "deliver": {
    "crf": 17,
@@ -33,6 +33,6 @@
   ],
   "scale": 1
  },
- "video": "FB REEL #175 - #1 Kane 61 Goals World's Best for 2026 (HQ-30, 25 Dec 2026)",
+ "video": "FB REEL #175 - #1 Kane 61 Goals World's Best for 2026 (HQ-30, 25 Dec 2026) retry conc1 after render failure 51702303155",
  "width": 720
 }
