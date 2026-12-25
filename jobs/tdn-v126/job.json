@@ -1,0 +1,36 @@
+{
+ "composition": "TdnV126",
+ "durationInFrames": 1900,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v126",
+ "output": "tdn-126-450-kg-finland-shot-down-likely-russian-missile.mp4",
+ "render": {
+  "concurrency": 2,
+  "crf": 13,
+  "deliver": {
+   "crf": 17,
+   "height": 1920,
+   "preset": "medium",
+   "width": 1080
+  },
+  "gl": "swangle",
+  "jpegQuality": 100,
+  "scale": 2,
+  "x264Preset": "slow"
+ },
+ "stills": {
+  "frames": [
+   15,
+   300,
+   750,
+   1050,
+   1400,
+   1650,
+   1850
+  ],
+  "scale": 1
+ },
+ "video": "TDN #126 \u2014 450 KG Finland shot down likely Russian Kh-101 missile (26 Dec 2026) HQ-30 scale2",
+ "width": 720
+}
