@@ -89,9 +89,8 @@ const Gift = ({ t, x = 0, z = -4.6 }: { t: number; x?: number; z?: number }) => 
 // Arena crowd rows (colored heads) + light rig.
 const Crowd = () => (<>
   {Array.from({ length: 3 }, (_, r) => Array.from({ length: 16 }, (_, i) => (
-    <Ball key={`${r}-${i}`} p={[-8.2 + i * 1.1, 7.6 + r * 1.05, -11.5 - r * 0.8]} r={0.42} color={["#f59e0b", "#38bdf8", "#f472b6", "#a3e635", "#f8fafc", "#fb7185"][(i + r * 2) % 6]} />
+    <Ball key={`${r}-${i}`} p={[-8.2 + i * 1.1, 6.9 + r * 0.95, -12.5 - r * 0.8]} r={0.42} color={["#f59e0b", "#38bdf8", "#f472b6", "#a3e635", "#f8fafc", "#fb7185"][(i + r * 2) % 6]} />
   )))}
-  {[-6, -3, 0, 3, 6].map((x, i) => <Ball key={i} p={[x, 11.6, -9]} r={0.32} color="#fef9c3" />)}
 </>);
 const Cast = ({ t, f, mode }: { t: number; f: number; mode: string }) => (<>
   <Lights warm="#ffe9c4" />
@@ -100,8 +99,8 @@ const Cast = ({ t, f, mode }: { t: number; f: number; mode: string }) => (<>
   <Cyl p={[0, 0.1, -5.4]} rt={1.7} rb={1.7} h={0.06} color="#f8fafc" line={0} />
   <Crowd /><Hoop /><Tree x={-6.6} z={-8.6} s={1.05} /><Tree x={7.4} z={-9.6} s={0.85} />
   {mode === "gift" ? <Gift t={t} /> : <BigBall t={t} x={mode === "face" ? 0 : -0.4} />}
-  <Person p={[-2.9, 0, -4.3]} h={4.7} look={dad} f={f} pose={{ mood: "grin", arms: "point", lookX: 0.7 }} />
-  <Person p={[2.9, 0, -4.3]} h={4.15} look={son} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.7 }} />
+  <Person p={[-2.9, 0, -4.3]} h={5.6} look={dad} f={f} pose={{ mood: "grin", arms: "point", lookX: 0.7 }} />
+  <Person p={[2.9, 0, -4.3]} h={4.9} look={son} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.7 }} />
   <Person p={[-5.4, 0, -6.2]} h={3.6} look={fan1} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.5 }} />
   <Person p={[5.6, 0, -6.4]} h={3.6} look={fan2} f={f} pose={{ mood: "shock", arms: "point", lookX: -0.5 }} />
 </>);
@@ -109,7 +108,7 @@ const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: numbe
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.back(1.7)));
   return k > 0.02 && t < until ? <group position={[0, 12.8, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} frame={frame} lines={lines} /></group> : null;
 };
-const K = (a: number, b: number, x0 = 0, x1 = 0): Key[] => [{ t: a, pos: [x0, 4.8, 13.8], look: [0, 4.8, -6], fov: 60 }, { t: b, pos: [x1, 4.5, 12.2], look: [0, 4.8, -6], fov: 58 }];
+const K = (a: number, b: number, x0 = 0, x1 = 0): Key[] => [{ t: a, pos: [x0, 5.4, 12.6], look: [0, 5.2, -6], fov: 60 }, { t: b, pos: [x1, 5.1, 11.2], look: [0, 5.2, -6], fov: 58 }];
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 7.2)} /><Cast t={t} f={f} mode="face" />
   <B t={t} at={0} until={3.35} frame="#fbbf24" lines={[{ t: "21st CHRISTMAS", s: 112, c: "#fde047" }, { t: "LEBRON vs HIS OWN SON?", s: 72, c: "#ffffff" }]} />
   <B t={t} at={3.45} until={7.1} frame="#38bdf8" lines={[{ t: "NOBODY HAS", s: 96, c: "#ffffff" }, { t: "PLAYED MORE", s: 96, c: "#7dd3fc" }]} />
