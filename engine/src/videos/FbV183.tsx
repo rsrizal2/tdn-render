@@ -112,7 +112,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Bball p={[1.6, 1.0 + Math.abs(Math.sin(t * 5)) * 1.1, -3.8]} r={0.9} spin={t * 4} />
     <Glow p={[0, 5.2, -6.4]} r={4.8} color="#8ae8ff" o={0.28} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#0c1622" frame="#8ae8ff" lines={[{ t: "FIRST MEETING", s: 104, c: "#f5f7fa" }, { t: "SINCE THE FINALS", s: 84, c: "#8ae8ff" }]} />
-    {bK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 1.15]} text="NEW YORK TIES IT LATE" bg="#2a1408" fg="#ffd36a" size={58} frame="#ff9a3a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.7, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 1.15]} text="NEW YORK TIES IT LATE" bg="#2a1408" fg="#ffd36a" size={140} frame="#ff9a3a" /></group> : null}
   </>);
 };
 /* S3 10.28-17.30 PAYOFF middle: 18 in fourth, four-point play 1:03, Towns 6th foul */
@@ -130,8 +130,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Bball p={[bx, by, -5.6]} r={1.0} spin={t * 3.5} />
     <Glow p={[0, 5.4, -6.4]} r={5.2} color="#ffd36a" o={0.32} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{ t: "18 IN THE FOURTH", s: 104, c: "#ffd36a" }, { t: "SPURS 93 - KNICKS 91", s: 80, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="FOUR-POINT PLAY - 1:03 LEFT" bg="#2a0e14" fg="#ffd36a" size={54} frame="#ff5a4a" /></group> : null}
-    {foulK > 0.02 ? <group position={[0, 8.25, -9.8]} scale={[foulK, foulK, 1]}><Sign p={[0, 0, 0]} s={[11.8, 1.05]} text="TOWNS FOULS OUT - SIXTH FOUL" bg="#101828" fg="#8ae8ff" size={50} frame="#8ae8ff" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.7, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="FOUR-POINT PLAY - 1:03 LEFT" bg="#2a0e14" fg="#ffd36a" size={135} frame="#ff5a4a" /></group> : null}
+    {foulK > 0.02 ? <group position={[-0.8, 8.25, -7.2]} scale={[foulK, foulK, 1]}><Sign p={[0, 0, 0]} s={[11.8, 1.05]} text="TOWNS FOULS OUT - SIXTH FOUL" bg="#101828" fg="#8ae8ff" size={130} frame="#8ae8ff" /></group> : null}
   </>);
 };
 /* S4 17.30-22.85 thirteen rebounds, 27-6 best record */
@@ -148,7 +148,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Bball p={[0, 7.6 + jump, -5.2]} r={1.05} spin={t * 2.5} />
     <Glow p={[0, 5.4, -6.4]} r={5} color="#38d9a9" o={0.28} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#0c1c16" frame="#38d9a9" lines={[{ t: "13 REBOUNDS", s: 118, c: "#f5f7fa" }, { t: "AND COUNTING", s: 76, c: "#38d9a9" }]} />
-    {bK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="27-6 - BEST RECORD IN THE NBA" bg="#140f08" fg="#ffd36a" size={54} frame="#ffd36a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.7, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="27-6 - BEST RECORD IN THE NBA" bg="#140f08" fg="#ffd36a" size={135} frame="#ffd36a" /></group> : null}
   </>);
 };
 /* S5 22.85-28.47 fifth player ever, multiple 40-point Christmas games + TDN */
@@ -164,7 +164,7 @@ const S5 = ({ t, f }: Ctx) => {
     <CanvasPlane p={[-1.4, 7.4, -6.0]} s={[2.6, 2.6]} px={[220, 220]} draw={(c, W, H) => { c.fillStyle = "#ffd36a"; c.font = "900 190px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("5", W / 2, H / 2 + 6); }} />
     <Glow p={[0, 5.4, -6.4]} r={5.2} color="#ffd36a" o={0.32} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{ t: "FIFTH PLAYER EVER", s: 100, c: "#ffd36a" }, { t: "MULTIPLE 40-PT CHRISTMAS GAMES", s: 62, c: "#f5f7fa" }]} />
-    {brandK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 9.7, -7.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group> : null}
   </>);
 };
 const CUTS = [0, 6.26, 10.28, 17.3, 22.85, 28.47];
