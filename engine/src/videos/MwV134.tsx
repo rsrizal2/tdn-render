@@ -105,7 +105,7 @@ const Vault: React.FC<{ t: number; p?: V3; s?: number; burn?: number }> = ({ t, 
     <Box p={[0, 0.35, 0]} s={[7.6, 0.7, 3.4]} color="#0a2e2e" line={2} />
     <Cyl p={[0, 4.1, -0.4]} rt={3.1} rb={3.1} h={1.1} color="#0e3a3a" line={3} rot={[Math.PI / 2, 0, 0]} />
     <Cyl p={[0, 4.1, 0.35]} rt={2.45} rb={2.45} h={0.55} color="#101418" line={3} rot={[Math.PI / 2, 0, 0]} />
-    <Cyl p={[0, 4.1, 0.72]} rt={0.9} rb={0.9} h={0.4} color="#25d0c4" line={2} rot={[Math.PI / 2, 0, t * 0.5]} />
+    <Cyl p={[0, 4.1, 0.72]} rt={0.9} rb={0.9} h={0.4} color="#25d0c4" line={2} rot={[Math.PI / 2, 0, Math.sin(t * 0.9) * 0.35]} />
     {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
       const a = (i / 8) * Math.PI * 2 + t * 0.2;
       return <Ball key={i} p={[Math.cos(a) * 1.7, 4.1 + Math.sin(a) * 1.7, 0.7]} r={0.22} color="#ffd36a" ink={0.03} />;
@@ -172,7 +172,7 @@ const K1: Key[] = [{ t: 0, pos: [0, 4.6, 16.3], look: [0, 4.8, -6], fov: 60 }, {
 const S1 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.05, 0.1], [2.7, 0.08], [5.48, 0.08], [8.27, 0.07]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#062626" />
   <Vault t={t} p={[-1.2, 0, -6.4]} s={1.02} burn={clamp((t - 4.9) / 1.2)} />
-  <Bull p={[-5.8, 0, -3.6]} t={t} pose="point" s={0.85} />
+  <Bull p={[-4.9, 0, -3.6]} t={t} pose="point" s={0.85} />
   <Glow p={[0, 5, -6.8]} r={5} color="#ff7a1a" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#062626" frame="#ff7a1a" lines={[{ t: "DESTROY $25 BILLION", s: 124, c: "#ffd36a" }, { t: "OF XRP?", s: 100, c: "#f5f7fa" }]} />
   {t > 5.3 ? <Sign p={[0, 9.6, -9.8]} s={[12.4, 1.1]} text="30.8B XRP · ESCROWBURN PROPOSAL" bg="#101828" fg="#8affc1" size={58} frame="#25d0c4" /> : null}
@@ -183,7 +183,7 @@ const K2: Key[] = [{ t: 10, pos: [1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 60 }
 const S2 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[10.83, 0.1], [14.04, 0.08], [15.62, 0.08]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#0a2233" />
   <Validators t={t} />
-  <Bull p={[5.7, 0, -3.8]} t={t} pose="thumb" s={0.85} />
+  <Bull p={[4.9, 0, -3.8]} t={t} pose="thumb" s={0.85} />
   <Glow p={[0, 5, -6.8]} r={5} color="#25d0c4" o={0.28} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0a2233" frame="#2fd46a" lines={[{ t: "NEEDS OVER 80%", s: 124, c: "#8affc1" }, { t: "VALIDATORS · 2 WEEKS", s: 80, c: "#f5f7fa" }]} />
   {t > 13.9 ? <Sign p={[0, 9.6, -9.8]} s={[12.2, 1.1]} text="FORMAL VOTING NOT STARTED" bg="#2a0f14" fg="#ff9a8a" size={62} frame="#e5233a" /> : null}
@@ -194,7 +194,7 @@ const K3: Key[] = [{ t: 16.92, pos: [-1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 
 const S3 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K3} impacts={[[17.2, 0.09], [18.98, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#241a08" />
   <Calendar t={t} />
-  <Bull p={[-5.8, 0, -3.8]} t={t} pose="point" s={0.85} />
+  <Bull p={[-4.9, 0, -3.8]} t={t} pose="point" s={0.85} />
   <Glow p={[0, 5, -6.8]} r={5} color="#ffd36a" o={0.26} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#241a08" frame="#ffd36a" lines={[{ t: "1 BILLION UNLOCK", s: 122, c: "#ffd36a" }, { t: "ELIGIBLE JANUARY 1", s: 84, c: "#f5f7fa" }]} />
   {t > 19.9 ? <Sign p={[0, 9.6, -9.8]} s={[12.4, 1.1]} text="BEFORE THIS COULD ACTIVATE" bg="#101828" fg="#8ae8ff" size={60} frame="#38b6d9" /> : null}
@@ -204,7 +204,7 @@ const K4: Key[] = [{ t: 21.03, pos: [1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 6
 const S4 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K4} impacts={[[22.33, 0.09]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#160f2e" />
   <Robot t={t} />
-  <Bull p={[6.0, 0, -3.8]} t={t} pose="shrug" s={0.82} />
+  <Bull p={[5.0, 0, -3.8]} t={t} pose="shrug" s={0.82} />
   <Glow p={[0, 5, -6.8]} r={5} color="#627eea" o={0.28} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#160f2e" frame="#8ae8ff" lines={[{ t: "CODE WRITTEN BY AI", s: 116, c: "#8ae8ff" }, { t: "NO PROTOCOL ENGINEER REVIEW", s: 62, c: "#f5f7fa" }]} />
 </>);
@@ -214,10 +214,10 @@ const S5 = ({ t }: Ctx) => {
   const nK = seg(t, 25.75, 26.25, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[24.4, 0.09], [25.95, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#160f08" />
-    <Vault t={t} p={[2.8, 0, -7]} s={0.88} burn={0.8} />
-    <Bull p={[-6.2, 0, -3.6]} t={t} pose="shrug" s={0.72} />
+    <Vault t={t} p={[3.2, 0, -7.4]} s={0.8} burn={0.3} />
+    <Bull p={[-5.0, 0, -3.6]} t={t} pose="shrug" s={0.72} />
     <Board p={[0, 12.55, -10.2]} w={13.6} bg="#160f08" frame="#ffd36a" lines={[{ t: "BURN IT?", s: 132, c: "#ffd36a" }, { t: "OR RELEASE IT?", s: 96, c: "#f5f7fa" }]} />
-    {nK > 0.02 ? <group position={[1.4, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
+    {nK > 0.02 ? <group position={[0.8, 8.15, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
   </>);
 };
 const CUTS = [0, 10, 16.92, 21.03, 24.35, 28.74];
