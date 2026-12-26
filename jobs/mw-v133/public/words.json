@@ -1,0 +1,467 @@
+[
+ {
+  "word": "Eighty-seven",
+  "start": 0.06,
+  "end": 0.6
+ },
+ {
+  "word": "point",
+  "start": 0.6,
+  "end": 0.83
+ },
+ {
+  "word": "five",
+  "start": 0.83,
+  "end": 1.12
+ },
+ {
+  "word": "million",
+  "start": 1.12,
+  "end": 1.6
+ },
+ {
+  "word": "dollars",
+  "start": 1.6,
+  "end": 2.04
+ },
+ {
+  "word": "Analysts",
+  "start": 2.17,
+  "end": 2.53
+ },
+ {
+  "word": "traced",
+  "start": 2.53,
+  "end": 2.83
+ },
+ {
+  "word": "that",
+  "start": 2.83,
+  "end": 3.11
+ },
+ {
+  "word": "much",
+  "start": 3.11,
+  "end": 3.39
+ },
+ {
+  "word": "leaving",
+  "start": 3.39,
+  "end": 3.61
+ },
+ {
+  "word": "Coinbase",
+  "start": 3.61,
+  "end": 4.05
+ },
+ {
+  "word": "on",
+  "start": 4.05,
+  "end": 4.16
+ },
+ {
+  "word": "Christmas",
+  "start": 4.16,
+  "end": 4.51
+ },
+ {
+  "word": "morning",
+  "start": 4.51,
+  "end": 4.91
+ },
+ {
+  "word": "across",
+  "start": 4.91,
+  "end": 5.27
+ },
+ {
+  "word": "forty-four",
+  "start": 5.27,
+  "end": 5.88
+ },
+ {
+  "word": "wallets",
+  "start": 5.88,
+  "end": 6.24
+ },
+ {
+  "word": "in",
+  "start": 6.24,
+  "end": 6.52
+ },
+ {
+  "word": "under",
+  "start": 6.52,
+  "end": 6.75
+ },
+ {
+  "word": "an",
+  "start": 6.75,
+  "end": 6.93
+ },
+ {
+  "word": "hour",
+  "start": 6.93,
+  "end": 7.35
+ },
+ {
+  "word": "Over",
+  "start": 7.35,
+  "end": 7.58
+ },
+ {
+  "word": "eighty-one",
+  "start": 7.58,
+  "end": 8.08
+ },
+ {
+  "word": "million",
+  "start": 8.08,
+  "end": 8.58
+ },
+ {
+  "word": "U",
+  "start": 8.58,
+  "end": 8.75
+ },
+ {
+  "word": "S",
+  "start": 8.75,
+  "end": 8.86
+ },
+ {
+  "word": "D",
+  "start": 8.86,
+  "end": 9.01
+ },
+ {
+  "word": "C",
+  "start": 9.01,
+  "end": 9.39
+ },
+ {
+  "word": "plus",
+  "start": 9.39,
+  "end": 9.67
+ },
+ {
+  "word": "one",
+  "start": 9.67,
+  "end": 9.92
+ },
+ {
+  "word": "hundred",
+  "start": 9.92,
+  "end": 10.13
+ },
+ {
+  "word": "fifteen",
+  "start": 10.13,
+  "end": 10.62
+ },
+ {
+  "word": "point",
+  "start": 10.62,
+  "end": 10.92
+ },
+ {
+  "word": "five",
+  "start": 10.92,
+  "end": 11.22
+ },
+ {
+  "word": "wrapped",
+  "start": 11.22,
+  "end": 11.55
+ },
+ {
+  "word": "Bitcoin",
+  "start": 11.55,
+  "end": 12.17
+ },
+ {
+  "word": "swapped",
+  "start": 12.17,
+  "end": 12.49
+ },
+ {
+  "word": "into",
+  "start": 12.49,
+  "end": 12.72
+ },
+ {
+  "word": "roughly",
+  "start": 12.72,
+  "end": 13.07
+ },
+ {
+  "word": "forty-three",
+  "start": 13.07,
+  "end": 13.68
+ },
+ {
+  "word": "thousand",
+  "start": 13.68,
+  "end": 14.29
+ },
+ {
+  "word": "Ethereum",
+  "start": 14.29,
+  "end": 14.45
+ },
+ {
+  "word": "and",
+  "start": 14.45,
+  "end": 14.98
+ },
+ {
+  "word": "eighteen",
+  "start": 14.98,
+  "end": 15.35
+ },
+ {
+  "word": "point",
+  "start": 15.35,
+  "end": 15.55
+ },
+ {
+  "word": "seven",
+  "start": 15.55,
+  "end": 15.91
+ },
+ {
+  "word": "million",
+  "start": 15.91,
+  "end": 16.38
+ },
+ {
+  "word": "DAI",
+  "start": 16.38,
+  "end": 16.71
+ },
+ {
+  "word": "Coinbase",
+  "start": 16.86,
+  "end": 17.25
+ },
+ {
+  "word": "says",
+  "start": 17.25,
+  "end": 17.45
+ },
+ {
+  "word": "a",
+  "start": 17.45,
+  "end": 17.57
+ },
+ {
+  "word": "deposit",
+  "start": 17.57,
+  "end": 18.05
+ },
+ {
+  "word": "bug",
+  "start": 18.05,
+  "end": 18.33
+ },
+ {
+  "word": "took",
+  "start": 18.33,
+  "end": 18.54
+ },
+ {
+  "word": "corporate",
+  "start": 18.54,
+  "end": 18.89
+ },
+ {
+  "word": "cash",
+  "start": 18.89,
+  "end": 19.43
+ },
+ {
+  "word": "now",
+  "start": 19.43,
+  "end": 19.57
+ },
+ {
+  "word": "patched",
+  "start": 19.57,
+  "end": 20.14
+ },
+ {
+  "word": "no",
+  "start": 20.14,
+  "end": 20.29
+ },
+ {
+  "word": "customer",
+  "start": 20.29,
+  "end": 20.62
+ },
+ {
+  "word": "funds",
+  "start": 20.62,
+  "end": 20.9
+ },
+ {
+  "word": "touched",
+  "start": 20.9,
+  "end": 21.32
+ },
+ {
+  "word": "But",
+  "start": 21.32,
+  "end": 21.64
+ },
+ {
+  "word": "Coinbase",
+  "start": 21.64,
+  "end": 22.05
+ },
+ {
+  "word": "has",
+  "start": 22.05,
+  "end": 22.18
+ },
+ {
+  "word": "not",
+  "start": 22.18,
+  "end": 22.54
+ },
+ {
+  "word": "confirmed",
+  "start": 22.54,
+  "end": 23.05
+ },
+ {
+  "word": "that",
+  "start": 23.05,
+  "end": 23.32
+ },
+ {
+  "word": "eighty-seven",
+  "start": 23.32,
+  "end": 23.79
+ },
+ {
+  "word": "point",
+  "start": 23.79,
+  "end": 24.01
+ },
+ {
+  "word": "five",
+  "start": 24.01,
+  "end": 24.23
+ },
+ {
+  "word": "million",
+  "start": 24.23,
+  "end": 24.54
+ },
+ {
+  "word": "figure",
+  "start": 24.54,
+  "end": 24.9
+ },
+ {
+  "word": "Only",
+  "start": 25.05,
+  "end": 25.18
+ },
+ {
+  "word": "about",
+  "start": 25.18,
+  "end": 25.43
+ },
+ {
+  "word": "six",
+  "start": 25.43,
+  "end": 25.72
+ },
+ {
+  "word": "hundred",
+  "start": 25.72,
+  "end": 25.95
+ },
+ {
+  "word": "thousand",
+  "start": 25.95,
+  "end": 26.46
+ },
+ {
+  "word": "was",
+  "start": 26.46,
+  "end": 26.71
+ },
+ {
+  "word": "reportedly",
+  "start": 26.71,
+  "end": 27.1
+ },
+ {
+  "word": "frozen",
+  "start": 27.1,
+  "end": 27.45
+ },
+ {
+  "word": "at",
+  "start": 27.45,
+  "end": 27.53
+ },
+ {
+  "word": "Bybit",
+  "start": 27.53,
+  "end": 28.06
+ },
+ {
+  "word": "predating",
+  "start": 28.06,
+  "end": 28.55
+ },
+ {
+  "word": "Christmas",
+  "start": 28.55,
+  "end": 29.02
+ },
+ {
+  "word": "Small",
+  "start": 29.16,
+  "end": 29.41
+ },
+ {
+  "word": "bug",
+  "start": 29.41,
+  "end": 29.82
+ },
+ {
+  "word": "or",
+  "start": 29.82,
+  "end": 30.21
+ },
+ {
+  "word": "huge",
+  "start": 30.21,
+  "end": 30.51
+ },
+ {
+  "word": "hole",
+  "start": 30.51,
+  "end": 30.81
+ },
+ {
+  "word": "Not",
+  "start": 30.88,
+  "end": 31.22
+ },
+ {
+  "word": "financial",
+  "start": 31.22,
+  "end": 31.62
+ },
+ {
+  "word": "advice",
+  "start": 31.62,
+  "end": 32.07
+ }
+]
