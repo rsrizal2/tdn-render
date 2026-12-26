@@ -1,462 +1,467 @@
 [
  {
-  "word": "Taiwan's",
+  "word": "Forty",
   "start": 0.0,
-  "end": 0.43
+  "end": 0.36
  },
  {
-  "word": "stock",
-  "start": 0.43,
-  "end": 0.75
- },
- {
-  "word": "market",
-  "start": 0.75,
-  "end": 1.1
- },
- {
-  "word": "just",
-  "start": 1.1,
-  "end": 1.32
- },
- {
-  "word": "had",
-  "start": 1.32,
-  "end": 1.46
- },
- {
-  "word": "the",
-  "start": 1.46,
-  "end": 1.53
- },
- {
-  "word": "best",
-  "start": 1.53,
-  "end": 1.95
- },
- {
-  "word": "day",
-  "start": 1.95,
-  "end": 2.22
- },
- {
-  "word": "in",
-  "start": 2.22,
-  "end": 2.32
- },
- {
-  "word": "its",
-  "start": 2.32,
-  "end": 2.46
- },
- {
-  "word": "history",
-  "start": 2.46,
-  "end": 3.06
- },
- {
-  "word": "It",
-  "start": 3.22,
-  "end": 3.31
- },
- {
-  "word": "lasted",
-  "start": 3.31,
-  "end": 3.66
- },
- {
-  "word": "one",
-  "start": 3.66,
-  "end": 3.95
- },
- {
-  "word": "day",
-  "start": 3.95,
-  "end": 4.3
- },
- {
-  "word": "On",
-  "start": 4.51,
-  "end": 4.63
- },
- {
-  "word": "Tuesday",
-  "start": 4.63,
-  "end": 5.2
- },
- {
-  "word": "the",
-  "start": 5.2,
-  "end": 5.37
- },
- {
-  "word": "Taiex",
-  "start": 5.37,
-  "end": 5.89
- },
- {
-  "word": "rocketed",
-  "start": 5.89,
-  "end": 6.37
- },
- {
-  "word": "three",
-  "start": 6.37,
-  "end": 6.64
- },
- {
-  "word": "thousand",
-  "start": 6.64,
-  "end": 7.12
- },
- {
-  "word": "three",
-  "start": 7.12,
-  "end": 7.38
- },
- {
-  "word": "hundred",
-  "start": 7.38,
-  "end": 7.66
- },
- {
-  "word": "ten",
-  "start": 7.66,
-  "end": 7.9
- },
- {
-  "word": "points",
-  "start": 7.9,
-  "end": 8.48
- },
- {
-  "word": "up",
-  "start": 8.48,
-  "end": 8.63
- },
- {
-  "word": "nine",
-  "start": 8.63,
-  "end": 8.98
- },
- {
-  "word": "percent",
-  "start": 8.98,
-  "end": 9.61
- },
- {
-  "word": "the",
-  "start": 9.61,
-  "end": 9.7
- },
- {
-  "word": "biggest",
-  "start": 9.7,
-  "end": 10.06
- },
- {
-  "word": "one-day",
-  "start": 10.06,
-  "end": 10.46
- },
- {
-  "word": "gain",
-  "start": 10.46,
-  "end": 10.75
- },
- {
-  "word": "ever",
-  "start": 10.75,
-  "end": 11.06
- },
- {
-  "word": "recorded",
-  "start": 11.06,
-  "end": 11.63
- },
- {
-  "word": "One",
-  "start": 11.86,
-  "end": 12.02
- },
- {
-  "word": "company",
-  "start": 12.02,
-  "end": 12.38
- },
- {
-  "word": "did",
-  "start": 12.38,
-  "end": 12.52
- },
- {
-  "word": "the",
-  "start": 12.52,
-  "end": 12.58
- },
- {
-  "word": "lifting",
-  "start": 12.58,
-  "end": 13.13
- },
- {
-  "word": "TSMC",
-  "start": 13.13,
-  "end": 14.2
- },
- {
-  "word": "forty",
-  "start": 14.2,
-  "end": 14.49
- },
- {
-  "word": "percent",
-  "start": 14.49,
-  "end": 14.83
- },
- {
-  "word": "of",
-  "start": 14.83,
-  "end": 14.9
- },
- {
-  "word": "the",
-  "start": 14.9,
-  "end": 14.96
- },
- {
-  "word": "whole",
-  "start": 14.96,
-  "end": 15.18
- },
- {
-  "word": "market",
-  "start": 15.18,
-  "end": 15.59
- },
- {
-  "word": "pinned",
-  "start": 15.59,
-  "end": 15.89
- },
- {
-  "word": "at",
-  "start": 15.89,
-  "end": 15.97
- },
- {
-  "word": "its",
-  "start": 15.97,
-  "end": 16.17
- },
- {
-  "word": "ten",
-  "start": 16.17,
-  "end": 16.39
- },
- {
-  "word": "percent",
-  "start": 16.39,
-  "end": 16.77
- },
- {
-  "word": "daily",
-  "start": 16.77,
-  "end": 17.06
- },
- {
-  "word": "limit",
-  "start": 17.06,
-  "end": 17.59
- },
- {
-  "word": "Seoul",
-  "start": 17.59,
-  "end": 17.91
- },
- {
-  "word": "partied",
-  "start": 17.91,
-  "end": 18.24
- },
- {
-  "word": "too",
-  "start": 18.24,
-  "end": 18.7
- },
- {
-  "word": "the",
-  "start": 18.7,
-  "end": 18.79
- },
- {
-  "word": "Kospi",
-  "start": 18.79,
-  "end": 19.23
- },
- {
-  "word": "jumped",
-  "start": 19.23,
-  "end": 19.51
- },
- {
-  "word": "six",
-  "start": 19.51,
-  "end": 19.78
- },
- {
-  "word": "percent",
-  "start": 19.78,
-  "end": 20.34
- },
- {
-  "word": "back",
-  "start": 20.34,
-  "end": 20.64
- },
- {
-  "word": "above",
-  "start": 20.64,
-  "end": 20.86
- },
- {
-  "word": "five",
-  "start": 20.86,
-  "end": 21.16
- },
- {
-  "word": "thousand",
-  "start": 21.16,
-  "end": 21.65
- },
- {
-  "word": "Then",
-  "start": 21.65,
-  "end": 22.0
- },
- {
-  "word": "came",
-  "start": 22.0,
-  "end": 22.27
- },
- {
-  "word": "Wednesday",
-  "start": 22.27,
-  "end": 22.8
- },
- {
-  "word": "down",
-  "start": 22.94,
-  "end": 23.18
- },
- {
-  "word": "three",
-  "start": 23.18,
-  "end": 23.48
- },
- {
-  "word": "thousand",
-  "start": 23.48,
-  "end": 23.94
- },
- {
-  "word": "four",
-  "start": 23.94,
-  "end": 24.22
- },
- {
-  "word": "hundred",
-  "start": 24.22,
-  "end": 24.46
- },
- {
-  "word": "forty",
-  "start": 24.46,
-  "end": 24.77
- },
- {
-  "word": "points",
-  "start": 24.77,
-  "end": 25.13
- },
- {
-  "word": "in",
-  "start": 25.13,
-  "end": 25.22
- },
- {
-  "word": "one",
-  "start": 25.22,
-  "end": 25.48
- },
- {
-  "word": "morning",
-  "start": 25.48,
-  "end": 25.95
- },
- {
-  "word": "The",
-  "start": 26.07,
-  "end": 26.14
- },
- {
-  "word": "record",
-  "start": 26.14,
-  "end": 26.68
- },
- {
-  "word": "erased",
-  "start": 26.68,
-  "end": 27.13
- },
- {
-  "word": "in",
-  "start": 27.13,
-  "end": 27.27
+  "word": "eight",
+  "start": 0.36,
+  "end": 0.51
  },
  {
   "word": "hours",
-  "start": 27.27,
-  "end": 27.84
+  "start": 0.51,
+  "end": 0.8
  },
  {
-  "word": "The",
-  "start": 28.01,
-  "end": 28.1
+  "word": "of",
+  "start": 0.8,
+  "end": 0.89
  },
  {
-  "word": "Daily",
-  "start": 28.1,
-  "end": 28.42
+  "word": "peace",
+  "start": 0.89,
+  "end": 1.26
  },
  {
-  "word": "Toon",
-  "start": 28.42,
-  "end": 28.68
+  "word": "Then",
+  "start": 1.41,
+  "end": 1.89
  },
  {
-  "word": "News",
-  "start": 28.68,
-  "end": 29.24
+  "word": "about",
+  "start": 1.89,
+  "end": 2.34
+ },
+ {
+  "word": "an",
+  "start": 2.34,
+  "end": 2.48
+ },
+ {
+  "word": "hour",
+  "start": 2.48,
+  "end": 2.88
+ },
+ {
+  "word": "after",
+  "start": 2.88,
+  "end": 3.18
  },
  {
   "word": "the",
-  "start": 29.24,
-  "end": 29.32
+  "start": 3.18,
+  "end": 3.26
  },
  {
-  "word": "world",
-  "start": 29.32,
-  "end": 29.83
+  "word": "Christmas",
+  "start": 3.26,
+  "end": 3.63
+ },
+ {
+  "word": "truce",
+  "start": 3.63,
+  "end": 3.93
+ },
+ {
+  "word": "ended",
+  "start": 3.93,
+  "end": 4.49
+ },
+ {
+  "word": "Russia",
+  "start": 4.49,
+  "end": 4.85
+ },
+ {
+  "word": "struck",
+  "start": 4.85,
+  "end": 5.24
+ },
+ {
+  "word": "Kyiv",
+  "start": 5.24,
+  "end": 5.59
+ },
+ {
+  "word": "again",
+  "start": 5.59,
+  "end": 6.11
+ },
+ {
+  "word": "Ukraine",
+  "start": 6.31,
+  "end": 6.7
+ },
+ {
+  "word": "says",
+  "start": 6.7,
+  "end": 7.06
+ },
+ {
+  "word": "eleven",
+  "start": 7.06,
+  "end": 7.57
+ },
+ {
+  "word": "ballistic",
+  "start": 7.57,
+  "end": 7.93
+ },
+ {
+  "word": "missiles",
+  "start": 7.93,
+  "end": 8.34
+ },
+ {
+  "word": "and",
+  "start": 8.34,
+  "end": 8.48
+ },
+ {
+  "word": "seventy",
+  "start": 8.48,
+  "end": 9.0
+ },
+ {
+  "word": "three",
+  "start": 9.0,
+  "end": 9.24
+ },
+ {
+  "word": "drones",
+  "start": 9.24,
+  "end": 9.63
+ },
+ {
+  "word": "came",
+  "start": 9.63,
+  "end": 9.84
+ },
+ {
+  "word": "overnight",
+  "start": 9.84,
+  "end": 10.28
+ },
+ {
+  "word": "hitting",
+  "start": 10.28,
+  "end": 10.62
+ },
+ {
+  "word": "power",
+  "start": 10.62,
+  "end": 11.24
+ },
+ {
+  "word": "heating",
+  "start": 11.24,
+  "end": 11.79
+ },
+ {
+  "word": "and",
+  "start": 11.79,
+  "end": 12.08
+ },
+ {
+  "word": "a",
+  "start": 12.08,
+  "end": 12.14
+ },
+ {
+  "word": "water",
+  "start": 12.14,
+  "end": 12.54
+ },
+ {
+  "word": "pumping",
+  "start": 12.54,
+  "end": 12.85
+ },
+ {
+  "word": "station",
+  "start": 12.85,
+  "end": 13.27
+ },
+ {
+  "word": "One",
+  "start": 13.44,
+  "end": 13.71
+ },
+ {
+  "word": "person",
+  "start": 13.71,
+  "end": 14.02
+ },
+ {
+  "word": "was",
+  "start": 14.02,
+  "end": 14.12
+ },
+ {
+  "word": "killed",
+  "start": 14.12,
+  "end": 14.45
  },
  {
   "word": "in",
-  "start": 29.83,
-  "end": 29.98
+  "start": 14.45,
+  "end": 14.54
  },
  {
-  "word": "toons",
-  "start": 29.98,
-  "end": 30.51
+  "word": "Kyiv",
+  "start": 14.54,
+  "end": 14.9
+ },
+ {
+  "word": "and",
+  "start": 14.9,
+  "end": 15.11
+ },
+ {
+  "word": "thirteen",
+  "start": 15.11,
+  "end": 15.83
+ },
+ {
+  "word": "were",
+  "start": 15.83,
+  "end": 15.94
+ },
+ {
+  "word": "hospitalized",
+  "start": 15.94,
+  "end": 16.6
+ },
+ {
+  "word": "officials",
+  "start": 16.6,
+  "end": 16.98
+ },
+ {
+  "word": "said",
+  "start": 16.98,
+  "end": 17.42
+ },
+ {
+  "word": "Water",
+  "start": 17.42,
+  "end": 17.71
+ },
+ {
+  "word": "was",
+  "start": 17.71,
+  "end": 17.87
+ },
+ {
+  "word": "cut",
+  "start": 17.87,
+  "end": 18.16
+ },
+ {
+  "word": "across",
+  "start": 18.16,
+  "end": 18.46
+ },
+ {
+  "word": "much",
+  "start": 18.46,
+  "end": 18.85
+ },
+ {
+  "word": "of",
+  "start": 18.85,
+  "end": 18.92
+ },
+ {
+  "word": "the",
+  "start": 18.92,
+  "end": 18.98
+ },
+ {
+  "word": "capital",
+  "start": 18.98,
+  "end": 19.44
+ },
+ {
+  "word": "and",
+  "start": 19.44,
+  "end": 19.73
+ },
+ {
+  "word": "about",
+  "start": 19.73,
+  "end": 19.92
+ },
+ {
+  "word": "three",
+  "start": 19.92,
+  "end": 20.26
+ },
+ {
+  "word": "thousand",
+  "start": 20.26,
+  "end": 20.79
+ },
+ {
+  "word": "apartment",
+  "start": 20.79,
+  "end": 21.17
+ },
+ {
+  "word": "buildings",
+  "start": 21.17,
+  "end": 21.53
+ },
+ {
+  "word": "were",
+  "start": 21.53,
+  "end": 21.61
+ },
+ {
+  "word": "left",
+  "start": 21.61,
+  "end": 21.84
+ },
+ {
+  "word": "without",
+  "start": 21.84,
+  "end": 22.14
+ },
+ {
+  "word": "heating",
+  "start": 22.14,
+  "end": 22.6
+ },
+ {
+  "word": "near",
+  "start": 22.6,
+  "end": 22.79
+ },
+ {
+  "word": "freezing",
+  "start": 22.79,
+  "end": 23.42
+ },
+ {
+  "word": "Russia",
+  "start": 23.62,
+  "end": 23.92
+ },
+ {
+  "word": "said",
+  "start": 23.92,
+  "end": 24.15
+ },
+ {
+  "word": "it",
+  "start": 24.15,
+  "end": 24.28
+ },
+ {
+  "word": "hit",
+  "start": 24.28,
+  "end": 24.53
+ },
+ {
+  "word": "a",
+  "start": 24.53,
+  "end": 24.71
+ },
+ {
+  "word": "heat",
+  "start": 24.71,
+  "end": 25.05
+ },
+ {
+  "word": "and",
+  "start": 25.05,
+  "end": 25.18
+ },
+ {
+  "word": "power",
+  "start": 25.18,
+  "end": 25.5
+ },
+ {
+  "word": "plant",
+  "start": 25.5,
+  "end": 25.82
+ },
+ {
+  "word": "supplying",
+  "start": 25.82,
+  "end": 26.25
+ },
+ {
+  "word": "Ukraine's",
+  "start": 26.25,
+  "end": 26.63
+ },
+ {
+  "word": "military",
+  "start": 26.63,
+  "end": 27.19
+ },
+ {
+  "word": "Now",
+  "start": 27.35,
+  "end": 27.78
+ },
+ {
+  "word": "Kyiv",
+  "start": 27.78,
+  "end": 28.2
+ },
+ {
+  "word": "warns",
+  "start": 28.2,
+  "end": 28.57
+ },
+ {
+  "word": "more",
+  "start": 28.57,
+  "end": 28.97
+ },
+ {
+  "word": "strikes",
+  "start": 28.97,
+  "end": 29.37
+ },
+ {
+  "word": "may",
+  "start": 29.37,
+  "end": 29.54
+ },
+ {
+  "word": "come",
+  "start": 29.54,
+  "end": 29.84
+ },
+ {
+  "word": "before",
+  "start": 29.84,
+  "end": 30.12
+ },
+ {
+  "word": "the",
+  "start": 30.12,
+  "end": 30.2
+ },
+ {
+  "word": "New",
+  "start": 30.2,
+  "end": 30.38
+ },
+ {
+  "word": "Year",
+  "start": 30.38,
+  "end": 30.57
+ },
+ {
+  "word": "truce",
+  "start": 30.57,
+  "end": 31.06
  }
 ]
