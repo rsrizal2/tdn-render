@@ -1,0 +1,477 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "point",
+  "start": 0.24,
+  "end": 0.51
+ },
+ {
+  "word": "one",
+  "start": 0.51,
+  "end": 0.67
+ },
+ {
+  "word": "five",
+  "start": 0.67,
+  "end": 0.95
+ },
+ {
+  "word": "trillion",
+  "start": 0.95,
+  "end": 1.55
+ },
+ {
+  "word": "dollars",
+  "start": 1.55,
+  "end": 1.99
+ },
+ {
+  "word": "Anthropic",
+  "start": 2.12,
+  "end": 2.57
+ },
+ {
+  "word": "closed",
+  "start": 2.57,
+  "end": 2.87
+ },
+ {
+  "word": "Christmas",
+  "start": 2.87,
+  "end": 3.18
+ },
+ {
+  "word": "Eve",
+  "start": 3.18,
+  "end": 3.46
+ },
+ {
+  "word": "at",
+  "start": 3.46,
+  "end": 3.53
+ },
+ {
+  "word": "a",
+  "start": 3.53,
+  "end": 3.59
+ },
+ {
+  "word": "record",
+  "start": 3.59,
+  "end": 3.94
+ },
+ {
+  "word": "one",
+  "start": 3.94,
+  "end": 4.15
+ },
+ {
+  "word": "hundred",
+  "start": 4.15,
+  "end": 4.37
+ },
+ {
+  "word": "fifty-seven",
+  "start": 4.37,
+  "end": 4.91
+ },
+ {
+  "word": "dollars",
+  "start": 4.91,
+  "end": 5.28
+ },
+ {
+  "word": "five",
+  "start": 5.28,
+  "end": 5.51
+ },
+ {
+  "word": "cents",
+  "start": 5.51,
+  "end": 5.99
+ },
+ {
+  "word": "up",
+  "start": 5.99,
+  "end": 6.17
+ },
+ {
+  "word": "two",
+  "start": 6.17,
+  "end": 6.42
+ },
+ {
+  "word": "point",
+  "start": 6.42,
+  "end": 6.67
+ },
+ {
+  "word": "seven",
+  "start": 6.67,
+  "end": 6.99
+ },
+ {
+  "word": "one",
+  "start": 6.99,
+  "end": 7.17
+ },
+ {
+  "word": "percent",
+  "start": 7.17,
+  "end": 7.69
+ },
+ {
+  "word": "after",
+  "start": 7.69,
+  "end": 7.91
+ },
+ {
+  "word": "Wednesday's",
+  "start": 7.91,
+  "end": 8.37
+ },
+ {
+  "word": "ten",
+  "start": 8.37,
+  "end": 8.71
+ },
+ {
+  "word": "point",
+  "start": 8.71,
+  "end": 8.94
+ },
+ {
+  "word": "nine",
+  "start": 8.94,
+  "end": 9.24
+ },
+ {
+  "word": "two",
+  "start": 9.24,
+  "end": 9.49
+ },
+ {
+  "word": "percent",
+  "start": 9.49,
+  "end": 9.84
+ },
+ {
+  "word": "jump",
+  "start": 9.84,
+  "end": 10.2
+ },
+ {
+  "word": "That",
+  "start": 10.2,
+  "end": 10.35
+ },
+ {
+  "word": "is",
+  "start": 10.35,
+  "end": 10.51
+ },
+ {
+  "word": "eighty-nine",
+  "start": 10.63,
+  "end": 11.25
+ },
+ {
+  "word": "percent",
+  "start": 11.25,
+  "end": 11.73
+ },
+ {
+  "word": "above",
+  "start": 11.73,
+  "end": 11.96
+ },
+ {
+  "word": "its",
+  "start": 11.96,
+  "end": 12.1
+ },
+ {
+  "word": "eighty-three",
+  "start": 12.1,
+  "end": 12.73
+ },
+ {
+  "word": "dollar",
+  "start": 12.73,
+  "end": 13.02
+ },
+ {
+  "word": "November",
+  "start": 13.02,
+  "end": 13.54
+ },
+ {
+  "word": "I",
+  "start": 13.54,
+  "end": 13.66
+ },
+ {
+  "word": "P",
+  "start": 13.66,
+  "end": 13.86
+ },
+ {
+  "word": "O",
+  "start": 13.86,
+  "end": 13.97
+ },
+ {
+  "word": "price",
+  "start": 13.97,
+  "end": 14.32
+ },
+ {
+  "word": "and",
+  "start": 14.32,
+  "end": 14.55
+ },
+ {
+  "word": "more",
+  "start": 14.55,
+  "end": 14.68
+ },
+ {
+  "word": "than",
+  "start": 14.68,
+  "end": 14.95
+ },
+ {
+  "word": "double",
+  "start": 14.95,
+  "end": 15.37
+ },
+ {
+  "word": "its",
+  "start": 15.37,
+  "end": 15.64
+ },
+ {
+  "word": "seventy-three",
+  "start": 15.64,
+  "end": 16.31
+ },
+ {
+  "word": "eighty-five",
+  "start": 16.31,
+  "end": 16.81
+ },
+ {
+  "word": "November",
+  "start": 16.81,
+  "end": 17.17
+ },
+ {
+  "word": "low",
+  "start": 17.17,
+  "end": 17.54
+ },
+ {
+  "word": "Revenue",
+  "start": 17.69,
+  "end": 18.0
+ },
+ {
+  "word": "hit",
+  "start": 18.0,
+  "end": 18.17
+ },
+ {
+  "word": "thirty-three",
+  "start": 18.17,
+  "end": 18.78
+ },
+ {
+  "word": "point",
+  "start": 18.78,
+  "end": 19.05
+ },
+ {
+  "word": "two",
+  "start": 19.05,
+  "end": 19.28
+ },
+ {
+  "word": "billion",
+  "start": 19.28,
+  "end": 19.84
+ },
+ {
+  "word": "in",
+  "start": 19.84,
+  "end": 19.99
+ },
+ {
+  "word": "nine",
+  "start": 19.99,
+  "end": 20.26
+ },
+ {
+  "word": "months",
+  "start": 20.26,
+  "end": 20.76
+ },
+ {
+  "word": "yet",
+  "start": 20.76,
+  "end": 20.99
+ },
+ {
+  "word": "the",
+  "start": 20.99,
+  "end": 21.07
+ },
+ {
+  "word": "third",
+  "start": 21.07,
+  "end": 21.35
+ },
+ {
+  "word": "quarter",
+  "start": 21.35,
+  "end": 21.68
+ },
+ {
+  "word": "lost",
+  "start": 21.68,
+  "end": 22.02
+ },
+ {
+  "word": "five",
+  "start": 22.02,
+  "end": 22.38
+ },
+ {
+  "word": "hundred",
+  "start": 22.38,
+  "end": 22.67
+ },
+ {
+  "word": "sixty-seven",
+  "start": 22.67,
+  "end": 23.28
+ },
+ {
+  "word": "million",
+  "start": 23.28,
+  "end": 23.83
+ },
+ {
+  "word": "operating",
+  "start": 23.83,
+  "end": 24.45
+ },
+ {
+  "word": "Volume",
+  "start": 24.45,
+  "end": 24.75
+ },
+ {
+  "word": "was",
+  "start": 24.75,
+  "end": 24.94
+ },
+ {
+  "word": "fifty-four",
+  "start": 24.94,
+  "end": 25.58
+ },
+ {
+  "word": "percent",
+  "start": 25.58,
+  "end": 25.92
+ },
+ {
+  "word": "below",
+  "start": 25.92,
+  "end": 26.21
+ },
+ {
+  "word": "average",
+  "start": 26.21,
+  "end": 26.61
+ },
+ {
+  "word": "And",
+  "start": 26.73,
+  "end": 27.08
+ },
+ {
+  "word": "January",
+  "start": 27.08,
+  "end": 27.49
+ },
+ {
+  "word": "fifth",
+  "start": 27.49,
+  "end": 27.86
+ },
+ {
+  "word": "three",
+  "start": 27.86,
+  "end": 28.2
+ },
+ {
+  "word": "hundred",
+  "start": 28.2,
+  "end": 28.46
+ },
+ {
+  "word": "three",
+  "start": 28.46,
+  "end": 28.66
+ },
+ {
+  "word": "million",
+  "start": 28.66,
+  "end": 29.19
+ },
+ {
+  "word": "shares",
+  "start": 29.19,
+  "end": 29.56
+ },
+ {
+  "word": "unlock",
+  "start": 29.56,
+  "end": 30.09
+ },
+ {
+  "word": "Record",
+  "start": 30.09,
+  "end": 30.56
+ },
+ {
+  "word": "or",
+  "start": 30.56,
+  "end": 30.85
+ },
+ {
+  "word": "thin-air",
+  "start": 31.0,
+  "end": 31.49
+ },
+ {
+  "word": "Not",
+  "start": 31.64,
+  "end": 32.0
+ },
+ {
+  "word": "financial",
+  "start": 32.0,
+  "end": 32.45
+ },
+ {
+  "word": "advice",
+  "start": 32.45,
+  "end": 32.9
+ }
+]
