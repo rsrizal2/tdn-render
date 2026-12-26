@@ -222,14 +222,14 @@ const S6 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K6} impacts={[[50.2, 0.1], [51.7, 0.12], [53.7, 0.12], [56.5, 0.09]]} /><Lights warm="#cfe8ff" /><Sky t={t} />
     {[-4.6, -2.3, 0, 2.3, 4.6].map((x, i) => (
-      <group key={i} position={[x, -0.55, -5.4 - (i % 2) * 0.9]} rotation={[0, (i - 2) * 0.14, 0]}>
+      <group key={i} position={[x, 0.55, -5.4 - (i % 2) * 0.9]} rotation={[0, (i - 2) * 0.14, 0]}>
         <Cyl p={[0, 0.75, 0]} rt={0.16} rb={0.52} h={2.7} color={i === 2 ? "#c8a21d" : "#5a6a7a"} line={2} rot={[Math.PI / 2.25, 0, 0]} />
         <Box p={[-0.75, 0.45, -0.9]} s={[1.5, 0.12, 0.75]} color={i === 2 ? "#ffd36a" : "#3a4a5a"} line={1} rot={[0, 0, 0.18]} />
         <Box p={[0.75, 0.45, -0.9]} s={[1.5, 0.12, 0.75]} color={i === 2 ? "#ffd36a" : "#3a4a5a"} line={1} rot={[0, 0, -0.18]} />
         <Box p={[0, 0.1, 0.7]} s={[0.7, 0.35, 0.7]} color="#23232c" line={1} />
       </group>
     ))}
-    <Drone p={[0, 4.6, -6.4]} s={1.35} t={t} dead />
+    <Drone p={[0, 5.0, -6.4]} s={1.55} t={t} dead />
     <Person p={[-5.4, -1.15, -3.3]} h={3.9} look={opB} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.4 }} />
     <Person p={[5.4, -1.15, -3.3]} h={3.9} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160a10" frame="#ffd36a" lines={[{ t: "2,000 GROUNDED", s: 128, c: "#ffd36a" }, { t: "ZELENSKYY SAYS · INTERCEPTORS", s: 64, c: "#f5f7fa" }]} />
