@@ -1,0 +1,967 @@
+[
+ {
+  "word": "About",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "one",
+  "start": 0.27,
+  "end": 0.53
+ },
+ {
+  "word": "point",
+  "start": 0.53,
+  "end": 0.82
+ },
+ {
+  "word": "two",
+  "start": 0.82,
+  "end": 1.12
+ },
+ {
+  "word": "billion",
+  "start": 1.12,
+  "end": 1.57
+ },
+ {
+  "word": "dollars",
+  "start": 1.57,
+  "end": 1.99
+ },
+ {
+  "word": "in",
+  "start": 1.99,
+  "end": 2.12
+ },
+ {
+  "word": "seven",
+  "start": 2.12,
+  "end": 2.52
+ },
+ {
+  "word": "days",
+  "start": 2.52,
+  "end": 2.89
+ },
+ {
+  "word": "Avengers",
+  "start": 3.05,
+  "end": 3.46
+ },
+ {
+  "word": "Doomsday",
+  "start": 3.46,
+  "end": 4.04
+ },
+ {
+  "word": "is",
+  "start": 4.04,
+  "end": 4.32
+ },
+ {
+  "word": "not",
+  "start": 4.32,
+  "end": 4.53
+ },
+ {
+  "word": "just",
+  "start": 4.53,
+  "end": 4.69
+ },
+ {
+  "word": "a",
+  "start": 4.69,
+  "end": 4.74
+ },
+ {
+  "word": "hit",
+  "start": 4.74,
+  "end": 5.08
+ },
+ {
+  "word": "it",
+  "start": 5.08,
+  "end": 5.26
+ },
+ {
+  "word": "is",
+  "start": 5.26,
+  "end": 5.37
+ },
+ {
+  "word": "a",
+  "start": 5.37,
+  "end": 5.46
+ },
+ {
+  "word": "box",
+  "start": 5.46,
+  "end": 5.95
+ },
+ {
+  "word": "office",
+  "start": 5.95,
+  "end": 6.28
+ },
+ {
+  "word": "stampede",
+  "start": 6.28,
+  "end": 7.05
+ },
+ {
+  "word": "and",
+  "start": 7.05,
+  "end": 7.27
+ },
+ {
+  "word": "Christmas",
+  "start": 7.27,
+  "end": 7.68
+ },
+ {
+  "word": "Eve",
+  "start": 7.68,
+  "end": 7.85
+ },
+ {
+  "word": "proved",
+  "start": 7.85,
+  "end": 8.26
+ },
+ {
+  "word": "it",
+  "start": 8.26,
+  "end": 8.55
+ },
+ {
+  "word": "Variety",
+  "start": 8.55,
+  "end": 9.0
+ },
+ {
+  "word": "estimates",
+  "start": 9.0,
+  "end": 9.42
+ },
+ {
+  "word": "the",
+  "start": 9.42,
+  "end": 9.5
+ },
+ {
+  "word": "film",
+  "start": 9.5,
+  "end": 9.75
+ },
+ {
+  "word": "took",
+  "start": 9.75,
+  "end": 10.05
+ },
+ {
+  "word": "twenty",
+  "start": 10.05,
+  "end": 10.42
+ },
+ {
+  "word": "four",
+  "start": 10.42,
+  "end": 10.67
+ },
+ {
+  "word": "point",
+  "start": 10.67,
+  "end": 10.95
+ },
+ {
+  "word": "two",
+  "start": 10.95,
+  "end": 11.18
+ },
+ {
+  "word": "million",
+  "start": 11.18,
+  "end": 11.73
+ },
+ {
+  "word": "dollars",
+  "start": 11.73,
+  "end": 12.13
+ },
+ {
+  "word": "on",
+  "start": 12.13,
+  "end": 12.23
+ },
+ {
+  "word": "Christmas",
+  "start": 12.23,
+  "end": 12.58
+ },
+ {
+  "word": "Eve",
+  "start": 12.58,
+  "end": 12.84
+ },
+ {
+  "word": "from",
+  "start": 12.98,
+  "end": 13.13
+ },
+ {
+  "word": "four",
+  "start": 13.13,
+  "end": 13.46
+ },
+ {
+  "word": "thousand",
+  "start": 13.46,
+  "end": 13.87
+ },
+ {
+  "word": "twenty",
+  "start": 13.87,
+  "end": 14.34
+ },
+ {
+  "word": "North",
+  "start": 14.34,
+  "end": 14.58
+ },
+ {
+  "word": "American",
+  "start": 14.58,
+  "end": 14.96
+ },
+ {
+  "word": "theaters",
+  "start": 14.96,
+  "end": 15.38
+ },
+ {
+  "word": "Deadline",
+  "start": 15.54,
+  "end": 16.03
+ },
+ {
+  "word": "puts",
+  "start": 16.03,
+  "end": 16.22
+ },
+ {
+  "word": "that",
+  "start": 16.22,
+  "end": 16.39
+ },
+ {
+  "word": "same",
+  "start": 16.39,
+  "end": 16.69
+ },
+ {
+  "word": "night",
+  "start": 16.69,
+  "end": 16.96
+ },
+ {
+  "word": "slightly",
+  "start": 16.96,
+  "end": 17.48
+ },
+ {
+  "word": "higher",
+  "start": 17.48,
+  "end": 17.81
+ },
+ {
+  "word": "at",
+  "start": 17.81,
+  "end": 17.93
+ },
+ {
+  "word": "an",
+  "start": 17.93,
+  "end": 18.1
+ },
+ {
+  "word": "estimated",
+  "start": 18.1,
+  "end": 18.57
+ },
+ {
+  "word": "twenty",
+  "start": 18.57,
+  "end": 18.94
+ },
+ {
+  "word": "four",
+  "start": 18.94,
+  "end": 19.15
+ },
+ {
+  "word": "point",
+  "start": 19.15,
+  "end": 19.4
+ },
+ {
+  "word": "seven",
+  "start": 19.4,
+  "end": 19.83
+ },
+ {
+  "word": "million",
+  "start": 19.83,
+  "end": 20.22
+ },
+ {
+  "word": "Either",
+  "start": 20.39,
+  "end": 20.61
+ },
+ {
+  "word": "way",
+  "start": 20.61,
+  "end": 20.89
+ },
+ {
+  "word": "it",
+  "start": 20.89,
+  "end": 20.97
+ },
+ {
+  "word": "is",
+  "start": 20.97,
+  "end": 21.24
+ },
+ {
+  "word": "the",
+  "start": 21.24,
+  "end": 21.33
+ },
+ {
+  "word": "second",
+  "start": 21.33,
+  "end": 21.98
+ },
+ {
+  "word": "biggest",
+  "start": 21.98,
+  "end": 22.35
+ },
+ {
+  "word": "Christmas",
+  "start": 22.35,
+  "end": 22.77
+ },
+ {
+  "word": "Eve",
+  "start": 22.77,
+  "end": 22.95
+ },
+ {
+  "word": "gross",
+  "start": 22.95,
+  "end": 23.32
+ },
+ {
+  "word": "ever",
+  "start": 23.45,
+  "end": 23.92
+ },
+ {
+  "word": "behind",
+  "start": 23.92,
+  "end": 24.27
+ },
+ {
+  "word": "only",
+  "start": 24.27,
+  "end": 24.65
+ },
+ {
+  "word": "Star",
+  "start": 24.65,
+  "end": 25.03
+ },
+ {
+  "word": "Wars",
+  "start": 25.03,
+  "end": 25.34
+ },
+ {
+  "word": "The",
+  "start": 25.34,
+  "end": 25.49
+ },
+ {
+  "word": "Force",
+  "start": 25.49,
+  "end": 25.77
+ },
+ {
+  "word": "Awakens",
+  "start": 25.77,
+  "end": 26.3
+ },
+ {
+  "word": "in",
+  "start": 26.3,
+  "end": 26.47
+ },
+ {
+  "word": "twenty",
+  "start": 26.47,
+  "end": 26.72
+ },
+ {
+  "word": "fifteen",
+  "start": 26.72,
+  "end": 27.25
+ },
+ {
+  "word": "After",
+  "start": 27.43,
+  "end": 27.7
+ },
+ {
+  "word": "seven",
+  "start": 27.7,
+  "end": 28.13
+ },
+ {
+  "word": "days",
+  "start": 28.13,
+  "end": 28.55
+ },
+ {
+  "word": "the",
+  "start": 28.55,
+  "end": 28.82
+ },
+ {
+  "word": "estimated",
+  "start": 28.82,
+  "end": 29.3
+ },
+ {
+  "word": "domestic",
+  "start": 29.3,
+  "end": 29.84
+ },
+ {
+  "word": "total",
+  "start": 29.84,
+  "end": 30.15
+ },
+ {
+  "word": "is",
+  "start": 30.15,
+  "end": 30.24
+ },
+ {
+  "word": "about",
+  "start": 30.24,
+  "end": 30.49
+ },
+ {
+  "word": "five",
+  "start": 30.49,
+  "end": 30.98
+ },
+ {
+  "word": "hundred",
+  "start": 30.98,
+  "end": 31.29
+ },
+ {
+  "word": "nineteen",
+  "start": 31.29,
+  "end": 32.04
+ },
+ {
+  "word": "million",
+  "start": 32.04,
+  "end": 32.48
+ },
+ {
+  "word": "dollars",
+  "start": 32.48,
+  "end": 33.0
+ },
+ {
+  "word": "with",
+  "start": 33.0,
+  "end": 33.17
+ },
+ {
+  "word": "roughly",
+  "start": 33.17,
+  "end": 33.43
+ },
+ {
+  "word": "one",
+  "start": 33.43,
+  "end": 33.79
+ },
+ {
+  "word": "point",
+  "start": 33.79,
+  "end": 34.06
+ },
+ {
+  "word": "two",
+  "start": 34.06,
+  "end": 34.36
+ },
+ {
+  "word": "billion",
+  "start": 34.36,
+  "end": 34.86
+ },
+ {
+  "word": "worldwide",
+  "start": 34.86,
+  "end": 35.64
+ },
+ {
+  "word": "That",
+  "start": 35.64,
+  "end": 35.79
+ },
+ {
+  "word": "means",
+  "start": 35.79,
+  "end": 36.02
+ },
+ {
+  "word": "Doomsday",
+  "start": 36.02,
+  "end": 36.49
+ },
+ {
+  "word": "crossed",
+  "start": 36.49,
+  "end": 36.83
+ },
+ {
+  "word": "five",
+  "start": 36.83,
+  "end": 37.28
+ },
+ {
+  "word": "hundred",
+  "start": 37.28,
+  "end": 37.59
+ },
+ {
+  "word": "million",
+  "start": 37.59,
+  "end": 38.09
+ },
+ {
+  "word": "in",
+  "start": 38.09,
+  "end": 38.2
+ },
+ {
+  "word": "North",
+  "start": 38.2,
+  "end": 38.42
+ },
+ {
+  "word": "America",
+  "start": 38.42,
+  "end": 38.81
+ },
+ {
+  "word": "in",
+  "start": 38.81,
+  "end": 39.01
+ },
+ {
+  "word": "just",
+  "start": 39.01,
+  "end": 39.36
+ },
+ {
+  "word": "seven",
+  "start": 39.36,
+  "end": 39.9
+ },
+ {
+  "word": "days",
+  "start": 39.9,
+  "end": 40.41
+ },
+ {
+  "word": "tying",
+  "start": 40.41,
+  "end": 40.71
+ },
+ {
+  "word": "the",
+  "start": 40.71,
+  "end": 40.77
+ },
+ {
+  "word": "seven",
+  "start": 40.77,
+  "end": 41.14
+ },
+ {
+  "word": "day",
+  "start": 41.14,
+  "end": 41.31
+ },
+ {
+  "word": "pace",
+  "start": 41.31,
+  "end": 41.65
+ },
+ {
+  "word": "reported",
+  "start": 41.65,
+  "end": 42.04
+ },
+ {
+  "word": "for",
+  "start": 42.04,
+  "end": 42.33
+ },
+ {
+  "word": "Spider-Man",
+  "start": 42.33,
+  "end": 42.95
+ },
+ {
+  "word": "Brand",
+  "start": 42.95,
+  "end": 43.25
+ },
+ {
+  "word": "New",
+  "start": 43.25,
+  "end": 43.4
+ },
+ {
+  "word": "Day",
+  "start": 43.4,
+  "end": 43.7
+ },
+ {
+  "word": "And",
+  "start": 43.85,
+  "end": 43.98
+ },
+ {
+  "word": "the",
+  "start": 43.98,
+  "end": 44.04
+ },
+ {
+  "word": "draw",
+  "start": 44.04,
+  "end": 44.3
+ },
+ {
+  "word": "is",
+  "start": 44.3,
+  "end": 44.45
+ },
+ {
+  "word": "obvious",
+  "start": 44.45,
+  "end": 44.99
+ },
+ {
+  "word": "Robert",
+  "start": 45.17,
+  "end": 45.44
+ },
+ {
+  "word": "Downey",
+  "start": 45.44,
+  "end": 45.68
+ },
+ {
+  "word": "Junior",
+  "start": 45.68,
+  "end": 46.05
+ },
+ {
+  "word": "is",
+  "start": 46.05,
+  "end": 46.15
+ },
+ {
+  "word": "back",
+  "start": 46.15,
+  "end": 46.75
+ },
+ {
+  "word": "not",
+  "start": 46.75,
+  "end": 46.89
+ },
+ {
+  "word": "as",
+  "start": 46.89,
+  "end": 46.98
+ },
+ {
+  "word": "the",
+  "start": 46.98,
+  "end": 47.06
+ },
+ {
+  "word": "hero",
+  "start": 47.06,
+  "end": 47.45
+ },
+ {
+  "word": "this",
+  "start": 47.45,
+  "end": 47.63
+ },
+ {
+  "word": "time",
+  "start": 47.63,
+  "end": 47.95
+ },
+ {
+  "word": "but",
+  "start": 47.95,
+  "end": 48.2
+ },
+ {
+  "word": "as",
+  "start": 48.2,
+  "end": 48.4
+ },
+ {
+  "word": "Doctor",
+  "start": 48.4,
+  "end": 48.75
+ },
+ {
+  "word": "Doom",
+  "start": 48.75,
+  "end": 49.21
+ },
+ {
+  "word": "Christmas",
+  "start": 49.39,
+  "end": 49.72
+ },
+ {
+  "word": "Eve",
+  "start": 49.72,
+  "end": 49.88
+ },
+ {
+  "word": "is",
+  "start": 49.88,
+  "end": 50.03
+ },
+ {
+  "word": "usually",
+  "start": 50.03,
+  "end": 50.53
+ },
+ {
+  "word": "when",
+  "start": 50.53,
+  "end": 50.69
+ },
+ {
+  "word": "families",
+  "start": 50.69,
+  "end": 51.11
+ },
+ {
+  "word": "stay",
+  "start": 51.11,
+  "end": 51.35
+ },
+ {
+  "word": "home",
+  "start": 51.35,
+  "end": 51.83
+ },
+ {
+  "word": "yet",
+  "start": 51.83,
+  "end": 52.11
+ },
+ {
+  "word": "crowds",
+  "start": 52.11,
+  "end": 52.57
+ },
+ {
+  "word": "still",
+  "start": 52.57,
+  "end": 53.02
+ },
+ {
+  "word": "showed",
+  "start": 53.02,
+  "end": 53.28
+ },
+ {
+  "word": "up",
+  "start": 53.28,
+  "end": 53.42
+ },
+ {
+  "word": "in",
+  "start": 53.42,
+  "end": 53.51
+ },
+ {
+  "word": "force",
+  "start": 53.51,
+  "end": 53.98
+ },
+ {
+  "word": "So",
+  "start": 54.17,
+  "end": 54.28
+ },
+ {
+  "word": "here",
+  "start": 54.28,
+  "end": 54.45
+ },
+ {
+  "word": "is",
+  "start": 54.45,
+  "end": 54.54
+ },
+ {
+  "word": "the",
+  "start": 54.54,
+  "end": 54.61
+ },
+ {
+  "word": "payoff",
+  "start": 54.61,
+  "end": 55.06
+ },
+ {
+  "word": "one",
+  "start": 55.19,
+  "end": 55.59
+ },
+ {
+  "word": "record",
+  "start": 55.59,
+  "end": 55.94
+ },
+ {
+  "word": "survived",
+  "start": 55.94,
+  "end": 56.53
+ },
+ {
+  "word": "but",
+  "start": 56.53,
+  "end": 56.86
+ },
+ {
+  "word": "almost",
+  "start": 56.86,
+  "end": 57.3
+ },
+ {
+  "word": "everything",
+  "start": 57.3,
+  "end": 57.79
+ },
+ {
+  "word": "else",
+  "start": 57.79,
+  "end": 57.98
+ },
+ {
+  "word": "is",
+  "start": 57.98,
+  "end": 58.11
+ },
+ {
+  "word": "falling",
+  "start": 58.11,
+  "end": 58.48
+ },
+ {
+  "word": "Is",
+  "start": 58.74,
+  "end": 58.84
+ },
+ {
+  "word": "this",
+  "start": 58.84,
+  "end": 59.01
+ },
+ {
+  "word": "the",
+  "start": 59.01,
+  "end": 59.2
+ },
+ {
+  "word": "new",
+  "start": 59.2,
+  "end": 59.49
+ },
+ {
+  "word": "box",
+  "start": 59.49,
+  "end": 59.82
+ },
+ {
+  "word": "office",
+  "start": 59.82,
+  "end": 60.08
+ },
+ {
+  "word": "king",
+  "start": 60.08,
+  "end": 60.47
+ },
+ {
+  "word": "or",
+  "start": 60.47,
+  "end": 60.78
+ },
+ {
+  "word": "will",
+  "start": 60.78,
+  "end": 61.03
+ },
+ {
+  "word": "Star",
+  "start": 61.03,
+  "end": 61.4
+ },
+ {
+  "word": "Wars",
+  "start": 61.4,
+  "end": 61.67
+ },
+ {
+  "word": "keep",
+  "start": 61.67,
+  "end": 61.89
+ },
+ {
+  "word": "the",
+  "start": 61.89,
+  "end": 61.95
+ },
+ {
+  "word": "crown",
+  "start": 61.95,
+  "end": 62.47
+ }
+]
