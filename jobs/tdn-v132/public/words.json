@@ -1,0 +1,957 @@
+[
+ {
+  "word": "Eighty",
+  "start": 0.06,
+  "end": 0.33
+ },
+ {
+  "word": "miles",
+  "start": 0.33,
+  "end": 0.67
+ },
+ {
+  "word": "per",
+  "start": 0.67,
+  "end": 0.88
+ },
+ {
+  "word": "hour",
+  "start": 0.88,
+  "end": 1.21
+ },
+ {
+  "word": "That",
+  "start": 1.32,
+  "end": 1.65
+ },
+ {
+  "word": "is",
+  "start": 1.65,
+  "end": 1.8
+ },
+ {
+  "word": "the",
+  "start": 1.8,
+  "end": 1.96
+ },
+ {
+  "word": "speed",
+  "start": 1.96,
+  "end": 2.31
+ },
+ {
+  "word": "limit",
+  "start": 2.31,
+  "end": 2.66
+ },
+ {
+  "word": "Elon",
+  "start": 2.66,
+  "end": 2.96
+ },
+ {
+  "word": "Musk's",
+  "start": 2.96,
+  "end": 3.28
+ },
+ {
+  "word": "SpaceX",
+  "start": 3.28,
+  "end": 4.02
+ },
+ {
+  "word": "put",
+  "start": 4.02,
+  "end": 4.27
+ },
+ {
+  "word": "on",
+  "start": 4.27,
+  "end": 4.41
+ },
+ {
+  "word": "Starlink",
+  "start": 4.41,
+  "end": 5.0
+ },
+ {
+  "word": "in",
+  "start": 5.0,
+  "end": 5.12
+ },
+ {
+  "word": "Ukraine",
+  "start": 5.12,
+  "end": 5.57
+ },
+ {
+  "word": "and",
+  "start": 5.57,
+  "end": 5.98
+ },
+ {
+  "word": "on",
+  "start": 5.98,
+  "end": 6.1
+ },
+ {
+  "word": "December",
+  "start": 6.1,
+  "end": 6.39
+ },
+ {
+  "word": "twenty",
+  "start": 6.39,
+  "end": 6.61
+ },
+ {
+  "word": "third",
+  "start": 6.61,
+  "end": 7.04
+ },
+ {
+  "word": "SpaceX",
+  "start": 7.04,
+  "end": 7.55
+ },
+ {
+  "word": "finally",
+  "start": 7.55,
+  "end": 7.96
+ },
+ {
+  "word": "admitted",
+  "start": 7.96,
+  "end": 8.25
+ },
+ {
+  "word": "it",
+  "start": 8.25,
+  "end": 8.53
+ },
+ {
+  "word": "From",
+  "start": 8.53,
+  "end": 8.91
+ },
+ {
+  "word": "mid",
+  "start": 8.91,
+  "end": 9.08
+ },
+ {
+  "word": "October",
+  "start": 9.08,
+  "end": 9.64
+ },
+ {
+  "word": "any",
+  "start": 9.75,
+  "end": 9.97
+ },
+ {
+  "word": "terminal",
+  "start": 9.97,
+  "end": 10.34
+ },
+ {
+  "word": "moving",
+  "start": 10.34,
+  "end": 10.6
+ },
+ {
+  "word": "faster",
+  "start": 10.6,
+  "end": 11.06
+ },
+ {
+  "word": "than",
+  "start": 11.06,
+  "end": 11.2
+ },
+ {
+  "word": "eighty",
+  "start": 11.32,
+  "end": 11.55
+ },
+ {
+  "word": "miles",
+  "start": 11.55,
+  "end": 11.83
+ },
+ {
+  "word": "per",
+  "start": 11.83,
+  "end": 11.98
+ },
+ {
+  "word": "hour",
+  "start": 11.98,
+  "end": 12.23
+ },
+ {
+  "word": "could",
+  "start": 12.23,
+  "end": 12.54
+ },
+ {
+  "word": "lose",
+  "start": 12.54,
+  "end": 12.89
+ },
+ {
+  "word": "its",
+  "start": 12.89,
+  "end": 13.01
+ },
+ {
+  "word": "connection",
+  "start": 13.01,
+  "end": 13.59
+ },
+ {
+  "word": "A",
+  "start": 13.59,
+  "end": 13.67
+ },
+ {
+  "word": "truck",
+  "start": 13.67,
+  "end": 14.03
+ },
+ {
+  "word": "stays",
+  "start": 14.03,
+  "end": 14.32
+ },
+ {
+  "word": "online",
+  "start": 14.32,
+  "end": 14.97
+ },
+ {
+  "word": "A",
+  "start": 14.97,
+  "end": 15.05
+ },
+ {
+  "word": "fast",
+  "start": 15.05,
+  "end": 15.4
+ },
+ {
+  "word": "drone",
+  "start": 15.4,
+  "end": 15.85
+ },
+ {
+  "word": "does",
+  "start": 15.85,
+  "end": 16.05
+ },
+ {
+  "word": "not",
+  "start": 16.05,
+  "end": 16.56
+ },
+ {
+  "word": "SpaceX",
+  "start": 16.56,
+  "end": 17.1
+ },
+ {
+  "word": "says",
+  "start": 17.1,
+  "end": 17.37
+ },
+ {
+  "word": "the",
+  "start": 17.37,
+  "end": 17.62
+ },
+ {
+  "word": "roughly",
+  "start": 17.62,
+  "end": 18.04
+ },
+ {
+  "word": "three",
+  "start": 18.04,
+  "end": 18.4
+ },
+ {
+  "word": "thousand",
+  "start": 18.4,
+  "end": 18.82
+ },
+ {
+  "word": "five",
+  "start": 18.82,
+  "end": 19.18
+ },
+ {
+  "word": "hundred",
+  "start": 19.18,
+  "end": 19.43
+ },
+ {
+  "word": "lines",
+  "start": 19.43,
+  "end": 19.85
+ },
+ {
+  "word": "paid",
+  "start": 19.85,
+  "end": 20.11
+ },
+ {
+  "word": "for",
+  "start": 20.11,
+  "end": 20.32
+ },
+ {
+  "word": "by",
+  "start": 20.32,
+  "end": 20.43
+ },
+ {
+  "word": "the",
+  "start": 20.43,
+  "end": 20.52
+ },
+ {
+  "word": "U.S",
+  "start": 20.52,
+  "end": 20.81
+ },
+ {
+  "word": "Air",
+  "start": 20.81,
+  "end": 20.93
+ },
+ {
+  "word": "Force",
+  "start": 20.93,
+  "end": 21.3
+ },
+ {
+  "word": "were",
+  "start": 21.3,
+  "end": 21.48
+ },
+ {
+  "word": "for",
+  "start": 21.48,
+  "end": 21.87
+ },
+ {
+  "word": "land",
+  "start": 21.87,
+  "end": 22.35
+ },
+ {
+  "word": "and",
+  "start": 22.35,
+  "end": 22.49
+ },
+ {
+  "word": "sea",
+  "start": 22.49,
+  "end": 22.94
+ },
+ {
+  "word": "only",
+  "start": 22.94,
+  "end": 23.48
+ },
+ {
+  "word": "never",
+  "start": 23.48,
+  "end": 23.87
+ },
+ {
+  "word": "aircraft",
+  "start": 23.87,
+  "end": 24.4
+ },
+ {
+  "word": "and",
+  "start": 24.4,
+  "end": 24.87
+ },
+ {
+  "word": "drone",
+  "start": 24.87,
+  "end": 25.25
+ },
+ {
+  "word": "warfare",
+  "start": 25.25,
+  "end": 25.66
+ },
+ {
+  "word": "was",
+  "start": 25.66,
+  "end": 25.85
+ },
+ {
+  "word": "never",
+  "start": 25.85,
+  "end": 26.3
+ },
+ {
+  "word": "contracted",
+  "start": 26.3,
+  "end": 27.09
+ },
+ {
+  "word": "It",
+  "start": 27.09,
+  "end": 27.24
+ },
+ {
+  "word": "calls",
+  "start": 27.24,
+  "end": 27.5
+ },
+ {
+  "word": "the",
+  "start": 27.5,
+  "end": 27.69
+ },
+ {
+  "word": "drone",
+  "start": 27.69,
+  "end": 28.0
+ },
+ {
+  "word": "use",
+  "start": 28.0,
+  "end": 28.25
+ },
+ {
+  "word": "unauthorized",
+  "start": 28.25,
+  "end": 29.11
+ },
+ {
+  "word": "and",
+  "start": 29.11,
+  "end": 29.35
+ },
+ {
+  "word": "says",
+  "start": 29.35,
+  "end": 29.52
+ },
+ {
+  "word": "much",
+  "start": 29.52,
+  "end": 29.89
+ },
+ {
+  "word": "of",
+  "start": 29.89,
+  "end": 29.96
+ },
+ {
+  "word": "it",
+  "start": 29.96,
+  "end": 30.06
+ },
+ {
+  "word": "ran",
+  "start": 30.06,
+  "end": 30.32
+ },
+ {
+  "word": "through",
+  "start": 30.32,
+  "end": 30.59
+ },
+ {
+  "word": "retail",
+  "start": 30.59,
+  "end": 31.14
+ },
+ {
+  "word": "Starlink",
+  "start": 31.14,
+  "end": 31.65
+ },
+ {
+  "word": "minis",
+  "start": 31.65,
+  "end": 32.11
+ },
+ {
+  "word": "Ukraine",
+  "start": 32.29,
+  "end": 32.72
+ },
+ {
+  "word": "fires",
+  "start": 32.72,
+  "end": 33.06
+ },
+ {
+  "word": "back",
+  "start": 33.06,
+  "end": 33.57
+ },
+ {
+  "word": "it",
+  "start": 33.57,
+  "end": 33.68
+ },
+ {
+  "word": "says",
+  "start": 33.68,
+  "end": 33.9
+ },
+ {
+  "word": "it",
+  "start": 33.9,
+  "end": 34.05
+ },
+ {
+  "word": "never",
+  "start": 34.05,
+  "end": 34.55
+ },
+ {
+  "word": "received",
+  "start": 34.55,
+  "end": 34.94
+ },
+ {
+  "word": "any",
+  "start": 35.07,
+  "end": 35.33
+ },
+ {
+  "word": "warning",
+  "start": 35.33,
+  "end": 35.73
+ },
+ {
+  "word": "that",
+  "start": 35.73,
+  "end": 35.84
+ },
+ {
+  "word": "the",
+  "start": 35.84,
+  "end": 35.9
+ },
+ {
+  "word": "service",
+  "start": 35.9,
+  "end": 36.24
+ },
+ {
+  "word": "was",
+  "start": 36.24,
+  "end": 36.36
+ },
+ {
+  "word": "being",
+  "start": 36.36,
+  "end": 36.62
+ },
+ {
+  "word": "misused",
+  "start": 36.62,
+  "end": 37.15
+ },
+ {
+  "word": "and",
+  "start": 37.15,
+  "end": 37.68
+ },
+ {
+  "word": "understood",
+  "start": 37.68,
+  "end": 38.17
+ },
+ {
+  "word": "low",
+  "start": 38.17,
+  "end": 38.56
+ },
+ {
+  "word": "speed",
+  "start": 38.56,
+  "end": 38.94
+ },
+ {
+  "word": "aerial",
+  "start": 38.94,
+  "end": 39.24
+ },
+ {
+  "word": "platforms",
+  "start": 39.24,
+  "end": 39.76
+ },
+ {
+  "word": "were",
+  "start": 39.76,
+  "end": 39.85
+ },
+ {
+  "word": "covered",
+  "start": 39.85,
+  "end": 40.43
+ },
+ {
+  "word": "SpaceX",
+  "start": 40.43,
+  "end": 40.92
+ },
+ {
+  "word": "says",
+  "start": 40.92,
+  "end": 41.14
+ },
+ {
+  "word": "it",
+  "start": 41.14,
+  "end": 41.29
+ },
+ {
+  "word": "later",
+  "start": 41.29,
+  "end": 41.85
+ },
+ {
+  "word": "lifted",
+  "start": 41.85,
+  "end": 42.31
+ },
+ {
+  "word": "the",
+  "start": 42.31,
+  "end": 42.37
+ },
+ {
+  "word": "cap",
+  "start": 42.37,
+  "end": 42.74
+ },
+ {
+  "word": "in",
+  "start": 42.74,
+  "end": 43.04
+ },
+ {
+  "word": "Ukrainian",
+  "start": 43.04,
+  "end": 43.62
+ },
+ {
+  "word": "controlled",
+  "start": 43.62,
+  "end": 43.99
+ },
+ {
+  "word": "areas",
+  "start": 43.99,
+  "end": 44.39
+ },
+ {
+  "word": "to",
+  "start": 44.39,
+  "end": 44.55
+ },
+ {
+  "word": "protect",
+  "start": 44.55,
+  "end": 44.92
+ },
+ {
+  "word": "civilians",
+  "start": 44.92,
+  "end": 45.49
+ },
+ {
+  "word": "but",
+  "start": 45.49,
+  "end": 45.79
+ },
+ {
+  "word": "kept",
+  "start": 45.79,
+  "end": 46.16
+ },
+ {
+  "word": "it",
+  "start": 46.16,
+  "end": 46.25
+ },
+ {
+  "word": "over",
+  "start": 46.25,
+  "end": 46.45
+ },
+ {
+  "word": "Russian",
+  "start": 46.45,
+  "end": 46.91
+ },
+ {
+  "word": "controlled",
+  "start": 46.91,
+  "end": 47.28
+ },
+ {
+  "word": "territory",
+  "start": 47.28,
+  "end": 47.76
+ },
+ {
+  "word": "to",
+  "start": 47.76,
+  "end": 48.07
+ },
+ {
+  "word": "stop",
+  "start": 48.07,
+  "end": 48.46
+ },
+ {
+  "word": "offensive",
+  "start": 48.46,
+  "end": 48.96
+ },
+ {
+  "word": "drone",
+  "start": 48.96,
+  "end": 49.24
+ },
+ {
+  "word": "operations",
+  "start": 49.24,
+  "end": 49.9
+ },
+ {
+  "word": "Here",
+  "start": 50.07,
+  "end": 50.43
+ },
+ {
+  "word": "is",
+  "start": 50.43,
+  "end": 50.55
+ },
+ {
+  "word": "the",
+  "start": 50.55,
+  "end": 50.62
+ },
+ {
+  "word": "payoff",
+  "start": 50.62,
+  "end": 51.05
+ },
+ {
+  "word": "President",
+  "start": 51.18,
+  "end": 51.56
+ },
+ {
+  "word": "Zelenskyy",
+  "start": 51.56,
+  "end": 52.12
+ },
+ {
+  "word": "says",
+  "start": 52.12,
+  "end": 52.4
+ },
+ {
+  "word": "those",
+  "start": 52.4,
+  "end": 52.66
+ },
+ {
+  "word": "limits",
+  "start": 52.66,
+  "end": 53.07
+ },
+ {
+  "word": "grounded",
+  "start": 53.07,
+  "end": 53.56
+ },
+ {
+  "word": "two",
+  "start": 53.56,
+  "end": 53.91
+ },
+ {
+  "word": "thousand",
+  "start": 53.91,
+  "end": 54.55
+ },
+ {
+  "word": "European",
+  "start": 54.55,
+  "end": 55.14
+ },
+ {
+  "word": "funded",
+  "start": 55.14,
+  "end": 55.48
+ },
+ {
+  "word": "interceptor",
+  "start": 55.48,
+  "end": 56.11
+ },
+ {
+  "word": "drones",
+  "start": 56.11,
+  "end": 56.58
+ },
+ {
+  "word": "built",
+  "start": 56.58,
+  "end": 56.87
+ },
+ {
+  "word": "to",
+  "start": 56.87,
+  "end": 57.16
+ },
+ {
+  "word": "catch",
+  "start": 57.16,
+  "end": 57.41
+ },
+ {
+  "word": "fast",
+  "start": 57.41,
+  "end": 57.88
+ },
+ {
+  "word": "Russian",
+  "start": 57.88,
+  "end": 58.26
+ },
+ {
+  "word": "attack",
+  "start": 58.26,
+  "end": 58.6
+ },
+ {
+  "word": "drones",
+  "start": 58.6,
+  "end": 58.98
+ },
+ {
+  "word": "So",
+  "start": 59.13,
+  "end": 59.43
+ },
+ {
+  "word": "who",
+  "start": 59.63,
+  "end": 59.87
+ },
+ {
+  "word": "should",
+  "start": 59.87,
+  "end": 60.05
+ },
+ {
+  "word": "control",
+  "start": 60.05,
+  "end": 60.48
+ },
+ {
+  "word": "the",
+  "start": 60.48,
+  "end": 60.57
+ },
+ {
+  "word": "switch",
+  "start": 60.57,
+  "end": 61.04
+ },
+ {
+  "word": "in",
+  "start": 61.04,
+  "end": 61.13
+ },
+ {
+  "word": "a",
+  "start": 61.13,
+  "end": 61.17
+ },
+ {
+  "word": "war",
+  "start": 61.17,
+  "end": 61.64
+ },
+ {
+  "word": "the",
+  "start": 61.64,
+  "end": 61.74
+ },
+ {
+  "word": "company",
+  "start": 61.74,
+  "end": 62.08
+ },
+ {
+  "word": "that",
+  "start": 62.08,
+  "end": 62.38
+ },
+ {
+  "word": "owns",
+  "start": 62.38,
+  "end": 62.69
+ },
+ {
+  "word": "the",
+  "start": 62.69,
+  "end": 62.77
+ },
+ {
+  "word": "satellites",
+  "start": 62.77,
+  "end": 63.43
+ },
+ {
+  "word": "or",
+  "start": 63.43,
+  "end": 63.75
+ },
+ {
+  "word": "the",
+  "start": 63.75,
+  "end": 63.99
+ },
+ {
+  "word": "country",
+  "start": 63.99,
+  "end": 64.39
+ },
+ {
+  "word": "fighting",
+  "start": 64.39,
+  "end": 64.81
+ },
+ {
+  "word": "under",
+  "start": 64.81,
+  "end": 65.04
+ },
+ {
+  "word": "them",
+  "start": 65.04,
+  "end": 65.27
+ }
+]
