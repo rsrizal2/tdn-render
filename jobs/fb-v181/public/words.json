@@ -1,0 +1,467 @@
+[
+ {
+  "word": "Twenty",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "five",
+  "start": 0.33,
+  "end": 0.64
+ },
+ {
+  "word": "million",
+  "start": 0.64,
+  "end": 1.25
+ },
+ {
+  "word": "barrels",
+  "start": 1.25,
+  "end": 1.59
+ },
+ {
+  "word": "a",
+  "start": 1.59,
+  "end": 1.64
+ },
+ {
+  "word": "day",
+  "start": 1.64,
+  "end": 2.07
+ },
+ {
+  "word": "That",
+  "start": 2.07,
+  "end": 2.24
+ },
+ {
+  "word": "is",
+  "start": 2.24,
+  "end": 2.38
+ },
+ {
+  "word": "what",
+  "start": 2.38,
+  "end": 2.64
+ },
+ {
+  "word": "Iran's",
+  "start": 2.64,
+  "end": 3.01
+ },
+ {
+  "word": "Guards",
+  "start": 3.01,
+  "end": 3.53
+ },
+ {
+  "word": "say",
+  "start": 3.53,
+  "end": 3.77
+ },
+ {
+  "word": "the",
+  "start": 3.77,
+  "end": 3.85
+ },
+ {
+  "word": "region",
+  "start": 3.85,
+  "end": 4.18
+ },
+ {
+  "word": "could",
+  "start": 4.18,
+  "end": 4.45
+ },
+ {
+  "word": "lose",
+  "start": 4.45,
+  "end": 4.92
+ },
+ {
+  "word": "if",
+  "start": 4.92,
+  "end": 5.06
+ },
+ {
+  "word": "US",
+  "start": 5.06,
+  "end": 5.36
+ },
+ {
+  "word": "strikes",
+  "start": 5.36,
+  "end": 5.71
+ },
+ {
+  "word": "on",
+  "start": 5.71,
+  "end": 5.94
+ },
+ {
+  "word": "Iran",
+  "start": 5.94,
+  "end": 6.31
+ },
+ {
+  "word": "resume",
+  "start": 6.31,
+  "end": 6.76
+ },
+ {
+  "word": "In",
+  "start": 6.92,
+  "end": 7.02
+ },
+ {
+  "word": "a",
+  "start": 7.02,
+  "end": 7.16
+ },
+ {
+  "word": "Christmas",
+  "start": 7.16,
+  "end": 7.65
+ },
+ {
+  "word": "and",
+  "start": 7.65,
+  "end": 7.76
+ },
+ {
+  "word": "New",
+  "start": 7.76,
+  "end": 7.97
+ },
+ {
+  "word": "Year",
+  "start": 7.97,
+  "end": 8.1
+ },
+ {
+  "word": "message",
+  "start": 8.1,
+  "end": 8.47
+ },
+ {
+  "word": "from",
+  "start": 8.47,
+  "end": 8.68
+ },
+ {
+  "word": "Tehran",
+  "start": 8.68,
+  "end": 9.32
+ },
+ {
+  "word": "spokesman",
+  "start": 9.32,
+  "end": 9.84
+ },
+ {
+  "word": "Brigadier",
+  "start": 9.84,
+  "end": 10.25
+ },
+ {
+  "word": "General",
+  "start": 10.25,
+  "end": 10.62
+ },
+ {
+  "word": "Hossein",
+  "start": 10.62,
+  "end": 11.05
+ },
+ {
+  "word": "Mohebbi",
+  "start": 11.05,
+  "end": 11.6
+ },
+ {
+  "word": "warned",
+  "start": 11.71,
+  "end": 12.2
+ },
+ {
+  "word": "Iran",
+  "start": 12.2,
+  "end": 12.62
+ },
+ {
+  "word": "would",
+  "start": 12.62,
+  "end": 12.77
+ },
+ {
+  "word": "turn",
+  "start": 12.77,
+  "end": 13.04
+ },
+ {
+  "word": "US",
+  "start": 13.04,
+  "end": 13.59
+ },
+ {
+  "word": "AI",
+  "start": 13.59,
+  "end": 14.0
+ },
+ {
+  "word": "infrastructure",
+  "start": 14.0,
+  "end": 14.67
+ },
+ {
+  "word": "in",
+  "start": 14.67,
+  "end": 14.74
+ },
+ {
+  "word": "the",
+  "start": 14.74,
+  "end": 14.8
+ },
+ {
+  "word": "region",
+  "start": 14.8,
+  "end": 15.31
+ },
+ {
+  "word": "into",
+  "start": 15.31,
+  "end": 15.6
+ },
+ {
+  "word": "ashes",
+  "start": 15.6,
+  "end": 16.36
+ },
+ {
+  "word": "He",
+  "start": 16.36,
+  "end": 16.47
+ },
+ {
+  "word": "said",
+  "start": 16.47,
+  "end": 16.63
+ },
+ {
+  "word": "hundreds",
+  "start": 16.63,
+  "end": 17.15
+ },
+ {
+  "word": "of",
+  "start": 17.15,
+  "end": 17.25
+ },
+ {
+  "word": "billions",
+  "start": 17.25,
+  "end": 17.8
+ },
+ {
+  "word": "of",
+  "start": 17.8,
+  "end": 17.88
+ },
+ {
+  "word": "dollars",
+  "start": 17.88,
+  "end": 18.31
+ },
+ {
+  "word": "in",
+  "start": 18.31,
+  "end": 18.47
+ },
+ {
+  "word": "US",
+  "start": 18.47,
+  "end": 18.79
+ },
+ {
+  "word": "investments",
+  "start": 18.79,
+  "end": 19.37
+ },
+ {
+  "word": "and",
+  "start": 19.37,
+  "end": 19.68
+ },
+ {
+  "word": "American",
+  "start": 19.68,
+  "end": 20.02
+ },
+ {
+  "word": "aircraft",
+  "start": 20.02,
+  "end": 20.57
+ },
+ {
+  "word": "carriers",
+  "start": 20.57,
+  "end": 21.04
+ },
+ {
+  "word": "would",
+  "start": 21.04,
+  "end": 21.19
+ },
+ {
+  "word": "be",
+  "start": 21.19,
+  "end": 21.3
+ },
+ {
+  "word": "targets",
+  "start": 21.3,
+  "end": 21.89
+ },
+ {
+  "word": "He",
+  "start": 22.04,
+  "end": 22.14
+ },
+ {
+  "word": "also",
+  "start": 22.14,
+  "end": 22.34
+ },
+ {
+  "word": "cited",
+  "start": 22.34,
+  "end": 22.75
+ },
+ {
+  "word": "two",
+  "start": 22.75,
+  "end": 23.16
+ },
+ {
+  "word": "billion",
+  "start": 23.16,
+  "end": 23.7
+ },
+ {
+  "word": "cubic",
+  "start": 23.7,
+  "end": 24.04
+ },
+ {
+  "word": "metres",
+  "start": 24.04,
+  "end": 24.35
+ },
+ {
+  "word": "of",
+  "start": 24.35,
+  "end": 24.42
+ },
+ {
+  "word": "gas",
+  "start": 24.42,
+  "end": 24.91
+ },
+ {
+  "word": "and",
+  "start": 24.91,
+  "end": 25.15
+ },
+ {
+  "word": "said",
+  "start": 25.15,
+  "end": 25.54
+ },
+ {
+  "word": "oil",
+  "start": 25.54,
+  "end": 25.86
+ },
+ {
+  "word": "and",
+  "start": 25.86,
+  "end": 25.98
+ },
+ {
+  "word": "gas",
+  "start": 25.98,
+  "end": 26.26
+ },
+ {
+  "word": "output",
+  "start": 26.26,
+  "end": 26.62
+ },
+ {
+  "word": "could",
+  "start": 26.62,
+  "end": 26.76
+ },
+ {
+  "word": "be",
+  "start": 26.76,
+  "end": 26.88
+ },
+ {
+  "word": "paralysed",
+  "start": 26.88,
+  "end": 27.66
+ },
+ {
+  "word": "for",
+  "start": 27.66,
+  "end": 27.81
+ },
+ {
+  "word": "two",
+  "start": 27.81,
+  "end": 28.19
+ },
+ {
+  "word": "to",
+  "start": 28.19,
+  "end": 28.27
+ },
+ {
+  "word": "three",
+  "start": 28.27,
+  "end": 28.61
+ },
+ {
+  "word": "years",
+  "start": 28.61,
+  "end": 29.22
+ },
+ {
+  "word": "No",
+  "start": 29.22,
+  "end": 29.49
+ },
+ {
+  "word": "specific",
+  "start": 29.49,
+  "end": 30.08
+ },
+ {
+  "word": "facility",
+  "start": 30.08,
+  "end": 30.52
+ },
+ {
+  "word": "was",
+  "start": 30.52,
+  "end": 30.69
+ },
+ {
+  "word": "named",
+  "start": 30.69,
+  "end": 31.1
+ }
+]
