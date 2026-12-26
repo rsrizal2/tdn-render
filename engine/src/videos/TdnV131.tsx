@@ -210,10 +210,10 @@ const S6 = ({ t, f }: Ctx) => {
     <group position={[0, 0.7 + Math.sin(t * 1.2) * 0.12, -4.2]}>
       <Box p={[0, 2.2, -0.5]} s={[2.5, 4.4, 0.14]} color="#0d3d24" line={1} rot={[0.1, 0, Math.sin(t * 1.8) * 0.05]} />
       <Person p={[0, 0, 0]} h={5} look={villain} f={f} shadow pose={{ mood: "deadpan", arms: "up", lookX: 0 }} />
-      <Ball p={[0, 3.98, 0.22]} r={0.62} color="#9aa4b0" s={[0.92, 1.12, 0.62]} />
+      <Ball p={[0, 3.58, 0.22]} r={0.62} color="#9aa4b0" s={[0.92, 1.12, 0.62]} />
       <Box p={[-0.24, 4.08, 0.62]} s={[0.3, 0.1, 0.06]} color="#101828" line={0} />
-      <Box p={[0.24, 4.08, 0.62]} s={[0.3, 0.1, 0.06]} color="#101828" line={0} />
-      <Glow p={[0, 4.0, 0.9]} r={1.5} color="#38d9a9" o={0.4} />
+      <Box p={[0.24, 3.68, 0.62]} s={[0.3, 0.1, 0.06]} color="#101828" line={0} />
+      <Glow p={[0, 3.6, 0.9]} r={1.5} color="#38d9a9" o={0.4} />
     </group>
     <Hero p={[-4.9, 0.1, -3.6]} h={4} look={heroA} f={f} t={t} cape="#7a0e1e" pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.35 }} />
     <Hero p={[4.9, 0.1, -3.6]} h={4} look={heroC} f={f} t={t} cape="#3a1450" pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
