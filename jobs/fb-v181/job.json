@@ -1,0 +1,38 @@
+{
+ "composition": "FbV181",
+ "durationInFrames": 951,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v181",
+ "output": "fb-181-25-million-barrels-iran-threatens-us-ai-ashes.mp4",
+ "render": {
+  "concurrency": 2,
+  "crf": 13,
+  "deliver": {
+   "crf": 17,
+   "height": 1920,
+   "preset": "medium",
+   "width": 1080
+  },
+  "gl": "swangle",
+  "jpegQuality": 100,
+  "scale": 2,
+  "x264Preset": "slow"
+ },
+ "stills": {
+  "frames": [
+   10,
+   60,
+   150,
+   300,
+   450,
+   560,
+   700,
+   830,
+   930
+  ],
+  "scale": 1
+ },
+ "video": "FB REEL #181 - 25,000,000 Barrels: Iran Threatens US AI Ashes (HQ-30, 26 Dec 2026)",
+ "width": 720
+}
