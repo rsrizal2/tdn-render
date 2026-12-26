@@ -65,7 +65,7 @@ const Apt: React.FC<{ p: V3; w?: number; h?: number; litK?: number; tone?: strin
 );
 /* Winter city depth: snow street, background blocks, streetlights, bare trees */
 const City: React.FC<{ t: number; litK?: number }> = ({ t, litK = 0.4 }) => (<>
-  <Floor kind="tile" a="#dfeaf4" b="#c9d9e8" unit={2.4} w={60} d={52} />
+  <Floor kind="tile" a="#b9cddd" b="#9fb8cc" unit={2.4} w={60} d={52} />
   <Box p={[0, 0.07, -3.2]} s={[30, 0.12, 2.6]} color="#8aa4ba" line={0} />
   <Apt p={[-10.5, 0, -13]} w={8} h={9.5} litK={litK} tone="#2c3c55" />
   <Apt p={[10.5, 0, -13.5]} w={8.5} h={10.5} litK={litK} tone="#33465f" />
@@ -97,7 +97,7 @@ const Plant: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) => (
     <Cyl p={[-1.2, 0.55, 1.6]} rt={0.34} rb={0.34} h={5.6} color="#c9a227" line={1} rot={[0, 0, Math.PI / 2]} />
     {[0, 1, 2].map((i) => {
       const k = (t * 0.16 + i / 3) % 1;
-      return <Ball key={`st${i}`} p={[-3.4 + k * 1.6, 6.9 + k * 2.6, 0]} r={0.55 + k * 0.9} color="#dfeaf4" />;
+      return <Ball key={`st${i}`} p={[-4.3 - k * 1.1, 6.8 + k * 1.7, 0]} r={0.42 + k * 0.55} color="#dfeaf4" />;
     })}
   </group>
 );
@@ -122,7 +122,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[3.8, 0, -4.1]} h={3.7} look={elder} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.4 }} />
     <Glow p={[0, 5.4, -6.2]} r={5} color="#8ae8ff" o={0.26} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#0c1622" frame="#8ae8ff" lines={[{ t: "48 HOURS OF PEACE", s: 112, c: "#f5f7fa" }, { t: "KYIV", s: 132, c: "#ffd36a" }]} />
-    {signK > 0.02 ? <group position={[0, 9.75, -7.0]} scale={[signK, signK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 1.15]} text="TRUCE ENDED - RUSSIA STRUCK KYIV" bg="#2a0e14" fg="#ffd36a" size={125} frame="#ff5a4a" /></group> : null}
+    {signK > 0.02 ? <group position={[0, 8.5, -6.1]} scale={[signK, signK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 1.15]} text="TRUCE ENDED - RUSSIA STRUCK KYIV" bg="#2a0e14" fg="#ffd36a" size={125} frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S2 6.31-13.44 Ukraine says 11 ballistic + 73 drones, power/heating/water plant */
@@ -138,7 +138,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[-4.4, 0, -3.9]} h={3.9} look={worker} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [1, 0.4], lookX: 0.4 }} />
     <Glow p={[0, 5.4, -6.2]} r={5} color="#ffd36a" o={0.24} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{ t: "11 BALLISTIC MISSILES", s: 96, c: "#ffd36a" }, { t: "73 DRONES - UKRAINE SAYS", s: 88, c: "#f5f7fa" }]} />
-    {signK > 0.02 ? <group position={[0, 10.15, -7.0]} scale={[signK, signK, 1]}><Sign p={[0, 0, 0]} s={[12.8, 1.15]} text="POWER - HEATING - WATER HIT" bg="#101828" fg="#8ae8ff" size={135} frame="#8ae8ff" /></group> : null}
+    {signK > 0.02 ? <group position={[0, 8.75, -6.1]} scale={[signK, signK, 1]}><Sign p={[0, 0, 0]} s={[12.8, 1.15]} text="POWER - HEATING - WATER HIT" bg="#101828" fg="#8ae8ff" size={135} frame="#8ae8ff" /></group> : null}
   </>);
 };
 /* S3 13.44-23.62 PAYOFF middle: 1 killed, 13 hospitalized; water cut, 3,000 buildings no heating */
@@ -153,7 +153,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[3.9, 0, -4.1]} h={3.7} look={elder} f={f} pose={{ mood: "worry", arms: "point", armK: 0.6, armR: [-1, 0.3], lookX: -0.4 }} />
     <Glow p={[-3.8, 2.6, -3.4]} r={1.3} color="#ffd36a" o={0.4} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#0c1622" frame="#8ae8ff" lines={[{ t: "1 KILLED IN KYIV", s: 108, c: "#f5f7fa" }, { t: "13 HOSPITALIZED - OFFICIALS", s: 84, c: "#8ae8ff" }]} />
-    {heatK > 0.02 ? <group position={[0, 9.75, -7.0]} scale={[heatK, heatK, 1]}><Sign p={[0, 0, 0]} s={[12.8, 1.15]} text="3,000 BUILDINGS WITHOUT HEATING" bg="#101828" fg="#ffd36a" size={125} frame="#ffd36a" /></group> : null}
+    {heatK > 0.02 ? <group position={[0, 8.5, -6.1]} scale={[heatK, heatK, 1]}><Sign p={[0, 0, 0]} s={[12.8, 1.15]} text="3,000 BUILDINGS WITHOUT HEATING" bg="#101828" fg="#ffd36a" size={125} frame="#ffd36a" /></group> : null}
   </>);
 };
 /* S4 23.62-27.35 Russia said plant supplied military (attributed) */
@@ -177,7 +177,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[3.8, 0, -4.1]} h={3.7} look={elder} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.4 }} />
     <Glow p={[0, 5.4, -6.2]} r={5} color="#8ae8ff" o={0.26} />
     <Board p={[0, 12.9, -10.6]} w={13.8} bg="#0c1622" frame="#8ae8ff" lines={[{ t: "MORE STRIKES MAY COME", s: 100, c: "#ffd36a" }, { t: "BEFORE THE NEW YEAR TRUCE", s: 80, c: "#f5f7fa" }]} />
-    {brandK > 0.02 ? <group position={[0, 9.75, -7.0]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.5, -6.1]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group> : null}
   </>);
 };
 const CUTS = [0, 6.31, 13.44, 23.62, 27.35, 31.66];
