@@ -160,12 +160,12 @@ const Bars: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6], 
 const K1: Key[] = [{ t: 0, pos: [0, 4.6, 16.3], look: [0, 4.8, -6], fov: 60 }, { t: 10.2, pos: [-1.2, 4.3, 13.4], look: [0, 4.8, -6], fov: 57 }];
 const S1 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.08, 0.1], [2.1, 0.08], [6.0, 0.08]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#0d2f1a" />
-  <Bars t={t} p={[0.6, 0, -6.4]} s={1.02} />
-  <Bull p={[-5.6, 0, -3.6]} t={t} pose="point" s={0.85} />
+  <Bars t={t} p={[1.3, 0, -6.4]} s={1.02} />
+  <Bull p={[-4.7, 0, -3.6]} t={t} pose="point" s={0.85} />
   <Glow p={[0, 5, -6.8]} r={5} color="#2fd46a" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "$2.15 TRILLION", s: 132, c: "#8affc1" }, { t: "ANTHROPIC", s: 104, c: "#f5f7fa" }]} />
-  {t > 2.0 ? <Sign p={[0, 9.6, -9.8]} s={[12.6, 1.1]} text="CHRISTMAS EVE CLOSE · RECORD $157.05" bg="#101828" fg="#ffd36a" size={56} frame="#c9a227" /> : null}
-  {t > 7.7 ? <Sign p={[0, 8.35, -9.8]} s={[11.4, 1.0]} text="+2.71% AFTER +10.92% WEDNESDAY" bg="#101828" fg="#8affc1" size={56} frame="#2fd46a" /> : null}
+  {t > 2.0 ? <Sign p={[0, 9.6, -9.8]} s={[12.6, 1.1]} text="CHRISTMAS EVE · $157.05 RECORD" bg="#101828" fg="#ffd36a" size={74} frame="#c9a227" /> : null}
+  {t > 7.7 ? <Sign p={[0, 8.35, -9.8]} s={[11.4, 1.0]} text="+2.71% AFTER +10.92% WED" bg="#101828" fg="#8affc1" size={74} frame="#2fd46a" /> : null}
 </>);
 const K2: Key[] = [{ t: 10.2, pos: [1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 60 }, { t: 17.7, pos: [0, 4.2, 14.2], look: [0, 4.8, -6], fov: 56 }];
 const S2 = ({ t }: Ctx) => (<>
@@ -174,7 +174,7 @@ const S2 = ({ t }: Ctx) => (<>
   <Box p={[3.4, 3.6, -6.2]} s={[2.6, 7.2, 2.6]} color="#2fd46a" line={2} />
   <Sign p={[-3.4, 4.5, -5]} s={[5.4, 0.95]} text="$83 IPO PRICE" bg="#101828" fg="#f5f7fa" size={62} frame="#3a4458" />
   <Sign p={[3.4, 7.9, -5]} s={[5.4, 0.95]} text="$157.05 RECORD" bg="#0d2f1a" fg="#8affc1" size={62} frame="#2fd46a" />
-  <Bull p={[5.9, 0, -3.8]} t={t} pose="thumb" s={0.82} />
+  <Bull p={[5.0, 0, -3.8]} t={t} pose="thumb" s={0.82} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0a2233" frame="#ffd36a" lines={[{ t: "+89% SINCE IPO", s: 118, c: "#8affc1" }, { t: "MORE THAN DOUBLE $73.85 LOW", s: 64, c: "#f5f7fa" }]} />
 </>);
 const K3: Key[] = [{ t: 17.7, pos: [-1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 60 }, { t: 24.4, pos: [0.6, 4.2, 14.2], look: [0, 4.8, -6], fov: 56 }];
@@ -183,17 +183,17 @@ const S3 = ({ t }: Ctx) => (<>
   <Bars t={t} p={[-1.4, 0, -6.6]} s={0.95} />
   <Box p={[4.3, 1.1, -6.2]} s={[2.4, 2.2, 2.4]} color="#e5233a" line={2} />
   <Sign p={[4.3, 2.9, -5]} s={[5.2, 0.95]} text="Q3 -$567M OPERATING" bg="#2a0f14" fg="#ff9a8a" size={54} frame="#e5233a" />
-  <Bull p={[-6.0, 0, -3.8]} t={t} pose="shrug" s={0.82} />
+  <Bull p={[-5.0, 0, -3.8]} t={t} pose="shrug" s={0.82} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#241a08" frame="#e8a13a" lines={[{ t: "$33.2B REVENUE", s: 118, c: "#ffd36a" }, { t: "9 MONTHS · STILL LOSING IN Q3", s: 64, c: "#f5f7fa" }]} />
 </>);
 const K4: Key[] = [{ t: 24.4, pos: [1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 60 }, { t: 30.1, pos: [0, 4.2, 14], look: [0, 4.8, -6], fov: 56 }];
 const S4 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K4} impacts={[[24.5, 0.09], [27.1, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#160f08" />
   <Vault t={t} p={[0.8, 0, -6.6]} s={1.0} open={clamp((t - 27.0) / 1.2)} />
-  <Bull p={[5.9, 0, -3.8]} t={t} pose="shrug" s={0.82} />
+  <Bull p={[5.0, 0, -3.8]} t={t} pose="shrug" s={0.82} />
   <Glow p={[0, 5, -6.8]} r={5} color="#e8a13a" o={0.28} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#160f08" frame="#e8a13a" lines={[{ t: "VOLUME -54%", s: 122, c: "#ffd36a" }, { t: "THIN HOLIDAY SESSION", s: 72, c: "#f5f7fa" }]} />
-  {t > 26.9 ? <Sign p={[0, 9.6, -9.8]} s={[12.6, 1.1]} text="JAN 5: 303M SHARES UNLOCK" bg="#2a0f14" fg="#ff9a8a" size={62} frame="#e5233a" /> : null}
+  {t > 26.9 ? <Sign p={[0, 9.6, -9.8]} s={[12.6, 1.1]} text="JAN 5: 303M SHARES UNLOCK" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /> : null}
 </>);
 const K5: Key[] = [{ t: 30.1, pos: [0, 4.6, 17.8], look: [0, 4.8, -6], fov: 60 }, { t: 34.5, pos: [0, 4.2, 14.6], look: [0, 4.8, -6], fov: 56 }];
 const S5 = ({ t }: Ctx) => {
@@ -201,7 +201,7 @@ const S5 = ({ t }: Ctx) => {
   return (<>
     <Cam t={t} keys={K5} impacts={[[30.2, 0.09], [31.6, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#160f08" />
     <Bars t={t} p={[2.8, 0, -7.2]} s={0.82} />
-    <Bull p={[-6.2, 0, -3.6]} t={t} pose="shrug" s={0.72} />
+    <Bull p={[-5.0, 0, -3.6]} t={t} pose="shrug" s={0.72} />
     <Board p={[0, 12.55, -10.2]} w={13.6} bg="#160f08" frame="#ffd36a" lines={[{ t: "RECORD?", s: 128, c: "#ffd36a" }, { t: "OR THIN-AIR?", s: 96, c: "#f5f7fa" }]} />
     {nK > 0.02 ? <group position={[1.4, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
   </>);
