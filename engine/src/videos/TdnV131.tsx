@@ -91,7 +91,7 @@ const Cinema: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) => 
 /* Generic caped hero (no costume/logo/likeness) */
 const Hero: React.FC<{ p: V3; h?: number; look: Look; f: number; t: number; pose: any; cape: string }> = ({ p, h = 4, look, f, t, pose, cape }) => (
   <group position={[p[0], p[1] + Math.sin(t * 1.6 + p[0]) * 0.14, p[2]]}>
-    <Box p={[0, h * 0.52, -0.42]} s={[h * 0.52, h * 0.78, 0.1]} color={cape} line={1} rot={[0.12 + Math.sin(t * 2.4 + p[0]) * 0.07, 0, Math.sin(t * 1.9 + p[0]) * 0.08]} />
+    <Box p={[0, h * 0.52, -0.42]} s={[h * 0.42, h * 0.78, 0.1]} color={cape} line={1} rot={[0.12 + Math.sin(t * 2.4 + p[0]) * 0.07, 0, Math.sin(t * 1.9 + p[0]) * 0.08]} />
     <Person p={[0, 0, 0]} h={h} look={look} f={f} shadow pose={pose} />
     <Ball p={[0, h * 0.62, 0.34]} r={h * 0.09} color="#ffd36a" s={[1, 1, 0.45]} />
   </group>
@@ -171,7 +171,7 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 33.0, 33.5, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[27.6, 0.09], [30.5, 0.1], [33.1, 0.1]]} /><Lights warm="#ffe9c4" /><City t={t} />
-    <group position={[0, 5.1 + Math.sin(t * 0.9) * 0.14, -6.4]} rotation={[0, t * 0.22, 0]}>
+    <group position={[0, 5.1 + Math.sin(t * 0.9) * 0.14, -6.4]} rotation={[0, Math.sin(t * 0.5) * 0.35, 0]}>
       <Ball p={[0, 0, 0]} r={2.9} color="#1d6ac8" />
       <Ball p={[-1.2, 0.8, 2.45]} r={1.05} color="#38d9a9" s={[1.5, 0.8, 0.4]} />
       <Ball p={[1.35, -0.75, 2.4]} r={0.9} color="#38a86a" s={[1.25, 1.05, 0.4]} />
@@ -210,10 +210,10 @@ const S6 = ({ t, f }: Ctx) => {
     <group position={[0, 0.7 + Math.sin(t * 1.2) * 0.12, -4.2]}>
       <Box p={[0, 2.2, -0.5]} s={[2.5, 4.4, 0.14]} color="#0d3d24" line={1} rot={[0.1, 0, Math.sin(t * 1.8) * 0.05]} />
       <Person p={[0, 0, 0]} h={5} look={villain} f={f} shadow pose={{ mood: "deadpan", arms: "up", lookX: 0 }} />
-      <Ball p={[0, 4.32, 0.22]} r={0.62} color="#9aa4b0" s={[0.92, 1.12, 0.62]} />
-      <Box p={[-0.24, 4.42, 0.62]} s={[0.3, 0.1, 0.06]} color="#101828" line={0} />
-      <Box p={[0.24, 4.42, 0.62]} s={[0.3, 0.1, 0.06]} color="#101828" line={0} />
-      <Glow p={[0, 4.3, 0.9]} r={1.5} color="#38d9a9" o={0.4} />
+      <Ball p={[0, 3.98, 0.22]} r={0.62} color="#9aa4b0" s={[0.92, 1.12, 0.62]} />
+      <Box p={[-0.24, 4.08, 0.62]} s={[0.3, 0.1, 0.06]} color="#101828" line={0} />
+      <Box p={[0.24, 4.08, 0.62]} s={[0.3, 0.1, 0.06]} color="#101828" line={0} />
+      <Glow p={[0, 4.0, 0.9]} r={1.5} color="#38d9a9" o={0.4} />
     </group>
     <Hero p={[-4.9, 0.1, -3.6]} h={4} look={heroA} f={f} t={t} cape="#7a0e1e" pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.35 }} />
     <Hero p={[4.9, 0.1, -3.6]} h={4} look={heroC} f={f} t={t} cape="#3a1450" pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
