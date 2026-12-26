@@ -42,16 +42,6 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { let s = l.s ?? 92; c.font = `900 ${s}px Inter, Arial`; const tw = c.measureText(l.t).width; if (tw > W - 48) { s = Math.floor(s * (W - 48) / tw); c.font = `900 ${s}px Inter, Arial`; } c.fillStyle = l.c ?? "#f5f7fa"; c.fillText(l.t, W / 2, y + (l.s ?? 92) / 2); y += l.s ?? 92; }
   }} />
 );
-/* Gulf backdrop: sea strip, distant skyline, lamps, stars */
-const Gulf: React.FC<{ t: number; wall?: string }> = ({ t, wall = "#0a1a2e" }) => (<>
-  <Stars p={[0, 11, -11.5]} s={[28, 10]} t={t} />
-  <Floor kind="tile" a="#24344d" b="#1a2a42" unit={2.6} w={60} d={52} />
-  <Box p={[0, 0.05, -4.2]} s={[30, 0.1, 2.6]} color="#12507a" line={0} />
-  {[-11, -7.4, -3.8, 3.8, 7.4, 11].map((x, i) => (
-    <group key={i}>
-      <Box p={[x, 3.6 + (i % 3), -11]} s={[2.6, 7.2 + (i % 3) * 2, 0.6]} color={["#1a2a3e", "#24344d", "#16263a", "#1a2a3e", "#24344d", "#16263a"][i]} line={1} />
-      {[2.2, 4.4, 6.6].map((y, j) => <Box key={j} p={[x + (j % 2 ? 0.6 : -0.6), y, -10.62]} s={[0.7, 1.0, 0.14]} color={(i + j) % 3 ? "#ffd36a" : "#8ae8ff"} line={0} />)}
-    </group>
 /* Caribbean backdrop: sea, palms silhouettes, distant coast, stars */
 const Sea: React.FC<{ t: number; wall?: string }> = ({ t, wall = "#0a2438" }) => (<>
   <Stars p={[0, 11, -11.5]} s={[28, 10]} t={t} />
@@ -163,7 +153,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-5.8, 0, -4.4]} h={3.9} look={olive} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [1, 0.5], lookX: 0.4 }} />
     <Person p={[5.8, 0, -4.4]} h={3.9} look={worker} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.4, nerv: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#1a1408" frame="#ff9a3a" lines={[{ t: "CUBA: AIR RAID DRILLS", s: 86, c: "#ffd36a" }, { t: "SIRENS ON THE ISLAND", s: 78, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="\"COMBAT READY\" — HAVANA" bg="#2a0e14" fg="#ffd36a" size={58} frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="COMBAT READY - HAVANA SAYS" bg="#2a0e14" fg="#ffd36a" size={58} frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S6 23.3-27.56 Trinidad downgraded ties 50+ years */
