@@ -104,7 +104,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[6.9, 0, -4.0]} h={3.9} look={suit} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.4 }} />
     <Glow p={[0, 4.6, -6.4]} r={4.8} color="#ffd36a" o={0.28} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#10283e" frame="#ffd36a" lines={[{ t: "CHRISTMAS EVE: NBC NEWS", s: 82, c: "#ffd36a" }, { t: "DECIDE IN WEEKS?", s: 92, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 1.15]} text="NEXT COUPLE OF WEEKS" bg="#2a0e14" fg="#ffd36a" size={62} frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 1.15]} text="NEXT COUPLE OF WEEKS" bg="#2a0e14" fg="#ffd36a" size={100} frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S3 10.85-16.15 weapons claim UNVERIFIED payoff middle */
@@ -122,7 +122,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[6.4, 0, -4.2]} h={3.9} look={worker} f={f} pose={{ mood: "shock", arms: "up", lookX: -0.5, nerv: 0.4 }} />
     <Glow p={[0, 4.4, -6.2]} r={5} color="#8ae8ff" o={0.3} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#0c1e30" frame="#8ae8ff" lines={[{ t: "WEAPONS? HE ADMITTED", s: 88, c: "#f5f7fa" }, { t: "WASHINGTON DOESN'T KNOW", s: 74, c: "#8ae8ff" }]} />
-    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.8, 1.15]} text="CLAIM UNVERIFIED" bg="#2a0e14" fg="#ffd36a" size={68} frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.8, 1.15]} text="CLAIM UNVERIFIED" bg="#2a0e14" fg="#ffd36a" size={110} frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S4 16.15-19.97 Rubio speaking with Havana */
@@ -153,7 +153,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-5.8, 0, -4.4]} h={3.9} look={olive} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [1, 0.5], lookX: 0.4 }} />
     <Person p={[5.8, 0, -4.4]} h={3.9} look={worker} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.4, nerv: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#1a1408" frame="#ff9a3a" lines={[{ t: "CUBA: AIR RAID DRILLS", s: 86, c: "#ffd36a" }, { t: "SIRENS ON THE ISLAND", s: 78, c: "#f5f7fa" }]} />
-    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="COMBAT READY - HAVANA SAYS" bg="#2a0e14" fg="#ffd36a" size={58} frame="#ff5a4a" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.5, -9.6]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.15]} text="COMBAT READY - HAVANA SAYS" bg="#2a0e14" fg="#ffd36a" size={92} frame="#ff5a4a" /></group> : null}
   </>);
 };
 /* S6 23.3-27.56 Trinidad downgraded ties 50+ years */
