@@ -63,7 +63,8 @@ const City: React.FC<{ t: number }> = ({ t }) => (<>
       {[-1.8, 0, 1.8].map((dy, j) => <Box key={j} p={[x + (j - 1) * 0.65, 3.4 + dy, -9.45]} s={[0.42, 0.6, 0.08]} color="#ffd36a" line={0} />)}
     </group>
   ))}
-  <Box p={[0, -1.15, -6]} s={[30, 0.5, 14]} color="#e8eef8" line={1} />
+  <Box p={[0, -1.15, -1]} s={[34, 0.5, 26]} color="#e8eef8" line={1} />
+  <Box p={[0, -0.88, 3.5]} s={[34, 0.12, 9]} color="#d8e4f5" line={0} />
   {[-7, -3, 3.5, 7.5].map((x, i) => <Ball key={i} p={[x, -0.75, -2.6]} r={1.15} color="#f5f7fa" s={[1.7, 0.5, 0.8]} />)}
   {Array.from({ length: 26 }, (_, i) => {
     const x = -11 + (i * 0.91) % 22, y = 12.5 - ((t * (0.55 + (i % 5) * 0.11) + i * 1.37) % 13);
@@ -75,11 +76,12 @@ const Decree: React.FC<{ p: V3; s?: number; t: number; stampK?: number }> = ({ p
   <group position={[p[0], p[1] + Math.sin(t * 0.9) * 0.09, p[2]]} rotation={[0, Math.sin(t * 0.55) * 0.06, 0]} scale={[s, s, s]}>
     <Box p={[0, 0, 0]} s={[5.4, 7, 0.28]} color="#f7efda" line={2} />
     <Box p={[0, 2.95, 0.17]} s={[5.4, 0.85, 0.06]} color="#7a1d2e" line={1} />
+    <group position={[0, 2.95, 0.3]} scale={[0.46, 0.62, 1]}><Strip text="DECREE No. 995" bg="#7a1d2e" fg="#f7efda" frame="#7a1d2e" /></group>
     {[2.15, 1.55, 0.95, 0.35, -0.25, -0.85].map((y, i) => <Box key={i} p={[-0.25 + (i % 2) * 0.3, y, 0.17]} s={[4.3 - (i % 3) * 0.55, 0.24, 0.05]} color="#8a94a8" line={0} />)}
     <Cyl p={[1.65, -2.35, 0.22]} rt={0.78} h={0.16} color="#c8102e" line={2} rot={[Math.PI / 2, 0, 0]} />
     <Cyl p={[1.65, -2.35, 0.32]} rt={0.5} h={0.08} color="#e8b13a" line={1} rot={[Math.PI / 2, 0, 0]} />
     {[-1.9, -1.45, -1.0, -0.55].map((x, i) => <Box key={i} p={[x, -2.3 + (i % 2) * 0.28, 0.18]} s={[0.62, 0.13, 0.05]} color="#1d2a4a" line={0} rot={[0, 0, i % 2 ? -0.55 : 0.55]} />)}
-    <group position={[3.35, -1.7, 0.7]} rotation={[0, 0, -0.75 + Math.sin(t * 2.2) * 0.05]}>
+    <group position={[2.95, -1.85, 0.7]} rotation={[0, 0, -0.75 + Math.sin(t * 2.2) * 0.05]}>
       <Cyl p={[0, 1.1, 0]} rt={0.17} h={2.7} color="#1d2a4a" line={2} />
       <Cyl p={[0, -0.42, 0]} rt={0.02} rb={0.17} h={0.55} color="#e8b13a" line={1} />
       <Cyl p={[0, 2.2, 0]} rt={0.2} h={0.4} color="#c8102e" line={1} />
@@ -101,7 +103,7 @@ const Bar: React.FC<{ p: V3; h: number; color: string; label: string; t: number 
     <Box p={[0, h / 2, 0]} s={[2.5, h, 2.2]} color={color} line={2} />
     <Box p={[0, h + 0.22, 0]} s={[2.85, 0.42, 2.5]} color="#e8b13a" line={2} />
     {Array.from({ length: Math.max(2, Math.floor(h / 1.15)) }, (_, i) => <Box key={i} p={[0, 0.75 + i * 1.15, 1.13]} s={[1.9, 0.16, 0.05]} color="#f5f7fa" line={0} />)}
-    <group position={[0, -0.75, 1.2]} scale={[0.52, 0.52, 1]}><Strip text={label} bg="#101828" fg="#ffd36a" frame="#e8b13a" /></group>
+    <group position={[0, 1.35, 1.35]} scale={[0.5, 0.5, 1]}><Strip text={label} bg="#101828" fg="#ffd36a" frame="#e8b13a" /></group>
     <Glow p={[0, h + 0.9, 0.6]} r={1.25 + Math.sin(t * 2.4 + p[0]) * 0.18} color="#ffd36a" o={0.4} />
   </group>
 );
@@ -130,7 +132,6 @@ const S2 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K2} impacts={[[6.4, 0.09], [11.7, 0.1], [14.6, 0.08]]} /><Lights warm="#ffe9c4" /><City t={t} />
     <Decree p={[2.9, 5.1, -6.4]} s={0.92} t={t} />
-    <Person p={[-4.9, -0.4, -4.2]} h={4.3} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [1, 0.45], lookX: 0.5 }} />
     <Queue f={f} n={4} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#101828" frame="#e8b13a" lines={[{ t: "DECREE No. 995", s: 118, c: "#ffd36a" }, { t: "AGES 18-30 · THROUGH 2027", s: 72, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="NOT IN THE RESERVE" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
