@@ -141,7 +141,7 @@ const S2 = ({ t, f }: Ctx) => {
   const bK = seg(t, 16.99, 17.49, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K2} impacts={[[14.05, 0.09], [16.3, 0.1], [19.3, 0.09]]} /><Lights warm="#ffe9c4" /><Sky t={t} />
-    <Chip p={[-1.6, 4.6, -5.8]} s={1.35} t={t} />
+    <Chip p={[-1.8, 4.8, -5.4]} s={1.65} t={t} />
     <Missile p={[4.5, 4.9, -5.2]} s={1.15} t={t} body="#c8d4e4" band="#c8102e" tilt={-0.35} />
     <Person p={[-5.9, -1.15, -3.3]} h={3.7} look={opA} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
     <Person p={[6.1, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.3 }} />
@@ -193,7 +193,7 @@ const S5 = ({ t, f }: Ctx) => {
   const bK = seg(t, 45.34, 45.84, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[40.5, 0.09], [41.3, 0.1], [45.45, 0.1]]} /><Lights warm="#cfe8ff" /><Sky t={t} />
-    <group position={[0, 4.7, -5.8]} rotation={[0, Math.sin(t * 0.5) * 0.08, 0]}>
+    <group position={[0, 4.9, -5.2]} scale={[1.25,1.25,1.25]} rotation={[0, Math.sin(t * 0.5) * 0.08, 0]}>
       <Box p={[0, 0, 0]} s={[5.6, 3.9, 0.3]} color="#101828" line={2} />
       <Box p={[0, 0, 0.2]} s={[5.0, 3.3, 0.08]} color="#1c2a3a" line={0} />
       <Cyl p={[-0.7, 0.35, 0.35]} rt={1.05} h={0.18} color="#8ae8ff" line={1} rot={[Math.PI / 2, 0, 0]} />
@@ -239,7 +239,7 @@ const S7 = ({ t, f }: Ctx) => {
       <Cyl p={[0, -0.32, 0]} rt={2.2} h={0.14} color="#1d6fd1" line={0} />
       <Cyl p={[0, -0.22, 0]} rt={1.35} h={0.14} color="#ffd36a" line={0} />
     </group>
-    <Missile p={[0, 2.2 + rise * 3.6, -5.8]} s={1.35} t={t} band="#ffd36a" tilt={0.06} />
+    <Missile p={[0, 2.0 + rise * 2.4, -5.8]} s={1.35} t={t} band="#ffd36a" tilt={0.06} />
     <Person p={[-5.4, -1.15, -3.5]} h={3.9} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Person p={[5.5, -1.15, -3.5]} h={3.9} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#0a1428" frame="#ffd36a" lines={[{ t: "IF TRUE: 2026 GOAL MET", s: 92, c: "#ffd36a" }, { t: "OWN BALLISTIC MISSILES IN USE", s: 64, c: "#f5f7fa" }]} />
