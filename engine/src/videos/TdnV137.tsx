@@ -214,10 +214,10 @@ const S5 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K5} impacts={[[29.7, 0.09], [31.6, 0.1], [34.35, 0.1]]} /><Lights warm="#cfe8ff" /><Sky t={t} />
     <Phone p={[0, 3.7, -6.2]} s={1.35} t={t} />
-    {Array.from({ length: 5 }, (_, i) => {
-      const k = ((t * 0.55 + i / 5) % 1);
-      return <Cyl key={i} p={[0, 5.6 + k * 2.6, -5.4]} rt={0.5 + k * 2.2} h={0.07} color="#8ae8ff" line={0} rot={[Math.PI / 2.4, 0, 0]} />;
-    })}
+    {Array.from({ length: 5 }, (_, i) => (
+      <Box key={i} p={[-1.6 + i * 0.8, 7.6 + Math.abs(Math.sin(t * 3 + i * 0.9)) * 0.7, -5.6]} s={[0.34, 0.34 + Math.abs(Math.sin(t * 3 + i * 0.9)) * 0.9, 0.12]} color={i % 2 ? "#ffd36a" : "#8ae8ff"} line={0} />
+    ))}
+    <Glow p={[0, 7.8, -5.2]} r={1.4} color="#8ae8ff" o={0.35} />
     <Person p={[-5.8, -1.15, -3.3]} h={3.8} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
     <Person p={[5.9, -1.15, -3.3]} h={3.8} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#8ae8ff" lines={[{ t: "OPENS WITH A VOICEMAIL", s: 82, c: "#f5f7fa" }, { t: "TAYLOR RUSSELL", s: 112, c: "#ffd36a" }]} />
