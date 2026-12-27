@@ -142,9 +142,9 @@ const S1 = ({ t, f }: Ctx) => {
   const bK = seg(t, 3.15, 3.65, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.08, 0.1], [3.25, 0.1], [9.35, 0.09]]} /><Lights warm="#ffe9c4" /><Sky t={t} />
-    <Clover p={[0, 5.6, -6.4]} s={1.35} t={t} />
-    <Wizard p={[-4.3, -1.15, -4.2]} s={1.05} t={t} />
-    <Wizard p={[4.4, -1.15, -4.4]} s={0.95} t={t} robe="#14663a" />
+    <Clover p={[0, 6.0, -6.4]} s={1.65} t={t} />
+    <Wizard p={[-4.3, -1.15, -4.2]} s={1.35} t={t} />
+    <Wizard p={[4.4, -1.15, -4.4]} s={1.25} t={t} robe="#14663a" />
     <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#08140c" frame="#38d97a" lines={[{ t: "BLACK CLOVER", s: 128, c: "#f5f7fa" }, { t: "IS ENDING", s: 128, c: "#ffd36a" }]} />
@@ -158,7 +158,7 @@ const S2 = ({ t, f }: Ctx) => {
   const tick = Math.floor(t * 2) % 2;
   return (<>
     <Cam t={t} keys={K2} impacts={[[11.1, 0.09], [13.1, 0.1], [15.35, 0.1]]} /><Lights warm="#ffe9c4" /><Sky t={t} />
-    <Castle p={[0, -1.15, -6.6]} s={1.05} t={t} />
+    <Castle p={[0, -1.15, -6.6]} s={1.3} t={t} />
     <group position={[0, 7.6, -5.2]}>
       <Cyl p={[0, 0, 0]} rt={1.55} h={0.4} color="#f5f0d8" line={2} rot={[Math.PI / 2, 0, 0]} />
       <Box p={[0, 0.45, 0.24]} s={[0.16, 1.0, 0.08]} color="#101828" line={0} rot={[0, 0, -t * 0.9]} />
@@ -166,7 +166,7 @@ const S2 = ({ t, f }: Ctx) => {
       <Ball p={[0, 0, 0.28]} r={0.18} color="#ffd36a" />
       <Glow p={[0, 0, 0.8]} r={1.6} color={tick ? "#ffd36a" : "#ff9a3a"} o={0.45} />
     </group>
-    <Wizard p={[-4.6, -1.15, -4]} s={1.0} t={t} robe="#1d4a9a" />
+    <Wizard p={[-4.6, -1.15, -4]} s={1.3} t={t} robe="#1d4a9a" />
     <Person p={[5.2, -1.15, -3.3]} h={3.8} look={opA} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.35 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#140a10" frame="#ffd36a" lines={[{ t: "EPISODE 13 AIRED", s: 96, c: "#ffd36a" }, { t: "THEN: FINAL SEASON", s: 80, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="A COUNTDOWN FANS DIDN'T EXPECT" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
@@ -178,11 +178,11 @@ const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 25.51, 26.01, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K3} impacts={[[18, 0.1], [21.9, 0.09], [25.6, 0.1]]} /><Lights warm="#ffd9c4" /><Sky t={t} />
-    <Castle p={[-2.6, -1.15, -7]} s={1.15} t={t} />
-    <Wizard p={[2.4, -1.15, -4.4]} s={1.25} t={t} robe="#f5f0d8" />
+    <Castle p={[-2.8, -1.15, -7]} s={1.4} t={t} />
+    <Wizard p={[2.2, -1.15, -4.4]} s={1.55} t={t} robe="#f5f0d8" />
     <Cyl p={[4.5, 0.6, -4.2]} rt={0.07} h={3.4} color="#8a94a4" line={1} rot={[0, 0, 0.1]} />
     <Box p={[4.32, 2.35, -4.2]} s={[0.14, 1.5, 0.5]} color="#d8dee8" line={1} rot={[0, 0, 0.1]} />
-    <Wizard p={[6.0, -1.15, -5.4]} s={0.95} t={t} robe="#3a1a4a" />
+    <Wizard p={[5.9, -1.15, -5.4]} s={1.2} t={t} robe="#3a1a4a" />
     <Person p={[-5.8, -1.15, -3.3]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#1a0c08" frame="#e0483a" lines={[{ t: "LAND OF THE SUN", s: 104, c: "#ffb08a" }, { t: "TEASER VISUAL · MAPLE LEAVES", s: 62, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="LUCIUS DESIGN REVEALED" bg="#160a24" fg="#d8a8ff" frame="#9a5aff" /></group> : null}
@@ -194,15 +194,15 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 34.0, 34.5, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[28.9, 0.1], [32.7, 0.09], [34.1, 0.1]]} /><Lights warm="#ffe9c4" /><Sky t={t} />
-    <Clover p={[-2.8, 5.2, -6.2]} s={1.1} t={t} />
+    <Clover p={[-3.0, 5.6, -6.2]} s={1.4} t={t} />
     {[0, 1, 2].map((i) => (
-      <group key={i} position={[2.2 + i * 1.9, 2.6 + i * 1.15, -5.6]} rotation={[0, Math.sin(t * 0.6 + i) * 0.1, 0]}>
+      <group key={i} position={[0.9 + i * 1.85, 2.4 + i * 1.2, -5.6]} rotation={[0, Math.sin(t * 0.6 + i) * 0.1, 0]}>
         <Box p={[0, 0, 0]} s={[1.55, 2.1, 0.5]} color={i === 2 ? "#c9a227" : "#23232c"} line={2} />
         <Box p={[0, 0.35, 0.28]} s={[1.15, 0.85, 0.06]} color="#f5f0d8" line={0} />
         <Ball p={[0, -0.55, 0.3]} r={0.26} color={i === 2 ? "#101828" : "#38d97a"} s={[1, 1, 0.35]} />
       </group>
     ))}
-    <Wizard p={[-4.8, -1.15, -4]} s={1.05} t={t} />
+    <Wizard p={[-4.8, -1.15, -4]} s={1.35} t={t} />
     <Person p={[5.6, -1.15, -3.3]} h={3.8} look={opB} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.6} bg="#08140c" frame="#ffd36a" lines={[{ t: "SEASON 3", s: 132, c: "#ffd36a" }, { t: "AND THE LAST ONE", s: 80, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="170 EPISODES, THEN 13 MORE" bg="#0a2018" fg="#8affc0" frame="#38d97a" /></group> : null}
@@ -223,8 +223,8 @@ const S5 = ({ t, f }: Ctx) => {
       <Box p={[0, 0.2, 0.3]} s={[3.6, 0.28, 0.08]} color="#c8102e" line={0} rot={[0, 0, 0.62]} />
       <Box p={[0, 0.2, 0.3]} s={[3.6, 0.28, 0.08]} color="#c8102e" line={0} rot={[0, 0, -0.62]} />
     </group>
-    <Wizard p={[-4.7, -1.15, -4]} s={1.05} t={t} robe="#14663a" />
-    <Wizard p={[4.8, -1.15, -4.2]} s={1.0} t={t} robe="#3a1a4a" />
+    <Wizard p={[-4.7, -1.15, -4]} s={1.35} t={t} robe="#14663a" />
+    <Wizard p={[4.8, -1.15, -4.2]} s={1.3} t={t} robe="#3a1a4a" />
     <Person p={[-6.2, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.35 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160a10" frame="#ff5a4a" lines={[{ t: "NO RELEASE DATE", s: 104, c: "#ff9a8a" }, { t: "NO EPISODE COUNT EITHER", s: 68, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="THE CATCH FANS KEEP ASKING" bg="#2a0e14" fg="#ffd36a" frame="#ffd36a" /></group> : null}
@@ -236,9 +236,9 @@ const S6 = ({ t, f }: Ctx) => {
   const bK = seg(t, 56.78, 57.28, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K6} impacts={[[48.55, 0.1], [50.3, 0.1], [54.6, 0.12], [56.9, 0.1]]} /><Lights warm="#ffe9c4" /><Sky t={t} />
-    <MangaStack p={[-2.4, -1.15, -5.6]} t={t} />
-    <Clover p={[3.4, 5.4, -6.4]} s={1.05} t={t} />
-    <Wizard p={[4.6, -1.15, -4]} s={1.1} t={t} />
+    <group position={[-2.6, -1.15, -5.6]} scale={[1.45,1.45,1.45]}><MangaStack p={[0, 0, 0]} t={t} /></group>
+    <Clover p={[3.4, 5.8, -6.4]} s={1.35} t={t} />
+    <Wizard p={[4.6, -1.15, -4]} s={1.4} t={t} />
     <Person p={[-5.7, -1.15, -3.3]} h={3.9} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#08140c" frame="#38d97a" lines={[{ t: "CHAPTER 392", s: 124, c: "#8affc0" }, { t: "MANGA ENDED MAY 1, 2026", s: 66, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="~60 CHAPTERS STILL TO ADAPT" bg="#0a2018" fg="#ffd36a" frame="#ffd36a" /></group> : null}
@@ -258,11 +258,11 @@ const S7 = ({ t, f }: Ctx) => {
       <Cyl p={[0, -0.82, 0]} rt={1.45} h={0.14} color="#f5f0d8" line={0} />
       <Cyl p={[0, -0.72, 0]} rt={0.65} h={0.14} color="#ffd36a" line={0} />
     </group>
-    <group position={[0, 8.6 - drop * 6.9, -5.8]} rotation={[0, t * 0.7, 0]}>
-      <Clover p={[0, 0, 0]} s={0.85} t={t} />
+    <group position={[0, 8.6 - drop * 6.9, -5.8]} rotation={[0, Math.sin(t * 0.8) * 0.25, 0]}>
+      <Clover p={[0, 0, 0]} s={1.05} t={t} />
     </group>
-    <Wizard p={[-4.7, -1.15, -4]} s={1.1} t={t} />
-    <Wizard p={[4.8, -1.15, -4.2]} s={1.0} t={t} robe="#14663a" />
+    <Wizard p={[-4.7, -1.15, -4]} s={1.4} t={t} />
+    <Wizard p={[4.8, -1.15, -4.2]} s={1.3} t={t} robe="#14663a" />
     <Person p={[6.2, -1.15, -3.2]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#08140c" frame="#ffd36a" lines={[{ t: "ONE JOB:", s: 112, c: "#ffd36a" }, { t: "LAND THE ENDING", s: 92, c: "#f5f7fa" }]} />
     {qK > 0.02 && t < 65.55 ? <group position={[0, 8.5, -3.2]} scale={[qK, qK, 1]}><Strip text="STICK IT, OR RUSH IT?" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
