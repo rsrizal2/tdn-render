@@ -196,7 +196,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K4} impacts={[[28.9, 0.1], [32.7, 0.09], [34.1, 0.1]]} /><Lights warm="#ffe9c4" /><Sky t={t} />
     <Clover p={[-3.0, 5.6, -6.2]} s={1.4} t={t} />
     {[0, 1, 2].map((i) => (
-      <group key={i} position={[0.9 + i * 1.85, 2.4 + i * 1.2, -5.6]} rotation={[0, Math.sin(t * 0.6 + i) * 0.1, 0]}>
+      <group key={i} position={[0.3 + i * 1.7, 2.2 + i * 1.15, -5.6]} rotation={[0, Math.sin(t * 0.6 + i) * 0.1, 0]}>
         <Box p={[0, 0, 0]} s={[1.55, 2.1, 0.5]} color={i === 2 ? "#c9a227" : "#23232c"} line={2} />
         <Box p={[0, 0.35, 0.28]} s={[1.15, 0.85, 0.06]} color="#f5f0d8" line={0} />
         <Ball p={[0, -0.55, 0.3]} r={0.26} color={i === 2 ? "#101828" : "#38d97a"} s={[1, 1, 0.35]} />
