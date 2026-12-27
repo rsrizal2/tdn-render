@@ -97,27 +97,27 @@ const EngineHero: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
   </group>
 );
 /* S1 0-8.12 HOOK VERSTAPPEN NEARLY QUIT F1, car hero */
-const K1: Key[] = [{ t: 0, pos: [2.2,4.6,16.8], look: [0,4.6,-6], fov: 60 }, { t: 8.12, pos: [-2.0,4.2,13.6], look: [0,4.6,-6], fov: 57 }];
+const K1: Key[] = [{ t: 0, pos: [2.2,5.2,14.6], look: [0,5.6,-6], fov: 60 }, { t: 8.12, pos: [-2.0,4.8,12.4], look: [0,5.6,-6], fov: 57 }];
 const S1 = ({ t, f }: Ctx) => {
   const bK = seg(t, 5.2, 5.7, Easing.out(Easing.back(1.8)));
   const bob = Math.sin(t * 7) * 0.05;
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.08,0.1],[1.5,0.11],[5.5,0.1]]} /><Lights warm="#ffe9c4" /><Paddock t={t} />
-    <RaceCar p={[0,1.15+bob,-6.0]} s={1.12} rotY={-0.32+Math.sin(t*0.7)*0.06} label="MAX" />
+    <RaceCar p={[0,2.5+bob,-6.0]} s={1.05} rotY={-0.32+Math.sin(t*0.7)*0.06} label="MAX" />
     <Person p={[-5.2,0,-3.6]} h={4.9} look={suit} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.55 }} />
     <Person p={[5.2,0,-3.6]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,4.4,-6.4]} r={5.4} color="#ff8a3a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140a08" frame="#d92323" lines={[{t:"VERSTAPPEN",s:128,c:"#ffd36a"},{t:"NEARLY QUIT F1",s:104,c:"#f5f7fa"}]} />
-    {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="4-TIME CHAMPION: SERIOUSLY THOUGHT ABOUT IT" bg="#2a0e14" fg="#ffd36a" size={112} frame="#d92323" /></group>:null}
+    {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="SERIOUSLY THOUGHT ABOUT IT" bg="#2a0e14" fg="#ffd36a" size={128} frame="#d92323" /></group>:null}
   </>);
 };
 /* S2 8.12-15.25 told Kelly / Jos / Raymond, hold contract talks */
-const K2: Key[] = [{ t: 8.12, pos: [-2.2,4.8,17.4], look: [0,4.8,-6], fov: 60 }, { t: 15.25, pos: [0.6,4.3,14.2], look: [0,4.8,-6], fov: 57 }];
+const K2: Key[] = [{ t: 8.12, pos: [-2.2,5.4,14.6], look: [0,5.6,-6], fov: 60 }, { t: 15.25, pos: [0.6,4.9,12.4], look: [0,5.6,-6], fov: 57 }];
 const S2 = ({ t, f }: Ctx) => {
   const bK = seg(t, 13.7, 14.2, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K2} impacts={[[8.6,0.09],[11.9,0.11],[14.0,0.1]]} /><Lights warm="#cfe8ff" /><Paddock t={t} wall="#0c1626" />
-    <RaceCar p={[0,0.9,-7.6]} s={0.86} rotY={0.28} label="MAX" />
+    <RaceCar p={[0,2.9,-7.8]} s={0.92} rotY={0.28} label="MAX" />
     <Person p={[-4.9,0,-3.8]} h={5.0} look={tech} f={f} pose={{ mood:"shock", arms:"head", lookX:0.5 }} />
     <Person p={[-1.7,0,-3.4]} h={5.1} look={official} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4, nerv:0.5 }} />
     <Person p={[1.7,0,-3.4]} h={5.0} look={suit} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[-1,0.3], lookX:-0.4 }} />
@@ -128,14 +128,14 @@ const S2 = ({ t, f }: Ctx) => {
   </>);
 };
 /* S3 15.25-21.59 PAYOFF middle: 50-50 formula, unbearable */
-const K3: Key[] = [{ t: 15.25, pos: [2.0,4.8,17.6], look: [0,5.0,-6], fov: 60 }, { t: 21.59, pos: [-0.6,4.3,14.2], look: [0,5.0,-6], fov: 56 }];
+const K3: Key[] = [{ t: 15.25, pos: [2.0,5.4,14.6], look: [0,5.8,-6], fov: 60 }, { t: 21.59, pos: [-0.6,4.9,12.4], look: [0,5.8,-6], fov: 56 }];
 const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 20.5, 21.0, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K3} impacts={[[15.4,0.1],[17.7,0.12],[20.9,0.11]]} /><Lights warm="#ffe9c4" /><Paddock t={t} />
-    <EngineHero p={[0,3.6+Math.sin(t*2.2)*0.16,-6.2]} s={1.18} />
-    <Box p={[-3.35,1.05,-4.7]} s={[6.4,0.85,0.35]} color="#ff8a3a" line={2} />
-    <Box p={[3.35,1.05,-4.7]} s={[6.4,0.85,0.35]} color="#35d3e8" line={2} />
+    <EngineHero p={[0,4.6+Math.sin(t*2.2)*0.16,-6.2]} s={1.12} />
+    <Box p={[-3.35,2.15,-4.7]} s={[6.4,0.85,0.35]} color="#ff8a3a" line={2} />
+    <Box p={[3.35,2.15,-4.7]} s={[6.4,0.85,0.35]} color="#35d3e8" line={2} />
     <Person p={[-5.1,0,-3.7]} h={4.9} look={suit} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.55 }} />
     <Person p={[5.1,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,5.0,-6.4]} r={5.4} color="#ffd36a" o={0.3} />
@@ -144,12 +144,12 @@ const S3 = ({ t, f }: Ctx) => {
   </>);
 };
 /* S4 21.59-25.03 did NOT retire, extended through 2030 */
-const K4: Key[] = [{ t: 21.59, pos: [-2.0,4.7,17.2], look: [0,4.7,-6], fov: 60 }, { t: 25.03, pos: [0.4,4.3,14.0], look: [0,4.7,-6], fov: 57 }];
+const K4: Key[] = [{ t: 21.59, pos: [-2.0,5.3,14.6], look: [0,5.6,-6], fov: 60 }, { t: 25.03, pos: [0.4,4.9,12.4], look: [0,5.6,-6], fov: 57 }];
 const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 24.2, 24.65, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[22.4,0.11],[23.4,0.09],[24.6,0.1]]} /><Lights warm="#ffe9c4" /><Paddock t={t} wall="#0c2418" />
-    <RaceCar p={[0,1.1+Math.sin(t*7)*0.05,-6.0]} s={1.08} body="#123a2a" accent="#35d36a" rotY={0.3} label="2030" />
+    <RaceCar p={[0,2.5+Math.sin(t*7)*0.05,-6.0]} s={1.02} body="#123a2a" accent="#35d36a" rotY={0.3} label="2030" />
     <Person p={[-5.1,0,-3.7]} h={4.9} look={suit} f={f} pose={{ mood:"joy", arms:"up", lookX:0.5 }} />
     <Person p={[5.1,0,-3.7]} h={4.9} look={official} f={f} pose={{ mood:"joy", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,4.5,-6.4]} r={5.4} color="#35d36a" o={0.32} />
@@ -158,15 +158,15 @@ const S4 = ({ t, f }: Ctx) => {
   </>);
 };
 /* S5 25.03-30.10 runner-up 341 behind Antonelli 442 + TDN */
-const K5: Key[] = [{ t: 25.03, pos: [0,4.8,17.8], look: [0,4.9,-6], fov: 60 }, { t: 30.10, pos: [0,4.3,14.2], look: [0,4.9,-6], fov: 56 }];
+const K5: Key[] = [{ t: 25.03, pos: [0,5.4,14.6], look: [0,5.7,-6], fov: 60 }, { t: 30.10, pos: [0,4.9,12.4], look: [0,5.7,-6], fov: 56 }];
 const S5 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 28.9, 29.3, Easing.out(Easing.back(1.7)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[25.6,0.09],[26.7,0.1],[29.1,0.08]]} /><Lights warm="#ffe9c4" /><Paddock t={t} />
-    <Box p={[3.4,2.6,-6.6]} s={[3.6,5.2,2.6]} color="#c9a227" line={2} />
-    <Box p={[-3.4,1.9,-6.6]} s={[3.6,3.8,2.6]} color="#8a97ad" line={2} />
-    <RaceCar p={[3.4,5.35,-6.6]} s={0.52} body="#1c3a5e" accent="#8ae8ff" rotY={-0.25} label="442" />
-    <RaceCar p={[-3.4,3.95,-6.6]} s={0.52} rotY={0.25} label="341" />
+    <Box p={[2.95,3.1,-6.6]} s={[3.4,6.2,2.6]} color="#c9a227" line={2} />
+    <Box p={[-2.95,2.35,-6.6]} s={[3.4,4.7,2.6]} color="#8a97ad" line={2} />
+    <RaceCar p={[2.95,6.35,-6.6]} s={0.6} body="#1c3a5e" accent="#8ae8ff" rotY={-0.25} label="442" />
+    <RaceCar p={[-2.95,4.85,-6.6]} s={0.6} rotY={0.25} label="341" />
     <Person p={[-5.4,0,-3.8]} h={4.6} look={suit} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
     <Person p={[5.4,0,-3.8]} h={4.6} look={tech} f={f} pose={{ mood:"joy", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,5.2,-6.4]} r={5.2} color="#ffd36a" o={0.3} />
