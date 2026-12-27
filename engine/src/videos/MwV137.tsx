@@ -208,7 +208,7 @@ const S2 = ({ t }: Ctx) => (<>
   <Bull p={[4.3, 0, -3.8]} t={t} pose="point" s={0.82} />
   <Glow p={[0, 5, -6.8]} r={5} color="#627eea" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0d1230" frame="#627eea" lines={[{ t: "190,482 ETH", s: 128, c: "#8ae8ff" }, { t: "FOR 5,951 BTC SWAPPED", s: 72, c: "#f5f7fa" }]} />
-  {t > 8.1 ? <Board p={[0, 9.7, -9.8]} w={11.8} bg="#101828" frame="#c9a227" lines={[{ t: "SINCE NOV 24 · LOOKONCHAIN", s: 74, c: "#ffd36a" }]} /> : null}
+  {t > 8.1 ? <Board p={[0, 8.7, -9.8]} w={9.5} bg="#101828" frame="#c9a227" lines={[{ t: "SINCE NOV 24 · LOOKONCHAIN", s: 112, c: "#ffd36a" }]} /> : null}
 </>);
 const K3: Key[] = [{ t: 10.3, pos: [-1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 60 }, { t: 18.1, pos: [0.6, 4.2, 13.8], look: [0, 4.8, -6], fov: 56 }];
 const S3 = ({ t }: Ctx) => (<>
@@ -226,7 +226,7 @@ const S4 = ({ t }: Ctx) => (<>
   <Bull p={[4.3, 0, -3.8]} t={t} pose="shrug" s={0.82} />
   <Glow p={[0, 5, -6.8]} r={5} color="#627eea" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0d1230" frame="#ffd36a" lines={[{ t: "~$250 MILLION", s: 122, c: "#ffd36a" }, { t: "STAKED STACK VALUE", s: 76, c: "#f5f7fa" }]} />
-  {t > 21.8 ? <Board p={[0, 9.7, -9.8]} w={11.8} bg="#2a0f14" frame="#e5233a" lines={[{ t: "VALUED DEC 27 · NOT PROFIT", s: 74, c: "#ff9a8a" }]} /> : null}
+  {t > 21.8 ? <Board p={[0, 8.7, -9.8]} w={9.5} bg="#2a0f14" frame="#e5233a" lines={[{ t: "VALUED DEC 27 · NOT PROFIT", s: 112, c: "#ff9a8a" }]} /> : null}
 </>);
 const K5: Key[] = [{ t: 23.8, pos: [-1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 60 }, { t: 26.6, pos: [0, 4.2, 14.2], look: [0, 4.8, -6], fov: 56 }];
 const S5 = ({ t }: Ctx) => (<>
@@ -243,7 +243,7 @@ const S6 = ({ t }: Ctx) => (<>
   <Bull p={[4.3, 0, -3.8]} t={t} pose="shrug" s={0.82} />
   <Glow p={[0, 5, -6.8]} r={5} color="#38b6d9" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0a2233" frame="#38b6d9" lines={[{ t: "ROTATION?", s: 128, c: "#8affc1" }, { t: "OR RETREAT?", s: 96, c: "#ff9a8a" }]} />
-  <Board p={[0, 9.7, -9.8]} w={11.8} bg="#101828" frame="#c9a227" lines={[{ t: "NOBODY KNOWS WHO, OR WHY", s: 76, c: "#ffd36a" }]} />
+  <Board p={[0, 8.7, -9.8]} w={9.5} bg="#101828" frame="#c9a227" lines={[{ t: "NOBODY KNOWS WHO, OR WHY", s: 112, c: "#ffd36a" }]} />
 </>);
 const K7: Key[] = [{ t: 29.9, pos: [0, 4.6, 17.8], look: [0, 4.8, -6], fov: 60 }, { t: 32.7, pos: [0, 4.2, 14.6], look: [0, 4.8, -6], fov: 56 }];
 const S7 = ({ t }: Ctx) => {
