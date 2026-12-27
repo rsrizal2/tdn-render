@@ -78,7 +78,7 @@ const MapHero: React.FC<{ p: V3; s?: number; ringK?: number }> = ({ p, s = 1, ri
     {[[-0.9,3.2],[0.6,2.2],[-0.4,0.9],[1.1,-0.4],[0.2,-1.9],[1.5,-3.1]].map((q,i)=>(
       <Box key={i} p={[q[0],q[1],0.34]} s={[1.5,1.05,0.14]} color={i%2?"#b8a67e":"#c4b28c"} line={1} />))}
     <Ball p={[-0.75,2.55,0.62]} r={0.34} color="#ff5a4a" />
-    <Cyl p={[-0.75,2.55,0.42]} rt={0.85+ringK*0.55} rb={0.85+ringK*0.55} h={0.09} color="#ff5a4a" line={1} rot={[Math.PI/2,0,0]} />
+    <Cyl p={[-0.75,2.55,0.42]} rt={0.52+ringK*0.34} rb={0.52+ringK*0.34} h={0.09} color="#ff5a4a" line={1} rot={[Math.PI/2,0,0]} />
     <Ball p={[0.55,0.35,0.62]} r={0.26} color="#24344d" />
     <Box p={[-0.1,1.45,0.4]} s={[0.14,2.3,0.08]} color="#24344d" line={0} />
   </group>
@@ -159,7 +159,7 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 23.3, 23.75, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[19.0,0.08],[21.0,0.1],[24.0,0.08]]} /><Lights warm="#ffe9c4" /><City t={t} wall="#1c1408" />
-    <CraneHero p={[0,4.6,-6.4]} s={1.05} lift={seg(t,20,24.5)} />
+    <CraneHero p={[0,4.05,-6.4]} s={0.92} lift={seg(t,20,24.5)} />
     <Person p={[-5.0,0,-3.9]} h={4.8} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[1,0.4], lookX:0.5 }} />
     <Person p={[5.0,0,-3.9]} h={4.8} look={resident} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[-1,0.4], lookX:-0.5 }} />
     <Glow p={[0,5.0,-6.6]} r={5.2} color="#ffd98a" o={0.26} />
@@ -173,8 +173,8 @@ const S5 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 29.9, 30.3, Easing.out(Easing.back(1.7)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[25.6,0.09],[27.8,0.1],[29.8,0.08]]} /><Lights warm="#cfe8ff" /><City t={t} />
-    <BridgeHero p={[0,4.9,-6.6]} s={1.08} gap={seg(t,26,30.4)} />
-    <Globe p={[5.7,8.6,-7.4]} r={1.35} rotY={t*0.3} />
+    <BridgeHero p={[0,4.55,-6.6]} s={1.22} gap={seg(t,26,30.4)} />
+    <Globe p={[6.3,7.7,-7.6]} r={1.05} rotY={t*0.3} />
     <Person p={[-4.8,0,-4.0]} h={4.6} look={official} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5, nerv:0.4 }} />
     <Person p={[4.8,0,-4.0]} h={4.6} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
     <Glow p={[0,5.0,-6.8]} r={5.2} color="#8ae8ff" o={0.26} />
