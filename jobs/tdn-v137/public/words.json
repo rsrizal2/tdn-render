@@ -1,0 +1,962 @@
+[
+ {
+  "word": "Frank",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "Ocean",
+  "start": 0.27,
+  "end": 0.62
+ },
+ {
+  "word": "just",
+  "start": 0.62,
+  "end": 0.86
+ },
+ {
+  "word": "ended",
+  "start": 0.86,
+  "end": 1.08
+ },
+ {
+  "word": "six",
+  "start": 1.08,
+  "end": 1.49
+ },
+ {
+  "word": "years",
+  "start": 1.49,
+  "end": 1.82
+ },
+ {
+  "word": "of",
+  "start": 1.82,
+  "end": 1.89
+ },
+ {
+  "word": "silence",
+  "start": 1.89,
+  "end": 2.35
+ },
+ {
+  "word": "with",
+  "start": 2.35,
+  "end": 2.5
+ },
+ {
+  "word": "one",
+  "start": 2.5,
+  "end": 2.96
+ },
+ {
+  "word": "untitled",
+  "start": 2.96,
+  "end": 3.61
+ },
+ {
+  "word": "song",
+  "start": 3.61,
+  "end": 3.93
+ },
+ {
+  "word": "and",
+  "start": 3.93,
+  "end": 4.24
+ },
+ {
+  "word": "you",
+  "start": 4.24,
+  "end": 4.35
+ },
+ {
+  "word": "cannot",
+  "start": 4.35,
+  "end": 4.86
+ },
+ {
+  "word": "stream",
+  "start": 4.86,
+  "end": 5.13
+ },
+ {
+  "word": "it",
+  "start": 5.13,
+  "end": 5.37
+ },
+ {
+  "word": "anywhere",
+  "start": 5.37,
+  "end": 6.02
+ },
+ {
+  "word": "Early",
+  "start": 6.02,
+  "end": 6.29
+ },
+ {
+  "word": "on",
+  "start": 6.29,
+  "end": 6.4
+ },
+ {
+  "word": "Sunday",
+  "start": 6.4,
+  "end": 6.8
+ },
+ {
+  "word": "December",
+  "start": 6.8,
+  "end": 7.17
+ },
+ {
+  "word": "twenty",
+  "start": 7.17,
+  "end": 7.42
+ },
+ {
+  "word": "seventh",
+  "start": 7.42,
+  "end": 7.85
+ },
+ {
+  "word": "he",
+  "start": 7.85,
+  "end": 8.02
+ },
+ {
+  "word": "posted",
+  "start": 8.02,
+  "end": 8.35
+ },
+ {
+  "word": "a",
+  "start": 8.35,
+  "end": 8.44
+ },
+ {
+  "word": "nearly",
+  "start": 8.44,
+  "end": 8.77
+ },
+ {
+  "word": "six",
+  "start": 8.77,
+  "end": 9.21
+ },
+ {
+  "word": "minute",
+  "start": 9.21,
+  "end": 9.47
+ },
+ {
+  "word": "acoustic",
+  "start": 9.47,
+  "end": 9.92
+ },
+ {
+  "word": "track",
+  "start": 9.92,
+  "end": 10.24
+ },
+ {
+  "word": "to",
+  "start": 10.24,
+  "end": 10.34
+ },
+ {
+  "word": "his",
+  "start": 10.34,
+  "end": 10.58
+ },
+ {
+  "word": "Blonded",
+  "start": 10.58,
+  "end": 11.23
+ },
+ {
+  "word": "Instagram",
+  "start": 11.23,
+  "end": 11.83
+ },
+ {
+  "word": "with",
+  "start": 11.83,
+  "end": 12.01
+ },
+ {
+  "word": "no",
+  "start": 12.01,
+  "end": 12.33
+ },
+ {
+  "word": "announcement",
+  "start": 12.33,
+  "end": 12.88
+ },
+ {
+  "word": "no",
+  "start": 12.88,
+  "end": 13.2
+ },
+ {
+  "word": "title",
+  "start": 13.2,
+  "end": 13.63
+ },
+ {
+  "word": "and",
+  "start": 13.63,
+  "end": 13.89
+ },
+ {
+  "word": "no",
+  "start": 13.89,
+  "end": 14.12
+ },
+ {
+  "word": "warning",
+  "start": 14.12,
+  "end": 14.53
+ },
+ {
+  "word": "It",
+  "start": 14.66,
+  "end": 14.77
+ },
+ {
+  "word": "is",
+  "start": 14.77,
+  "end": 14.89
+ },
+ {
+  "word": "his",
+  "start": 14.89,
+  "end": 15.07
+ },
+ {
+  "word": "first",
+  "start": 15.07,
+  "end": 15.42
+ },
+ {
+  "word": "new",
+  "start": 15.42,
+  "end": 15.58
+ },
+ {
+  "word": "song",
+  "start": 15.58,
+  "end": 15.89
+ },
+ {
+  "word": "since",
+  "start": 15.89,
+  "end": 16.11
+ },
+ {
+  "word": "twenty",
+  "start": 16.11,
+  "end": 16.44
+ },
+ {
+  "word": "twenty",
+  "start": 16.44,
+  "end": 16.92
+ },
+ {
+  "word": "when",
+  "start": 16.92,
+  "end": 17.32
+ },
+ {
+  "word": "Dear",
+  "start": 17.32,
+  "end": 17.63
+ },
+ {
+  "word": "April",
+  "start": 17.63,
+  "end": 18.1
+ },
+ {
+  "word": "and",
+  "start": 18.1,
+  "end": 18.31
+ },
+ {
+  "word": "Cayendo",
+  "start": 18.31,
+  "end": 18.85
+ },
+ {
+  "word": "arrived",
+  "start": 18.85,
+  "end": 19.27
+ },
+ {
+  "word": "and",
+  "start": 19.27,
+  "end": 19.74
+ },
+ {
+  "word": "his",
+  "start": 19.74,
+  "end": 19.88
+ },
+ {
+  "word": "last",
+  "start": 19.88,
+  "end": 20.25
+ },
+ {
+  "word": "album",
+  "start": 20.25,
+  "end": 20.59
+ },
+ {
+  "word": "Blonde",
+  "start": 20.59,
+  "end": 21.24
+ },
+ {
+  "word": "is",
+  "start": 21.24,
+  "end": 21.49
+ },
+ {
+  "word": "now",
+  "start": 21.49,
+  "end": 21.71
+ },
+ {
+  "word": "a",
+  "start": 21.71,
+  "end": 21.76
+ },
+ {
+  "word": "decade",
+  "start": 21.76,
+  "end": 22.37
+ },
+ {
+  "word": "old",
+  "start": 22.37,
+  "end": 22.85
+ },
+ {
+  "word": "Fans",
+  "start": 22.85,
+  "end": 23.17
+ },
+ {
+  "word": "had",
+  "start": 23.17,
+  "end": 23.27
+ },
+ {
+  "word": "spent",
+  "start": 23.27,
+  "end": 23.54
+ },
+ {
+  "word": "Christmas",
+  "start": 23.54,
+  "end": 23.97
+ },
+ {
+  "word": "Day",
+  "start": 23.97,
+  "end": 24.23
+ },
+ {
+  "word": "waiting",
+  "start": 24.23,
+  "end": 24.71
+ },
+ {
+  "word": "for",
+  "start": 24.71,
+  "end": 24.9
+ },
+ {
+  "word": "a",
+  "start": 24.9,
+  "end": 24.93
+ },
+ {
+  "word": "rumored",
+  "start": 24.93,
+  "end": 25.38
+ },
+ {
+  "word": "album",
+  "start": 25.38,
+  "end": 25.74
+ },
+ {
+  "word": "that",
+  "start": 25.74,
+  "end": 25.88
+ },
+ {
+  "word": "never",
+  "start": 25.88,
+  "end": 26.37
+ },
+ {
+  "word": "arrived",
+  "start": 26.37,
+  "end": 26.8
+ },
+ {
+  "word": "which",
+  "start": 26.8,
+  "end": 27.16
+ },
+ {
+  "word": "made",
+  "start": 27.16,
+  "end": 27.35
+ },
+ {
+  "word": "the",
+  "start": 27.35,
+  "end": 27.44
+ },
+ {
+  "word": "Sunday",
+  "start": 27.44,
+  "end": 27.82
+ },
+ {
+  "word": "surprise",
+  "start": 27.82,
+  "end": 28.29
+ },
+ {
+  "word": "land",
+  "start": 28.29,
+  "end": 28.71
+ },
+ {
+  "word": "even",
+  "start": 28.71,
+  "end": 29.04
+ },
+ {
+  "word": "harder",
+  "start": 29.04,
+  "end": 29.56
+ },
+ {
+  "word": "The",
+  "start": 29.56,
+  "end": 29.66
+ },
+ {
+  "word": "track",
+  "start": 29.66,
+  "end": 29.94
+ },
+ {
+  "word": "opens",
+  "start": 29.94,
+  "end": 30.34
+ },
+ {
+  "word": "with",
+  "start": 30.34,
+  "end": 30.49
+ },
+ {
+  "word": "a",
+  "start": 30.49,
+  "end": 30.62
+ },
+ {
+  "word": "voicemail",
+  "start": 30.62,
+  "end": 31.22
+ },
+ {
+  "word": "from",
+  "start": 31.22,
+  "end": 31.52
+ },
+ {
+  "word": "Taylor",
+  "start": 31.52,
+  "end": 31.82
+ },
+ {
+  "word": "Russell",
+  "start": 31.82,
+  "end": 32.43
+ },
+ {
+  "word": "a",
+  "start": 32.43,
+  "end": 32.63
+ },
+ {
+  "word": "credit",
+  "start": 32.63,
+  "end": 32.98
+ },
+ {
+  "word": "his",
+  "start": 32.98,
+  "end": 33.16
+ },
+ {
+  "word": "representative",
+  "start": 33.16,
+  "end": 33.72
+ },
+ {
+  "word": "confirmed",
+  "start": 33.72,
+  "end": 34.25
+ },
+ {
+  "word": "to",
+  "start": 34.25,
+  "end": 34.32
+ },
+ {
+  "word": "Rolling",
+  "start": 34.32,
+  "end": 34.63
+ },
+ {
+  "word": "Stone",
+  "start": 34.63,
+  "end": 35.19
+ },
+ {
+  "word": "Then",
+  "start": 35.19,
+  "end": 35.53
+ },
+ {
+  "word": "over",
+  "start": 35.53,
+  "end": 35.82
+ },
+ {
+  "word": "soft",
+  "start": 35.82,
+  "end": 36.28
+ },
+ {
+  "word": "acoustic",
+  "start": 36.28,
+  "end": 36.69
+ },
+ {
+  "word": "guitar",
+  "start": 36.69,
+  "end": 37.13
+ },
+ {
+  "word": "he",
+  "start": 37.25,
+  "end": 37.33
+ },
+ {
+  "word": "sings",
+  "start": 37.33,
+  "end": 37.6
+ },
+ {
+  "word": "a",
+  "start": 37.6,
+  "end": 37.68
+ },
+ {
+  "word": "bittersweet",
+  "start": 37.68,
+  "end": 38.47
+ },
+ {
+  "word": "Christmas",
+  "start": 38.47,
+  "end": 38.91
+ },
+ {
+  "word": "song",
+  "start": 38.91,
+  "end": 39.19
+ },
+ {
+  "word": "about",
+  "start": 39.19,
+  "end": 39.42
+ },
+ {
+  "word": "a",
+  "start": 39.42,
+  "end": 39.53
+ },
+ {
+  "word": "romance",
+  "start": 39.53,
+  "end": 40.09
+ },
+ {
+  "word": "with",
+  "start": 40.09,
+  "end": 40.31
+ },
+ {
+  "word": "limits",
+  "start": 40.31,
+  "end": 40.86
+ },
+ {
+  "word": "and",
+  "start": 40.86,
+  "end": 41.03
+ },
+ {
+  "word": "a",
+  "start": 41.03,
+  "end": 41.13
+ },
+ {
+  "word": "partner",
+  "start": 41.13,
+  "end": 41.51
+ },
+ {
+  "word": "not",
+  "start": 41.51,
+  "end": 41.92
+ },
+ {
+  "word": "ready",
+  "start": 41.92,
+  "end": 42.22
+ },
+ {
+  "word": "to",
+  "start": 42.22,
+  "end": 42.28
+ },
+ {
+  "word": "bring",
+  "start": 42.28,
+  "end": 42.51
+ },
+ {
+  "word": "him",
+  "start": 42.51,
+  "end": 42.62
+ },
+ {
+  "word": "home",
+  "start": 42.62,
+  "end": 42.91
+ },
+ {
+  "word": "Fans",
+  "start": 43.1,
+  "end": 43.4
+ },
+ {
+  "word": "have",
+  "start": 43.4,
+  "end": 43.52
+ },
+ {
+  "word": "nicknamed",
+  "start": 43.52,
+  "end": 44.0
+ },
+ {
+  "word": "it",
+  "start": 44.0,
+  "end": 44.15
+ },
+ {
+  "word": "My",
+  "start": 44.15,
+  "end": 44.56
+ },
+ {
+  "word": "Letter",
+  "start": 44.56,
+  "end": 45.01
+ },
+ {
+  "word": "but",
+  "start": 45.01,
+  "end": 45.31
+ },
+ {
+  "word": "that",
+  "start": 45.31,
+  "end": 45.49
+ },
+ {
+  "word": "is",
+  "start": 45.49,
+  "end": 45.6
+ },
+ {
+  "word": "not",
+  "start": 45.6,
+  "end": 46.03
+ },
+ {
+  "word": "an",
+  "start": 46.03,
+  "end": 46.13
+ },
+ {
+  "word": "official",
+  "start": 46.13,
+  "end": 46.48
+ },
+ {
+  "word": "title",
+  "start": 46.48,
+  "end": 46.86
+ },
+ {
+  "word": "There",
+  "start": 46.95,
+  "end": 47.1
+ },
+ {
+  "word": "is",
+  "start": 47.1,
+  "end": 47.2
+ },
+ {
+  "word": "no",
+  "start": 47.2,
+  "end": 47.61
+ },
+ {
+  "word": "album",
+  "start": 47.61,
+  "end": 47.89
+ },
+ {
+  "word": "announcement",
+  "start": 47.89,
+  "end": 48.42
+ },
+ {
+  "word": "and",
+  "start": 48.42,
+  "end": 48.75
+ },
+ {
+  "word": "no",
+  "start": 48.75,
+  "end": 49.07
+ },
+ {
+  "word": "streaming",
+  "start": 49.07,
+  "end": 49.48
+ },
+ {
+  "word": "release",
+  "start": 49.48,
+  "end": 49.89
+ },
+ {
+  "word": "So",
+  "start": 50.04,
+  "end": 50.36
+ },
+ {
+  "word": "after",
+  "start": 50.36,
+  "end": 50.7
+ },
+ {
+  "word": "six",
+  "start": 50.7,
+  "end": 51.09
+ },
+ {
+  "word": "years",
+  "start": 51.09,
+  "end": 51.55
+ },
+ {
+  "word": "the",
+  "start": 51.55,
+  "end": 51.71
+ },
+ {
+  "word": "comeback",
+  "start": 51.71,
+  "end": 52.14
+ },
+ {
+  "word": "is",
+  "start": 52.14,
+  "end": 52.29
+ },
+ {
+  "word": "one",
+  "start": 52.29,
+  "end": 52.69
+ },
+ {
+  "word": "grainy",
+  "start": 52.69,
+  "end": 53.36
+ },
+ {
+  "word": "Instagram",
+  "start": 53.36,
+  "end": 53.86
+ },
+ {
+  "word": "post",
+  "start": 53.86,
+  "end": 54.19
+ },
+ {
+  "word": "you",
+  "start": 54.19,
+  "end": 54.26
+ },
+ {
+  "word": "have",
+  "start": 54.26,
+  "end": 54.38
+ },
+ {
+  "word": "to",
+  "start": 54.38,
+  "end": 54.49
+ },
+ {
+  "word": "replay",
+  "start": 54.49,
+  "end": 55.07
+ },
+ {
+  "word": "there",
+  "start": 55.07,
+  "end": 55.55
+ },
+ {
+  "word": "or",
+  "start": 55.55,
+  "end": 55.95
+ },
+ {
+  "word": "not",
+  "start": 55.95,
+  "end": 56.2
+ },
+ {
+  "word": "hear",
+  "start": 56.2,
+  "end": 56.42
+ },
+ {
+  "word": "at",
+  "start": 56.42,
+  "end": 56.5
+ },
+ {
+  "word": "all",
+  "start": 56.5,
+  "end": 56.93
+ },
+ {
+  "word": "Is",
+  "start": 56.93,
+  "end": 57.04
+ },
+ {
+  "word": "this",
+  "start": 57.04,
+  "end": 57.19
+ },
+ {
+  "word": "a",
+  "start": 57.19,
+  "end": 57.33
+ },
+ {
+  "word": "one",
+  "start": 57.33,
+  "end": 57.65
+ },
+ {
+  "word": "off",
+  "start": 57.65,
+  "end": 57.83
+ },
+ {
+  "word": "holiday",
+  "start": 57.83,
+  "end": 58.19
+ },
+ {
+  "word": "gift",
+  "start": 58.19,
+  "end": 58.61
+ },
+ {
+  "word": "or",
+  "start": 58.61,
+  "end": 58.95
+ },
+ {
+  "word": "the",
+  "start": 58.95,
+  "end": 59.14
+ },
+ {
+  "word": "first",
+  "start": 59.14,
+  "end": 59.47
+ },
+ {
+  "word": "sign",
+  "start": 59.47,
+  "end": 59.75
+ },
+ {
+  "word": "the",
+  "start": 59.75,
+  "end": 59.89
+ },
+ {
+  "word": "album",
+  "start": 59.89,
+  "end": 60.33
+ },
+ {
+  "word": "era",
+  "start": 60.33,
+  "end": 60.58
+ },
+ {
+  "word": "is",
+  "start": 60.58,
+  "end": 60.79
+ },
+ {
+  "word": "finally",
+  "start": 60.79,
+  "end": 61.38
+ },
+ {
+  "word": "coming",
+  "start": 61.38,
+  "end": 61.73
+ }
+]
