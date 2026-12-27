@@ -163,7 +163,7 @@ const Btc: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6], s
   <group position={p} scale={[s, s, s]}>
     <Box p={[0, 0.35, 0]} s={[7.6, 0.7, 3.4]} color="#2a1608" line={2} />
     <Cyl p={[0, 4.1, -0.4]} rt={3.1} rb={3.1} h={1.1} color="#f7931a" line={3} rot={[Math.PI / 2, 0, 0]} />
-    <Cyl p={[0, 4.1, 0.35]} rt={2.5} rb={2.5} h={0.55} color="#c96a08" line={3} rot={[Math.PI / 2, 0, t * 0.4]} />
+    <Cyl p={[0, 4.1, 0.35]} rt={2.5} rb={2.5} h={0.55} color="#c96a08" line={3} rot={[Math.PI / 2, 0, 0]} />
     {[0,1,2,3,4,5,6,7].map((i) => { const a = (i/8)*Math.PI*2 + t*0.3; return <Ball key={i} p={[Math.cos(a)*2.75, 4.1+Math.sin(a)*2.75, 0.75]} r={0.2} color="#ffd36a" ink={0.03} />; })}
     <CanvasPlane p={[0, 4.1, 0.95]} s={[2.2, 2.2]} px={[200, 200]} draw={(c, W, H) => { c.clearRect(0,0,W,H); c.fillStyle = "#fff"; c.font = "900 150px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("B", W/2, H/2+8); }} />
     {[0,1,2].map((i) => <Cyl key={i} p={[-4.6, 0.3+i*0.52, 1.1]} rt={0.95-i*0.1} rb={0.95-i*0.1} h={0.46} color="#ffd36a" line={2} />)}
@@ -175,7 +175,7 @@ const K1: Key[] = [{ t: 0, pos: [0, 4.6, 16.3], look: [0, 4.8, -6], fov: 60 }, {
 const S1 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.08, 0.1], [2.0, 0.08], [7.4, 0.09]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#241203" />
   <Btc t={t} p={[1.3, 0, -6.4]} s={1.02} />
-  <Bull p={[-4.7, 0, -3.6]} t={t} pose="point" s={0.85} />
+  <Bull p={[-4.2, 0, -3.6]} t={t} pose="point" s={0.85} />
   <Glow p={[0, 5, -6.8]} r={5} color="#f7931a" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#241203" frame="#f7931a" lines={[{ t: "$11 BILLION", s: 140, c: "#ffd36a" }, { t: "BITCOIN BETS DIED", s: 88, c: "#f5f7fa" }]} />
   {t > 5.6 ? <Sign p={[0, 9.6, -9.8]} s={[12.6, 1.1]} text="CHRISTMAS DAY · DERIBIT EXPIRY" bg="#101828" fg="#ffd36a" size={70} frame="#c9a227" /> : null}
@@ -187,7 +187,7 @@ const S2 = ({ t }: Ctx) => (<>
   <Box p={[3.4, 3.6, -6.2]} s={[2.6, 7.2, 2.6]} color="#3a4458" line={2} />
   <Sign p={[-3.4, 5.5, -5]} s={[5.6, 0.95]} text="SETTLED $49,697" bg="#241203" fg="#ffd36a" size={60} frame="#f7931a" />
   <Sign p={[3.4, 7.9, -5]} s={[5.6, 0.95]} text="MAX PAIN $60,000" bg="#101828" fg="#f5f7fa" size={60} frame="#3a4458" />
-  <Bull p={[5.2, 0, -3.8]} t={t} pose="down" s={0.82} />
+  <Bull p={[4.3, 0, -3.8]} t={t} pose="down" s={0.82} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0a2233" frame="#e5233a" lines={[{ t: "$10,000+ BELOW", s: 116, c: "#ff9a8a" }, { t: "THE MAX PAIN LEVEL", s: 72, c: "#f5f7fa" }]} />
 </>);
 const K3: Key[] = [{ t: 14.7, pos: [-1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 60 }, { t: 19.5, pos: [0.6, 4.2, 14.2], look: [0, 4.8, -6], fov: 56 }];
@@ -199,23 +199,23 @@ const S3 = ({ t }: Ctx) => (<>
       <Sign p={[0, 2.7 + i * 1.7, 1.2]} s={[2.3, 0.8]} text={x} bg="#101828" fg="#ff9a8a" size={64} frame="#e5233a" />
     </group>
   ))}
-  <Bull p={[-5.2, 0, -3.8]} t={t} pose="shrug" s={0.82} />
+  <Bull p={[-4.3, 0, -3.8]} t={t} pose="shrug" s={0.82} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#1a0f14" frame="#e5233a" lines={[{ t: "PAID ZERO", s: 150, c: "#ff9a8a" }, { t: "EVERY BET ABOVE $50K-$120K", s: 62, c: "#f5f7fa" }]} />
 </>);
 const K4: Key[] = [{ t: 19.5, pos: [1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 60 }, { t: 25.7, pos: [0, 4.2, 14], look: [0, 4.8, -6], fov: 56 }];
 const S4 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K4} impacts={[[19.6, 0.09], [23.5, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#0d1230" />
   <Eth t={t} p={[0.8, 0, -6.6]} s={1.0} />
-  <Bull p={[5.0, 0, -3.8]} t={t} pose="down" s={0.82} />
+  <Bull p={[4.3, 0, -3.8]} t={t} pose="down" s={0.82} />
   <Glow p={[0, 5, -6.8]} r={5} color="#627eea" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0d1230" frame="#627eea" lines={[{ t: "ETH $1,572", s: 128, c: "#8ae8ff" }, { t: "MAX PAIN ~$1,750", s: 80, c: "#f5f7fa" }]} />
-  {t > 22.4 ? <Sign p={[0, 9.6, -9.8]} s={[11.4, 1.0]} text="FAR BELOW MAX PAIN" bg="#101828" fg="#ff9a8a" size={74} frame="#e5233a" /> : null}
+  {t > 22.4 ? <Sign p={[0, 9.6, -9.8]} s={[11.4, 1.0]} text="FAR BELOW MAX PAIN" bg="#101828" fg="#ff9a8a" size={92} frame="#e5233a" /> : null}
 </>);
 const K5: Key[] = [{ t: 25.7, pos: [-1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 60 }, { t: 29.8, pos: [0, 4.2, 14], look: [0, 4.8, -6], fov: 56 }];
 const S5 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K5} impacts={[[25.8, 0.09], [28.3, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#160f08" />
   <Vault t={t} p={[0.8, 0, -6.6]} s={1.0} open={clamp((t - 28.2) / 1.2)} />
-  <Bull p={[5.0, 0, -3.8]} t={t} pose="shrug" s={0.82} />
+  <Bull p={[4.3, 0, -3.8]} t={t} pose="shrug" s={0.82} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#160f08" frame="#e8a13a" lines={[{ t: "39-44% GONE", s: 126, c: "#ffd36a" }, { t: "OPEN INTEREST · ONE MORNING", s: 62, c: "#f5f7fa" }]} />
 </>);
 const K6: Key[] = [{ t: 29.8, pos: [0, 4.6, 17.8], look: [0, 4.8, -6], fov: 60 }, { t: 34.1, pos: [0, 4.2, 14.6], look: [0, 4.8, -6], fov: 56 }];
@@ -224,7 +224,7 @@ const S6 = ({ t }: Ctx) => {
   return (<>
     <Cam t={t} keys={K6} impacts={[[29.9, 0.09], [31.2, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#160f08" />
     <Btc t={t} p={[3.2, 0, -7.4]} s={0.78} />
-    <Bull p={[-5.0, 0, -3.6]} t={t} pose="shrug" s={0.72} />
+    <Bull p={[-4.4, 0, -3.6]} t={t} pose="shrug" s={0.72} />
     <Board p={[0, 12.55, -10.2]} w={13.6} bg="#160f08" frame="#ffd36a" lines={[{ t: "RESET?", s: 128, c: "#ffd36a" }, { t: "OR WRECKAGE?", s: 96, c: "#f5f7fa" }]} />
     {nK > 0.02 ? <group position={[1.4, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
   </>);
