@@ -1,0 +1,36 @@
+{
+ "composition": "TdnV134",
+ "durationInFrames": 1853,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v134",
+ "output": "tdn-134-hasina-return-death-sentence.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   360,
+   750,
+   1020,
+   1290,
+   1590,
+   1800
+  ],
+  "scale": 1
+ },
+ "video": "TDN #134 - 79 and Facing Death: Hasina Says She Returns Monday (28 Dec 2026)",
+ "width": 720
+}
