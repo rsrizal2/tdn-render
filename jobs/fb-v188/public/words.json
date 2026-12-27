@@ -1,0 +1,447 @@
+[
+ {
+  "word": "Seven",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "thousand",
+  "start": 0.39,
+  "end": 0.78
+ },
+ {
+  "word": "twenty",
+  "start": 0.78,
+  "end": 1.08
+ },
+ {
+  "word": "one",
+  "start": 1.08,
+  "end": 1.28
+ },
+ {
+  "word": "people",
+  "start": 1.28,
+  "end": 1.6
+ },
+ {
+  "word": "have",
+  "start": 1.6,
+  "end": 1.73
+ },
+ {
+  "word": "died",
+  "start": 1.73,
+  "end": 2.1
+ },
+ {
+  "word": "in",
+  "start": 2.1,
+  "end": 2.38
+ },
+ {
+  "word": "Congo's",
+  "start": 2.38,
+  "end": 2.8
+ },
+ {
+  "word": "Ebola",
+  "start": 2.8,
+  "end": 3.19
+ },
+ {
+  "word": "outbreak",
+  "start": 3.19,
+  "end": 3.72
+ },
+ {
+  "word": "the",
+  "start": 3.72,
+  "end": 3.82
+ },
+ {
+  "word": "deadliest",
+  "start": 3.82,
+  "end": 4.4
+ },
+ {
+  "word": "in",
+  "start": 4.4,
+  "end": 4.49
+ },
+ {
+  "word": "the",
+  "start": 4.49,
+  "end": 4.64
+ },
+ {
+  "word": "country's",
+  "start": 4.64,
+  "end": 5.0
+ },
+ {
+  "word": "history",
+  "start": 5.0,
+  "end": 5.39
+ },
+ {
+  "word": "and",
+  "start": 5.39,
+  "end": 5.86
+ },
+ {
+  "word": "officials",
+  "start": 5.86,
+  "end": 6.24
+ },
+ {
+  "word": "warn",
+  "start": 6.24,
+  "end": 6.49
+ },
+ {
+  "word": "the",
+  "start": 6.49,
+  "end": 6.65
+ },
+ {
+  "word": "true",
+  "start": 6.65,
+  "end": 6.95
+ },
+ {
+  "word": "toll",
+  "start": 6.95,
+  "end": 7.21
+ },
+ {
+  "word": "may",
+  "start": 7.21,
+  "end": 7.49
+ },
+ {
+  "word": "be",
+  "start": 7.49,
+  "end": 7.61
+ },
+ {
+  "word": "higher",
+  "start": 7.61,
+  "end": 8.0
+ },
+ {
+  "word": "Congo's",
+  "start": 8.15,
+  "end": 8.5
+ },
+ {
+  "word": "health",
+  "start": 8.5,
+  "end": 8.68
+ },
+ {
+  "word": "ministry",
+  "start": 8.68,
+  "end": 9.03
+ },
+ {
+  "word": "reports",
+  "start": 9.03,
+  "end": 9.43
+ },
+ {
+  "word": "thirteen",
+  "start": 9.43,
+  "end": 9.99
+ },
+ {
+  "word": "thousand",
+  "start": 9.99,
+  "end": 10.45
+ },
+ {
+  "word": "nine",
+  "start": 10.45,
+  "end": 10.69
+ },
+ {
+  "word": "hundred",
+  "start": 10.69,
+  "end": 10.92
+ },
+ {
+  "word": "forty",
+  "start": 10.92,
+  "end": 11.24
+ },
+ {
+  "word": "six",
+  "start": 11.24,
+  "end": 11.52
+ },
+ {
+  "word": "confirmed",
+  "start": 11.52,
+  "end": 12.01
+ },
+ {
+  "word": "cases",
+  "start": 12.01,
+  "end": 12.41
+ },
+ {
+  "word": "across",
+  "start": 12.41,
+  "end": 12.73
+ },
+ {
+  "word": "eight",
+  "start": 12.85,
+  "end": 13.02
+ },
+ {
+  "word": "provinces",
+  "start": 13.02,
+  "end": 13.67
+ },
+ {
+  "word": "with",
+  "start": 13.67,
+  "end": 13.91
+ },
+ {
+  "word": "three",
+  "start": 13.91,
+  "end": 14.29
+ },
+ {
+  "word": "thousand",
+  "start": 14.29,
+  "end": 14.71
+ },
+ {
+  "word": "nine",
+  "start": 14.71,
+  "end": 14.95
+ },
+ {
+  "word": "hundred",
+  "start": 14.95,
+  "end": 15.2
+ },
+ {
+  "word": "twenty",
+  "start": 15.2,
+  "end": 15.48
+ },
+ {
+  "word": "one",
+  "start": 15.48,
+  "end": 15.68
+ },
+ {
+  "word": "recoveries",
+  "start": 15.68,
+  "end": 16.2
+ },
+ {
+  "word": "That",
+  "start": 16.35,
+  "end": 16.51
+ },
+ {
+  "word": "is",
+  "start": 16.51,
+  "end": 16.62
+ },
+ {
+  "word": "a",
+  "start": 16.62,
+  "end": 16.75
+ },
+ {
+  "word": "fatality",
+  "start": 16.75,
+  "end": 17.36
+ },
+ {
+  "word": "rate",
+  "start": 17.36,
+  "end": 17.57
+ },
+ {
+  "word": "near",
+  "start": 17.57,
+  "end": 17.72
+ },
+ {
+  "word": "fifty",
+  "start": 17.72,
+  "end": 18.24
+ },
+ {
+  "word": "percent",
+  "start": 18.24,
+  "end": 18.89
+ },
+ {
+  "word": "The",
+  "start": 18.89,
+  "end": 18.99
+ },
+ {
+  "word": "rare",
+  "start": 18.99,
+  "end": 19.35
+ },
+ {
+  "word": "Bundibugyo",
+  "start": 19.35,
+  "end": 20.07
+ },
+ {
+  "word": "virus",
+  "start": 20.07,
+  "end": 20.47
+ },
+ {
+  "word": "has",
+  "start": 20.47,
+  "end": 20.76
+ },
+ {
+  "word": "no",
+  "start": 20.76,
+  "end": 21.13
+ },
+ {
+  "word": "approved",
+  "start": 21.13,
+  "end": 21.46
+ },
+ {
+  "word": "vaccine",
+  "start": 21.46,
+  "end": 22.04
+ },
+ {
+  "word": "or",
+  "start": 22.04,
+  "end": 22.21
+ },
+ {
+  "word": "specific",
+  "start": 22.21,
+  "end": 22.66
+ },
+ {
+  "word": "treatment",
+  "start": 22.66,
+  "end": 23.14
+ },
+ {
+  "word": "though",
+  "start": 23.14,
+  "end": 23.43
+ },
+ {
+  "word": "trials",
+  "start": 23.43,
+  "end": 23.92
+ },
+ {
+  "word": "are",
+  "start": 23.92,
+  "end": 24.1
+ },
+ {
+  "word": "under",
+  "start": 24.1,
+  "end": 24.25
+ },
+ {
+  "word": "way",
+  "start": 24.25,
+  "end": 24.57
+ },
+ {
+  "word": "Violence",
+  "start": 24.74,
+  "end": 25.23
+ },
+ {
+  "word": "is",
+  "start": 25.23,
+  "end": 25.51
+ },
+ {
+  "word": "hindering",
+  "start": 25.51,
+  "end": 25.91
+ },
+ {
+  "word": "the",
+  "start": 25.91,
+  "end": 25.97
+ },
+ {
+  "word": "response",
+  "start": 25.97,
+  "end": 26.49
+ },
+ {
+  "word": "and",
+  "start": 26.49,
+  "end": 26.66
+ },
+ {
+  "word": "this",
+  "start": 26.66,
+  "end": 26.9
+ },
+ {
+  "word": "is",
+  "start": 26.9,
+  "end": 27.0
+ },
+ {
+  "word": "now",
+  "start": 27.0,
+  "end": 27.19
+ },
+ {
+  "word": "the",
+  "start": 27.19,
+  "end": 27.31
+ },
+ {
+  "word": "second",
+  "start": 27.31,
+  "end": 27.97
+ },
+ {
+  "word": "deadliest",
+  "start": 27.97,
+  "end": 28.48
+ },
+ {
+  "word": "Ebola",
+  "start": 28.48,
+  "end": 28.86
+ },
+ {
+  "word": "outbreak",
+  "start": 28.86,
+  "end": 29.23
+ },
+ {
+  "word": "ever",
+  "start": 29.39,
+  "end": 29.63
+ },
+ {
+  "word": "recorded",
+  "start": 29.63,
+  "end": 30.18
+ }
+]
