@@ -1,0 +1,927 @@
+[
+ {
+  "word": "Sheikh",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "word": "Hasina",
+  "start": 0.38,
+  "end": 0.84
+ },
+ {
+  "word": "seventy",
+  "start": 0.84,
+  "end": 1.28
+ },
+ {
+  "word": "nine",
+  "start": 1.28,
+  "end": 1.71
+ },
+ {
+  "word": "says",
+  "start": 1.71,
+  "end": 1.98
+ },
+ {
+  "word": "she",
+  "start": 1.98,
+  "end": 2.15
+ },
+ {
+  "word": "will",
+  "start": 2.15,
+  "end": 2.6
+ },
+ {
+  "word": "walk",
+  "start": 2.6,
+  "end": 2.88
+ },
+ {
+  "word": "back",
+  "start": 2.88,
+  "end": 3.11
+ },
+ {
+  "word": "into",
+  "start": 3.11,
+  "end": 3.32
+ },
+ {
+  "word": "Bangladesh",
+  "start": 3.32,
+  "end": 3.87
+ },
+ {
+  "word": "on",
+  "start": 3.87,
+  "end": 4.02
+ },
+ {
+  "word": "Monday",
+  "start": 4.02,
+  "end": 4.5
+ },
+ {
+  "word": "even",
+  "start": 4.63,
+  "end": 4.87
+ },
+ {
+  "word": "though",
+  "start": 4.87,
+  "end": 5.04
+ },
+ {
+  "word": "a",
+  "start": 5.04,
+  "end": 5.1
+ },
+ {
+  "word": "death",
+  "start": 5.1,
+  "end": 5.45
+ },
+ {
+  "word": "sentence",
+  "start": 5.45,
+  "end": 5.89
+ },
+ {
+  "word": "is",
+  "start": 5.89,
+  "end": 6.1
+ },
+ {
+  "word": "waiting",
+  "start": 6.1,
+  "end": 6.4
+ },
+ {
+  "word": "for",
+  "start": 6.4,
+  "end": 6.58
+ },
+ {
+  "word": "her",
+  "start": 6.58,
+  "end": 6.91
+ },
+ {
+  "word": "Her",
+  "start": 6.91,
+  "end": 7.24
+ },
+ {
+  "word": "Awami",
+  "start": 7.24,
+  "end": 7.65
+ },
+ {
+  "word": "League",
+  "start": 7.65,
+  "end": 7.92
+ },
+ {
+  "word": "party",
+  "start": 7.92,
+  "end": 8.23
+ },
+ {
+  "word": "says",
+  "start": 8.23,
+  "end": 8.59
+ },
+ {
+  "word": "she",
+  "start": 8.59,
+  "end": 8.75
+ },
+ {
+  "word": "plans",
+  "start": 8.75,
+  "end": 9.08
+ },
+ {
+  "word": "to",
+  "start": 9.08,
+  "end": 9.15
+ },
+ {
+  "word": "cross",
+  "start": 9.15,
+  "end": 9.54
+ },
+ {
+  "word": "from",
+  "start": 9.54,
+  "end": 9.67
+ },
+ {
+  "word": "India",
+  "start": 9.67,
+  "end": 10.13
+ },
+ {
+  "word": "through",
+  "start": 10.35,
+  "end": 10.54
+ },
+ {
+  "word": "the",
+  "start": 10.54,
+  "end": 10.73
+ },
+ {
+  "word": "Benapole",
+  "start": 10.73,
+  "end": 11.29
+ },
+ {
+  "word": "land",
+  "start": 11.29,
+  "end": 11.65
+ },
+ {
+  "word": "port",
+  "start": 11.65,
+  "end": 11.99
+ },
+ {
+  "word": "on",
+  "start": 11.99,
+  "end": 12.24
+ },
+ {
+  "word": "the",
+  "start": 12.24,
+  "end": 12.3
+ },
+ {
+  "word": "morning",
+  "start": 12.3,
+  "end": 12.63
+ },
+ {
+  "word": "of",
+  "start": 12.63,
+  "end": 12.76
+ },
+ {
+  "word": "December",
+  "start": 12.76,
+  "end": 13.13
+ },
+ {
+  "word": "twenty",
+  "start": 13.13,
+  "end": 13.43
+ },
+ {
+  "word": "eighth",
+  "start": 13.43,
+  "end": 13.77
+ },
+ {
+  "word": "more",
+  "start": 13.77,
+  "end": 13.97
+ },
+ {
+  "word": "than",
+  "start": 13.97,
+  "end": 14.11
+ },
+ {
+  "word": "two",
+  "start": 14.22,
+  "end": 14.53
+ },
+ {
+  "word": "years",
+  "start": 14.53,
+  "end": 15.05
+ },
+ {
+  "word": "after",
+  "start": 15.05,
+  "end": 15.31
+ },
+ {
+  "word": "she",
+  "start": 15.31,
+  "end": 15.47
+ },
+ {
+  "word": "fled",
+  "start": 15.47,
+  "end": 15.82
+ },
+ {
+  "word": "a",
+  "start": 15.82,
+  "end": 15.99
+ },
+ {
+  "word": "student",
+  "start": 15.99,
+  "end": 16.43
+ },
+ {
+  "word": "led",
+  "start": 16.43,
+  "end": 16.6
+ },
+ {
+  "word": "uprising",
+  "start": 16.6,
+  "end": 17.24
+ },
+ {
+  "word": "in",
+  "start": 17.24,
+  "end": 17.41
+ },
+ {
+  "word": "August",
+  "start": 17.41,
+  "end": 17.82
+ },
+ {
+  "word": "twenty",
+  "start": 17.82,
+  "end": 18.04
+ },
+ {
+  "word": "twenty",
+  "start": 18.04,
+  "end": 18.24
+ },
+ {
+  "word": "four",
+  "start": 18.24,
+  "end": 18.58
+ },
+ {
+  "word": "In",
+  "start": 18.77,
+  "end": 18.93
+ },
+ {
+  "word": "November",
+  "start": 18.93,
+  "end": 19.38
+ },
+ {
+  "word": "twenty",
+  "start": 19.38,
+  "end": 19.6
+ },
+ {
+  "word": "twenty",
+  "start": 19.6,
+  "end": 19.8
+ },
+ {
+  "word": "five",
+  "start": 19.8,
+  "end": 20.19
+ },
+ {
+  "word": "a",
+  "start": 20.42,
+  "end": 20.49
+ },
+ {
+  "word": "Bangladeshi",
+  "start": 20.49,
+  "end": 21.05
+ },
+ {
+  "word": "court",
+  "start": 21.05,
+  "end": 21.37
+ },
+ {
+  "word": "sentenced",
+  "start": 21.37,
+  "end": 21.82
+ },
+ {
+  "word": "her",
+  "start": 21.82,
+  "end": 21.93
+ },
+ {
+  "word": "to",
+  "start": 21.93,
+  "end": 22.04
+ },
+ {
+  "word": "death",
+  "start": 22.04,
+  "end": 22.48
+ },
+ {
+  "word": "in",
+  "start": 22.48,
+  "end": 22.74
+ },
+ {
+  "word": "absentia",
+  "start": 22.74,
+  "end": 23.38
+ },
+ {
+  "word": "for",
+  "start": 23.6,
+  "end": 23.71
+ },
+ {
+  "word": "crimes",
+  "start": 23.71,
+  "end": 24.18
+ },
+ {
+  "word": "against",
+  "start": 24.18,
+  "end": 24.49
+ },
+ {
+  "word": "humanity",
+  "start": 24.49,
+  "end": 25.04
+ },
+ {
+  "word": "over",
+  "start": 25.04,
+  "end": 25.23
+ },
+ {
+  "word": "the",
+  "start": 25.23,
+  "end": 25.41
+ },
+ {
+  "word": "crackdown",
+  "start": 25.41,
+  "end": 25.97
+ },
+ {
+  "word": "on",
+  "start": 25.97,
+  "end": 26.09
+ },
+ {
+  "word": "protesters",
+  "start": 26.09,
+  "end": 26.74
+ },
+ {
+  "word": "which",
+  "start": 26.74,
+  "end": 27.23
+ },
+ {
+  "word": "the",
+  "start": 27.23,
+  "end": 27.35
+ },
+ {
+  "word": "United",
+  "start": 27.35,
+  "end": 27.69
+ },
+ {
+  "word": "Nations",
+  "start": 27.69,
+  "end": 28.25
+ },
+ {
+  "word": "estimates",
+  "start": 28.25,
+  "end": 28.66
+ },
+ {
+  "word": "killed",
+  "start": 28.66,
+  "end": 29.03
+ },
+ {
+  "word": "as",
+  "start": 29.03,
+  "end": 29.21
+ },
+ {
+  "word": "many",
+  "start": 29.21,
+  "end": 29.44
+ },
+ {
+  "word": "as",
+  "start": 29.44,
+  "end": 29.55
+ },
+ {
+  "word": "one",
+  "start": 29.55,
+  "end": 29.94
+ },
+ {
+  "word": "thousand",
+  "start": 29.94,
+  "end": 30.43
+ },
+ {
+  "word": "four",
+  "start": 30.43,
+  "end": 30.76
+ },
+ {
+  "word": "hundred",
+  "start": 30.76,
+  "end": 31.05
+ },
+ {
+  "word": "people",
+  "start": 31.05,
+  "end": 31.41
+ },
+ {
+  "word": "Hasina",
+  "start": 31.59,
+  "end": 32.0
+ },
+ {
+  "word": "denies",
+  "start": 32.0,
+  "end": 32.57
+ },
+ {
+  "word": "wrongdoing",
+  "start": 32.57,
+  "end": 33.1
+ },
+ {
+  "word": "On",
+  "start": 33.1,
+  "end": 33.35
+ },
+ {
+  "word": "Saturday",
+  "start": 33.35,
+  "end": 33.77
+ },
+ {
+  "word": "she",
+  "start": 33.77,
+  "end": 33.9
+ },
+ {
+  "word": "said",
+  "start": 33.9,
+  "end": 34.13
+ },
+ {
+  "word": "quote",
+  "start": 34.13,
+  "end": 34.56
+ },
+ {
+  "word": "a",
+  "start": 34.56,
+  "end": 34.63
+ },
+ {
+  "word": "death",
+  "start": 34.63,
+  "end": 34.99
+ },
+ {
+  "word": "warrant",
+  "start": 34.99,
+  "end": 35.39
+ },
+ {
+  "word": "does",
+  "start": 35.39,
+  "end": 35.64
+ },
+ {
+  "word": "not",
+  "start": 35.64,
+  "end": 36.0
+ },
+ {
+  "word": "frighten",
+  "start": 36.0,
+  "end": 36.38
+ },
+ {
+  "word": "me",
+  "start": 36.38,
+  "end": 36.6
+ },
+ {
+  "word": "But",
+  "start": 36.6,
+  "end": 36.95
+ },
+ {
+  "word": "Bangladesh's",
+  "start": 36.95,
+  "end": 37.56
+ },
+ {
+  "word": "government",
+  "start": 37.56,
+  "end": 38.01
+ },
+ {
+  "word": "calls",
+  "start": 38.01,
+  "end": 38.25
+ },
+ {
+  "word": "the",
+  "start": 38.25,
+  "end": 38.32
+ },
+ {
+  "word": "plan",
+  "start": 38.32,
+  "end": 38.71
+ },
+ {
+  "word": "political",
+  "start": 38.71,
+  "end": 39.24
+ },
+ {
+  "word": "theatre",
+  "start": 39.24,
+  "end": 39.74
+ },
+ {
+  "word": "and",
+  "start": 39.74,
+  "end": 40.03
+ },
+ {
+  "word": "predicts",
+  "start": 40.03,
+  "end": 40.37
+ },
+ {
+  "word": "she",
+  "start": 40.37,
+  "end": 40.52
+ },
+ {
+  "word": "will",
+  "start": 40.52,
+  "end": 40.91
+ },
+ {
+  "word": "not",
+  "start": 40.91,
+  "end": 41.25
+ },
+ {
+  "word": "cross",
+  "start": 41.25,
+  "end": 41.82
+ },
+ {
+  "word": "Its",
+  "start": 41.82,
+  "end": 42.04
+ },
+ {
+  "word": "chief",
+  "start": 42.04,
+  "end": 42.3
+ },
+ {
+  "word": "prosecutor",
+  "start": 42.3,
+  "end": 42.88
+ },
+ {
+  "word": "warns",
+  "start": 42.88,
+  "end": 43.21
+ },
+ {
+  "word": "she",
+  "start": 43.21,
+  "end": 43.34
+ },
+ {
+  "word": "faces",
+  "start": 43.34,
+  "end": 43.72
+ },
+ {
+  "word": "immediate",
+  "start": 43.72,
+  "end": 44.46
+ },
+ {
+  "word": "arrest",
+  "start": 44.46,
+  "end": 44.91
+ },
+ {
+  "word": "if",
+  "start": 44.91,
+  "end": 45.0
+ },
+ {
+  "word": "she",
+  "start": 45.0,
+  "end": 45.14
+ },
+ {
+  "word": "returns",
+  "start": 45.14,
+  "end": 45.65
+ },
+ {
+  "word": "and",
+  "start": 45.65,
+  "end": 46.07
+ },
+ {
+  "word": "security",
+  "start": 46.07,
+  "end": 46.58
+ },
+ {
+  "word": "has",
+  "start": 46.58,
+  "end": 46.73
+ },
+ {
+  "word": "tightened",
+  "start": 46.73,
+  "end": 47.33
+ },
+ {
+  "word": "at",
+  "start": 47.33,
+  "end": 47.42
+ },
+ {
+  "word": "Benapole",
+  "start": 47.42,
+  "end": 47.89
+ },
+ {
+  "word": "after",
+  "start": 47.89,
+  "end": 48.31
+ },
+ {
+  "word": "recent",
+  "start": 48.31,
+  "end": 48.83
+ },
+ {
+  "word": "deadly",
+  "start": 48.83,
+  "end": 49.14
+ },
+ {
+  "word": "clashes",
+  "start": 49.14,
+  "end": 49.69
+ },
+ {
+  "word": "Since",
+  "start": 49.85,
+  "end": 50.17
+ },
+ {
+  "word": "November",
+  "start": 50.17,
+  "end": 50.71
+ },
+ {
+  "word": "clashes",
+  "start": 50.93,
+  "end": 51.34
+ },
+ {
+  "word": "between",
+  "start": 51.34,
+  "end": 51.63
+ },
+ {
+  "word": "rival",
+  "start": 51.63,
+  "end": 52.03
+ },
+ {
+  "word": "factions",
+  "start": 52.03,
+  "end": 52.55
+ },
+ {
+  "word": "have",
+  "start": 52.55,
+  "end": 52.68
+ },
+ {
+  "word": "killed",
+  "start": 52.68,
+  "end": 52.96
+ },
+ {
+  "word": "at",
+  "start": 52.96,
+  "end": 53.09
+ },
+ {
+  "word": "least",
+  "start": 53.09,
+  "end": 53.31
+ },
+ {
+  "word": "twenty",
+  "start": 53.31,
+  "end": 53.86
+ },
+ {
+  "word": "six",
+  "start": 53.86,
+  "end": 54.19
+ },
+ {
+  "word": "people",
+  "start": 54.19,
+  "end": 54.69
+ },
+ {
+  "word": "according",
+  "start": 54.69,
+  "end": 55.0
+ },
+ {
+  "word": "to",
+  "start": 55.0,
+  "end": 55.19
+ },
+ {
+  "word": "police",
+  "start": 55.19,
+  "end": 55.7
+ },
+ {
+  "word": "and",
+  "start": 55.7,
+  "end": 55.92
+ },
+ {
+  "word": "rights",
+  "start": 55.92,
+  "end": 56.17
+ },
+ {
+  "word": "groups",
+  "start": 56.17,
+  "end": 56.64
+ },
+ {
+  "word": "So",
+  "start": 56.64,
+  "end": 56.92
+ },
+ {
+  "word": "Monday",
+  "start": 56.92,
+  "end": 57.32
+ },
+ {
+  "word": "is",
+  "start": 57.32,
+  "end": 57.42
+ },
+ {
+  "word": "now",
+  "start": 57.42,
+  "end": 57.6
+ },
+ {
+  "word": "a",
+  "start": 57.6,
+  "end": 57.64
+ },
+ {
+  "word": "test",
+  "start": 57.64,
+  "end": 58.2
+ },
+ {
+  "word": "does",
+  "start": 58.2,
+  "end": 58.39
+ },
+ {
+  "word": "she",
+  "start": 58.39,
+  "end": 58.53
+ },
+ {
+  "word": "cross",
+  "start": 58.53,
+  "end": 59.05
+ },
+ {
+  "word": "and",
+  "start": 59.05,
+  "end": 59.23
+ },
+ {
+  "word": "face",
+  "start": 59.23,
+  "end": 59.48
+ },
+ {
+  "word": "arrest",
+  "start": 59.48,
+  "end": 60.01
+ },
+ {
+  "word": "or",
+  "start": 60.01,
+  "end": 60.35
+ },
+ {
+  "word": "does",
+  "start": 60.35,
+  "end": 60.57
+ },
+ {
+  "word": "the",
+  "start": 60.57,
+  "end": 60.64
+ },
+ {
+  "word": "border",
+  "start": 60.64,
+  "end": 60.96
+ },
+ {
+  "word": "stay",
+  "start": 60.96,
+  "end": 61.17
+ },
+ {
+  "word": "quiet",
+  "start": 61.17,
+  "end": 61.74
+ }
+]
