@@ -70,7 +70,7 @@ const ChipHero: React.FC<{ p: V3; s?: number; label: string; die?: string; rotY?
       <Box p={[v,0,0.32]} s={[0.14,3.9,0.06]} color="#8ae8ff" line={0} />
       <Box p={[0,v,0.32]} s={[3.9,0.14,0.06]} color="#8ae8ff" line={0} />
     </group>))}
-    <CanvasPlane p={[0,0,0.56]} s={[1.62,0.62]} px={[512,196]} draw={(c,W,H)=>{c.textAlign="center";c.textBaseline="middle";c.fillStyle="#f5f7fa";let fs=118;c.font=`900 ${fs}px Inter, Arial`;const tw=c.measureText(label).width;if(tw>W-24){fs=Math.floor(fs*(W-24)/tw);c.font=`900 ${fs}px Inter, Arial`;}c.fillText(label,W/2,H/2+4);}} />
+    <CanvasPlane p={[0,0,0.56]} s={[1.95,0.85]} px={[512,224]} draw={(c,W,H)=>{c.textAlign="center";c.textBaseline="middle";c.fillStyle="#f5f7fa";let fs=190;c.font=`900 ${fs}px Inter, Arial`;const tw=c.measureText(label).width;if(tw>W-24){fs=Math.floor(fs*(W-24)/tw);c.font=`900 ${fs}px Inter, Arial`;}c.fillText(label,W/2,H/2+4);}} />
   </group>
 );
 /* Rare-earth crystal cluster */
@@ -90,8 +90,8 @@ const S1 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.08,0.1],[5.5,0.1],[7.3,0.09]]} /><Lights warm="#ffe9c4" /><Hall t={t} />
     <ChipHero p={[0,4.6+bob,-6.2]} s={1.18} label="AI" rotY={Math.sin(t*0.9)*0.16} />
-    <Person p={[-5.8,0,-4.4]} h={4.4} look={suit} f={f} pose={{ mood:"joy", arms:"point", armK:0.9, armR:[1,0.4], lookX:0.5 }} />
-    <Person p={[5.8,0,-4.4]} h={4.4} look={red} f={f} pose={{ mood:"shock", arms:"head", lookX:-0.5, nerv:0.5 }} />
+    <Person p={[-4.7,0,-4.2]} h={5.0} look={suit} f={f} pose={{ mood:"joy", arms:"point", armK:0.9, armR:[1,0.4], lookX:0.5 }} />
+    <Person p={[4.7,0,-4.2]} h={5.0} look={red} f={f} pose={{ mood:"shock", arms:"head", lookX:-0.5, nerv:0.5 }} />
     <Glow p={[0,5.0,-6.4]} r={5.4} color="#35d36a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{t:"331-0",s:158,c:"#ffd36a"},{t:"TRUMP - CHINA - AI CHIPS",s:72,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="BEIJING: RESOLUTE COUNTERMEASURES" bg="#2a0e14" fg="#ffd36a" size={128} frame="#ff5a4a" /></group>:null}
@@ -106,8 +106,8 @@ const S2 = ({ t, f }: Ctx) => {
     {[-6,-3,0,3,6].map((x,i)=>(<group key={i}><Cyl p={[x,3.4,-8.6]} rt={0.55} rb={0.65} h={6.8} color="#e8eef8" line={2} /><Box p={[x,7.05,-8.6]} s={[1.5,0.5,1.5]} color="#c9a227" line={1} /></group>))}
     <Box p={[0,7.75,-8.6]} s={[15.5,0.9,1.8]} color="#1d2a4a" line={2} />
     <ChipHero p={[0,3.9+Math.sin(t*2.4)*0.18,-5.4]} s={0.82} label="331" rotY={Math.sin(t)*0.2} />
-    <Person p={[-5.4,0,-4.2]} h={4.2} look={official} f={f} pose={{ mood:"joy", arms:"up", lookX:0.4 }} />
-    <Person p={[5.4,0,-4.2]} h={4.2} look={tech} f={f} pose={{ mood:"joy", arms:"up", lookX:-0.4 }} />
+    <Person p={[-4.7,0,-4.0]} h={4.8} look={official} f={f} pose={{ mood:"joy", arms:"up", lookX:0.4 }} />
+    <Person p={[4.7,0,-4.0]} h={4.8} look={tech} f={f} pose={{ mood:"joy", arms:"up", lookX:-0.4 }} />
     {[-4.4,-2.2,2.2,4.4].map((x,i)=><Ball key={i} p={[x,1.0+Math.abs(Math.sin(t*4+i*1.3))*0.9,-3.7]} r={0.62} color="#35d36a" />)}
     <Glow p={[0,5.0,-6.4]} r={5} color="#8ae8ff" o={0.28} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1622" frame="#8ae8ff" lines={[{t:"HOUSE 331 - 0",s:118,c:"#f5f7fa"},{t:"SENATE: UNANIMOUS",s:84,c:"#8ae8ff"}]} />
@@ -124,10 +124,10 @@ const S3 = ({ t, f }: Ctx) => {
     <ChipHero p={[-3.5,4.7+Math.sin(t*2.1)*0.2,-6.0]} s={1.02} label="B200" die="#ff5a4a" rotY={0.14} />
     <ChipHero p={[3.6,4.2+Math.sin(t*2.1+1.4)*0.2,-6.0]} s={0.8} label="H200" die="#35d36a" rotY={-0.14} />
     <group position={[-3.5, 4.7, -4.9]} rotation={[0,0,lerp(-0.7,0.7,gateK)]}>
-      <Box p={[0,0,0]} s={[0.55,6.4,0.3]} color="#ff5a4a" line={2} />
+      <Box p={[-1.1,0,0]} s={[0.42,6.4,0.3]} color="#ff5a4a" line={2} />
     </group>
     <Box p={[3.6,1.15,-4.9]} s={[4.6,0.5,0.35]} color="#35d36a" line={1} />
-    <Person p={[0,0,-4.0]} h={4.2} look={tech} f={f} pose={{ mood:"shock", arms:"up", lookX:0 }} />
+    <Person p={[0,0,-3.9]} h={4.8} look={tech} f={f} pose={{ mood:"shock", arms:"up", lookX:0 }} />
     <Glow p={[0,5.2,-6.4]} r={5.4} color="#ffd36a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f08" frame="#ff5a4a" lines={[{t:"BLACKWELL: RESTRICTED",s:92,c:"#ffd36a"},{t:"H200: LICENSABLE",s:88,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="WITH NOTICE TO CONGRESS" bg="#0c1c16" fg="#8ae8ff" size={135} frame="#35d36a" /></group>:null}
@@ -141,8 +141,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K4} impacts={[[20.5,0.09],[22.9,0.11],[25.1,0.1]]} /><Lights warm="#ffe9c4" /><Hall t={t} wall="#1c1208" />
     <Crystals p={[0,1.7,-6.2]} s={1.35} />
     <ChipHero p={[-5.9,5.6+Math.sin(t*2.3)*0.2,-6.4]} s={0.58} label="AI" />
-    <Person p={[5.7,0,-4.3]} h={4.4} look={red} f={f} pose={{ mood:"joy", arms:"point", armK:0.9, armR:[-1,0.4], lookX:-0.5 }} />
-    <Person p={[-5.7,0,-4.3]} h={4.2} look={suit} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.5 }} />
+    <Person p={[4.8,0,-4.1]} h={5.0} look={red} f={f} pose={{ mood:"joy", arms:"point", armK:0.9, armR:[-1,0.4], lookX:-0.5 }} />
+    <Person p={[-4.8,0,-4.1]} h={4.8} look={suit} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.5 }} />
     <Glow p={[0,4.6,-6.4]} r={5.4} color="#ff8a3a" o={0.34} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#1c0f06" frame="#ff8a3a" lines={[{t:"RARE EARTHS",s:126,c:"#ffd36a"},{t:"REUTERS: CHINA CONSIDERING CURBS",s:62,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.2,1.15]} text="POSSIBLY AN OUTRIGHT BAN" bg="#2a0e14" fg="#ffd36a" size={135} frame="#ff5a4a" /></group>:null}
