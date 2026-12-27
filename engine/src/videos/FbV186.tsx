@@ -117,8 +117,8 @@ const S1 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.08,0.09],[2.6,0.08],[4.9,0.08]]} /><Lights warm="#ffe9c4" /><City t={t} />
     <BlockHero p={[0,4.35,-6.4]} s={1.02} darkTop />
-    <Person p={[-4.8,0,-4.0]} h={4.9} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.45 }} />
-    <Person p={[4.8,0,-4.0]} h={4.9} look={medic} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[-1,0.4], lookX:-0.5 }} />
+    <Person p={[-4.1,0,-3.6]} h={5.4} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.45 }} />
+    <Person p={[4.1,0,-3.6]} h={5.4} look={medic} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[-1,0.4], lookX:-0.5 }} />
     <Glow p={[0,5.0,-6.6]} r={5.2} color="#ffd98a" o={0.26} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#160c0c" frame="#ff5a4a" lines={[{t:"3 DEAD",s:150,c:"#ff8a7a"},{t:"HEZBOLLAH CHIEF - BEIRUT",s:66,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="ISRAELI STRIKE SOUTH OF BEIRUT" bg="#101828" fg="#ffd98a" size={128} frame="#c9a227" /></group>:null}
@@ -132,8 +132,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K2} impacts={[[5.7,0.08],[8.2,0.09],[11.4,0.08]]} /><Lights warm="#cfe8ff" /><City t={t} wall="#0c1622" />
     <BlockHero p={[-1.6,4.35,-6.4]} s={0.98} darkTop />
     <MapHero p={[4.6,4.7,-6.6]} s={0.62} ringK={seg(t,8,12)} />
-    <Person p={[-5.2,0,-3.9]} h={4.8} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[1,0.4], lookX:0.5 }} />
-    <Person p={[5.0,0,-3.9]} h={4.8} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.4 }} />
+    <Person p={[-4.4,0,-3.6]} h={5.4} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[1,0.4], lookX:0.5 }} />
+    <Person p={[4.3,0,-3.6]} h={5.4} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.4 }} />
     <Glow p={[0,5.0,-6.6]} r={5.2} color="#8ae8ff" o={0.24} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1622" frame="#8ae8ff" lines={[{t:"HEZBOLLAH CONFIRMS",s:104,c:"#f5f7fa"},{t:"ABU ISSA KILLED SATURDAY",s:72,c:"#8ae8ff"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="DOHET AL-HOSS - TWO OTHERS KILLED" bg="#160c0c" fg="#ffd98a" size={122} frame="#ff5a4a" /></group>:null}
@@ -146,8 +146,8 @@ const S3 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K3} impacts={[[13.3,0.09],[14.8,0.11],[17.5,0.08]]} /><Lights warm="#ffe9c4" /><City t={t} />
     <MapHero p={[0,4.9,-6.6]} s={1.02} ringK={seg(t,13.2,17.8)} />
-    <Person p={[-5.0,0,-3.9]} h={4.8} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:0.5 }} />
-    <Person p={[5.0,0,-3.9]} h={4.8} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
+    <Person p={[-4.3,0,-3.6]} h={5.4} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:0.5 }} />
+    <Person p={[4.3,0,-3.6]} h={5.4} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
     <Glow p={[0,5.0,-6.8]} r={5.4} color="#ff8a7a" o={0.28} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#160c0c" frame="#ff5a4a" lines={[{t:"CLOSEST TO BEIRUT",s:112,c:"#ffd98a"},{t:"SINCE THE JUNE CEASEFIRE",s:74,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="U.S.-BROKERED CEASEFIRE - JUNE" bg="#101828" fg="#8ae8ff" size={128} frame="#8ae8ff" /></group>:null}
@@ -160,8 +160,8 @@ const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K4} impacts={[[19.0,0.08],[21.0,0.1],[24.0,0.08]]} /><Lights warm="#ffe9c4" /><City t={t} wall="#1c1408" />
     <CraneHero p={[0,4.05,-6.4]} s={0.92} lift={seg(t,20,24.5)} />
-    <Person p={[-5.0,0,-3.9]} h={4.8} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[1,0.4], lookX:0.5 }} />
-    <Person p={[5.0,0,-3.9]} h={4.8} look={resident} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[-1,0.4], lookX:-0.5 }} />
+    <Person p={[-4.3,0,-3.6]} h={5.4} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[1,0.4], lookX:0.5 }} />
+    <Person p={[4.3,0,-3.6]} h={5.4} look={resident} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[-1,0.4], lookX:-0.5 }} />
     <Glow p={[0,5.0,-6.6]} r={5.2} color="#ffd98a" o={0.26} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#1c1408" frame="#c9a227" lines={[{t:"ISRAEL SAYS:",s:104,c:"#ffd98a"},{t:"HE LED REBUILDING EFFORTS",s:72,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.2,1.15]} text="CLAIM NOT ACCEPTED BY HEZBOLLAH" bg="#101828" fg="#ffd98a" size={122} frame="#c9a227" /></group>:null}
@@ -175,8 +175,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K5} impacts={[[25.6,0.09],[27.8,0.1],[29.8,0.08]]} /><Lights warm="#cfe8ff" /><City t={t} />
     <BridgeHero p={[0,4.55,-6.6]} s={1.22} gap={seg(t,26,30.4)} />
     <Globe p={[6.3,7.7,-7.6]} r={1.05} rotY={t*0.3} />
-    <Person p={[-4.8,0,-4.0]} h={4.6} look={official} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5, nerv:0.4 }} />
-    <Person p={[4.8,0,-4.0]} h={4.6} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
+    <Person p={[-4.1,0,-3.6]} h={5.2} look={official} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5, nerv:0.4 }} />
+    <Person p={[4.1,0,-3.6]} h={5.2} look={resident} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
     <Glow p={[0,5.0,-6.8]} r={5.2} color="#8ae8ff" o={0.26} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#160c0c" frame="#ff5a4a" lines={[{t:"DANGEROUS ESCALATION",s:100,c:"#ff8a7a"},{t:"CEASEFIRE COULD UNRAVEL",s:74,c:"#f5f7fa"}]} />
     {brandK>0.02?<group position={[0,9.55,-7.2]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
