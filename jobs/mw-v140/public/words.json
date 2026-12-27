@@ -1,0 +1,457 @@
+[
+ {
+  "word": "Five",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "trillionaires",
+  "start": 0.34,
+  "end": 1.03
+ },
+ {
+  "word": "and",
+  "start": 1.03,
+  "end": 1.28
+ },
+ {
+  "word": "you",
+  "start": 1.28,
+  "end": 1.5
+ },
+ {
+  "word": "make",
+  "start": 1.5,
+  "end": 1.71
+ },
+ {
+  "word": "no",
+  "start": 1.71,
+  "end": 1.98
+ },
+ {
+  "word": "money",
+  "start": 1.98,
+  "end": 2.24
+ },
+ {
+  "word": "That",
+  "start": 2.39,
+  "end": 2.62
+ },
+ {
+  "word": "is",
+  "start": 2.62,
+  "end": 2.83
+ },
+ {
+  "word": "Palantir",
+  "start": 2.83,
+  "end": 3.26
+ },
+ {
+  "word": "CEO",
+  "start": 3.26,
+  "end": 3.77
+ },
+ {
+  "word": "Alex",
+  "start": 3.77,
+  "end": 4.05
+ },
+ {
+  "word": "Karp's",
+  "start": 4.05,
+  "end": 4.36
+ },
+ {
+  "word": "warning",
+  "start": 4.36,
+  "end": 4.84
+ },
+ {
+  "word": "from",
+  "start": 4.96,
+  "end": 5.15
+ },
+ {
+  "word": "a",
+  "start": 5.15,
+  "end": 5.31
+ },
+ {
+  "word": "December",
+  "start": 5.31,
+  "end": 5.67
+ },
+ {
+  "word": "tenth",
+  "start": 5.67,
+  "end": 5.98
+ },
+ {
+  "word": "Yahoo",
+  "start": 5.98,
+  "end": 6.34
+ },
+ {
+  "word": "Finance",
+  "start": 6.34,
+  "end": 6.75
+ },
+ {
+  "word": "interview",
+  "start": 6.75,
+  "end": 7.2
+ },
+ {
+  "word": "reported",
+  "start": 7.2,
+  "end": 7.58
+ },
+ {
+  "word": "December",
+  "start": 7.58,
+  "end": 7.91
+ },
+ {
+  "word": "twenty-fifth",
+  "start": 7.91,
+  "end": 8.45
+ },
+ {
+  "word": "Quote",
+  "start": 8.45,
+  "end": 8.95
+ },
+ {
+  "word": "Americans",
+  "start": 8.95,
+  "end": 9.51
+ },
+ {
+  "word": "are",
+  "start": 9.51,
+  "end": 9.6
+ },
+ {
+  "word": "not",
+  "start": 9.6,
+  "end": 9.93
+ },
+ {
+  "word": "into",
+  "start": 9.93,
+  "end": 10.15
+ },
+ {
+  "word": "five",
+  "start": 10.15,
+  "end": 10.51
+ },
+ {
+  "word": "trillionaires",
+  "start": 10.51,
+  "end": 11.15
+ },
+ {
+  "word": "and",
+  "start": 11.15,
+  "end": 11.31
+ },
+ {
+  "word": "they",
+  "start": 11.31,
+  "end": 11.43
+ },
+ {
+  "word": "make",
+  "start": 11.43,
+  "end": 11.62
+ },
+ {
+  "word": "no",
+  "start": 11.62,
+  "end": 11.93
+ },
+ {
+  "word": "money",
+  "start": 11.93,
+  "end": 12.35
+ },
+ {
+  "word": "He",
+  "start": 12.35,
+  "end": 12.44
+ },
+ {
+  "word": "calls",
+  "start": 12.44,
+  "end": 12.65
+ },
+ {
+  "word": "the",
+  "start": 12.65,
+  "end": 12.72
+ },
+ {
+  "word": "winners",
+  "start": 12.72,
+  "end": 13.14
+ },
+ {
+  "word": "egregiously",
+  "start": 13.14,
+  "end": 13.91
+ },
+ {
+  "word": "wealthy",
+  "start": 13.91,
+  "end": 14.31
+ },
+ {
+  "word": "and",
+  "start": 14.31,
+  "end": 14.55
+ },
+ {
+  "word": "wants",
+  "start": 14.55,
+  "end": 14.82
+ },
+ {
+  "word": "distributed",
+  "start": 14.82,
+  "end": 15.46
+ },
+ {
+  "word": "economic",
+  "start": 15.46,
+  "end": 15.89
+ },
+ {
+  "word": "success",
+  "start": 15.89,
+  "end": 16.36
+ },
+ {
+  "word": "His",
+  "start": 16.53,
+  "end": 16.63
+ },
+ {
+  "word": "payoff",
+  "start": 16.63,
+  "end": 17.01
+ },
+ {
+  "word": "if",
+  "start": 17.16,
+  "end": 17.31
+ },
+ {
+  "word": "people",
+  "start": 17.31,
+  "end": 17.6
+ },
+ {
+  "word": "share",
+  "start": 17.6,
+  "end": 17.97
+ },
+ {
+  "word": "the",
+  "start": 17.97,
+  "end": 18.11
+ },
+ {
+  "word": "AI",
+  "start": 18.11,
+  "end": 18.39
+ },
+ {
+  "word": "wealth",
+  "start": 18.39,
+  "end": 18.8
+ },
+ {
+  "word": "they",
+  "start": 18.8,
+  "end": 19.19
+ },
+ {
+  "word": "accept",
+  "start": 19.19,
+  "end": 19.48
+ },
+ {
+  "word": "the",
+  "start": 19.48,
+  "end": 19.55
+ },
+ {
+  "word": "risk",
+  "start": 19.55,
+  "end": 20.09
+ },
+ {
+  "word": "if",
+  "start": 20.09,
+  "end": 20.19
+ },
+ {
+  "word": "not",
+  "start": 20.19,
+  "end": 20.65
+ },
+ {
+  "word": "a",
+  "start": 20.65,
+  "end": 20.71
+ },
+ {
+  "word": "functioning",
+  "start": 20.71,
+  "end": 21.24
+ },
+ {
+  "word": "country",
+  "start": 21.24,
+  "end": 21.6
+ },
+ {
+  "word": "turns",
+  "start": 21.6,
+  "end": 21.99
+ },
+ {
+  "word": "unhappy",
+  "start": 21.99,
+  "end": 22.55
+ },
+ {
+  "word": "Palantir",
+  "start": 22.68,
+  "end": 23.12
+ },
+ {
+  "word": "closed",
+  "start": 23.12,
+  "end": 23.62
+ },
+ {
+  "word": "December",
+  "start": 23.62,
+  "end": 23.94
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 23.94,
+  "end": 24.51
+ },
+ {
+  "word": "at",
+  "start": 24.51,
+  "end": 24.66
+ },
+ {
+  "word": "two",
+  "start": 24.66,
+  "end": 24.94
+ },
+ {
+  "word": "hundred",
+  "start": 24.94,
+  "end": 25.15
+ },
+ {
+  "word": "eight",
+  "start": 25.15,
+  "end": 25.29
+ },
+ {
+  "word": "dollars",
+  "start": 25.29,
+  "end": 25.64
+ },
+ {
+  "word": "sixteen",
+  "start": 25.64,
+  "end": 26.07
+ },
+ {
+  "word": "cents",
+  "start": 26.07,
+  "end": 26.49
+ },
+ {
+  "word": "worth",
+  "start": 26.49,
+  "end": 26.72
+ },
+ {
+  "word": "about",
+  "start": 26.72,
+  "end": 26.98
+ },
+ {
+  "word": "five",
+  "start": 26.98,
+  "end": 27.29
+ },
+ {
+  "word": "hundred",
+  "start": 27.29,
+  "end": 27.53
+ },
+ {
+  "word": "two",
+  "start": 27.53,
+  "end": 27.73
+ },
+ {
+  "word": "billion",
+  "start": 27.73,
+  "end": 28.23
+ },
+ {
+  "word": "dollars",
+  "start": 28.23,
+  "end": 28.65
+ },
+ {
+  "word": "Share",
+  "start": 28.79,
+  "end": 29.09
+ },
+ {
+  "word": "it",
+  "start": 29.09,
+  "end": 29.24
+ },
+ {
+  "word": "or",
+  "start": 29.24,
+  "end": 29.57
+ },
+ {
+  "word": "backlash",
+  "start": 29.57,
+  "end": 30.2
+ },
+ {
+  "word": "Not",
+  "start": 30.37,
+  "end": 30.67
+ },
+ {
+  "word": "financial",
+  "start": 30.67,
+  "end": 31.1
+ },
+ {
+  "word": "advice",
+  "start": 31.1,
+  "end": 31.59
+ }
+]
