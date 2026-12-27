@@ -44,8 +44,8 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 /* Sober clinic yard: ground, tents bg, hills, soft spot cones */
 const Yard: React.FC<{ t: number; wall?: string }> = ({ t, wall = "#1a2a33" }) => (<>
   <Floor kind="tile" a="#22333a" b="#18262d" unit={2.0} w={60} d={52} />
-  {[-10,-6.5,6.5,10].map((x,i)=>(
-    <group key={i} position={[x,0,-11]}>
+  {[-11,-7.8,7.8,11].map((x,i)=>(
+    <group key={i} position={[x,0,-12]}>
       <Box p={[0,1.5,0]} s={[3.4,3.0,2.4]} color="#dfe8ee" line={2} />
       <Cyl p={[0,3.6,0]} rt={0.1} rb={2.5} h={1.4} color="#2a7a8c" line={2} />
       <Box p={[0,1.5,1.25]} s={[0.9,1.8,0.1]} color="#24344d" line={1} />
@@ -79,7 +79,7 @@ const Vial: React.FC<{ p: V3; s?: number; label: string }> = ({ p, s = 1, label 
     <Cyl p={[0,-1.15,0]} rt={1.18} rb={1.28} h={1.1} color="#2a7a8c" line={1} />
     <Cyl p={[0,2.15,0]} rt={0.75} rb={0.95} h={0.8} color="#8ae8ff" line={2} />
     <Cyl p={[0,2.85,0]} rt={0.85} rb={0.85} h={0.65} color="#c0392b" line={2} />
-    <CanvasPlane p={[0,0.25,1.38]} s={[2.1,1.5]} px={[512,368]} draw={(c,W,H)=>{c.fillStyle="#f5f7fa";c.fillRect(0,0,W,H);c.textAlign="center";c.textBaseline="middle";c.fillStyle="#24344d";let fs=120;c.font=`900 ${fs}px Inter, Arial`;const tw=c.measureText(label).width;if(tw>W-30){fs=Math.floor(fs*(W-30)/tw);c.font=`900 ${fs}px Inter, Arial`;}c.fillText(label,W/2,H/2-40);c.font="900 74px Inter, Arial";c.fillStyle="#c0392b";c.fillText("NONE APPROVED",W/2,H/2+80);}} />
+    <CanvasPlane p={[0,0.25,1.38]} s={[2.1,1.5]} px={[512,368]} draw={(c,W,H)=>{c.fillStyle="#f5f7fa";c.fillRect(0,0,W,H);c.textAlign="center";c.textBaseline="middle";c.fillStyle="#24344d";let fs=120;c.font=`900 ${fs}px Inter, Arial`;const tw=c.measureText(label).width;if(tw>W-30){fs=Math.floor(fs*(W-30)/tw);c.font=`900 ${fs}px Inter, Arial`;}c.fillText(label,W/2,H/2-40);c.font="900 52px Inter, Arial";c.fillStyle="#c0392b";c.fillText("NONE APPROVED",W/2,H/2+80);}} />
   </group>
 );
 /* Aid truck stopped at barrier */
@@ -91,8 +91,8 @@ const Truck: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
     <Box p={[-1.4,2.5,1.25]} s={[1.6,0.45,0.1]} color="#c0392b" line={0} />
     <Box p={[-1.4,2.5,1.26]} s={[0.45,1.6,0.1]} color="#c0392b" line={0} />
     {[-2.6,0.2,2.5].map((x,i)=><Cyl key={i} p={[x,0.62,1.15]} rt={0.62} rb={0.62} h={0.4} color="#14141c" line={2} rot={[Math.PI/2,0,0]} />)}
-    <Box p={[4.6,1.0,0]} s={[0.35,2.0,2.8]} color="#ffd36a" line={2} />
-    <Box p={[4.6,1.7,0]} s={[0.4,0.4,2.85]} color="#c0392b" line={1} />
+    <Box p={[4.7,1.3,0.6]} s={[0.45,2.6,3.2]} color="#ffd36a" line={2} />
+    <Box p={[4.7,2.1,0.6]} s={[0.5,0.5,3.25]} color="#c0392b" line={1} />
   </group>
 );
 /* S1 0-8.15 HOOK 7,021 CONGO EBOLA, virus hero, true toll may be higher */
@@ -103,8 +103,8 @@ const S1 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.08,0.07],[3.9,0.07]]} /><Lights warm="#dfeeff" /><Yard t={t} />
     <VirusHero p={[0,4.9+bob,-6.4]} s={1.05} rotY={t*0.35} />
-    <Person p={[-4.7,0,-4.0]} h={4.9} look={medic} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, armR:[1,0.3], lookX:0.5 }} />
-    <Person p={[4.7,0,-4.0]} h={4.9} look={medic2} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.35 }} />
+    <Person p={[-3.9,0,-3.1]} h={5.6} look={medic} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, armR:[1,0.3], lookX:0.5 }} />
+    <Person p={[3.9,0,-3.1]} h={5.6} look={medic2} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.35 }} />
     <Glow p={[0,5.1,-6.6]} r={5.2} color="#9a4a72" o={0.3} />
     <Board p={[0,12.9,-10.8]} w={13.8} bg="#160d14" frame="#e8a8c0" lines={[{t:"7,021 DEAD",s:150,c:"#ffd36a"},{t:"CONGO EBOLA OUTBREAK",s:76,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.4]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="TRUE TOLL MAY BE HIGHER" bg="#1c1420" fg="#ffd36a" size={135} frame="#e8a8c0" /></group>:null}
@@ -122,8 +122,8 @@ const S2 = ({ t, f }: Ctx) => {
         <Ball p={[x,4.85+Math.sin(t*1.8+i)*0.12,-8.4]} r={0.42} color="#ffd36a" />
       </group>))}
     <VirusHero p={[0,6.9+Math.sin(t*1.7)*0.15,-6.6]} s={0.62} rotY={t*0.4} />
-    <Person p={[-4.7,0,-3.9]} h={4.8} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.35], lookX:0.4 }} />
-    <Person p={[4.7,0,-3.9]} h={4.8} look={medic} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, armR:[-1,0.35], lookX:-0.4 }} />
+    <Person p={[-3.9,0,-3.1]} h={5.5} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.35], lookX:0.4 }} />
+    <Person p={[3.9,0,-3.1]} h={5.5} look={medic} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, armR:[-1,0.35], lookX:-0.4 }} />
     <Glow p={[0,5.2,-6.6]} r={5.2} color="#8ae8ff" o={0.26} />
     <Board p={[0,12.9,-10.8]} w={13.8} bg="#0e1a24" frame="#8ae8ff" lines={[{t:"13,946 CONFIRMED CASES",s:92,c:"#f5f7fa"},{t:"ACROSS 8 PROVINCES",s:88,c:"#8ae8ff"}]} />
     {bK>0.02?<group position={[0,9.55,-7.4]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[11.6,1.15]} text="3,921 PEOPLE RECOVERED" bg="#0c1c16" fg="#a8e8c0" size={135} frame="#35d36a" /></group>:null}
@@ -138,7 +138,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Vial p={[-3.4,3.6+Math.sin(t*1.7)*0.15,-6.2]} s={1.05} label="VACCINE" />
     <VirusHero p={[3.7,5.4+Math.sin(t*1.8+1)*0.18,-6.4]} s={0.85} rotY={t*0.38} />
     <Box p={[-3.4,1.0,-5.0]} s={[4.4,0.45,0.35]} color="#c0392b" line={1} />
-    <Person p={[0,0,-3.8]} h={4.8} look={medic2} f={f} pose={{ mood:"worry", arms:"head", lookX:0, nerv:0.3 }} />
+    <Person p={[0,0,-3.0]} h={5.5} look={medic2} f={f} pose={{ mood:"worry", arms:"head", lookX:0, nerv:0.3 }} />
     <Glow p={[0,5.2,-6.6]} r={5.4} color="#8ae8ff" o={0.28} />
     <Board p={[0,12.9,-10.8]} w={13.8} bg="#160d14" frame="#ffd36a" lines={[{t:"FATALITY NEAR 50%",s:104,c:"#ffd36a"},{t:"RARE BUNDIBUGYO VIRUS",s:80,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.4]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="TRIALS ARE UNDER WAY" bg="#0c1c16" fg="#a8e8c0" size={135} frame="#35d36a" /></group>:null}
@@ -150,10 +150,10 @@ const S4 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 29.3, 29.7, Easing.out(Easing.back(1.6)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[25.0,0.07],[27.6,0.08]]} /><Lights warm="#dfeeff" /><Yard t={t} wall="#1c1a24" />
-    <Truck p={[-0.8,0.15,-6.4]} s={1.05} />
+    <Truck p={[-1.5,0.15,-6.4]} s={1.05} />
     <Globe p={[5.8,7.4,-8.2]} r={1.7} rotY={t*0.3} />
-    <Person p={[-5.2,0,-3.9]} h={4.7} look={medic} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
-    <Person p={[5.2,0,-3.9]} h={4.7} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[-1,0.3], lookX:-0.5 }} />
+    <Person p={[-4.4,0,-3.1]} h={5.4} look={medic} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
+    <Person p={[4.4,0,-3.1]} h={5.4} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[-1,0.3], lookX:-0.5 }} />
     <Glow p={[0,5.0,-6.6]} r={5.2} color="#ffd36a" o={0.24} />
     <Board p={[0,12.9,-10.8]} w={13.8} bg="#160d14" frame="#e8a8c0" lines={[{t:"VIOLENCE BLOCKS RESPONSE",s:84,c:"#f5f7fa"},{t:"2ND DEADLIEST EVER",s:96,c:"#ffd36a"}]} />
     {brandK>0.02?<group position={[0,9.55,-7.4]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
