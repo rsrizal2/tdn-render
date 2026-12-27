@@ -1,0 +1,437 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "league",
+  "start": 0.32,
+  "end": 0.59
+ },
+ {
+  "word": "errors",
+  "start": 0.59,
+  "end": 1.03
+ },
+ {
+  "word": "Donnarumma",
+  "start": 1.18,
+  "end": 1.63
+ },
+ {
+  "word": "threw",
+  "start": 1.63,
+  "end": 1.88
+ },
+ {
+  "word": "the",
+  "start": 1.88,
+  "end": 1.95
+ },
+ {
+  "word": "ball",
+  "start": 1.95,
+  "end": 2.17
+ },
+ {
+  "word": "straight",
+  "start": 2.17,
+  "end": 2.73
+ },
+ {
+  "word": "to",
+  "start": 2.73,
+  "end": 2.82
+ },
+ {
+  "word": "Jacob",
+  "start": 2.82,
+  "end": 3.14
+ },
+ {
+  "word": "Murphy",
+  "start": 3.14,
+  "end": 3.56
+ },
+ {
+  "word": "who",
+  "start": 3.56,
+  "end": 3.79
+ },
+ {
+  "word": "lobbed",
+  "start": 3.79,
+  "end": 4.32
+ },
+ {
+  "word": "it",
+  "start": 4.32,
+  "end": 4.4
+ },
+ {
+  "word": "in",
+  "start": 4.4,
+  "end": 4.6
+ },
+ {
+  "word": "to",
+  "start": 4.6,
+  "end": 4.68
+ },
+ {
+  "word": "make",
+  "start": 4.68,
+  "end": 4.84
+ },
+ {
+  "word": "it",
+  "start": 4.84,
+  "end": 4.93
+ },
+ {
+  "word": "one",
+  "start": 4.93,
+  "end": 5.23
+ },
+ {
+  "word": "one",
+  "start": 5.23,
+  "end": 5.49
+ },
+ {
+  "word": "for",
+  "start": 5.49,
+  "end": 5.59
+ },
+ {
+  "word": "Newcastle",
+  "start": 5.59,
+  "end": 6.13
+ },
+ {
+  "word": "Haaland",
+  "start": 6.31,
+  "end": 6.66
+ },
+ {
+  "word": "had",
+  "start": 6.66,
+  "end": 6.8
+ },
+ {
+  "word": "put",
+  "start": 6.8,
+  "end": 6.98
+ },
+ {
+  "word": "Manchester",
+  "start": 6.98,
+  "end": 7.44
+ },
+ {
+  "word": "City",
+  "start": 7.44,
+  "end": 7.7
+ },
+ {
+  "word": "ahead",
+  "start": 7.7,
+  "end": 8.1
+ },
+ {
+  "word": "on",
+  "start": 8.1,
+  "end": 8.31
+ },
+ {
+  "word": "seventeen",
+  "start": 8.31,
+  "end": 8.83
+ },
+ {
+  "word": "minutes",
+  "start": 8.83,
+  "end": 9.2
+ },
+ {
+  "word": "and",
+  "start": 9.2,
+  "end": 9.59
+ },
+ {
+  "word": "Doku",
+  "start": 9.59,
+  "end": 10.04
+ },
+ {
+  "word": "restored",
+  "start": 10.04,
+  "end": 10.53
+ },
+ {
+  "word": "the",
+  "start": 10.53,
+  "end": 10.59
+ },
+ {
+  "word": "lead",
+  "start": 10.59,
+  "end": 10.83
+ },
+ {
+  "word": "three",
+  "start": 10.83,
+  "end": 11.1
+ },
+ {
+  "word": "minutes",
+  "start": 11.1,
+  "end": 11.35
+ },
+ {
+  "word": "later",
+  "start": 11.35,
+  "end": 11.7
+ },
+ {
+  "word": "Opta",
+  "start": 11.83,
+  "end": 12.14
+ },
+ {
+  "word": "says",
+  "start": 12.14,
+  "end": 12.42
+ },
+ {
+  "word": "that",
+  "start": 12.42,
+  "end": 12.59
+ },
+ {
+  "word": "is",
+  "start": 12.59,
+  "end": 12.76
+ },
+ {
+  "word": "Donnarumma's",
+  "start": 12.76,
+  "end": 13.31
+ },
+ {
+  "word": "fourth",
+  "start": 13.31,
+  "end": 13.9
+ },
+ {
+  "word": "Premier",
+  "start": 13.9,
+  "end": 14.27
+ },
+ {
+  "word": "League",
+  "start": 14.27,
+  "end": 14.52
+ },
+ {
+  "word": "error",
+  "start": 14.52,
+  "end": 14.84
+ },
+ {
+  "word": "leading",
+  "start": 14.84,
+  "end": 15.23
+ },
+ {
+  "word": "to",
+  "start": 15.23,
+  "end": 15.37
+ },
+ {
+  "word": "a",
+  "start": 15.37,
+  "end": 15.4
+ },
+ {
+  "word": "goal",
+  "start": 15.4,
+  "end": 15.74
+ },
+ {
+  "word": "this",
+  "start": 15.74,
+  "end": 15.9
+ },
+ {
+  "word": "season",
+  "start": 15.9,
+  "end": 16.28
+ },
+ {
+  "word": "more",
+  "start": 16.42,
+  "end": 16.55
+ },
+ {
+  "word": "than",
+  "start": 16.55,
+  "end": 16.69
+ },
+ {
+  "word": "any",
+  "start": 16.69,
+  "end": 17.05
+ },
+ {
+  "word": "other",
+  "start": 17.05,
+  "end": 17.2
+ },
+ {
+  "word": "player",
+  "start": 17.2,
+  "end": 17.74
+ },
+ {
+  "word": "Manager",
+  "start": 17.74,
+  "end": 18.1
+ },
+ {
+  "word": "Enzo",
+  "start": 18.1,
+  "end": 18.4
+ },
+ {
+  "word": "Maresca",
+  "start": 18.4,
+  "end": 18.85
+ },
+ {
+  "word": "barely",
+  "start": 18.85,
+  "end": 19.46
+ },
+ {
+  "word": "celebrated",
+  "start": 19.46,
+  "end": 20.09
+ },
+ {
+  "word": "saying",
+  "start": 20.09,
+  "end": 20.42
+ },
+ {
+  "word": "City",
+  "start": 20.55,
+  "end": 20.84
+ },
+ {
+  "word": "cannot",
+  "start": 20.84,
+  "end": 21.34
+ },
+ {
+  "word": "keep",
+  "start": 21.34,
+  "end": 21.53
+ },
+ {
+  "word": "conceding",
+  "start": 21.53,
+  "end": 21.97
+ },
+ {
+  "word": "silly",
+  "start": 21.97,
+  "end": 22.32
+ },
+ {
+  "word": "goals",
+  "start": 22.32,
+  "end": 22.74
+ },
+ {
+  "word": "and",
+  "start": 22.74,
+  "end": 23.0
+ },
+ {
+  "word": "may",
+  "start": 23.0,
+  "end": 23.18
+ },
+ {
+  "word": "need",
+  "start": 23.18,
+  "end": 23.33
+ },
+ {
+  "word": "to",
+  "start": 23.33,
+  "end": 23.41
+ },
+ {
+  "word": "rest",
+  "start": 23.41,
+  "end": 23.8
+ },
+ {
+  "word": "him",
+  "start": 23.8,
+  "end": 23.97
+ },
+ {
+  "word": "City",
+  "start": 24.15,
+  "end": 24.41
+ },
+ {
+  "word": "still",
+  "start": 24.41,
+  "end": 24.66
+ },
+ {
+  "word": "won",
+  "start": 24.66,
+  "end": 24.98
+ },
+ {
+  "word": "two",
+  "start": 24.98,
+  "end": 25.19
+ },
+ {
+  "word": "one",
+  "start": 25.19,
+  "end": 25.67
+ },
+ {
+  "word": "second",
+  "start": 25.67,
+  "end": 26.15
+ },
+ {
+  "word": "on",
+  "start": 26.15,
+  "end": 26.38
+ },
+ {
+  "word": "thirty",
+  "start": 26.38,
+  "end": 26.66
+ },
+ {
+  "word": "four",
+  "start": 26.66,
+  "end": 26.86
+ },
+ {
+  "word": "points",
+  "start": 26.86,
+  "end": 27.37
+ }
+]
