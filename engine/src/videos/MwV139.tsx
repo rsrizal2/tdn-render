@@ -124,8 +124,8 @@ const Compare: React.FC<{ t: number }> = ({ t }) => (<>
   <Box p={[3.2, 0.6 + 3.6, -6.2]} s={[3.1, 7.2, 2.6]} color="#2fd46a" line={3} />
   {[0, 1, 2, 3].map((i) => <Box key={i} p={[-3.2, 1.6 + i * 1.35, -4.82]} s={[2.5, 0.18, 0.1]} color="#ffd36a" line={0} />)}
   {[0, 1, 2, 3, 4].map((i) => <Box key={i} p={[3.2, 1.6 + i * 1.35, -4.82]} s={[2.5, 0.18, 0.1]} color="#eafff1" line={0} />)}
-  <Sign p={[-3.2, 7.7, -5]} s={[6.0, 1.3]} text="BILL $90B+" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" />
-  <Sign p={[3.2, 8.7, -5]} s={[6.4, 1.3]} text="REVENUE $105B" bg="#0a2417" fg="#8affc1" size={66} frame="#2fd46a" />
+  <Sign p={[-3.2, 7.7, -5]} s={[6.0, 1.3]} text="BILL $90B+" bg="#2a0f14" fg="#ff9a8a" size={150} frame="#e5233a" />
+  <Sign p={[3.2, 8.7, -5]} s={[6.4, 1.3]} text="REVENUE $105B" bg="#0a2417" fg="#8affc1" size={140} frame="#2fd46a" />
 </>);
 /* Hero: red server tower / contract monolith with coin stream */
 const Tower: React.FC<{ t: number }> = ({ t }) => (<>
@@ -152,8 +152,8 @@ const Fall: React.FC<{ t: number }> = ({ t }) => (<>
       <Ball p={[-4.4 + i * 2.2, 1.0 + h, -5]} r={0.2} color={i === 4 ? "#ffd36a" : "#8ae8ff"} ink={0.02} />
     </group>
   ))}
-  <Sign p={[-4.4, 9.3, -5]} s={[5.8, 1.25]} text="52-WEEK HIGH" bg="#101828" fg="#8ae8ff" size={62} frame="#38b6d9" />
-  <Sign p={[4.4, 4.9, -5]} s={[6.2, 1.25]} text="CLOSE $120.04" bg="#2a0f14" fg="#ffd36a" size={62} frame="#e5233a" />
+  <Sign p={[-4.4, 9.3, -5]} s={[5.8, 1.25]} text="52-WEEK HIGH" bg="#101828" fg="#8ae8ff" size={135} frame="#38b6d9" />
+  <Sign p={[4.4, 4.9, -5]} s={[6.2, 1.25]} text="CLOSE $120.04" bg="#2a0f14" fg="#ffd36a" size={135} frame="#e5233a" />
 </>);
 
 const K1: Key[] = [{ t: 0, pos: [0, 4.6, 16.3], look: [0, 4.8, -6], fov: 60 }, { t: 10.2, pos: [-1.2, 4.3, 13.2], look: [0, 4.8, -6], fov: 57 }];
@@ -163,8 +163,8 @@ const S1 = ({ t }: Ctx) => (<>
   <Bull p={[-4.3, 0, -3.6]} t={t} pose="point" s={0.85} />
   <Glow p={[0, 5, -6.8]} r={5} color="#38b6d9" o={0.3} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0a1a2e" frame="#38b6d9" lines={[{ t: "$90 BILLION", s: 128, c: "#ffd36a" }, { t: "OPENAI COMPUTE BILL", s: 72, c: "#f5f7fa" }]} />
-  {t > 1.5 && t <= 6.5 ? <Sign p={[0, 9.85, -9.2]} s={[13.4, 1.45]} text="THE INFORMATION ESTIMATES" bg="#101828" fg="#8ae8ff" size={74} frame="#38b6d9" /> : null}
-  {t > 6.5 ? <Sign p={[0, 9.85, -9.2]} s={[13.4, 1.45]} text="2028: $120B-$160B ESTIMATED" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" /> : null}
+  {t > 1.5 && t <= 6.5 ? <Sign p={[0, 9.85, -9.2]} s={[13.4, 1.45]} text="THE INFORMATION ESTIMATES" bg="#101828" fg="#8ae8ff" size={175} frame="#38b6d9" /> : null}
+  {t > 6.5 ? <Sign p={[0, 9.85, -9.2]} s={[13.4, 1.45]} text="2028: $120B-$160B ESTIMATED" bg="#2a0f14" fg="#ff9a8a" size={165} frame="#e5233a" /> : null}
 </>);
 const K2: Key[] = [{ t: 10.2, pos: [1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 60 }, { t: 16.6, pos: [0, 4.2, 14.2], look: [0, 4.8, -6], fov: 56 }];
 const S2 = ({ t }: Ctx) => (<>
@@ -180,7 +180,7 @@ const S3 = ({ t }: Ctx) => (<>
   <Bull p={[-4.5, 0, -3.8]} t={t} pose="point" s={0.8} />
   <Glow p={[0.8, 5, -6.8]} r={5} color="#e5233a" o={0.28} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#1a0f14" frame="#e5233a" lines={[{ t: "ORACLE $300B", s: 118, c: "#ffd36a" }, { t: "PAYMENTS START JUNE 2027", s: 60, c: "#f5f7fa" }]} />
-  {t > 20.6 ? <Sign p={[0, 9.85, -9.2]} s={[12.2, 1.45]} text="~$25B IN YEAR ONE" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" /> : null}
+  {t > 20.6 ? <Sign p={[0, 9.85, -9.2]} s={[12.2, 1.45]} text="~$25B IN YEAR ONE" bg="#101828" fg="#ffd36a" size={200} frame="#c9a227" /> : null}
 </>);
 const K4: Key[] = [{ t: 22.7, pos: [1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 60 }, { t: 29.1, pos: [0, 4.2, 14], look: [0, 4.8, -6], fov: 56 }];
 const S4 = ({ t }: Ctx) => (<>
@@ -188,7 +188,7 @@ const S4 = ({ t }: Ctx) => (<>
   <Fall t={t} />
   <Bull p={[-4.6, 0, -3.8]} t={t} pose="down" s={0.78} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0d1230" frame="#e5233a" lines={[{ t: "ORACLE -52%", s: 128, c: "#ff9a8a" }, { t: "FROM 52-WEEK HIGH", s: 70, c: "#f5f7fa" }]} />
-  {t > 23.2 ? <Sign p={[0, 9.85, -9.2]} s={[12.8, 1.45]} text="DEC 24 CLOSE $120.04" bg="#101828" fg="#ffd36a" size={80} frame="#c9a227" /> : null}
+  {t > 23.2 ? <Sign p={[0, 9.85, -9.2]} s={[12.8, 1.45]} text="DEC 24 CLOSE $120.04" bg="#101828" fg="#ffd36a" size={185} frame="#c9a227" /> : null}
 </>);
 const K5: Key[] = [{ t: 29.1, pos: [0, 4.6, 17.8], look: [0, 4.8, -6], fov: 60 }, { t: 34.03, pos: [0, 4.2, 14.6], look: [0, 4.8, -6], fov: 56 }];
 const S5 = ({ t }: Ctx) => {
