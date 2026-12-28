@@ -106,12 +106,12 @@ const S1 = ({ t, f }: Ctx) => {
   const bK = seg(t, 3.05, 3.55, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.08,0.1],[1.5,0.11],[3.3,0.1]]} /><Lights warm="#ffe9c4" /><Fab t={t} />
-    <Chip p={[0,5.9+Math.sin(t*2.0)*0.16,-6.2]} s={0.98} rotY={-0.24+Math.sin(t*0.7)*0.07} label="AI CHIP" />
+    <Chip p={[0,5.4+Math.sin(t*2.0)*0.16,-6.2]} s={0.86} rotY={-0.24+Math.sin(t*0.7)*0.07} label="AI CHIP" />
     <Person p={[-4.5,0,-3.6]} h={4.9} look={suit} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
     <Person p={[4.5,0,-3.6]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,5.2,-6.6]} r={5.4} color="#35d3e8" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140a08" frame="#d92323" lines={[{t:"TRUMP CALLS TAIWAN",s:96,c:"#ffd36a"},{t:"PART OF CHINA",s:118,c:"#f5f7fa"}]} />
-    {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[13.2,1.15]} text="“ALMOST ALL CHIPS ARE MADE IN CHINA (TAIWAN!)”" bg="#2a0e14" fg="#ffd36a" size={96} frame="#d92323" /></group>:null}
+    {bK>0.02?<group position={[0,9.55,-5.0]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[13.2,1.15]} text="“ALMOST ALL CHIPS ARE MADE IN CHINA (TAIWAN!)”" bg="#2a0e14" fg="#ffd36a" size={96} frame="#d92323" /></group>:null}
   </>);
 };
 /* S2 5.73-11.64 PAYOFF reportedly invasion inevitable, island + arrows */
@@ -121,13 +121,13 @@ const S2 = ({ t, f }: Ctx) => {
   const ax = -1.6 + ((t*1.4) % 2.6);
   return (<>
     <Cam t={t} keys={K2} impacts={[[5.9,0.09],[8.5,0.11],[11.0,0.12]]} /><Lights warm="#cfe8ff" /><Fab t={t} wall="#0c1626" />
-    <Island p={[0,5.7,-6.4]} s={1.12} />
+    <Island p={[0,5.3,-6.4]} s={1.0} />
     {[7.6,6.2,4.8].map((y,i)=>(<group key={i} position={[ax-i*0.9,y,-4.6]}><Box p={[0,0,0]} s={[2.0,0.42,0.42]} color="#d92323" line={1} /><Box p={[1.25,0,0]} s={[0.7,0.95,0.5]} color="#ffd36a" line={1} /></group>))}
     <Person p={[-4.5,0,-3.7]} h={4.9} look={red} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.55 }} />
     <Person p={[4.5,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,5.2,-6.6]} r={5.2} color="#ff8a3a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f08" frame="#ff8a3a" lines={[{t:"REPORTEDLY: INVASION",s:92,c:"#f5f7fa"},{t:"“INEVITABLE”",s:124,c:"#ffd36a"}]} />
-    {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="IF CHINA'S AI CHIPS ARE BLOCKED" bg="#2a0e14" fg="#ffd36a" size={120} frame="#d92323" /></group>:null}
+    {bK>0.02?<group position={[0,9.55,-5.0]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="IF CHINA'S AI CHIPS ARE BLOCKED" bg="#2a0e14" fg="#ffd36a" size={120} frame="#d92323" /></group>:null}
   </>);
 };
 /* S3 11.64-20.08 unsigned law, Blackwell ban, Jan 1 */
@@ -143,8 +143,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[4.6,0,-3.7]} h={4.8} look={official} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
     <Glow p={[0,5.2,-6.6]} r={5.4} color="#ffd36a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1626" frame="#8ae8ff" lines={[{t:"NO SIGNATURE. NO VETO.",s:88,c:"#f5f7fa"},{t:"LAW ON JANUARY 1",s:112,c:"#ffd36a"}]} />
-    {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="CONGRESS PASSED IT UNANIMOUSLY" bg="#140f08" fg="#ffd36a" size={118} frame="#ffd36a" /></group>:null}
-    {cK>0.02?<group position={[4.1,8.9,-5.4]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[5.6,0.95]} text="JAN 1" bg="#081c12" fg="#8affc0" size={150} frame="#35d36a" /></group>:null}
+    {bK>0.02?<group position={[0,9.55,-5.0]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="CONGRESS PASSED IT UNANIMOUSLY" bg="#140f08" fg="#ffd36a" size={118} frame="#ffd36a" /></group>:null}
+    {cK>0.02?<group position={[4.1,8.9,-4.8]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[5.6,0.95]} text="JAN 1" bg="#081c12" fg="#8affc0" size={150} frame="#35d36a" /></group>:null}
   </>);
 };
 /* S4 20.08-25.38 Taiwan fired back: not subordinate, never ruled */
@@ -153,13 +153,13 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 23.4, 23.9, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[20.3,0.11],[22.6,0.1],[23.7,0.11]]} /><Lights warm="#ffe9c4" /><Fab t={t} wall="#0c2418" />
-    <Island p={[0.6,5.8,-6.4]} s={1.18} land="#0e7a4a" />
+    <Island p={[0.6,5.3,-6.4]} s={1.04} land="#0e7a4a" />
     <Chip p={[5.0,9.0,-5.6]} s={0.38} rotY={-0.3} label="TAIWAN" />
     <Person p={[-4.5,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
     <Person p={[4.5,0,-3.7]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[1,5.2,-6.6]} r={5.4} color="#35d36a" o={0.32} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#081c12" frame="#35d36a" lines={[{t:"TAIWAN FIRES BACK",s:104,c:"#f5f7fa"},{t:"NOT SUBORDINATE",s:112,c:"#ffd36a"}]} />
-    {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="BEIJING HAS NEVER RULED TAIWAN" bg="#0c2418" fg="#8affc0" size={118} frame="#35d36a" /></group>:null}
+    {bK>0.02?<group position={[0,9.55,-5.0]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="BEIJING HAS NEVER RULED TAIWAN" bg="#0c2418" fg="#8affc0" size={118} frame="#35d36a" /></group>:null}
   </>);
 };
 /* S5 25.38-27.73 Washington has not said policy changed + TDN */
@@ -179,7 +179,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[4.5,0,-3.8]} h={4.7} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[-1,0.3], lookX:-0.5 }} />
     <Glow p={[0,5.4,-6.6]} r={5.2} color="#ffd36a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1626" frame="#ffd36a" lines={[{t:"WASHINGTON: NO WORD",s:96,c:"#f5f7fa"},{t:"POLICY CHANGED?",s:116,c:"#ffd36a"}]} />
-    {brandK>0.02?<group position={[0,9.55,-7.2]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
+    {brandK>0.02?<group position={[0,9.55,-5.0]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
   </>);
 };
 const CUTS = [0, 5.73, 11.64, 20.08, 25.38, 27.73];
