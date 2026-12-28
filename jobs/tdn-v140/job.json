@@ -5,8 +5,33 @@
  "height": 1280,
  "job": "tdn-v140",
  "output": "tdn-140-finland-kh101-first-reported.mp4",
- "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
- "stills": {"frames": [15, 360, 600, 960, 1260, 1560, 1845], "scale": 1},
- "video": "TDN #140 — Finland Shot Down a Russian Kh-101: First Reported in NATO Europe (29 Dec 2026)",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   15,
+   360,
+   600,
+   780,
+   960,
+   1260,
+   1560,
+   1845
+  ],
+  "scale": 1
+ },
+ "video": "TDN #140 \u2014 Finland Shot Down a Russian Kh-101: First Reported in NATO Europe (29 Dec 2026)",
  "width": 720
 }
