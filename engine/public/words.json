@@ -1,452 +1,462 @@
 [
  {
-  "word": "Max",
+  "word": "Serbia's",
   "start": 0.0,
-  "end": 0.33
+  "end": 0.4
  },
  {
-  "word": "Verstappen",
-  "start": 0.33,
-  "end": 0.84
+  "word": "students",
+  "start": 0.4,
+  "end": 0.81
  },
  {
-  "word": "nearly",
-  "start": 0.84,
-  "end": 1.21
+  "word": "just",
+  "start": 0.81,
+  "end": 1.01
  },
  {
-  "word": "quit",
-  "start": 1.21,
-  "end": 1.47
+  "word": "won",
+  "start": 1.01,
+  "end": 1.24
  },
  {
-  "word": "Formula",
-  "start": 1.47,
-  "end": 1.81
+  "word": "eighty-four",
+  "start": 1.24,
+  "end": 1.93
  },
  {
-  "word": "One",
-  "start": 1.81,
-  "end": 2.15
+  "word": "point",
+  "start": 1.93,
+  "end": 2.2
  },
  {
-  "word": "The",
-  "start": 2.15,
-  "end": 2.33
+  "word": "seven",
+  "start": 2.2,
+  "end": 2.55
  },
  {
-  "word": "four-time",
-  "start": 2.33,
-  "end": 2.77
+  "word": "five",
+  "start": 2.55,
+  "end": 2.84
  },
  {
-  "word": "champion",
-  "start": 2.77,
-  "end": 3.18
+  "word": "percent",
+  "start": 2.84,
+  "end": 3.45
  },
  {
-  "word": "told",
-  "start": 3.18,
-  "end": 3.43
+  "word": "Chemistry",
+  "start": 3.45,
+  "end": 3.79
  },
  {
-  "word": "Autosport",
-  "start": 3.43,
-  "end": 4.02
+  "word": "professor",
+  "start": 3.79,
+  "end": 4.27
  },
  {
-  "word": "he",
-  "start": 4.02,
-  "end": 4.16
+  "word": "Radomir",
+  "start": 4.27,
+  "end": 4.72
  },
  {
-  "word": "seriously",
-  "start": 4.32,
-  "end": 4.97
+  "word": "Saicic",
+  "start": 4.72,
+  "end": 5.52
  },
  {
-  "word": "thought",
-  "start": 4.97,
-  "end": 5.17
+  "word": "sixty-five",
+  "start": 5.52,
+  "end": 6.11
  },
  {
-  "word": "about",
-  "start": 5.17,
-  "end": 5.37
+  "word": "backed",
+  "start": 6.28,
+  "end": 6.52
  },
  {
-  "word": "retiring",
-  "start": 5.37,
-  "end": 5.87
+  "word": "by",
+  "start": 6.52,
+  "end": 6.66
  },
  {
-  "word": "quite",
-  "start": 6.1,
-  "end": 6.35
+  "word": "the",
+  "start": 6.66,
+  "end": 6.73
  },
  {
-  "word": "often",
-  "start": 6.35,
-  "end": 6.81
+  "word": "Student",
+  "start": 6.73,
+  "end": 7.1
  },
  {
-  "word": "early",
-  "start": 6.81,
-  "end": 7.08
+  "word": "List",
+  "start": 7.1,
+  "end": 7.48
  },
  {
-  "word": "in",
-  "start": 7.08,
-  "end": 7.28
+  "word": "won",
+  "start": 7.48,
+  "end": 7.82
  },
  {
-  "word": "twenty",
-  "start": 7.28,
-  "end": 7.52
+  "word": "Sunday's",
+  "start": 7.82,
+  "end": 8.2
  },
  {
-  "word": "twenty-six",
-  "start": 7.52,
-  "end": 8.12
+  "word": "presidential",
+  "start": 8.2,
+  "end": 8.7
  },
  {
-  "word": "and",
-  "start": 8.12,
-  "end": 8.37
- },
- {
-  "word": "told",
-  "start": 8.37,
-  "end": 8.55
- },
- {
-  "word": "Kelly",
-  "start": 8.55,
+  "word": "vote",
+  "start": 8.7,
   "end": 8.99
  },
  {
-  "word": "his",
+  "word": "in",
   "start": 8.99,
-  "end": 9.16
+  "end": 9.12
  },
  {
-  "word": "father",
-  "start": 9.16,
-  "end": 9.4
+  "word": "the",
+  "start": 9.12,
+  "end": 9.2
  },
  {
-  "word": "Jos",
-  "start": 9.4,
-  "end": 9.87
+  "word": "first",
+  "start": 9.2,
+  "end": 9.5
  },
  {
-  "word": "and",
-  "start": 9.87,
-  "end": 10.15
+  "word": "round",
+  "start": 9.5,
+  "end": 9.86
  },
  {
-  "word": "manager",
-  "start": 10.15,
-  "end": 10.47
+  "word": "preliminary",
+  "start": 9.86,
+  "end": 10.39
  },
  {
-  "word": "Raymond",
-  "start": 10.47,
-  "end": 10.84
+  "word": "results",
+  "start": 10.39,
+  "end": 10.73
  },
  {
-  "word": "this",
-  "start": 10.84,
-  "end": 11.12
+  "word": "show",
+  "start": 10.73,
+  "end": 10.91
  },
  {
-  "word": "might",
-  "start": 11.12,
-  "end": 11.49
+  "word": "That",
+  "start": 11.11,
+  "end": 11.44
  },
  {
-  "word": "be",
-  "start": 11.49,
-  "end": 11.71
+  "word": "is",
+  "start": 11.44,
+  "end": 11.68
  },
  {
-  "word": "his",
-  "start": 11.71,
-  "end": 11.87
+  "word": "the",
+  "start": 11.68,
+  "end": 11.77
  },
  {
-  "word": "final",
-  "start": 11.87,
-  "end": 12.18
+  "word": "payoff",
+  "start": 11.77,
+  "end": 12.26
  },
  {
-  "word": "year",
-  "start": 12.18,
-  "end": 12.47
+  "word": "the",
+  "start": 12.37,
+  "end": 12.45
  },
  {
-  "word": "He",
-  "start": 12.65,
-  "end": 12.77
+  "word": "movement",
+  "start": 12.45,
+  "end": 12.8
  },
  {
-  "word": "even",
-  "start": 12.77,
-  "end": 12.96
+  "word": "that",
+  "start": 12.8,
+  "end": 12.97
  },
  {
-  "word": "asked",
-  "start": 12.96,
+  "word": "toppled",
+  "start": 12.97,
   "end": 13.35
  },
  {
-  "word": "Red",
+  "word": "strongman",
   "start": 13.35,
-  "end": 13.59
+  "end": 13.94
  },
  {
-  "word": "Bull",
-  "start": 13.59,
-  "end": 13.79
+  "word": "Aleksandar",
+  "start": 13.94,
+  "end": 14.49
  },
  {
-  "word": "to",
-  "start": 13.79,
-  "end": 14.02
+  "word": "Vucic",
+  "start": 14.49,
+  "end": 15.09
  },
  {
-  "word": "hold",
-  "start": 14.02,
-  "end": 14.23
+  "word": "in",
+  "start": 15.09,
+  "end": 15.41
  },
  {
-  "word": "contract",
-  "start": 14.23,
-  "end": 14.73
+  "word": "October's",
+  "start": 15.41,
+  "end": 15.88
  },
  {
-  "word": "talks",
-  "start": 14.73,
-  "end": 15.05
+  "word": "parliament",
+  "start": 15.88,
+  "end": 16.28
  },
  {
-  "word": "Why",
-  "start": 15.25,
-  "end": 15.5
+  "word": "vote",
+  "start": 16.28,
+  "end": 16.71
  },
  {
-  "word": "The",
-  "start": 15.65,
-  "end": 15.73
+  "word": "now",
+  "start": 16.71,
+  "end": 16.94
  },
  {
-  "word": "new",
-  "start": 15.73,
-  "end": 15.92
+  "word": "holds",
+  "start": 16.94,
+  "end": 17.19
  },
  {
-  "word": "engine",
-  "start": 15.92,
-  "end": 16.18
+  "word": "the",
+  "start": 17.19,
+  "end": 17.26
  },
  {
-  "word": "formula",
-  "start": 16.18,
-  "end": 16.57
+  "word": "presidency",
+  "start": 17.26,
+  "end": 17.84
  },
  {
-  "word": "split",
-  "start": 16.73,
-  "end": 17.13
- },
- {
-  "word": "almost",
-  "start": 17.13,
-  "end": 17.54
- },
- {
-  "word": "fifty-fifty",
-  "start": 17.54,
-  "end": 18.19
- },
- {
-  "word": "between",
-  "start": 18.19,
-  "end": 18.6
- },
- {
-  "word": "combustion",
-  "start": 18.6,
-  "end": 19.26
- },
- {
-  "word": "and",
-  "start": 19.26,
-  "end": 19.37
- },
- {
-  "word": "electric",
-  "start": 19.37,
-  "end": 19.73
- },
- {
-  "word": "power",
-  "start": 19.73,
-  "end": 20.08
- },
- {
-  "word": "which",
-  "start": 20.08,
-  "end": 20.34
- },
- {
-  "word": "he",
-  "start": 20.34,
-  "end": 20.41
- },
- {
-  "word": "called",
-  "start": 20.41,
-  "end": 20.65
- },
- {
-  "word": "unbearable",
-  "start": 20.82,
-  "end": 21.59
+  "word": "too",
+  "start": 17.84,
+  "end": 18.17
  },
  {
   "word": "But",
-  "start": 21.59,
-  "end": 21.88
+  "start": 18.17,
+  "end": 18.56
  },
  {
-  "word": "he",
-  "start": 21.88,
-  "end": 22.0
+  "word": "only",
+  "start": 18.56,
+  "end": 18.79
  },
  {
-  "word": "did",
-  "start": 22.0,
-  "end": 22.14
+  "word": "thirty-three",
+  "start": 18.79,
+  "end": 19.4
  },
  {
-  "word": "not",
-  "start": 22.14,
-  "end": 22.45
+  "word": "point",
+  "start": 19.4,
+  "end": 19.67
  },
  {
-  "word": "retire",
-  "start": 22.45,
-  "end": 22.97
+  "word": "two",
+  "start": 19.67,
+  "end": 19.94
  },
  {
-  "word": "He",
-  "start": 22.97,
-  "end": 23.22
+  "word": "percent",
+  "start": 19.94,
+  "end": 20.35
  },
  {
-  "word": "extended",
-  "start": 23.22,
-  "end": 23.67
+  "word": "voted",
+  "start": 20.35,
+  "end": 20.82
  },
  {
-  "word": "with",
-  "start": 23.67,
-  "end": 23.8
+  "word": "down",
+  "start": 20.82,
+  "end": 21.04
  },
  {
-  "word": "Red",
-  "start": 23.8,
-  "end": 23.98
+  "word": "from",
+  "start": 21.04,
+  "end": 21.19
  },
  {
-  "word": "Bull",
-  "start": 23.98,
-  "end": 24.16
+  "word": "about",
+  "start": 21.19,
+  "end": 21.5
  },
  {
-  "word": "through",
-  "start": 24.16,
-  "end": 24.32
+  "word": "sixty-nine",
+  "start": 21.5,
+  "end": 22.24
+ },
+ {
+  "word": "percent",
+  "start": 22.24,
+  "end": 22.62
+ },
+ {
+  "word": "in",
+  "start": 22.62,
+  "end": 22.71
+ },
+ {
+  "word": "October",
+  "start": 22.71,
+  "end": 23.2
+ },
+ {
+  "word": "after",
+  "start": 23.2,
+  "end": 23.65
+ },
+ {
+  "word": "Vucic's",
+  "start": 23.65,
+  "end": 24.28
+ },
+ {
+  "word": "SNS",
+  "start": 24.28,
+  "end": 24.74
+ },
+ {
+  "word": "party",
+  "start": 24.74,
+  "end": 24.99
+ },
+ {
+  "word": "boycotted",
+  "start": 24.99,
+  "end": 25.76
+ },
+ {
+  "word": "Campaigning",
+  "start": 25.76,
+  "end": 26.25
+ },
+ {
+  "word": "paused",
+  "start": 26.25,
+  "end": 26.73
+ },
+ {
+  "word": "after",
+  "start": 26.73,
+  "end": 27.04
+ },
+ {
+  "word": "December's",
+  "start": 27.04,
+  "end": 27.52
+ },
+ {
+  "word": "Baric",
+  "start": 27.52,
+  "end": 27.97
+ },
+ {
+  "word": "factory",
+  "start": 27.97,
+  "end": 28.44
+ },
+ {
+  "word": "explosion",
+  "start": 28.44,
+  "end": 28.97
+ },
+ {
+  "word": "killed",
+  "start": 28.97,
+  "end": 29.26
  },
  {
   "word": "twenty",
-  "start": 24.32,
-  "end": 24.62
+  "start": 29.26,
+  "end": 29.81
  },
  {
-  "word": "thirty",
-  "start": 24.62,
-  "end": 25.03
+  "word": "Final",
+  "start": 29.94,
+  "end": 30.16
  },
  {
-  "word": "then",
-  "start": 25.03,
-  "end": 25.38
+  "word": "results",
+  "start": 30.16,
+  "end": 30.55
  },
  {
-  "word": "finished",
-  "start": 25.38,
-  "end": 25.67
+  "word": "are",
+  "start": 30.55,
+  "end": 30.65
  },
  {
-  "word": "runner-up",
-  "start": 25.67,
-  "end": 26.19
+  "word": "still",
+  "start": 30.65,
+  "end": 30.93
  },
  {
-  "word": "on",
-  "start": 26.19,
-  "end": 26.41
+  "word": "pending",
+  "start": 30.93,
+  "end": 31.32
  },
  {
-  "word": "three",
-  "start": 26.41,
-  "end": 26.67
+  "word": "Is",
+  "start": 31.5,
+  "end": 31.59
  },
  {
-  "word": "hundred",
-  "start": 26.67,
-  "end": 26.9
+  "word": "this",
+  "start": 31.59,
+  "end": 31.78
  },
  {
-  "word": "forty-one",
-  "start": 26.9,
-  "end": 27.32
+  "word": "a",
+  "start": 31.78,
+  "end": 31.92
  },
  {
-  "word": "points",
-  "start": 27.32,
-  "end": 27.69
+  "word": "student",
+  "start": 31.92,
+  "end": 32.28
  },
  {
-  "word": "behind",
-  "start": 27.69,
-  "end": 28.14
+  "word": "revolution",
+  "start": 32.28,
+  "end": 32.97
  },
  {
-  "word": "Kimi",
-  "start": 28.14,
-  "end": 28.46
+  "word": "or",
+  "start": 32.97,
+  "end": 33.5
  },
  {
-  "word": "Antonelli's",
-  "start": 28.46,
-  "end": 28.99
+  "word": "a",
+  "start": 33.5,
+  "end": 33.61
  },
  {
-  "word": "four",
-  "start": 28.99,
-  "end": 29.24
+  "word": "divided",
+  "start": 33.61,
+  "end": 34.08
  },
  {
-  "word": "hundred",
-  "start": 29.24,
-  "end": 29.44
- },
- {
-  "word": "forty-two",
-  "start": 29.44,
-  "end": 30.0
+  "word": "country",
+  "start": 34.08,
+  "end": 34.48
  }
 ]
