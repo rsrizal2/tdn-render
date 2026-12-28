@@ -201,8 +201,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K1} impacts={[[0.08, 0.1], [4.3, 0.1]]} /><Lights warm="#ffe9c4" /><Snow t={t} />
     <Jet p={[-0.6, 5.6, -6.2]} s={1.18} t={t} tilt={0.04} />
     <Missile p={[1.1, 1.9, -5.6]} s={1.0} t={t} tilt={-0.14} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "FIRST REPORTED", s: 112, c: "#ffd36a" }, { t: "FINLAND SHOT IT DOWN", s: 92, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="RUSSIAN CRUISE MISSILE · NATO EUROPE" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
@@ -218,7 +218,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Missile p={[mx, 5.9, -6.4]} s={0.95} t={t} tilt={-0.03} />
     {Array.from({ length: 6 }, (_, i) => <Ball key={i} p={[mx - 3.6 - i * 0.85, 5.9 + Math.sin(t * 2 + i) * 0.12, -6.6]} r={0.16 + i * 0.045} color="#ffffff" s={[1.5, 0.7, 0.7]} />)}
     <Jet p={[4.9, 2.6, -6.8]} s={0.78} t={t} tilt={0.1} />
-    <Person p={[6.0, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.5], lookX: -0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.5], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "DEC 23: IT CROSSED IN", s: 92, c: "#f5f7fa" }, { t: "35 MINUTES TRACKED", s: 104, c: "#ffd36a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="FINLAND SAYS ITS JETS TRACKED IT" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -233,8 +233,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Jet p={[-0.8, 6.0, -6.4]} s={1.3} t={t} tilt={-0.05} />
     <Missile p={[lerp(-1.5, 2.6, drop), lerp(3.4, 0.15, drop * drop), -5.7]} s={0.98} t={t} tilt={lerp(-0.08, -0.62, drop)} glow={drop < 0.55} />
     <Ball p={[2.6, -0.95, -5.6]} r={0.9} color="#ffffff" s={[2.0, 0.42, 1.1]} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "F/A-18 HORNET", s: 124, c: "#ffd36a" }, { t: "CENTRAL FINLAND", s: 96, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="AS LITTLE DANGER AS POSSIBLE" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -251,7 +251,7 @@ const S4 = ({ t, f }: Ctx) => {
       const k = i / 5;
       return <Box key={i} p={[lerp(-0.6, 2.3, k), lerp(5.25, 3.3, k) + Math.sin(t * 3 + i * 1.2) * 0.07, -6.1]} s={[0.42, 0.13, 0.08]} color="#ff5a4a" line={0} rot={[0, 0, -0.62]} />;
     })}
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "HEADING TOWARD", s: 100, c: "#f5f7fa" }, { t: "HAAPAJARVI DEPOT", s: 100, c: "#ff9a8a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="ONE REASON FINLAND FIRED" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
@@ -264,9 +264,9 @@ const S5 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K5} impacts={[[28.65, 0.09], [30.8, 0.1], [34.4, 0.1]]} /><Lights warm="#cfe8ff" /><Snow t={t} />
     <Missile p={[-1.7, 0.35, -5.5]} s={1.12} t={t} tilt={-0.34} glow={false} />
     <Ball p={[-1.4, -1.05, -5.4]} r={1.0} color="#ffffff" s={[2.6, 0.4, 1.2]} />
-    <Circuit p={[3.5, 4.9, -6.2]} s={1.05} t={t} />
-    <Person p={[-5.9, -1.15, -3.2]} h={3.7} look={opB} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [1, -0.2], lookX: 0.5 }} />
-    <Person p={[6.1, -1.15, -3.2]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
+    <Circuit p={[3.1, 4.7, -6.0]} s={1.3} t={t} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.7} look={opB} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [1, -0.2], lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "DEC 27: CONFIRMED", s: 100, c: "#f5f7fa" }, { t: "RUSSIAN KH-101", s: 116, c: "#ffd36a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="ELECTRONIC COMPONENTS RECOVERED" bg="#0a2018" fg="#8affc0" frame="#38d97a" /></group> : null}
   </>);
@@ -277,14 +277,14 @@ const S6 = ({ t, f }: Ctx) => {
   const bK = seg(t, 42.3, 42.8, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K6} impacts={[[37.25, 0.1], [42.4, 0.1]]} /><Lights warm="#ffe9c4" /><Snow t={t} />
-    <ScaleHero p={[-1.2, -1.3, -6.2]} s={1.28} t={t} />
+    <ScaleHero p={[-1.5, -1.3, -6.2]} s={1.42} t={t} />
     <group position={[4.9, -1.3, -5.6]}>
       <Box p={[0, 1.25, 0]} s={[1.9, 2.5, 1.3]} color="#3a2f1e" line={2} />
       <Box p={[0, 2.62, 0]} s={[2.2, 0.26, 1.55]} color="#5d4c33" line={1} />
       <Ball p={[0.45, 3.05, 0.55]} r={0.13} color="#14141c" />
     </group>
-    <Person p={[4.9, 0.15, -6.35]} h={3.5} look={opA} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.75, armR: [-1, 0.2], lookX: -0.4 }} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[4.9, 0.35, -6.1]} h={3.9} look={opA} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.75, armR: [-1, 0.2], lookX: -0.4 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "UP TO 450 KG", s: 128, c: "#ffd36a" }, { t: "OF EXPLOSIVES", s: 96, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="STUBB: NO GROUNDS TO ASSUME DELIBERATE" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -297,8 +297,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K7} impacts={[[45.95, 0.1], [50.6, 0.1]]} /><Lights warm="#cfe8ff" /><Snow t={t} />
     <Border t={t} />
     <Jet p={[0.4, 6.1, -7.2]} s={0.95} t={t} tilt={0.05} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "deadpan", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "deadpan", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "1,340 KM BORDER", s: 112, c: "#ffd36a" }, { t: "NATO SINCE 2023", s: 104, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="RUSSIA: NO PUBLIC COMMENT" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
@@ -318,8 +318,8 @@ const S8 = ({ t, f }: Ctx) => {
       c.font = `900 330px Inter, Arial`; c.lineWidth = 26; c.strokeStyle = "#101828";
       c.strokeText("?", W / 2, H / 2); c.fillStyle = "#ffd36a"; c.fillText("?", W / 2, H / 2);
     }} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.7} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.7} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "LOST WEAPON", s: 124, c: "#ffd36a" }, { t: "OR A WARNING?", s: 116, c: "#f5f7fa" }]} />
     {qK > 0.02 && t < 61.35 ? <group position={[0, 8.5, -3.2]} scale={[qK, qK, 1]}><Strip text="A) LOST WEAPON   B) A WARNING" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[brandK, brandK, 1]}><Strip text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" frame="#7a4a8c" /></group> : null}
