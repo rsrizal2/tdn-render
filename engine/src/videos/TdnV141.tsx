@@ -135,7 +135,7 @@ const S1 = ({ t, f }: Ctx) => {
     <BBall p={[0, 3.9, -6.2]} s={1.3} t={t} />
     <Hoop p={[-5.2, 3.4, -6.6]} s={1.05} t={t} />
     <Person p={[4.6, -1.15, -4.2]} h={4.6} look={opA} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.4, nerv: 0.35 }} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[-5.0, -1.15, -3.6]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#ffd36a" lines={[{ t: "CURRY'S KNEE", s: 124, c: "#f5f7fa" }, { t: "HYPEREXTENDED", s: 104, c: "#ff9a8a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="2:40 LEFT · SEASON HELD ITS BREATH" bg="#2a0e14" fg="#ffd36a" frame="#ff5a4a" /></group> : null}
   </>);
@@ -152,7 +152,7 @@ const S2 = ({ t, f }: Ctx) => {
     <group position={[-2.6, jump, 0]}>
       <Person p={[0, -1.15, -4.4]} h={4.8} look={opA} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.4 }} />
     </group>
-    <Person p={[6.0, -1.15, -3.4]} h={3.8} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Person p={[5.2, -1.15, -3.6]} h={3.8} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#8ae8ff" lines={[{ t: "101 - 100 DOWN", s: 118, c: "#ffd36a" }, { t: "ONE REBOUND, ONE BAD LANDING", s: 64, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="LIMPED OFF · CROWD WENT SILENT" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -166,7 +166,7 @@ const S3 = ({ t, f }: Ctx) => {
     <BBall p={[0, 3.8, -6.2]} s={1.25} t={t} />
     <Person p={[-4.8, -1.15, -4.0]} h={4.6} look={opA} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.4 }} />
     <Person p={[5.2, -1.15, -3.6]} h={4.0} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
-    <Person p={[6.4, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Person p={[5.3, -1.15, -3.4]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#0a1a10" frame="#38d97a" lines={[{ t: "MISSED ONLY", s: 92, c: "#f5f7fa" }, { t: "4 SECONDS", s: 140, c: "#8affc0" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="BACK IN · ESCAPED 105-104" bg="#0a2018" fg="#8affc0" frame="#38d97a" /></group> : null}
   </>);
@@ -180,7 +180,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Hoop p={[-3.8, 3.8, -6.4]} s={1.3} t={t} />
     <BBall p={[3.4, 5.8 + Math.sin(t * 2.2) * 0.5, -5.6]} s={0.9} t={t} spin={1.4} />
     <Person p={[4.9, -1.15, -4.0]} h={4.6} look={opA} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.4, nerv: 0.3 }} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[-5.0, -1.15, -3.6]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#140a10" frame="#ffd36a" lines={[{ t: "23 PTS · 8 REB · 5 THREES", s: 82, c: "#ffd36a" }, { t: "ON A HYPEREXTENDED KNEE", s: 68, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="NOT AN ALL CLEAR" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
@@ -192,8 +192,8 @@ const S5 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K5} impacts={[[36.7, 0.09], [38.75, 0.12], [40.4, 0.1]]} /><Lights warm="#cfe8ff" /><Arena t={t} />
     <Mri p={[0, 4.0, -6.4]} s={1.25} t={t} />
-    <Person p={[-5.8, -1.15, -3.4]} h={3.9} look={opB} f={f} shadow pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[5.9, -1.15, -3.4]} h={3.9} look={opC} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+    <Person p={[-5.0, -1.15, -3.6]} h={3.9} look={opB} f={f} shadow pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[5.1, -1.15, -3.6]} h={3.9} look={opC} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#8ae8ff" lines={[{ t: "KERR: MRI NEXT", s: 112, c: "#f5f7fa" }, { t: "NO PHOENIX TRIP", s: 104, c: "#ffd36a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="RULED OUT MONDAY IN PHOENIX" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -207,7 +207,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Calendar p={[-2.6, 4.0, -6.2]} s={1.25} t={t} marks={14} />
     <BBall p={[4.2, 3.2, -5.8]} s={0.85} t={t} />
     <Person p={[5.6, -1.15, -3.8]} h={4.2} look={opA} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.4, nerv: 0.35 }} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
+    <Person p={[-5.0, -1.15, -3.6]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#1a0c08" frame="#ffd36a" lines={[{ t: "AGE 38", s: 124, c: "#ffd36a" }, { t: "14 MISSED GAMES ALREADY", s: 76, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="PLUS A SORE SHOOTING ELBOW" bg="#2a1a08" fg="#ffb08a" frame="#ffd36a" /></group> : null}
   </>);
@@ -221,7 +221,7 @@ const S7 = ({ t, f }: Ctx) => {
     <BBall p={[0, 3.9, -6.2]} s={1.35} t={t} spin={0.35} />
     <Hoop p={[5.4, 3.6, -6.8]} s={0.95} t={t} />
     <Person p={[-5.6, -1.15, -3.8]} h={4.2} look={opA} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.4 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
+    <Person p={[5.1, -1.15, -3.6]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#ffd36a" lines={[{ t: "27,000 POINTS", s: 128, c: "#ffd36a" }, { t: "15TH PLAYER EVER", s: 88, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="JUST REACHED IT DAYS AGO" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -235,8 +235,8 @@ const S8 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K8} impacts={[[52.75, 0.1], [55.4, 0.12], [57.9, 0.09]]} /><Lights warm="#ffe9c4" /><Arena t={t} />
     <Mri p={[-3.4, 3.9, -6.4]} s={1.05} t={t} />
     <BBall p={[3.8, 3.7, -5.9]} s={1.0} t={t} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.7} look={opB} f={f} shadow pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-5.0, -1.15, -3.6]} h={3.7} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.1, -1.15, -3.6]} h={3.7} look={opB} f={f} shadow pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5, nerv: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#ffd36a" lines={[{ t: "SAVED THE NIGHT", s: 104, c: "#8affc0" }, { t: "MRI DECIDES THE SEASON", s: 76, c: "#ffd36a" }]} />
     {qK > 0.02 && t < 60.9 ? <group position={[0, 8.5, -3.2]} scale={[qK, qK, 1]}><Strip text="REST HIM, OR TRUST THE KNEE?" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[brandK, brandK, 1]}><Strip text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" frame="#7a4a8c" /></group> : null}
