@@ -71,7 +71,7 @@ const Harbor: React.FC<{ t: number }> = ({ t }) => (<>
 </>);
 /* Generic stealth jet hero: fuselage, swept wings, canopy, tail fins, panels */
 const Jet: React.FC<{ p: V3; s?: number; t: number; bank?: number }> = ({ p, s = 1, t, bank = 0 }) => (
-  <group position={[p[0] + Math.sin(t * 0.9) * 0.25, p[1] + Math.sin(t * 1.6) * 0.14, p[2]]} scale={[s, s, s]} rotation={[0.06, Math.sin(t * 0.5) * 0.12, bank + Math.sin(t * 0.8) * 0.04]}>
+  <group position={[p[0] + Math.sin(t * 0.9) * 0.25, p[1] + Math.sin(t * 1.6) * 0.14, p[2]]} scale={[s, s, s]} rotation={[0.06, 0.55 + Math.sin(t * 0.5) * 0.12, bank + Math.sin(t * 0.8) * 0.04]}>
     <Box p={[0, 0, 0]} s={[5.6, 0.85, 1.5]} color="#4a5a68" line={2} />
     <Cyl p={[3.15, 0, 0]} rt={0.06} rb={0.44} h={1.5} color="#5a6c7c" line={2} rot={[0, 0, -Math.PI / 2]} />
     <Ball p={[1.55, 0.5, 0]} r={0.62} color="#8ae8ff" s={[1.7, 0.62, 0.85]} />
@@ -216,8 +216,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K1} impacts={[[0.08, 0.1], [3.1, 0.1]]} /><Lights warm="#ffe9c4" /><Harbor t={t} />
     <Jet p={[0, 6.4, -6.4]} s={1.3} t={t} bank={-0.1} />
     <Shipyard p={[0, -1.15, -7.2]} s={0.92} t={t} smoke />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#140a0a" frame="#ff5a4a" lines={[{ t: "32 BOMBS ON HAVANA", s: 104, c: "#f5f7fa" }, { t: "TRUMP SAYS", s: 104, c: "#ffd36a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="CUBA JUST CUT TIES WITH AMERICA" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
@@ -231,8 +231,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Island p={[0, 1.6, -6.6]} s={1.25} t={t} />
     <Jet p={[3.9, 7.0, -6.2]} s={0.82} t={t} bank={0.14} />
     <Jet p={[-4.3, 7.6, -7.0]} s={0.62} t={t} bank={-0.12} />
-    <Person p={[5.9, -1.15, -3.3]} h={3.8} look={opA} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.35 }} />
-    <Person p={[-6.0, -1.15, -3.3]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.15, -1.15, -3.3]} h={3.8} look={opA} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.35 }} />
+    <Person p={[-5.1, -1.15, -3.3]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#8ae8ff" lines={[{ t: "BIGGEST U.S. STRIKE ON CUBA", s: 76, c: "#f5f7fa" }, { t: "SINCE 1961", s: 124, c: "#ffd36a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="SINCE THE BAY OF PIGS" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -246,8 +246,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Jet p={[-1.2, 6.7, -6.2]} s={1.22} t={t} bank={-0.08} />
     <Jet p={[4.6, 8.3, -7.4]} s={0.7} t={t} bank={0.1} />
     <Shipyard p={[0, -1.15, -7.0]} s={1.0} t={t} smoke />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#0a1220" frame="#ffd36a" lines={[{ t: "DEC 28 · 2 A.M. EASTERN", s: 84, c: "#ffd36a" }, { t: "F-35S HIT HAVANA PORT", s: 88, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="SOUTHERN COMMAND LED IT" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -262,10 +262,10 @@ const S4 = ({ t, f }: Ctx) => {
     <Shipyard p={[0, -0.4, -7.4]} s={0.95} t={t} smoke />
     <Drone p={[-3.6, 5.6, -5.6]} s={1.25} t={t} />
     <Drone p={[3.9, 6.4, -6.2]} s={0.9} t={t} />
-    <Box p={[0, 0.15, -4.6]} s={[11.5, 1.5, 0.25]} color="#0e3a5a" line={0} />
-    <SubDrone p={[0.6, 0.15, -4.2]} s={1.05} t={t} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Box p={[0, 0.45, -4.6]} s={[11.5, 1.5, 0.25]} color="#0e3a5a" line={0} />
+    <SubDrone p={[0.6, 0.5, -4.2]} s={1.05} t={t} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{ t: "4 WAREHOUSES TARGETED", s: 84, c: "#ffd36a" }, { t: "AERIAL + UNDERWATER DRONES", s: 68, c: "#f5f7fa" }]} />
     {bK > 0.02 && t < 30.07 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="TRUMP: 32 BOMBS, ALL HIT" bg="#2a1a08" fg="#ffd36a" frame="#ffd36a" /></group> : null}
     {cK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[cK, cK, 1]}><Strip text="NO FIRE BACK · NO GROUND TROOPS" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
@@ -286,8 +286,8 @@ const S5 = ({ t, f }: Ctx) => {
       <Box p={[0.15, -0.5, 0.45]} s={[0.14, 2.6, 0.06]} color="#e8ddc8" line={0} rot={[0, 0, 0.5]} />
     </group>
     <Shipyard p={[0, -1.15, -8.0]} s={0.78} t={t} smoke />
-    <Person p={[-6.0, -1.15, -3.3]} h={3.8} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
-    <Person p={[6.1, -1.15, -3.3]} h={3.8} look={opC} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-5.1, -1.15, -3.3]} h={3.8} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
+    <Person p={[5.2, -1.15, -3.3]} h={3.8} look={opC} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.3 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#140a0a" frame="#ff5a4a" lines={[{ t: "TRUMP SAYS: DRONE + MISSILE", s: 72, c: "#ffd36a" }, { t: "CUBA DENIES IT", s: 112, c: "#f5f7fa" }]} />
     {bK > 0.02 && t < 42.39 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="NO OFFENSIVE WEAPONS, CUBA SAYS" bg="#0a2018" fg="#8affc0" frame="#38d97a" /></group> : null}
     {cK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[cK, cK, 1]}><Strip text="1 INJURED · SMALL FIRE PUT OUT" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
@@ -303,8 +303,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Airliner p={[-1.6, 6.3, -6.4]} s={1.12} t={t} />
     <Embassy p={[3.9, -1.15, -6.6]} s={0.95} t={t} />
     <Island p={[-4.4, 0.9, -6.8]} s={0.62} t={t} />
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#8ae8ff" lines={[{ t: "FAA BARS U.S. FLIGHTS", s: 88, c: "#f5f7fa" }, { t: "FROM CUBAN AIRSPACE", s: 84, c: "#ffd36a" }]} />
     {bK > 0.02 && t < 52.57 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="AMERICAN CANCELS 24 CUBA FLIGHTS" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
     {cK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[cK, cK, 1]}><Strip text="DIPLOMATS ORDERED OUT" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
@@ -323,8 +323,8 @@ const S7 = ({ t, f }: Ctx) => {
         <Box p={[0.62, 0.28, 0]} s={[1.25, 0.78, 0.05]} color={["#c8102e", "#1d4a9a", "#14663a", "#e8ddc8"][i]} line={1} rot={[0, Math.sin(t * 2 + i) * 0.15, 0]} />
       </group>
     ))}
-    <Person p={[-6.1, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.6} look={opC} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#0a1220" frame="#ffd36a" lines={[{ t: "CHINA · RUSSIA · MEXICO", s: 84, c: "#ffd36a" }, { t: "CONDEMN THE STRIKE", s: 88, c: "#f5f7fa" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="WHERE DID CONGRESS AUTHORIZE IT?" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
   </>);
@@ -346,8 +346,8 @@ const S8 = ({ t, f }: Ctx) => {
     {Array.from({ length: 7 }, (_, i) => (
       <Ball key={i} p={[-3.4 + i * 1.15, 4.35 + Math.sin(i * 0.9) * 0.22, -5.4]} r={0.13} color="#ffd36a" />
     ))}
-    <Person p={[-6.1, -1.15, -3.2]} h={3.7} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
-    <Person p={[6.2, -1.15, -3.2]} h={3.7} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.15, -1.15, -3.2]} h={3.7} look={opB} f={f} shadow pose={{ mood: "shock", arms: "up", lookX: 0.5 }} />
+    <Person p={[5.25, -1.15, -3.2]} h={3.7} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
     <Board p={[0, 12.6, -10.2]} w={13.8} bg="#140a0a" frame="#ff5a4a" lines={[{ t: "90 MILES FROM FLORIDA", s: 88, c: "#ffd36a" }, { t: "THREAT STOPPED, OR CRISIS?", s: 76, c: "#f5f7fa" }]} />
     {qK > 0.02 && t < 65.35 ? <group position={[0, 8.5, -3.2]} scale={[qK, qK, 1]}><Strip text="A) THREAT STOPPED  B) CRISIS STARTED" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[brandK, brandK, 1]}><Strip text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" frame="#7a4a8c" /></group> : null}
