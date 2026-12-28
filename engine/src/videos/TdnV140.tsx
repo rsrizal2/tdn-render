@@ -245,14 +245,14 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 26.9, 27.4, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[22.6, 0.1], [27.0, 0.1]]} /><Lights warm="#ffd9c4" /><Snow t={t} />
-    <Depot p={[2.9, -1.3, -6.6]} s={1.22} t={t} />
+    <Depot p={[1.35, -1.3, -6.6]} s={1.22} t={t} />
     <Missile p={[-3.6, 5.7, -6.0]} s={0.92} t={t} tilt={-0.16} />
     {Array.from({ length: 6 }, (_, i) => {
       const k = i / 5;
-      return <Box key={i} p={[lerp(-0.6, 2.3, k), lerp(5.25, 3.3, k) + Math.sin(t * 3 + i * 1.2) * 0.07, -6.1]} s={[0.42, 0.13, 0.08]} color="#ff5a4a" line={0} rot={[0, 0, -0.62]} />;
+      return <Box key={i} p={[lerp(-0.6, 0.9, k), lerp(5.25, 3.3, k) + Math.sin(t * 3 + i * 1.2) * 0.07, -6.1]} s={[0.42, 0.13, 0.08]} color="#ff5a4a" line={0} rot={[0, 0, -0.62]} />;
     })}
     <Person p={[-5.15, -1.15, -3.2]} h={3.6} look={opA} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
-    <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "HEADING TOWARD", s: 100, c: "#f5f7fa" }, { t: "HAAPAJARVI DEPOT", s: 100, c: "#ff9a8a" }]} />
+    <Board p={[0, 12.6, -10.2]} w={13.8} lines={[{ t: "HEADING TOWARD", s: 100, c: "#f5f7fa" }, { t: "HAAPAJARVI DEPOT", s: 86, c: "#ff9a8a" }]} />
     {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="ONE REASON FINLAND FIRED" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
   </>);
 };
