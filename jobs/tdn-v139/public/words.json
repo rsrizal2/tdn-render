@@ -1,0 +1,952 @@
+[
+ {
+  "word": "One",
+  "start": 0.06,
+  "end": 0.32
+ },
+ {
+  "word": "point",
+  "start": 0.32,
+  "end": 0.58
+ },
+ {
+  "word": "five",
+  "start": 0.58,
+  "end": 0.97
+ },
+ {
+  "word": "four",
+  "start": 0.97,
+  "end": 1.26
+ },
+ {
+  "word": "five",
+  "start": 1.26,
+  "end": 1.7
+ },
+ {
+  "word": "billion",
+  "start": 1.7,
+  "end": 2.22
+ },
+ {
+  "word": "dollars",
+  "start": 2.22,
+  "end": 2.72
+ },
+ {
+  "word": "in",
+  "start": 2.85,
+  "end": 3.02
+ },
+ {
+  "word": "twelve",
+  "start": 3.02,
+  "end": 3.56
+ },
+ {
+  "word": "days",
+  "start": 3.56,
+  "end": 3.98
+ },
+ {
+  "word": "Avengers",
+  "start": 4.09,
+  "end": 4.46
+ },
+ {
+  "word": "Doomsday",
+  "start": 4.46,
+  "end": 5.02
+ },
+ {
+  "word": "just",
+  "start": 5.02,
+  "end": 5.35
+ },
+ {
+  "word": "did",
+  "start": 5.35,
+  "end": 5.52
+ },
+ {
+  "word": "that",
+  "start": 5.52,
+  "end": 5.77
+ },
+ {
+  "word": "and",
+  "start": 5.77,
+  "end": 6.08
+ },
+ {
+  "word": "somehow",
+  "start": 6.08,
+  "end": 6.52
+ },
+ {
+  "word": "it",
+  "start": 6.52,
+  "end": 6.61
+ },
+ {
+  "word": "is",
+  "start": 6.61,
+  "end": 6.81
+ },
+ {
+  "word": "still",
+  "start": 6.81,
+  "end": 7.23
+ },
+ {
+  "word": "not",
+  "start": 7.23,
+  "end": 7.6
+ },
+ {
+  "word": "number",
+  "start": 7.6,
+  "end": 7.89
+ },
+ {
+  "word": "one",
+  "start": 7.89,
+  "end": 8.21
+ },
+ {
+  "word": "Over",
+  "start": 8.39,
+  "end": 8.59
+ },
+ {
+  "word": "Christmas",
+  "start": 8.59,
+  "end": 8.89
+ },
+ {
+  "word": "weekend",
+  "start": 8.89,
+  "end": 9.37
+ },
+ {
+  "word": "studio",
+  "start": 9.37,
+  "end": 9.75
+ },
+ {
+  "word": "estimates",
+  "start": 9.75,
+  "end": 10.23
+ },
+ {
+  "word": "put",
+  "start": 10.23,
+  "end": 10.48
+ },
+ {
+  "word": "its",
+  "start": 10.48,
+  "end": 10.75
+ },
+ {
+  "word": "second",
+  "start": 10.75,
+  "end": 11.09
+ },
+ {
+  "word": "weekend",
+  "start": 11.09,
+  "end": 11.52
+ },
+ {
+  "word": "at",
+  "start": 11.52,
+  "end": 11.75
+ },
+ {
+  "word": "one",
+  "start": 11.75,
+  "end": 12.04
+ },
+ {
+  "word": "hundred",
+  "start": 12.04,
+  "end": 12.38
+ },
+ {
+  "word": "eighteen",
+  "start": 12.38,
+  "end": 12.85
+ },
+ {
+  "word": "million",
+  "start": 12.85,
+  "end": 13.23
+ },
+ {
+  "word": "dollars",
+  "start": 13.23,
+  "end": 13.59
+ },
+ {
+  "word": "in",
+  "start": 13.59,
+  "end": 13.67
+ },
+ {
+  "word": "North",
+  "start": 13.67,
+  "end": 13.88
+ },
+ {
+  "word": "America",
+  "start": 13.88,
+  "end": 14.31
+ },
+ {
+  "word": "plus",
+  "start": 14.31,
+  "end": 14.82
+ },
+ {
+  "word": "another",
+  "start": 14.82,
+  "end": 15.15
+ },
+ {
+  "word": "one",
+  "start": 15.15,
+  "end": 15.45
+ },
+ {
+  "word": "hundred",
+  "start": 15.45,
+  "end": 15.71
+ },
+ {
+  "word": "forty",
+  "start": 15.71,
+  "end": 16.03
+ },
+ {
+  "word": "four",
+  "start": 16.03,
+  "end": 16.25
+ },
+ {
+  "word": "point",
+  "start": 16.25,
+  "end": 16.5
+ },
+ {
+  "word": "six",
+  "start": 16.5,
+  "end": 16.82
+ },
+ {
+  "word": "million",
+  "start": 16.82,
+  "end": 17.18
+ },
+ {
+  "word": "internationally",
+  "start": 17.18,
+  "end": 17.92
+ },
+ {
+  "word": "That",
+  "start": 18.06,
+  "end": 18.19
+ },
+ {
+  "word": "is",
+  "start": 18.19,
+  "end": 18.34
+ },
+ {
+  "word": "a",
+  "start": 18.34,
+  "end": 18.41
+ },
+ {
+  "word": "steep",
+  "start": 18.41,
+  "end": 19.06
+ },
+ {
+  "word": "sixty",
+  "start": 19.06,
+  "end": 19.73
+ },
+ {
+  "word": "eight",
+  "start": 19.73,
+  "end": 19.88
+ },
+ {
+  "word": "percent",
+  "start": 19.88,
+  "end": 20.25
+ },
+ {
+  "word": "drop",
+  "start": 20.25,
+  "end": 20.59
+ },
+ {
+  "word": "from",
+  "start": 20.59,
+  "end": 20.75
+ },
+ {
+  "word": "its",
+  "start": 20.75,
+  "end": 20.91
+ },
+ {
+  "word": "record",
+  "start": 20.91,
+  "end": 21.47
+ },
+ {
+  "word": "three",
+  "start": 21.47,
+  "end": 21.85
+ },
+ {
+  "word": "hundred",
+  "start": 21.85,
+  "end": 22.1
+ },
+ {
+  "word": "sixty",
+  "start": 22.1,
+  "end": 22.43
+ },
+ {
+  "word": "five",
+  "start": 22.43,
+  "end": 22.66
+ },
+ {
+  "word": "million",
+  "start": 22.66,
+  "end": 23.13
+ },
+ {
+  "word": "dollar",
+  "start": 23.13,
+  "end": 23.43
+ },
+ {
+  "word": "opening",
+  "start": 23.43,
+  "end": 23.8
+ },
+ {
+  "word": "Yet",
+  "start": 23.95,
+  "end": 24.26
+ },
+ {
+  "word": "it",
+  "start": 24.26,
+  "end": 24.39
+ },
+ {
+  "word": "stayed",
+  "start": 24.39,
+  "end": 24.71
+ },
+ {
+  "word": "number",
+  "start": 24.71,
+  "end": 24.94
+ },
+ {
+  "word": "one",
+  "start": 24.94,
+  "end": 25.22
+ },
+ {
+  "word": "ahead",
+  "start": 25.39,
+  "end": 25.57
+ },
+ {
+  "word": "of",
+  "start": 25.57,
+  "end": 25.7
+ },
+ {
+  "word": "every",
+  "start": 25.82,
+  "end": 26.18
+ },
+ {
+  "word": "holiday",
+  "start": 26.18,
+  "end": 26.51
+ },
+ {
+  "word": "release",
+  "start": 26.51,
+  "end": 26.91
+ },
+ {
+  "word": "Its",
+  "start": 27.1,
+  "end": 27.26
+ },
+ {
+  "word": "domestic",
+  "start": 27.26,
+  "end": 27.72
+ },
+ {
+  "word": "total",
+  "start": 27.72,
+  "end": 28.07
+ },
+ {
+  "word": "is",
+  "start": 28.07,
+  "end": 28.21
+ },
+ {
+  "word": "now",
+  "start": 28.21,
+  "end": 28.4
+ },
+ {
+  "word": "an",
+  "start": 28.4,
+  "end": 28.48
+ },
+ {
+  "word": "estimated",
+  "start": 28.48,
+  "end": 28.92
+ },
+ {
+  "word": "six",
+  "start": 28.92,
+  "end": 29.29
+ },
+ {
+  "word": "hundred",
+  "start": 29.29,
+  "end": 29.57
+ },
+ {
+  "word": "thirty",
+  "start": 29.57,
+  "end": 29.96
+ },
+ {
+  "word": "seven",
+  "start": 29.96,
+  "end": 30.29
+ },
+ {
+  "word": "million",
+  "start": 30.29,
+  "end": 30.81
+ },
+ {
+  "word": "dollars",
+  "start": 30.81,
+  "end": 31.28
+ },
+ {
+  "word": "already",
+  "start": 31.28,
+  "end": 31.74
+ },
+ {
+  "word": "the",
+  "start": 31.74,
+  "end": 31.99
+ },
+ {
+  "word": "second",
+  "start": 31.99,
+  "end": 32.33
+ },
+ {
+  "word": "biggest",
+  "start": 32.33,
+  "end": 32.61
+ },
+ {
+  "word": "domestic",
+  "start": 32.61,
+  "end": 33.03
+ },
+ {
+  "word": "release",
+  "start": 33.03,
+  "end": 33.37
+ },
+ {
+  "word": "of",
+  "start": 33.37,
+  "end": 33.52
+ },
+ {
+  "word": "twenty",
+  "start": 33.52,
+  "end": 33.79
+ },
+ {
+  "word": "twenty",
+  "start": 33.79,
+  "end": 34.01
+ },
+ {
+  "word": "six",
+  "start": 34.01,
+  "end": 34.38
+ },
+ {
+  "word": "But",
+  "start": 34.38,
+  "end": 34.82
+ },
+ {
+  "word": "here",
+  "start": 34.82,
+  "end": 35.07
+ },
+ {
+  "word": "is",
+  "start": 35.07,
+  "end": 35.19
+ },
+ {
+  "word": "the",
+  "start": 35.19,
+  "end": 35.27
+ },
+ {
+  "word": "twist",
+  "start": 35.27,
+  "end": 35.89
+ },
+ {
+  "word": "Spider",
+  "start": 35.89,
+  "end": 36.3
+ },
+ {
+  "word": "Man",
+  "start": 36.3,
+  "end": 36.62
+ },
+ {
+  "word": "Brand",
+  "start": 36.62,
+  "end": 37.0
+ },
+ {
+  "word": "New",
+  "start": 37.0,
+  "end": 37.2
+ },
+ {
+  "word": "Day",
+  "start": 37.2,
+  "end": 37.64
+ },
+ {
+  "word": "finished",
+  "start": 37.64,
+  "end": 37.96
+ },
+ {
+  "word": "at",
+  "start": 37.96,
+  "end": 38.08
+ },
+ {
+  "word": "nine",
+  "start": 38.08,
+  "end": 38.5
+ },
+ {
+  "word": "hundred",
+  "start": 38.5,
+  "end": 38.8
+ },
+ {
+  "word": "sixty",
+  "start": 38.8,
+  "end": 39.23
+ },
+ {
+  "word": "eight",
+  "start": 39.23,
+  "end": 39.36
+ },
+ {
+  "word": "million",
+  "start": 39.36,
+  "end": 39.99
+ },
+ {
+  "word": "dollars",
+  "start": 39.99,
+  "end": 40.37
+ },
+ {
+  "word": "at",
+  "start": 40.37,
+  "end": 40.44
+ },
+ {
+  "word": "home",
+  "start": 40.44,
+  "end": 40.88
+ },
+ {
+  "word": "a",
+  "start": 40.88,
+  "end": 40.94
+ },
+ {
+  "word": "total",
+  "start": 40.94,
+  "end": 41.3
+ },
+ {
+  "word": "no",
+  "start": 41.3,
+  "end": 41.69
+ },
+ {
+  "word": "film",
+  "start": 41.69,
+  "end": 41.99
+ },
+ {
+  "word": "had",
+  "start": 41.99,
+  "end": 42.17
+ },
+ {
+  "word": "ever",
+  "start": 42.29,
+  "end": 42.58
+ },
+ {
+  "word": "reached",
+  "start": 42.58,
+  "end": 42.88
+ },
+ {
+  "word": "before",
+  "start": 42.88,
+  "end": 43.4
+ },
+ {
+  "word": "So",
+  "start": 43.4,
+  "end": 43.66
+ },
+ {
+  "word": "Doomsday",
+  "start": 43.66,
+  "end": 44.33
+ },
+ {
+  "word": "opened",
+  "start": 44.33,
+  "end": 44.65
+ },
+ {
+  "word": "bigger",
+  "start": 44.65,
+  "end": 45.05
+ },
+ {
+  "word": "at",
+  "start": 45.05,
+  "end": 45.11
+ },
+ {
+  "word": "home",
+  "start": 45.11,
+  "end": 45.38
+ },
+ {
+  "word": "than",
+  "start": 45.38,
+  "end": 45.53
+ },
+ {
+  "word": "any",
+  "start": 45.64,
+  "end": 45.9
+ },
+ {
+  "word": "movie",
+  "start": 45.9,
+  "end": 46.2
+ },
+ {
+  "word": "in",
+  "start": 46.2,
+  "end": 46.28
+ },
+ {
+  "word": "history",
+  "start": 46.28,
+  "end": 46.78
+ },
+ {
+  "word": "crossed",
+  "start": 46.78,
+  "end": 47.16
+ },
+ {
+  "word": "one",
+  "start": 47.16,
+  "end": 47.5
+ },
+ {
+  "word": "point",
+  "start": 47.5,
+  "end": 47.76
+ },
+ {
+  "word": "five",
+  "start": 47.76,
+  "end": 48.09
+ },
+ {
+  "word": "billion",
+  "start": 48.09,
+  "end": 48.63
+ },
+ {
+  "word": "worldwide",
+  "start": 48.63,
+  "end": 49.24
+ },
+ {
+  "word": "in",
+  "start": 49.24,
+  "end": 49.5
+ },
+ {
+  "word": "under",
+  "start": 49.5,
+  "end": 49.71
+ },
+ {
+  "word": "two",
+  "start": 49.71,
+  "end": 50.02
+ },
+ {
+  "word": "weeks",
+  "start": 50.02,
+  "end": 50.39
+ },
+ {
+  "word": "and",
+  "start": 50.39,
+  "end": 50.65
+ },
+ {
+  "word": "still",
+  "start": 50.65,
+  "end": 51.1
+ },
+ {
+  "word": "has",
+  "start": 51.1,
+  "end": 51.28
+ },
+ {
+  "word": "to",
+  "start": 51.28,
+  "end": 51.36
+ },
+ {
+  "word": "chase",
+  "start": 51.36,
+  "end": 51.64
+ },
+ {
+  "word": "its",
+  "start": 51.64,
+  "end": 51.79
+ },
+ {
+  "word": "own",
+  "start": 51.91,
+  "end": 52.18
+ },
+ {
+  "word": "studio",
+  "start": 52.18,
+  "end": 52.6
+ },
+ {
+  "word": "stablemate",
+  "start": 52.6,
+  "end": 53.36
+ },
+ {
+  "word": "The",
+  "start": 53.36,
+  "end": 53.43
+ },
+ {
+  "word": "question",
+  "start": 53.43,
+  "end": 53.77
+ },
+ {
+  "word": "now",
+  "start": 53.77,
+  "end": 54.15
+ },
+ {
+  "word": "is",
+  "start": 54.15,
+  "end": 54.42
+ },
+ {
+  "word": "not",
+  "start": 54.42,
+  "end": 54.69
+ },
+ {
+  "word": "whether",
+  "start": 54.69,
+  "end": 55.03
+ },
+ {
+  "word": "it",
+  "start": 55.03,
+  "end": 55.11
+ },
+ {
+  "word": "is",
+  "start": 55.11,
+  "end": 55.25
+ },
+ {
+  "word": "huge",
+  "start": 55.25,
+  "end": 55.96
+ },
+ {
+  "word": "It",
+  "start": 55.96,
+  "end": 56.05
+ },
+ {
+  "word": "is",
+  "start": 56.05,
+  "end": 56.31
+ },
+ {
+  "word": "whether",
+  "start": 56.31,
+  "end": 56.6
+ },
+ {
+  "word": "the",
+  "start": 56.6,
+  "end": 56.68
+ },
+ {
+  "word": "holiday",
+  "start": 56.68,
+  "end": 57.11
+ },
+ {
+  "word": "crowds",
+  "start": 57.11,
+  "end": 57.53
+ },
+ {
+  "word": "can",
+  "start": 57.53,
+  "end": 57.69
+ },
+ {
+  "word": "close",
+  "start": 57.69,
+  "end": 58.01
+ },
+ {
+  "word": "a",
+  "start": 58.01,
+  "end": 58.07
+ },
+ {
+  "word": "three",
+  "start": 58.07,
+  "end": 58.51
+ },
+ {
+  "word": "hundred",
+  "start": 58.51,
+  "end": 58.82
+ },
+ {
+  "word": "thirty",
+  "start": 58.82,
+  "end": 59.15
+ },
+ {
+  "word": "one",
+  "start": 59.15,
+  "end": 59.37
+ },
+ {
+  "word": "million",
+  "start": 59.37,
+  "end": 59.87
+ },
+ {
+  "word": "dollar",
+  "start": 59.87,
+  "end": 60.14
+ },
+ {
+  "word": "gap",
+  "start": 60.14,
+  "end": 60.51
+ },
+ {
+  "word": "Record",
+  "start": 60.68,
+  "end": 61.0
+ },
+ {
+  "word": "breaker",
+  "start": 61.0,
+  "end": 61.52
+ },
+ {
+  "word": "or",
+  "start": 61.52,
+  "end": 61.9
+ },
+ {
+  "word": "runner",
+  "start": 62.09,
+  "end": 62.37
+ },
+ {
+  "word": "up",
+  "start": 62.37,
+  "end": 62.62
+ }
+]
