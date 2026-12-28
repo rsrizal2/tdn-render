@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV138",
+ "durationInFrames": 1994,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v138",
+ "output": "tdn-138-32-bombs-havana.mp4",
+ "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
+ "stills": {"frames": [15, 220, 450, 800, 1150, 1550, 1780, 1960], "scale": 1},
+ "video": "TDN #138 — 32 Bombs on Havana, Trump Says, and Cuba Cuts Ties (28 Dec 2026)",
+ "width": 720
+}
