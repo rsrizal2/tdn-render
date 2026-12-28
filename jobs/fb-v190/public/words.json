@@ -1,0 +1,437 @@
+[
+ {
+  "word": "Trump",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "just",
+  "start": 0.29,
+  "end": 0.47
+ },
+ {
+  "word": "called",
+  "start": 0.47,
+  "end": 0.69
+ },
+ {
+  "word": "Taiwan",
+  "start": 0.69,
+  "end": 1.16
+ },
+ {
+  "word": "part",
+  "start": 1.16,
+  "end": 1.45
+ },
+ {
+  "word": "of",
+  "start": 1.45,
+  "end": 1.52
+ },
+ {
+  "word": "China",
+  "start": 1.52,
+  "end": 1.98
+ },
+ {
+  "word": "On",
+  "start": 1.98,
+  "end": 2.14
+ },
+ {
+  "word": "Truth",
+  "start": 2.14,
+  "end": 2.32
+ },
+ {
+  "word": "Social",
+  "start": 2.32,
+  "end": 2.7
+ },
+ {
+  "word": "he",
+  "start": 2.7,
+  "end": 2.81
+ },
+ {
+  "word": "wrote",
+  "start": 2.81,
+  "end": 3.15
+ },
+ {
+  "word": "almost",
+  "start": 3.15,
+  "end": 3.59
+ },
+ {
+  "word": "all",
+  "start": 3.59,
+  "end": 3.86
+ },
+ {
+  "word": "chips",
+  "start": 3.86,
+  "end": 4.14
+ },
+ {
+  "word": "are",
+  "start": 4.14,
+  "end": 4.2
+ },
+ {
+  "word": "made",
+  "start": 4.2,
+  "end": 4.38
+ },
+ {
+  "word": "in",
+  "start": 4.38,
+  "end": 4.5
+ },
+ {
+  "word": "China",
+  "start": 4.5,
+  "end": 4.99
+ },
+ {
+  "word": "Taiwan",
+  "start": 4.99,
+  "end": 5.55
+ },
+ {
+  "word": "Reportedly",
+  "start": 5.73,
+  "end": 6.17
+ },
+ {
+  "word": "he",
+  "start": 6.17,
+  "end": 6.35
+ },
+ {
+  "word": "also",
+  "start": 6.35,
+  "end": 6.68
+ },
+ {
+  "word": "warned",
+  "start": 6.68,
+  "end": 6.92
+ },
+ {
+  "word": "Republicans",
+  "start": 6.92,
+  "end": 7.44
+ },
+ {
+  "word": "that",
+  "start": 7.44,
+  "end": 7.58
+ },
+ {
+  "word": "blocking",
+  "start": 7.58,
+  "end": 8.1
+ },
+ {
+  "word": "advanced",
+  "start": 8.1,
+  "end": 8.51
+ },
+ {
+  "word": "AI",
+  "start": 8.51,
+  "end": 8.77
+ },
+ {
+  "word": "chips",
+  "start": 8.77,
+  "end": 9.04
+ },
+ {
+  "word": "could",
+  "start": 9.04,
+  "end": 9.32
+ },
+ {
+  "word": "make",
+  "start": 9.32,
+  "end": 9.47
+ },
+ {
+  "word": "a",
+  "start": 9.47,
+  "end": 9.53
+ },
+ {
+  "word": "Chinese",
+  "start": 9.53,
+  "end": 10.01
+ },
+ {
+  "word": "invasion",
+  "start": 10.01,
+  "end": 10.36
+ },
+ {
+  "word": "of",
+  "start": 10.36,
+  "end": 10.43
+ },
+ {
+  "word": "Taiwan",
+  "start": 10.43,
+  "end": 10.82
+ },
+ {
+  "word": "inevitable",
+  "start": 10.82,
+  "end": 11.52
+ },
+ {
+  "word": "Yet",
+  "start": 11.64,
+  "end": 11.92
+ },
+ {
+  "word": "he",
+  "start": 11.92,
+  "end": 12.06
+ },
+ {
+  "word": "refuses",
+  "start": 12.06,
+  "end": 12.62
+ },
+ {
+  "word": "to",
+  "start": 12.62,
+  "end": 12.69
+ },
+ {
+  "word": "sign",
+  "start": 12.69,
+  "end": 12.94
+ },
+ {
+  "word": "the",
+  "start": 12.94,
+  "end": 13.07
+ },
+ {
+  "word": "export",
+  "start": 13.07,
+  "end": 13.5
+ },
+ {
+  "word": "law",
+  "start": 13.5,
+  "end": 13.69
+ },
+ {
+  "word": "Congress",
+  "start": 13.69,
+  "end": 14.05
+ },
+ {
+  "word": "passed",
+  "start": 14.05,
+  "end": 14.32
+ },
+ {
+  "word": "unanimously",
+  "start": 14.32,
+  "end": 15.16
+ },
+ {
+  "word": "banning",
+  "start": 15.16,
+  "end": 15.66
+ },
+ {
+  "word": "Nvidia's",
+  "start": 15.66,
+  "end": 16.05
+ },
+ {
+  "word": "Blackwell",
+  "start": 16.05,
+  "end": 16.5
+ },
+ {
+  "word": "chips",
+  "start": 16.5,
+  "end": 16.74
+ },
+ {
+  "word": "for",
+  "start": 16.74,
+  "end": 16.84
+ },
+ {
+  "word": "China",
+  "start": 16.84,
+  "end": 17.17
+ },
+ {
+  "word": "and",
+  "start": 17.17,
+  "end": 17.46
+ },
+ {
+  "word": "won't",
+  "start": 17.46,
+  "end": 17.77
+ },
+ {
+  "word": "veto",
+  "start": 17.77,
+  "end": 18.15
+ },
+ {
+  "word": "it",
+  "start": 18.15,
+  "end": 18.29
+ },
+ {
+  "word": "so",
+  "start": 18.29,
+  "end": 18.47
+ },
+ {
+  "word": "it",
+  "start": 18.47,
+  "end": 18.54
+ },
+ {
+  "word": "becomes",
+  "start": 18.54,
+  "end": 18.82
+ },
+ {
+  "word": "law",
+  "start": 18.82,
+  "end": 19.12
+ },
+ {
+  "word": "January",
+  "start": 19.12,
+  "end": 19.55
+ },
+ {
+  "word": "first",
+  "start": 19.55,
+  "end": 20.08
+ },
+ {
+  "word": "Taiwan",
+  "start": 20.08,
+  "end": 20.48
+ },
+ {
+  "word": "fired",
+  "start": 20.48,
+  "end": 20.82
+ },
+ {
+  "word": "back",
+  "start": 20.82,
+  "end": 21.01
+ },
+ {
+  "word": "Monday",
+  "start": 21.01,
+  "end": 21.41
+ },
+ {
+  "word": "Taiwan",
+  "start": 21.51,
+  "end": 22.02
+ },
+ {
+  "word": "and",
+  "start": 22.02,
+  "end": 22.15
+ },
+ {
+  "word": "China",
+  "start": 22.15,
+  "end": 22.47
+ },
+ {
+  "word": "are",
+  "start": 22.47,
+  "end": 22.6
+ },
+ {
+  "word": "not",
+  "start": 22.6,
+  "end": 22.99
+ },
+ {
+  "word": "subordinate",
+  "start": 22.99,
+  "end": 23.47
+ },
+ {
+  "word": "Beijing",
+  "start": 23.47,
+  "end": 23.87
+ },
+ {
+  "word": "has",
+  "start": 23.87,
+  "end": 24.03
+ },
+ {
+  "word": "never",
+  "start": 24.03,
+  "end": 24.51
+ },
+ {
+  "word": "ruled",
+  "start": 24.51,
+  "end": 24.8
+ },
+ {
+  "word": "Taiwan",
+  "start": 24.8,
+  "end": 25.25
+ },
+ {
+  "word": "Washington",
+  "start": 25.38,
+  "end": 25.83
+ },
+ {
+  "word": "has",
+  "start": 25.83,
+  "end": 26.04
+ },
+ {
+  "word": "not",
+  "start": 26.04,
+  "end": 26.46
+ },
+ {
+  "word": "said",
+  "start": 26.46,
+  "end": 26.67
+ },
+ {
+  "word": "its",
+  "start": 26.67,
+  "end": 26.8
+ },
+ {
+  "word": "policy",
+  "start": 26.8,
+  "end": 27.16
+ },
+ {
+  "word": "changed",
+  "start": 27.16,
+  "end": 27.64
+ }
+]
