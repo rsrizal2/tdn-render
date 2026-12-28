@@ -111,7 +111,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[4.5,0,-3.6]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,5.2,-6.6]} r={5.4} color="#35d3e8" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140a08" frame="#d92323" lines={[{t:"TRUMP CALLS TAIWAN",s:96,c:"#ffd36a"},{t:"PART OF CHINA",s:118,c:"#f5f7fa"}]} />
-    {bK>0.02?<group position={[0,8.65,-5.0]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[13.2,1.15]} text="“ALMOST ALL CHIPS ARE MADE IN CHINA (TAIWAN!)”" bg="#2a0e14" fg="#ffd36a" size={96} frame="#d92323" /></group>:null}
+    {bK>0.02?<group position={[0,8.65,-5.0]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="ALMOST ALL CHIPS ARE MADE IN CHINA (TAIWAN!)" bg="#2a0e14" fg="#ffd36a" size={96} frame="#d92323" /></group>:null}
   </>);
 };
 /* S2 5.73-11.64 PAYOFF reportedly invasion inevitable, island + arrows */
@@ -154,7 +154,7 @@ const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K4} impacts={[[20.3,0.11],[22.6,0.1],[23.7,0.11]]} /><Lights warm="#ffe9c4" /><Fab t={t} wall="#0c2418" />
     <Island p={[0.6,5.3,-6.4]} s={1.04} land="#0e7a4a" />
-    <Chip p={[5.0,9.0,-5.6]} s={0.38} rotY={-0.3} label="TAIWAN" />
+    <Chip p={[5.4,8.4,-5.6]} s={0.34} rotY={-0.3} label="TAIWAN" />
     <Person p={[-4.5,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
     <Person p={[4.5,0,-3.7]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[1,5.2,-6.6]} r={5.4} color="#35d36a" o={0.32} />
