@@ -84,6 +84,8 @@ const Island: React.FC<{ p: V3; s?: number; land?: string }> = ({ p, s = 1, land
     <Box p={[-4.6,0.4,0]} s={[4.6,5.6,2.8]} color="#7a1a1a" line={2} />
     <Box p={[-4.6,3.6,0]} s={[5.0,0.7,3.0]} color="#b3122e" line={2} />
     {[1.8,0.4,-1.0].map((y,i)=><Box key={i} p={[-4.6,y,1.46]} s={[3.6,0.55,0.1]} color="#ffd36a" line={0} />)}
+    <CanvasPlane p={[-4.6,-2.2,1.5]} s={[3.8,0.95]} px={[640,160]} draw={(c,W,H)=>{c.textAlign="center";c.textBaseline="middle";c.fillStyle="#ffd36a";c.font="900 105px Inter, Arial";c.fillText("CHINA",W/2,H/2+3);}} />
+    <CanvasPlane p={[2.7,-1.15,1.42]} s={[3.4,0.9]} px={[640,170]} draw={(c,W,H)=>{c.textAlign="center";c.textBaseline="middle";c.fillStyle="#f5f7fa";c.font="900 100px Inter, Arial";c.fillText("TAIWAN",W/2,H/2+3);}} />
   </group>
 );
 /* Law document hero: slab, lines, seal, crossed pen */
@@ -99,69 +101,69 @@ const LawDoc: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
   </group>
 );
 /* S1 0-5.73 HOOK TRUMP / TAIWAN PART OF CHINA, chip hero, exact quote sign */
-const K1: Key[] = [{ t: 0, pos: [2.2,5.2,14.6], look: [0,5.6,-6], fov: 60 }, { t: 5.73, pos: [-2.0,4.8,12.4], look: [0,5.6,-6], fov: 57 }];
+const K1: Key[] = [{ t: 0, pos: [2.2,4.3,13.8], look: [0,6.3,-6], fov: 60 }, { t: 5.73, pos: [-2.0,4.1,11.8], look: [0,6.3,-6], fov: 57 }];
 const S1 = ({ t, f }: Ctx) => {
   const bK = seg(t, 3.05, 3.55, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.08,0.1],[1.5,0.11],[3.3,0.1]]} /><Lights warm="#ffe9c4" /><Fab t={t} />
-    <Chip p={[0,5.1+Math.sin(t*2.0)*0.16,-6.2]} s={0.78} rotY={-0.24+Math.sin(t*0.7)*0.07} label="AI CHIP" />
-    <Person p={[-5.2,0,-3.6]} h={4.9} look={suit} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
-    <Person p={[5.2,0,-3.6]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
+    <Chip p={[0,5.9+Math.sin(t*2.0)*0.16,-6.2]} s={0.98} rotY={-0.24+Math.sin(t*0.7)*0.07} label="AI CHIP" />
+    <Person p={[-4.5,0,-3.6]} h={4.9} look={suit} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
+    <Person p={[4.5,0,-3.6]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,5.2,-6.6]} r={5.4} color="#35d3e8" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140a08" frame="#d92323" lines={[{t:"TRUMP CALLS TAIWAN",s:96,c:"#ffd36a"},{t:"PART OF CHINA",s:118,c:"#f5f7fa"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[13.2,1.15]} text="“ALMOST ALL CHIPS ARE MADE IN CHINA (TAIWAN!)”" bg="#2a0e14" fg="#ffd36a" size={96} frame="#d92323" /></group>:null}
   </>);
 };
 /* S2 5.73-11.64 PAYOFF reportedly invasion inevitable, island + arrows */
-const K2: Key[] = [{ t: 5.73, pos: [-2.2,5.4,14.6], look: [0,5.6,-6], fov: 60 }, { t: 11.64, pos: [0.6,4.9,12.4], look: [0,5.6,-6], fov: 57 }];
+const K2: Key[] = [{ t: 5.73, pos: [-2.2,4.4,13.8], look: [0,6.3,-6], fov: 60 }, { t: 11.64, pos: [0.6,4.1,11.8], look: [0,6.3,-6], fov: 57 }];
 const S2 = ({ t, f }: Ctx) => {
   const bK = seg(t, 10.7, 11.2, Easing.out(Easing.back(1.8)));
   const ax = -1.6 + ((t*1.4) % 2.6);
   return (<>
     <Cam t={t} keys={K2} impacts={[[5.9,0.09],[8.5,0.11],[11.0,0.12]]} /><Lights warm="#cfe8ff" /><Fab t={t} wall="#0c1626" />
-    <Island p={[0,5.0,-6.4]} s={0.92} />
+    <Island p={[0,5.7,-6.4]} s={1.12} />
     {[7.6,6.2,4.8].map((y,i)=>(<group key={i} position={[ax-i*0.9,y,-4.6]}><Box p={[0,0,0]} s={[2.0,0.42,0.42]} color="#d92323" line={1} /><Box p={[1.25,0,0]} s={[0.7,0.95,0.5]} color="#ffd36a" line={1} /></group>))}
-    <Person p={[-5.1,0,-3.7]} h={4.9} look={red} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.55 }} />
-    <Person p={[5.1,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
+    <Person p={[-4.5,0,-3.7]} h={4.9} look={red} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.55 }} />
+    <Person p={[4.5,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[0,5.2,-6.6]} r={5.2} color="#ff8a3a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f08" frame="#ff8a3a" lines={[{t:"REPORTEDLY: INVASION",s:92,c:"#f5f7fa"},{t:"“INEVITABLE”",s:124,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="IF CHINA'S AI CHIPS ARE BLOCKED" bg="#2a0e14" fg="#ffd36a" size={120} frame="#d92323" /></group>:null}
   </>);
 };
 /* S3 11.64-20.08 unsigned law, Blackwell ban, Jan 1 */
-const K3: Key[] = [{ t: 11.64, pos: [2.0,5.4,14.6], look: [0,5.8,-6], fov: 60 }, { t: 20.08, pos: [-0.6,4.9,12.4], look: [0,5.8,-6], fov: 56 }];
+const K3: Key[] = [{ t: 11.64, pos: [2.0,4.4,13.8], look: [0,6.4,-6], fov: 60 }, { t: 20.08, pos: [-0.6,4.1,11.8], look: [0,6.4,-6], fov: 56 }];
 const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 15.5, 16.0, Easing.out(Easing.back(1.8)));
   const cK = seg(t, 19.0, 19.45, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K3} impacts={[[12.1,0.1],[15.7,0.12],[19.3,0.11]]} /><Lights warm="#ffe9c4" /><Fab t={t} />
-    <LawDoc p={[-2.3,5.2+Math.sin(t*1.8)*0.14,-6.4]} s={0.86} />
-    <Chip p={[3.6,4.9,-6.0]} s={0.52} rotY={0.3} label="BLACKWELL" die="#2a0e14" />
-    <Person p={[-5.3,0,-3.7]} h={4.8} look={suit} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
-    <Person p={[5.4,0,-3.7]} h={4.8} look={official} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
+    <LawDoc p={[-2.4,5.9+Math.sin(t*1.8)*0.14,-6.4]} s={1.0} />
+    <Chip p={[3.7,5.6,-6.0]} s={0.62} rotY={0.3} label="BLACKWELL" die="#2a0e14" />
+    <Person p={[-4.6,0,-3.7]} h={4.8} look={suit} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
+    <Person p={[4.6,0,-3.7]} h={4.8} look={official} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.5, nerv:0.5 }} />
     <Glow p={[0,5.2,-6.6]} r={5.4} color="#ffd36a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1626" frame="#8ae8ff" lines={[{t:"NO SIGNATURE. NO VETO.",s:88,c:"#f5f7fa"},{t:"LAW ON JANUARY 1",s:112,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="CONGRESS PASSED IT UNANIMOUSLY" bg="#140f08" fg="#ffd36a" size={118} frame="#ffd36a" /></group>:null}
-    {cK>0.02?<group position={[3.6,8.6,-5.4]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[5.6,0.95]} text="JAN 1" bg="#081c12" fg="#8affc0" size={150} frame="#35d36a" /></group>:null}
+    {cK>0.02?<group position={[4.1,8.9,-5.4]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[5.6,0.95]} text="JAN 1" bg="#081c12" fg="#8affc0" size={150} frame="#35d36a" /></group>:null}
   </>);
 };
 /* S4 20.08-25.38 Taiwan fired back: not subordinate, never ruled */
-const K4: Key[] = [{ t: 20.08, pos: [-2.0,5.3,14.6], look: [0,5.6,-6], fov: 60 }, { t: 25.38, pos: [0.4,4.9,12.4], look: [0,5.6,-6], fov: 57 }];
+const K4: Key[] = [{ t: 20.08, pos: [-2.0,4.4,13.8], look: [0,6.3,-6], fov: 60 }, { t: 25.38, pos: [0.4,4.1,11.8], look: [0,6.3,-6], fov: 57 }];
 const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 23.4, 23.9, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[20.3,0.11],[22.6,0.1],[23.7,0.11]]} /><Lights warm="#ffe9c4" /><Fab t={t} wall="#0c2418" />
-    <Island p={[0.6,5.1,-6.4]} s={0.98} land="#0e7a4a" />
-    <Chip p={[4.9,8.3,-5.6]} s={0.34} rotY={-0.3} label="TAIWAN" />
-    <Person p={[-5.1,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
-    <Person p={[5.1,0,-3.7]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
+    <Island p={[0.6,5.8,-6.4]} s={1.18} land="#0e7a4a" />
+    <Chip p={[5.0,9.0,-5.6]} s={0.38} rotY={-0.3} label="TAIWAN" />
+    <Person p={[-4.5,0,-3.7]} h={4.9} look={tech} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.5 }} />
+    <Person p={[4.5,0,-3.7]} h={4.9} look={official} f={f} pose={{ mood:"shock", arms:"up", lookX:-0.5 }} />
     <Glow p={[1,5.2,-6.6]} r={5.4} color="#35d36a" o={0.32} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#081c12" frame="#35d36a" lines={[{t:"TAIWAN FIRES BACK",s:104,c:"#f5f7fa"},{t:"NOT SUBORDINATE",s:112,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="BEIJING HAS NEVER RULED TAIWAN" bg="#0c2418" fg="#8affc0" size={118} frame="#35d36a" /></group>:null}
   </>);
 };
 /* S5 25.38-27.73 Washington has not said policy changed + TDN */
-const K5: Key[] = [{ t: 25.38, pos: [0,5.4,14.6], look: [0,5.7,-6], fov: 60 }, { t: 27.73, pos: [0,4.9,12.4], look: [0,5.7,-6], fov: 56 }];
+const K5: Key[] = [{ t: 25.38, pos: [0,4.4,13.8], look: [0,6.4,-6], fov: 60 }, { t: 27.73, pos: [0,4.1,11.8], look: [0,6.4,-6], fov: 56 }];
 const S5 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 26.9, 27.25, Easing.out(Easing.back(1.7)));
   return (<>
@@ -173,8 +175,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Box p={[0,8.35,-7.2]} s={[0.35,1.1,0.35]} color="#ffd36a" line={1} />
     <Chip p={[-4.6,7.6,-5.8]} s={0.36} rotY={0.3} label="CHIPS" />
     <Island p={[4.4,6.9,-6.2]} s={0.5} />
-    <Person p={[-5.2,0,-3.8]} h={4.7} look={suit} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.5 }} />
-    <Person p={[5.2,0,-3.8]} h={4.7} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[-1,0.3], lookX:-0.5 }} />
+    <Person p={[-4.5,0,-3.8]} h={4.7} look={suit} f={f} pose={{ mood:"worry", arms:"head", lookX:0.5, nerv:0.5 }} />
+    <Person p={[4.5,0,-3.8]} h={4.7} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[-1,0.3], lookX:-0.5 }} />
     <Glow p={[0,5.4,-6.6]} r={5.2} color="#ffd36a" o={0.3} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1626" frame="#ffd36a" lines={[{t:"WASHINGTON: NO WORD",s:96,c:"#f5f7fa"},{t:"POLICY CHANGED?",s:116,c:"#ffd36a"}]} />
     {brandK>0.02?<group position={[0,9.55,-7.2]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
