@@ -1,0 +1,457 @@
+[
+ {
+  "word": "Twenty-one",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "word": "people",
+  "start": 0.56,
+  "end": 0.83
+ },
+ {
+  "word": "died",
+  "start": 0.83,
+  "end": 1.18
+ },
+ {
+  "word": "before",
+  "start": 1.18,
+  "end": 1.6
+ },
+ {
+  "word": "Tiakola",
+  "start": 1.6,
+  "end": 2.15
+ },
+ {
+  "word": "ever",
+  "start": 2.27,
+  "end": 2.52
+ },
+ {
+  "word": "performed",
+  "start": 2.52,
+  "end": 2.95
+ },
+ {
+  "word": "in",
+  "start": 2.95,
+  "end": 3.04
+ },
+ {
+  "word": "Yaounde",
+  "start": 3.04,
+  "end": 3.53
+ },
+ {
+  "word": "The",
+  "start": 3.65,
+  "end": 3.88
+ },
+ {
+  "word": "provisional",
+  "start": 3.88,
+  "end": 4.28
+ },
+ {
+  "word": "toll",
+  "start": 4.28,
+  "end": 4.55
+ },
+ {
+  "word": "from",
+  "start": 4.55,
+  "end": 4.82
+ },
+ {
+  "word": "Cameroon's",
+  "start": 4.82,
+  "end": 5.23
+ },
+ {
+  "word": "prime",
+  "start": 5.23,
+  "end": 5.43
+ },
+ {
+  "word": "minister's",
+  "start": 5.43,
+  "end": 5.75
+ },
+ {
+  "word": "office",
+  "start": 5.75,
+  "end": 6.09
+ },
+ {
+  "word": "is",
+  "start": 6.09,
+  "end": 6.42
+ },
+ {
+  "word": "twenty-one",
+  "start": 6.42,
+  "end": 6.91
+ },
+ {
+  "word": "dead",
+  "start": 6.91,
+  "end": 7.2
+ },
+ {
+  "word": "and",
+  "start": 7.2,
+  "end": 7.42
+ },
+ {
+  "word": "thirty-one",
+  "start": 7.42,
+  "end": 7.94
+ },
+ {
+  "word": "injured",
+  "start": 7.94,
+  "end": 8.43
+ },
+ {
+  "word": "most",
+  "start": 8.43,
+  "end": 8.61
+ },
+ {
+  "word": "of",
+  "start": 8.61,
+  "end": 8.67
+ },
+ {
+  "word": "them",
+  "start": 8.67,
+  "end": 8.78
+ },
+ {
+  "word": "young",
+  "start": 8.78,
+  "end": 9.22
+ },
+ {
+  "word": "after",
+  "start": 9.22,
+  "end": 9.64
+ },
+ {
+  "word": "a",
+  "start": 9.64,
+  "end": 9.71
+ },
+ {
+  "word": "crowd",
+  "start": 9.71,
+  "end": 10.09
+ },
+ {
+  "word": "crush",
+  "start": 10.09,
+  "end": 10.44
+ },
+ {
+  "word": "at",
+  "start": 10.44,
+  "end": 10.54
+ },
+ {
+  "word": "the",
+  "start": 10.54,
+  "end": 10.75
+ },
+ {
+  "word": "entrance",
+  "start": 10.75,
+  "end": 11.1
+ },
+ {
+  "word": "gates",
+  "start": 11.1,
+  "end": 11.38
+ },
+ {
+  "word": "of",
+  "start": 11.38,
+  "end": 11.52
+ },
+ {
+  "word": "Ngoa-Ekelle",
+  "start": 11.64,
+  "end": 12.42
+ },
+ {
+  "word": "Military",
+  "start": 12.42,
+  "end": 12.85
+ },
+ {
+  "word": "Stadium",
+  "start": 12.85,
+  "end": 13.28
+ },
+ {
+  "word": "on",
+  "start": 13.28,
+  "end": 13.45
+ },
+ {
+  "word": "Saturday",
+  "start": 13.45,
+  "end": 13.81
+ },
+ {
+  "word": "night",
+  "start": 13.81,
+  "end": 14.26
+ },
+ {
+  "word": "Organisers",
+  "start": 14.26,
+  "end": 14.74
+ },
+ {
+  "word": "have",
+  "start": 14.74,
+  "end": 14.85
+ },
+ {
+  "word": "been",
+  "start": 14.85,
+  "end": 15.11
+ },
+ {
+  "word": "detained",
+  "start": 15.11,
+  "end": 15.57
+ },
+ {
+  "word": "for",
+  "start": 15.57,
+  "end": 15.66
+ },
+ {
+  "word": "the",
+  "start": 15.66,
+  "end": 15.73
+ },
+ {
+  "word": "investigation",
+  "start": 15.73,
+  "end": 16.45
+ },
+ {
+  "word": "The",
+  "start": 16.45,
+  "end": 16.75
+ },
+ {
+  "word": "government",
+  "start": 16.75,
+  "end": 17.1
+ },
+ {
+  "word": "points",
+  "start": 17.1,
+  "end": 17.36
+ },
+ {
+  "word": "to",
+  "start": 17.36,
+  "end": 17.71
+ },
+ {
+  "word": "unofficial",
+  "start": 17.71,
+  "end": 18.11
+ },
+ {
+  "word": "ticketing",
+  "start": 18.11,
+  "end": 18.6
+ },
+ {
+  "word": "and",
+  "start": 18.6,
+  "end": 18.76
+ },
+ {
+  "word": "a",
+  "start": 18.76,
+  "end": 18.84
+ },
+ {
+  "word": "crowd",
+  "start": 18.84,
+  "end": 19.2
+ },
+ {
+  "word": "far",
+  "start": 19.2,
+  "end": 19.65
+ },
+ {
+  "word": "above",
+  "start": 19.65,
+  "end": 19.95
+ },
+ {
+  "word": "the",
+  "start": 19.95,
+  "end": 20.17
+ },
+ {
+  "word": "roughly",
+  "start": 20.17,
+  "end": 20.47
+ },
+ {
+  "word": "five-thousand",
+  "start": 20.47,
+  "end": 21.21
+ },
+ {
+  "word": "capacity",
+  "start": 21.21,
+  "end": 21.84
+ },
+ {
+  "word": "Promoter",
+  "start": 21.84,
+  "end": 22.26
+ },
+ {
+  "word": "World",
+  "start": 22.26,
+  "end": 22.64
+ },
+ {
+  "word": "Angels",
+  "start": 22.64,
+  "end": 23.09
+ },
+ {
+  "word": "denies",
+  "start": 23.09,
+  "end": 23.65
+ },
+ {
+  "word": "overselling",
+  "start": 23.65,
+  "end": 24.26
+ },
+ {
+  "word": "saying",
+  "start": 24.26,
+  "end": 24.68
+ },
+ {
+  "word": "many",
+  "start": 24.68,
+  "end": 25.11
+ },
+ {
+  "word": "arrived",
+  "start": 25.11,
+  "end": 25.41
+ },
+ {
+  "word": "with",
+  "start": 25.41,
+  "end": 25.54
+ },
+ {
+  "word": "fake",
+  "start": 25.54,
+  "end": 25.85
+ },
+ {
+  "word": "tickets",
+  "start": 25.85,
+  "end": 26.25
+ },
+ {
+  "word": "Tiakola",
+  "start": 26.41,
+  "end": 26.78
+ },
+ {
+  "word": "cancelled",
+  "start": 26.78,
+  "end": 27.26
+ },
+ {
+  "word": "the",
+  "start": 27.26,
+  "end": 27.32
+ },
+ {
+  "word": "rest",
+  "start": 27.32,
+  "end": 27.55
+ },
+ {
+  "word": "of",
+  "start": 27.55,
+  "end": 27.61
+ },
+ {
+  "word": "his",
+  "start": 27.61,
+  "end": 27.77
+ },
+ {
+  "word": "Africa",
+  "start": 27.77,
+  "end": 28.1
+ },
+ {
+  "word": "tour",
+  "start": 28.1,
+  "end": 28.46
+ },
+ {
+  "word": "Investigators",
+  "start": 28.6,
+  "end": 29.11
+ },
+ {
+  "word": "have",
+  "start": 29.11,
+  "end": 29.24
+ },
+ {
+  "word": "not",
+  "start": 29.24,
+  "end": 29.67
+ },
+ {
+  "word": "announced",
+  "start": 29.67,
+  "end": 30.11
+ },
+ {
+  "word": "charges",
+  "start": 30.11,
+  "end": 30.63
+ },
+ {
+  "word": "or",
+  "start": 30.63,
+  "end": 30.87
+ },
+ {
+  "word": "final",
+  "start": 30.87,
+  "end": 31.2
+ },
+ {
+  "word": "findings",
+  "start": 31.2,
+  "end": 31.76
+ }
+]
