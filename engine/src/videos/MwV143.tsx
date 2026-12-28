@@ -218,10 +218,10 @@ const S5 = ({ t }: Ctx) => {
   const nK = seg(t, 30.45, 30.95, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[27.47, 0.09], [30.62, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#2a0f14" />
-    <Magnet t={t} p={[3.4, 0, -7.6]} s={0.78} />
-    <Bull p={[-4.4, 0, -3.6]} t={t} pose="shrug" s={0.72} />
+    <Magnet t={t} p={[4.3, 0, -8.2]} s={0.58} />
+    <Bull p={[-4.0, 0, -3.6]} t={t} pose="shrug" s={0.72} />
     <Board p={[0, 12.55, -10.2]} w={13.6} bg="#2a0f14" frame="#ffd36a" lines={[{ t: "NO NEW BAN ANNOUNCED", s: 84, c: "#ffd36a" }, { t: "SCARCITY BET OR TRAP?", s: 84, c: "#f5f7fa" }]} />
-    {nK > 0.02 ? <group position={[1.4, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
+    {nK > 0.02 ? <group position={[0.6, 7.9, -8.8]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
   </>);
 };
 const CUTS = [0, 6.53, 15.29, 20.01, 27.33, 33.2];
