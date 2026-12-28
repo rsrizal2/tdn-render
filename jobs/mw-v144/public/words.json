@@ -1,0 +1,417 @@
+[
+ {
+  "word": "Bitcoin",
+  "start": 0.0,
+  "end": 0.45
+ },
+ {
+  "word": "has",
+  "start": 0.45,
+  "end": 0.59
+ },
+ {
+  "word": "never",
+  "start": 0.59,
+  "end": 0.99
+ },
+ {
+  "word": "lost",
+  "start": 0.99,
+  "end": 1.33
+ },
+ {
+  "word": "two",
+  "start": 1.33,
+  "end": 1.5
+ },
+ {
+  "word": "years",
+  "start": 1.5,
+  "end": 1.77
+ },
+ {
+  "word": "in",
+  "start": 1.77,
+  "end": 1.85
+ },
+ {
+  "word": "a",
+  "start": 1.85,
+  "end": 1.88
+ },
+ {
+  "word": "row",
+  "start": 1.88,
+  "end": 2.17
+ },
+ {
+  "word": "It",
+  "start": 2.17,
+  "end": 2.27
+ },
+ {
+  "word": "is",
+  "start": 2.27,
+  "end": 2.55
+ },
+ {
+  "word": "about",
+  "start": 2.55,
+  "end": 2.84
+ },
+ {
+  "word": "to",
+  "start": 2.84,
+  "end": 3.19
+ },
+ {
+  "word": "Down",
+  "start": 3.19,
+  "end": 3.57
+ },
+ {
+  "word": "six",
+  "start": 3.57,
+  "end": 3.88
+ },
+ {
+  "word": "point",
+  "start": 3.88,
+  "end": 4.12
+ },
+ {
+  "word": "three",
+  "start": 4.12,
+  "end": 4.31
+ },
+ {
+  "word": "percent",
+  "start": 4.31,
+  "end": 4.72
+ },
+ {
+  "word": "in",
+  "start": 4.72,
+  "end": 4.83
+ },
+ {
+  "word": "twenty",
+  "start": 4.83,
+  "end": 5.05
+ },
+ {
+  "word": "twenty-five",
+  "start": 5.05,
+  "end": 5.7
+ },
+ {
+  "word": "and",
+  "start": 5.7,
+  "end": 5.82
+ },
+ {
+  "word": "down",
+  "start": 5.82,
+  "end": 5.97
+ },
+ {
+  "word": "about",
+  "start": 5.97,
+  "end": 6.2
+ },
+ {
+  "word": "forty-four",
+  "start": 6.2,
+  "end": 6.87
+ },
+ {
+  "word": "percent",
+  "start": 6.87,
+  "end": 7.25
+ },
+ {
+  "word": "in",
+  "start": 7.25,
+  "end": 7.33
+ },
+ {
+  "word": "twenty",
+  "start": 7.33,
+  "end": 7.56
+ },
+ {
+  "word": "twenty-six",
+  "start": 7.56,
+  "end": 8.14
+ },
+ {
+  "word": "as",
+  "start": 8.14,
+  "end": 8.29
+ },
+ {
+  "word": "of",
+  "start": 8.29,
+  "end": 8.44
+ },
+ {
+  "word": "December",
+  "start": 8.44,
+  "end": 8.78
+ },
+ {
+  "word": "twenty-eighth",
+  "start": 8.78,
+  "end": 9.36
+ },
+ {
+  "word": "near",
+  "start": 9.36,
+  "end": 9.61
+ },
+ {
+  "word": "forty-eight",
+  "start": 9.61,
+  "end": 10.18
+ },
+ {
+  "word": "thousand",
+  "start": 10.18,
+  "end": 10.51
+ },
+ {
+  "word": "six",
+  "start": 10.51,
+  "end": 10.77
+ },
+ {
+  "word": "hundred",
+  "start": 10.77,
+  "end": 11.01
+ },
+ {
+  "word": "dollars",
+  "start": 11.01,
+  "end": 11.4
+ },
+ {
+  "word": "Every",
+  "start": 11.57,
+  "end": 11.95
+ },
+ {
+  "word": "earlier",
+  "start": 11.95,
+  "end": 12.29
+ },
+ {
+  "word": "losing",
+  "start": 12.29,
+  "end": 12.63
+ },
+ {
+  "word": "year",
+  "start": 12.63,
+  "end": 13.01
+ },
+ {
+  "word": "twenty",
+  "start": 13.01,
+  "end": 13.22
+ },
+ {
+  "word": "fourteen",
+  "start": 13.22,
+  "end": 13.85
+ },
+ {
+  "word": "twenty",
+  "start": 13.85,
+  "end": 14.18
+ },
+ {
+  "word": "eighteen",
+  "start": 14.18,
+  "end": 14.66
+ },
+ {
+  "word": "and",
+  "start": 14.66,
+  "end": 14.82
+ },
+ {
+  "word": "twenty",
+  "start": 14.82,
+  "end": 15.04
+ },
+ {
+  "word": "twenty-two",
+  "start": 15.04,
+  "end": 15.52
+ },
+ {
+  "word": "was",
+  "start": 15.52,
+  "end": 15.8
+ },
+ {
+  "word": "followed",
+  "start": 15.8,
+  "end": 16.05
+ },
+ {
+  "word": "by",
+  "start": 16.05,
+  "end": 16.17
+ },
+ {
+  "word": "a",
+  "start": 16.17,
+  "end": 16.25
+ },
+ {
+  "word": "gain",
+  "start": 16.25,
+  "end": 16.71
+ },
+ {
+  "word": "This",
+  "start": 16.85,
+  "end": 17.0
+ },
+ {
+  "word": "time",
+  "start": 17.0,
+  "end": 17.42
+ },
+ {
+  "word": "Bitcoin",
+  "start": 17.42,
+  "end": 17.77
+ },
+ {
+  "word": "needs",
+  "start": 17.77,
+  "end": 17.95
+ },
+ {
+  "word": "about",
+  "start": 17.95,
+  "end": 18.13
+ },
+ {
+  "word": "an",
+  "start": 18.13,
+  "end": 18.23
+ },
+ {
+  "word": "eighty",
+  "start": 18.39,
+  "end": 18.67
+ },
+ {
+  "word": "percent",
+  "start": 18.67,
+  "end": 19.06
+ },
+ {
+  "word": "rally",
+  "start": 19.06,
+  "end": 19.39
+ },
+ {
+  "word": "by",
+  "start": 19.39,
+  "end": 19.53
+ },
+ {
+  "word": "December",
+  "start": 19.53,
+  "end": 19.87
+ },
+ {
+  "word": "thirty-first",
+  "start": 19.87,
+  "end": 20.53
+ },
+ {
+  "word": "just",
+  "start": 20.53,
+  "end": 20.89
+ },
+ {
+  "word": "to",
+  "start": 20.89,
+  "end": 20.96
+ },
+ {
+  "word": "get",
+  "start": 20.96,
+  "end": 21.13
+ },
+ {
+  "word": "back",
+  "start": 21.13,
+  "end": 21.37
+ },
+ {
+  "word": "to",
+  "start": 21.37,
+  "end": 21.57
+ },
+ {
+  "word": "eighty-seven",
+  "start": 21.57,
+  "end": 22.11
+ },
+ {
+  "word": "thousand",
+  "start": 22.11,
+  "end": 22.43
+ },
+ {
+  "word": "five",
+  "start": 22.43,
+  "end": 22.76
+ },
+ {
+  "word": "hundred",
+  "start": 22.76,
+  "end": 23.21
+ },
+ {
+  "word": "First",
+  "start": 23.21,
+  "end": 23.49
+ },
+ {
+  "word": "back-to-back",
+  "start": 23.49,
+  "end": 24.01
+ },
+ {
+  "word": "losses",
+  "start": 24.01,
+  "end": 24.38
+ },
+ {
+  "word": "ever",
+  "start": 24.38,
+  "end": 24.62
+ },
+ {
+  "word": "Not",
+  "start": 24.82,
+  "end": 25.14
+ },
+ {
+  "word": "financial",
+  "start": 25.14,
+  "end": 25.58
+ },
+ {
+  "word": "advice",
+  "start": 25.58,
+  "end": 26.01
+ }
+]
