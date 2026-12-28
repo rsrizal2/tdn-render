@@ -126,8 +126,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K2} impacts={[[4.0,0.06],[6.6,0.07],[8.0,0.06]]} /><Lights warm="#ffe9c4" /><Stadium t={t} wall="#0c1626" />
     <Gate p={[0,0.4,-7.6]} s={0.92} label="NGOA-EKELLE" />
     <Candles t={t} z={-2.4} n={11} />
-    <Person p={[-5.4,0,-3.8]} h={4.8} look={mourner} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.4 }} />
-    <Person p={[5.4,0,-3.8]} h={4.8} look={mourner2} f={f} pose={{ mood:"deadpan", arms:"head", lookX:-0.4 }} />
+    <Person p={[-4.6,0,-3.6]} h={4.8} look={mourner} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.4 }} />
+    <Person p={[4.6,0,-3.6]} h={4.8} look={mourner2} f={f} pose={{ mood:"deadpan", arms:"head", lookX:-0.4 }} />
     <Glow p={[0,3.6,-5.5]} r={5} color="#ffb84a" o={0.24} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1626" frame="#8a97ad" lines={[{t:"21 DEAD · 31 INJURED",s:96,c:"#f5f7fa"},{t:"PROVISIONAL TOLL",s:84,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[11.4,1.15]} text="MOST OF THEM YOUNG" bg="#141021" fg="#f5f7fa" size={132} frame="#8a97ad" /></group>:null}
@@ -153,8 +153,8 @@ const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K4} impacts={[[14.6,0.07],[15.9,0.07],[17.5,0.06]]} /><Lights warm="#ffe9c4" /><Stadium t={t} wall="#101a2e" />
     <Gate p={[0,0.4,-7.4]} s={0.94} label="INVESTIGATION" />
-    <Person p={[-4.9,0,-3.7]} h={4.9} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[1,0.25], lookX:0.4 }} />
-    <Person p={[4.9,0,-3.7]} h={4.9} look={mourner} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.4 }} />
+    <Person p={[-4.6,0,-3.6]} h={4.9} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[1,0.25], lookX:0.4 }} />
+    <Person p={[4.6,0,-3.6]} h={4.9} look={mourner} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.4 }} />
     <Candles t={t} z={-2.4} n={7} />
     <Glow p={[0,4.4,-6.4]} r={5.2} color="#ffd36a" o={0.22} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#120f08" frame="#ffd36a" lines={[{t:"ORGANISERS DETAINED",s:92,c:"#f5f7fa"},{t:"FOR THE INVESTIGATION",s:84,c:"#ffd36a"}]} />
@@ -169,8 +169,8 @@ const S5 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K5} impacts={[[19.0,0.06],[20.8,0.07],[23.6,0.07],[25.7,0.06]]} /><Lights warm="#ffe9c4" /><Stadium t={t} />
     <Ticket p={[0,4.7+bob,-6.2]} s={1.06} rotY={-0.16+Math.sin(t*0.6)*0.05} main="TICKET" sub="~5,000 CAPACITY" />
-    <Person p={[-5.3,0,-3.7]} h={4.8} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[1,0.25], lookX:0.4 }} />
-    <Person p={[5.3,0,-3.7]} h={4.8} look={mourner2} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, armR:[-1,0.25], lookX:-0.4 }} />
+    <Person p={[-4.6,0,-3.6]} h={4.8} look={official} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[1,0.25], lookX:0.4 }} />
+    <Person p={[4.6,0,-3.6]} h={4.8} look={mourner2} f={f} pose={{ mood:"worry", arms:"point", armK:0.8, armR:[-1,0.25], lookX:-0.4 }} />
     <Candles t={t} z={-2.4} n={7} />
     <Glow p={[0,4.8,-6.6]} r={5.2} color="#ffd36a" o={0.24} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1626" frame="#ffd36a" lines={[{t:"CROWD FAR ABOVE 5,000",s:88,c:"#f5f7fa"},{t:"PROMOTER DENIES OVERSELLING",s:68,c:"#ffd36a"}]} />
@@ -185,10 +185,10 @@ const S6 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K6} impacts={[[26.7,0.06],[28.8,0.06],[30.3,0.06]]} /><Lights warm="#ffe9c4" /><Stadium t={t} wall="#0d1424" />
     <Gate p={[0,0.4,-8.2]} s={0.86} label="YAOUNDE" />
-    <MicStand p={[0,0.6,-5.2]} s={1.25} />
+    <MicStand p={[2.1,0.5,-4.9]} s={1.35} />
     <Candles t={t} z={-2.3} n={11} />
-    <Person p={[-5.4,0,-3.8]} h={4.8} look={mourner} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.35 }} />
-    <Person p={[5.4,0,-3.8]} h={4.8} look={mourner2} f={f} pose={{ mood:"deadpan", arms:"head", lookX:-0.4 }} />
+    <Person p={[-4.6,0,-3.6]} h={4.8} look={mourner} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.35 }} />
+    <Person p={[4.6,0,-3.6]} h={4.8} look={mourner2} f={f} pose={{ mood:"deadpan", arms:"head", lookX:-0.4 }} />
     <Glow p={[0,3.8,-5.6]} r={5.2} color="#ffb84a" o={0.26} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#120d10" frame="#8a97ad" lines={[{t:"AFRICA TOUR CANCELLED",s:88,c:"#f5f7fa"},{t:"NO CHARGES ANNOUNCED YET",s:76,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.2,1.15]} text="NO FINAL FINDINGS YET" bg="#141021" fg="#f5f7fa" size={128} frame="#8a97ad" /></group>:null}
