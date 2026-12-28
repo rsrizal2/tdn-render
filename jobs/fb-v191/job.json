@@ -6,7 +6,7 @@
  "job": "fb-v191",
  "output": "fb-191-chiefs-silence-49ers.mp4",
  "render": {
-  "concurrency": 2,
+  "concurrency": 1,
   "crf": 13,
   "deliver": {
    "crf": 17,
