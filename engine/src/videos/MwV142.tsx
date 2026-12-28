@@ -108,12 +108,11 @@ const Vault: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.6
   <group position={p} scale={[s, s, s]}>
     <Box p={[0, 0.3, 0]} s={[11.5, 0.6, 3.8]} color="#1a1206" line={2} />
     <Box p={[0, 4.1, -0.9]} s={[7.6, 7.6, 1.1]} color="#2a3448" line={3} />
-    <Cyl p={[0, 4.1, -0.2]} rt={3.15} rb={3.15} h={0.55} color="#3a4458" line={3} rot={[Math.PI / 2, 0, t * 0.35]} />
+    <Cyl p={[0, 4.1, -0.2]} rt={3.15} rb={3.15} h={0.55} color="#3a4458" line={3} rot={[Math.PI / 2, 0, 0]} />
     <Cyl p={[0, 4.1, 0.15]} rt={2.45} rb={2.45} h={0.3} color="#232c3e" line={2} rot={[Math.PI / 2, 0, 0]} />
-    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = i * Math.PI / 4 + t * 0.35; return <Ball key={i} p={[Math.cos(a) * 2.85, 4.1 + Math.sin(a) * 2.85, 0.25]} r={0.24} color="#c9a227" ink={0.03} />; })}
-    <Coin p={[0, 4.1, 0.55]} r={1.55} t={t} spin={1.4} />
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = i * Math.PI / 4 + t * 0.15; return <Ball key={i} p={[Math.cos(a) * 2.85, 4.1 + Math.sin(a) * 2.85, 0.25]} r={0.24} color="#c9a227" ink={0.03} />; })}
+    <Coin p={[0, 4.1, 0.55]} r={1.55} t={t} spin={0.6} />
     {[-5.2, 5.2].map((x, k) => [0, 1, 2, 3].map((i) => <Cyl key={`${k}-${i}`} p={[x, 0.85 + i * 0.52, 1.2]} rt={0.92 - i * 0.08} rb={0.92 - i * 0.08} h={0.46} color={i % 2 ? "#f7931a" : "#ffd36a"} line={2} />))}
-    <Sign p={[0, 8.55, 0.2]} s={[6.4, 1.0]} text="MT. GOX VAULT" bg="#101828" fg="#ffd36a" size={72} frame="#f7931a" />
   </group>
 );
 /* Hero: two batch stacks leaving, 24,052 then 10,306 */
@@ -123,7 +122,7 @@ const Batches: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6
     {[{ x: -2.9, n: 7, label: "24,052 BTC" }, { x: 2.9, n: 4, label: "10,306 BTC" }].map((b, k) => (
       <group key={k} position={[b.x, Math.abs(Math.sin(t * 1.8 + k * 1.7)) * 0.18, 0]}>
         {Array.from({ length: b.n }).map((_, i) => <Cyl key={i} p={[0, 0.9 + i * 0.62, 0]} rt={1.75 - i * 0.07} rb={1.75 - i * 0.07} h={0.55} color={i % 2 ? "#f7931a" : "#ffd36a"} line={2} />)}
-        <Coin p={[0, 1.35 + b.n * 0.62, 0.5]} r={0.95} t={t} spin={2 + k} />
+        <Coin p={[0, 1.35 + b.n * 0.62, 0.5]} r={0.95} t={t} spin={0.8 + k * 0.3} />
         <Sign p={[0, 8.35, 0.4]} s={[5.2, 1.05]} text={b.label} bg="#101828" fg={k ? "#8ae8ff" : "#ffd36a"} size={80} frame={k ? "#38b6d9" : "#f7931a"} />
       </group>
     ))}
