@@ -1,0 +1,28 @@
+{
+ "composition": "FbV193",
+ "durationInFrames": 955,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v193",
+ "output": "fb-193-21-died-before-tiakola-performed.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [10, 70, 200, 350, 500, 650, 800, 930],
+  "scale": 1
+ },
+ "video": "FB #193 - 21 Died Before Tiakola Performed (29 Dec 2026)",
+ "width": 720
+}
