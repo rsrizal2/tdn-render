@@ -1,0 +1,477 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "tankers",
+  "start": 0.22,
+  "end": 0.58
+ },
+ {
+  "word": "hit",
+  "start": 0.58,
+  "end": 0.77
+ },
+ {
+  "word": "in",
+  "start": 0.77,
+  "end": 0.89
+ },
+ {
+  "word": "Hormuz",
+  "start": 0.89,
+  "end": 1.27
+ },
+ {
+  "word": "in",
+  "start": 1.27,
+  "end": 1.41
+ },
+ {
+  "word": "one",
+  "start": 1.41,
+  "end": 1.73
+ },
+ {
+  "word": "day",
+  "start": 1.73,
+  "end": 2.07
+ },
+ {
+  "word": "and",
+  "start": 2.07,
+  "end": 2.36
+ },
+ {
+  "word": "nobody",
+  "start": 2.36,
+  "end": 2.7
+ },
+ {
+  "word": "has",
+  "start": 2.7,
+  "end": 2.82
+ },
+ {
+  "word": "named",
+  "start": 2.82,
+  "end": 3.05
+ },
+ {
+  "word": "the",
+  "start": 3.05,
+  "end": 3.11
+ },
+ {
+  "word": "shooter",
+  "start": 3.11,
+  "end": 3.57
+ },
+ {
+  "word": "On",
+  "start": 3.57,
+  "end": 3.69
+ },
+ {
+  "word": "Monday",
+  "start": 3.69,
+  "end": 4.12
+ },
+ {
+  "word": "an",
+  "start": 4.12,
+  "end": 4.34
+ },
+ {
+  "word": "unknown",
+  "start": 4.34,
+  "end": 4.81
+ },
+ {
+  "word": "projectile",
+  "start": 4.81,
+  "end": 5.33
+ },
+ {
+  "word": "struck",
+  "start": 5.33,
+  "end": 5.58
+ },
+ {
+  "word": "a",
+  "start": 5.58,
+  "end": 5.7
+ },
+ {
+  "word": "tanker",
+  "start": 5.7,
+  "end": 6.05
+ },
+ {
+  "word": "leaving",
+  "start": 6.05,
+  "end": 6.34
+ },
+ {
+  "word": "the",
+  "start": 6.34,
+  "end": 6.4
+ },
+ {
+  "word": "strait",
+  "start": 6.4,
+  "end": 6.88
+ },
+ {
+  "word": "nine",
+  "start": 6.88,
+  "end": 7.24
+ },
+ {
+  "word": "nautical",
+  "start": 7.24,
+  "end": 7.57
+ },
+ {
+  "word": "miles",
+  "start": 7.57,
+  "end": 7.94
+ },
+ {
+  "word": "east",
+  "start": 7.94,
+  "end": 8.26
+ },
+ {
+  "word": "of",
+  "start": 8.26,
+  "end": 8.38
+ },
+ {
+  "word": "Kumzar",
+  "start": 8.38,
+  "end": 8.85
+ },
+ {
+  "word": "Oman",
+  "start": 8.85,
+  "end": 9.21
+ },
+ {
+  "word": "One",
+  "start": 9.43,
+  "end": 9.62
+ },
+ {
+  "word": "crew",
+  "start": 9.62,
+  "end": 9.77
+ },
+ {
+  "word": "member",
+  "start": 9.77,
+  "end": 9.97
+ },
+ {
+  "word": "was",
+  "start": 9.97,
+  "end": 10.09
+ },
+ {
+  "word": "injured",
+  "start": 10.09,
+  "end": 10.42
+ },
+ {
+  "word": "but",
+  "start": 10.42,
+  "end": 10.66
+ },
+ {
+  "word": "the",
+  "start": 10.66,
+  "end": 10.74
+ },
+ {
+  "word": "ship",
+  "start": 10.74,
+  "end": 10.95
+ },
+ {
+  "word": "kept",
+  "start": 10.95,
+  "end": 11.15
+ },
+ {
+  "word": "sailing",
+  "start": 11.15,
+  "end": 11.46
+ },
+ {
+  "word": "Hours",
+  "start": 11.63,
+  "end": 11.94
+ },
+ {
+  "word": "later",
+  "start": 11.94,
+  "end": 12.36
+ },
+ {
+  "word": "a",
+  "start": 12.36,
+  "end": 12.54
+ },
+ {
+  "word": "second",
+  "start": 12.54,
+  "end": 12.93
+ },
+ {
+  "word": "tanker",
+  "start": 12.93,
+  "end": 13.23
+ },
+ {
+  "word": "was",
+  "start": 13.23,
+  "end": 13.39
+ },
+ {
+  "word": "hit",
+  "start": 13.39,
+  "end": 13.63
+ },
+ {
+  "word": "seven",
+  "start": 13.63,
+  "end": 14.03
+ },
+ {
+  "word": "nautical",
+  "start": 14.03,
+  "end": 14.36
+ },
+ {
+  "word": "miles",
+  "start": 14.36,
+  "end": 14.65
+ },
+ {
+  "word": "north",
+  "start": 14.65,
+  "end": 14.9
+ },
+ {
+  "word": "of",
+  "start": 14.9,
+  "end": 14.97
+ },
+ {
+  "word": "Khasab",
+  "start": 14.97,
+  "end": 15.55
+ },
+ {
+  "word": "Its",
+  "start": 15.55,
+  "end": 15.71
+ },
+ {
+  "word": "crew",
+  "start": 15.71,
+  "end": 15.95
+ },
+ {
+  "word": "were",
+  "start": 15.95,
+  "end": 16.1
+ },
+ {
+  "word": "safe",
+  "start": 16.1,
+  "end": 16.5
+ },
+ {
+  "word": "with",
+  "start": 16.5,
+  "end": 16.71
+ },
+ {
+  "word": "no",
+  "start": 16.71,
+  "end": 17.0
+ },
+ {
+  "word": "environmental",
+  "start": 17.0,
+  "end": 17.44
+ },
+ {
+  "word": "damage",
+  "start": 17.44,
+  "end": 17.71
+ },
+ {
+  "word": "reported",
+  "start": 17.71,
+  "end": 18.3
+ },
+ {
+  "word": "Separately",
+  "start": 18.3,
+  "end": 18.93
+ },
+ {
+  "word": "US",
+  "start": 18.93,
+  "end": 19.28
+ },
+ {
+  "word": "Central",
+  "start": 19.28,
+  "end": 19.55
+ },
+ {
+  "word": "Command",
+  "start": 19.55,
+  "end": 19.94
+ },
+ {
+  "word": "said",
+  "start": 19.94,
+  "end": 20.19
+ },
+ {
+  "word": "an",
+  "start": 20.19,
+  "end": 20.3
+ },
+ {
+  "word": "American",
+  "start": 20.3,
+  "end": 20.7
+ },
+ {
+  "word": "aircraft",
+  "start": 20.7,
+  "end": 21.2
+ },
+ {
+  "word": "destroyed",
+  "start": 21.2,
+  "end": 21.63
+ },
+ {
+  "word": "an",
+  "start": 21.63,
+  "end": 21.72
+ },
+ {
+  "word": "Iranian",
+  "start": 21.72,
+  "end": 22.15
+ },
+ {
+  "word": "sea",
+  "start": 22.15,
+  "end": 22.42
+ },
+ {
+  "word": "drone",
+  "start": 22.42,
+  "end": 22.83
+ },
+ {
+  "word": "suspected",
+  "start": 22.83,
+  "end": 23.21
+ },
+ {
+  "word": "of",
+  "start": 23.21,
+  "end": 23.28
+ },
+ {
+  "word": "laying",
+  "start": 23.28,
+  "end": 23.48
+ },
+ {
+  "word": "mines",
+  "start": 23.48,
+  "end": 23.93
+ },
+ {
+  "word": "Maritime",
+  "start": 24.09,
+  "end": 24.53
+ },
+ {
+  "word": "monitors",
+  "start": 24.53,
+  "end": 24.95
+ },
+ {
+  "word": "already",
+  "start": 24.95,
+  "end": 25.31
+ },
+ {
+  "word": "counted",
+  "start": 25.31,
+  "end": 25.58
+ },
+ {
+  "word": "sixteen",
+  "start": 25.58,
+  "end": 26.22
+ },
+ {
+  "word": "vessels",
+  "start": 26.22,
+  "end": 26.56
+ },
+ {
+  "word": "struck",
+  "start": 26.56,
+  "end": 26.82
+ },
+ {
+  "word": "in",
+  "start": 26.82,
+  "end": 26.9
+ },
+ {
+  "word": "December",
+  "start": 26.9,
+  "end": 27.33
+ },
+ {
+  "word": "and",
+  "start": 27.33,
+  "end": 27.62
+ },
+ {
+  "word": "kept",
+  "start": 27.62,
+  "end": 27.88
+ },
+ {
+  "word": "the",
+  "start": 27.88,
+  "end": 27.95
+ },
+ {
+  "word": "threat",
+  "start": 27.95,
+  "end": 28.24
+ },
+ {
+  "word": "severe",
+  "start": 28.24,
+  "end": 28.89
+ }
+]
