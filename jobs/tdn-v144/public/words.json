@@ -1,0 +1,952 @@
+[
+ {
+  "word": "One",
+  "start": 0.06,
+  "end": 0.33
+ },
+ {
+  "word": "thousand",
+  "start": 0.33,
+  "end": 0.69
+ },
+ {
+  "word": "four",
+  "start": 0.69,
+  "end": 0.99
+ },
+ {
+  "word": "hundred",
+  "start": 0.99,
+  "end": 1.27
+ },
+ {
+  "word": "prisoners",
+  "start": 1.27,
+  "end": 1.67
+ },
+ {
+  "word": "of",
+  "start": 1.67,
+  "end": 1.77
+ },
+ {
+  "word": "war",
+  "start": 1.77,
+  "end": 2.15
+ },
+ {
+  "word": "are",
+  "start": 2.15,
+  "end": 2.35
+ },
+ {
+  "word": "set",
+  "start": 2.35,
+  "end": 2.56
+ },
+ {
+  "word": "to",
+  "start": 2.56,
+  "end": 2.64
+ },
+ {
+  "word": "go",
+  "start": 2.64,
+  "end": 2.81
+ },
+ {
+  "word": "home",
+  "start": 2.81,
+  "end": 3.23
+ },
+ {
+  "word": "seven",
+  "start": 3.23,
+  "end": 3.57
+ },
+ {
+  "word": "hundred",
+  "start": 3.57,
+  "end": 3.86
+ },
+ {
+  "word": "from",
+  "start": 3.86,
+  "end": 4.09
+ },
+ {
+  "word": "each",
+  "start": 4.09,
+  "end": 4.39
+ },
+ {
+  "word": "side",
+  "start": 4.39,
+  "end": 4.94
+ },
+ {
+  "word": "in",
+  "start": 4.94,
+  "end": 5.06
+ },
+ {
+  "word": "an",
+  "start": 5.06,
+  "end": 5.14
+ },
+ {
+  "word": "exchange",
+  "start": 5.14,
+  "end": 5.63
+ },
+ {
+  "word": "announced",
+  "start": 5.63,
+  "end": 6.05
+ },
+ {
+  "word": "for",
+  "start": 6.05,
+  "end": 6.34
+ },
+ {
+  "word": "December",
+  "start": 6.34,
+  "end": 6.74
+ },
+ {
+  "word": "thirtieth",
+  "start": 6.74,
+  "end": 7.29
+ },
+ {
+  "word": "and",
+  "start": 7.29,
+  "end": 7.48
+ },
+ {
+  "word": "thirty",
+  "start": 7.48,
+  "end": 7.73
+ },
+ {
+  "word": "first",
+  "start": 7.73,
+  "end": 8.14
+ },
+ {
+  "word": "in",
+  "start": 8.14,
+  "end": 8.31
+ },
+ {
+  "word": "Belarus",
+  "start": 8.31,
+  "end": 8.89
+ },
+ {
+  "word": "President",
+  "start": 9.04,
+  "end": 9.44
+ },
+ {
+  "word": "Trump",
+  "start": 9.44,
+  "end": 9.7
+ },
+ {
+  "word": "calls",
+  "start": 9.7,
+  "end": 9.96
+ },
+ {
+  "word": "it",
+  "start": 9.96,
+  "end": 10.04
+ },
+ {
+  "word": "the",
+  "start": 10.04,
+  "end": 10.26
+ },
+ {
+  "word": "largest",
+  "start": 10.26,
+  "end": 10.89
+ },
+ {
+  "word": "prisoner",
+  "start": 10.89,
+  "end": 11.24
+ },
+ {
+  "word": "exchange",
+  "start": 11.24,
+  "end": 11.61
+ },
+ {
+  "word": "of",
+  "start": 11.61,
+  "end": 11.69
+ },
+ {
+  "word": "the",
+  "start": 11.69,
+  "end": 11.75
+ },
+ {
+  "word": "war",
+  "start": 11.75,
+  "end": 12.2
+ },
+ {
+  "word": "completing",
+  "start": 12.2,
+  "end": 12.74
+ },
+ {
+  "word": "a",
+  "start": 12.74,
+  "end": 12.78
+ },
+ {
+  "word": "deal",
+  "start": 12.78,
+  "end": 13.36
+ },
+ {
+  "word": "his",
+  "start": 13.36,
+  "end": 13.56
+ },
+ {
+  "word": "team",
+  "start": 13.56,
+  "end": 13.8
+ },
+ {
+  "word": "negotiated",
+  "start": 13.8,
+  "end": 14.47
+ },
+ {
+  "word": "in",
+  "start": 14.47,
+  "end": 14.73
+ },
+ {
+  "word": "Abu",
+  "start": 14.73,
+  "end": 14.98
+ },
+ {
+  "word": "Dhabi",
+  "start": 14.98,
+  "end": 15.4
+ },
+ {
+  "word": "It",
+  "start": 15.54,
+  "end": 15.67
+ },
+ {
+  "word": "is",
+  "start": 15.67,
+  "end": 15.85
+ },
+ {
+  "word": "the",
+  "start": 15.85,
+  "end": 16.05
+ },
+ {
+  "word": "final",
+  "start": 16.05,
+  "end": 16.52
+ },
+ {
+  "word": "stage",
+  "start": 16.52,
+  "end": 16.97
+ },
+ {
+  "word": "covering",
+  "start": 16.97,
+  "end": 17.36
+ },
+ {
+  "word": "three",
+  "start": 17.36,
+  "end": 17.72
+ },
+ {
+  "word": "thousand",
+  "start": 17.72,
+  "end": 18.15
+ },
+ {
+  "word": "four",
+  "start": 18.15,
+  "end": 18.44
+ },
+ {
+  "word": "hundred",
+  "start": 18.44,
+  "end": 18.67
+ },
+ {
+  "word": "four",
+  "start": 18.67,
+  "end": 18.89
+ },
+ {
+  "word": "people",
+  "start": 18.89,
+  "end": 19.42
+ },
+ {
+  "word": "one",
+  "start": 19.42,
+  "end": 19.7
+ },
+ {
+  "word": "thousand",
+  "start": 19.7,
+  "end": 20.07
+ },
+ {
+  "word": "seven",
+  "start": 20.07,
+  "end": 20.44
+ },
+ {
+  "word": "hundred",
+  "start": 20.44,
+  "end": 20.74
+ },
+ {
+  "word": "two",
+  "start": 20.74,
+  "end": 21.03
+ },
+ {
+  "word": "from",
+  "start": 21.03,
+  "end": 21.19
+ },
+ {
+  "word": "each",
+  "start": 21.19,
+  "end": 21.52
+ },
+ {
+  "word": "side",
+  "start": 21.52,
+  "end": 21.84
+ },
+ {
+  "word": "In",
+  "start": 22.05,
+  "end": 22.3
+ },
+ {
+  "word": "mid",
+  "start": 22.3,
+  "end": 22.49
+ },
+ {
+  "word": "December",
+  "start": 22.49,
+  "end": 23.2
+ },
+ {
+  "word": "five",
+  "start": 23.2,
+  "end": 23.59
+ },
+ {
+  "word": "hundred",
+  "start": 23.59,
+  "end": 23.9
+ },
+ {
+  "word": "from",
+  "start": 23.9,
+  "end": 24.05
+ },
+ {
+  "word": "each",
+  "start": 24.05,
+  "end": 24.26
+ },
+ {
+  "word": "side",
+  "start": 24.26,
+  "end": 24.52
+ },
+ {
+  "word": "were",
+  "start": 24.52,
+  "end": 24.67
+ },
+ {
+  "word": "exchanged",
+  "start": 24.67,
+  "end": 25.17
+ },
+ {
+  "word": "on",
+  "start": 25.17,
+  "end": 25.32
+ },
+ {
+  "word": "one",
+  "start": 25.32,
+  "end": 25.66
+ },
+ {
+  "word": "day",
+  "start": 25.66,
+  "end": 25.93
+ },
+ {
+  "word": "then",
+  "start": 25.93,
+  "end": 26.43
+ },
+ {
+  "word": "five",
+  "start": 26.43,
+  "end": 26.72
+ },
+ {
+  "word": "hundred",
+  "start": 26.72,
+  "end": 27.03
+ },
+ {
+  "word": "two",
+  "start": 27.03,
+  "end": 27.28
+ },
+ {
+  "word": "more",
+  "start": 27.28,
+  "end": 27.64
+ },
+ {
+  "word": "each",
+  "start": 27.64,
+  "end": 27.9
+ },
+ {
+  "word": "the",
+  "start": 27.9,
+  "end": 27.98
+ },
+ {
+  "word": "next",
+  "start": 27.98,
+  "end": 28.56
+ },
+ {
+  "word": "Now",
+  "start": 28.56,
+  "end": 28.98
+ },
+ {
+  "word": "the",
+  "start": 28.98,
+  "end": 29.09
+ },
+ {
+  "word": "last",
+  "start": 29.09,
+  "end": 29.56
+ },
+ {
+  "word": "one",
+  "start": 29.56,
+  "end": 29.87
+ },
+ {
+  "word": "thousand",
+  "start": 29.87,
+  "end": 30.21
+ },
+ {
+  "word": "four",
+  "start": 30.21,
+  "end": 30.45
+ },
+ {
+  "word": "hundred",
+  "start": 30.45,
+  "end": 30.83
+ },
+ {
+  "word": "are",
+  "start": 30.83,
+  "end": 31.13
+ },
+ {
+  "word": "expected",
+  "start": 31.13,
+  "end": 31.57
+ },
+ {
+  "word": "home",
+  "start": 31.57,
+  "end": 31.79
+ },
+ {
+  "word": "for",
+  "start": 31.79,
+  "end": 31.87
+ },
+ {
+  "word": "the",
+  "start": 31.87,
+  "end": 31.95
+ },
+ {
+  "word": "New",
+  "start": 31.95,
+  "end": 32.17
+ },
+ {
+  "word": "Year",
+  "start": 32.17,
+  "end": 32.42
+ },
+ {
+  "word": "A",
+  "start": 32.6,
+  "end": 32.67
+ },
+ {
+  "word": "ceasefire",
+  "start": 32.67,
+  "end": 33.41
+ },
+ {
+  "word": "is",
+  "start": 33.41,
+  "end": 33.66
+ },
+ {
+  "word": "also",
+  "start": 33.66,
+  "end": 34.1
+ },
+ {
+  "word": "set",
+  "start": 34.1,
+  "end": 34.32
+ },
+ {
+  "word": "to",
+  "start": 34.32,
+  "end": 34.4
+ },
+ {
+  "word": "begin",
+  "start": 34.4,
+  "end": 34.77
+ },
+ {
+  "word": "at",
+  "start": 34.77,
+  "end": 35.02
+ },
+ {
+  "word": "twelve",
+  "start": 35.02,
+  "end": 35.47
+ },
+ {
+  "word": "oh",
+  "start": 35.47,
+  "end": 35.58
+ },
+ {
+  "word": "one",
+  "start": 35.58,
+  "end": 35.8
+ },
+ {
+  "word": "in",
+  "start": 35.8,
+  "end": 35.88
+ },
+ {
+  "word": "the",
+  "start": 35.88,
+  "end": 35.95
+ },
+ {
+  "word": "morning",
+  "start": 35.95,
+  "end": 36.46
+ },
+ {
+  "word": "Moscow",
+  "start": 36.46,
+  "end": 36.9
+ },
+ {
+  "word": "time",
+  "start": 36.9,
+  "end": 37.34
+ },
+ {
+  "word": "on",
+  "start": 37.34,
+  "end": 37.56
+ },
+ {
+  "word": "December",
+  "start": 37.56,
+  "end": 37.89
+ },
+ {
+  "word": "thirty",
+  "start": 37.89,
+  "end": 38.18
+ },
+ {
+  "word": "first",
+  "start": 38.18,
+  "end": 38.68
+ },
+ {
+  "word": "pausing",
+  "start": 38.68,
+  "end": 39.16
+ },
+ {
+  "word": "fighting",
+  "start": 39.16,
+  "end": 39.61
+ },
+ {
+  "word": "for",
+  "start": 39.61,
+  "end": 39.9
+ },
+ {
+  "word": "forty",
+  "start": 39.9,
+  "end": 40.36
+ },
+ {
+  "word": "eight",
+  "start": 40.36,
+  "end": 40.51
+ },
+ {
+  "word": "hours",
+  "start": 40.51,
+  "end": 40.96
+ },
+ {
+  "word": "But",
+  "start": 40.96,
+  "end": 41.34
+ },
+ {
+  "word": "President",
+  "start": 41.34,
+  "end": 41.81
+ },
+ {
+  "word": "Zelenskyy",
+  "start": 41.81,
+  "end": 42.37
+ },
+ {
+  "word": "warns",
+  "start": 42.37,
+  "end": 42.95
+ },
+ {
+  "word": "Ukrainian",
+  "start": 42.95,
+  "end": 43.47
+ },
+ {
+  "word": "intelligence",
+  "start": 43.47,
+  "end": 44.1
+ },
+ {
+  "word": "sees",
+  "start": 44.1,
+  "end": 44.38
+ },
+ {
+  "word": "Russia",
+  "start": 44.38,
+  "end": 44.71
+ },
+ {
+  "word": "preparing",
+  "start": 44.71,
+  "end": 45.26
+ },
+ {
+  "word": "another",
+  "start": 45.26,
+  "end": 45.81
+ },
+ {
+  "word": "massive",
+  "start": 45.81,
+  "end": 46.46
+ },
+ {
+  "word": "strike",
+  "start": 46.46,
+  "end": 46.89
+ },
+ {
+  "word": "before",
+  "start": 46.89,
+  "end": 47.27
+ },
+ {
+  "word": "that",
+  "start": 47.27,
+  "end": 47.46
+ },
+ {
+  "word": "silence",
+  "start": 47.46,
+  "end": 47.98
+ },
+ {
+  "word": "possibly",
+  "start": 48.09,
+  "end": 48.51
+ },
+ {
+  "word": "around",
+  "start": 48.51,
+  "end": 48.77
+ },
+ {
+  "word": "seventy",
+  "start": 48.77,
+  "end": 49.39
+ },
+ {
+  "word": "missiles",
+  "start": 49.39,
+  "end": 49.88
+ },
+ {
+  "word": "That",
+  "start": 50.07,
+  "end": 50.25
+ },
+ {
+  "word": "warning",
+  "start": 50.25,
+  "end": 50.56
+ },
+ {
+  "word": "is",
+  "start": 50.56,
+  "end": 50.76
+ },
+ {
+  "word": "not",
+  "start": 50.76,
+  "end": 51.34
+ },
+ {
+  "word": "independently",
+  "start": 51.34,
+  "end": 52.0
+ },
+ {
+  "word": "verified",
+  "start": 52.0,
+  "end": 52.72
+ },
+ {
+  "word": "So",
+  "start": 52.72,
+  "end": 53.1
+ },
+ {
+  "word": "here",
+  "start": 53.1,
+  "end": 53.31
+ },
+ {
+  "word": "is",
+  "start": 53.31,
+  "end": 53.42
+ },
+ {
+  "word": "the",
+  "start": 53.42,
+  "end": 53.5
+ },
+ {
+  "word": "human",
+  "start": 53.5,
+  "end": 53.85
+ },
+ {
+  "word": "payoff",
+  "start": 53.85,
+  "end": 54.34
+ },
+ {
+  "word": "and",
+  "start": 54.34,
+  "end": 54.66
+ },
+ {
+  "word": "the",
+  "start": 54.66,
+  "end": 54.74
+ },
+ {
+  "word": "fragile",
+  "start": 54.74,
+  "end": 55.19
+ },
+ {
+  "word": "part",
+  "start": 55.19,
+  "end": 55.61
+ },
+ {
+  "word": "Three",
+  "start": 55.61,
+  "end": 55.99
+ },
+ {
+  "word": "thousand",
+  "start": 55.99,
+  "end": 56.45
+ },
+ {
+  "word": "four",
+  "start": 56.45,
+  "end": 56.83
+ },
+ {
+  "word": "hundred",
+  "start": 56.83,
+  "end": 57.11
+ },
+ {
+  "word": "four",
+  "start": 57.11,
+  "end": 57.33
+ },
+ {
+  "word": "families",
+  "start": 57.33,
+  "end": 57.86
+ },
+ {
+  "word": "could",
+  "start": 57.86,
+  "end": 58.24
+ },
+ {
+  "word": "get",
+  "start": 58.24,
+  "end": 58.46
+ },
+ {
+  "word": "someone",
+  "start": 58.46,
+  "end": 58.81
+ },
+ {
+  "word": "back",
+  "start": 58.81,
+  "end": 59.23
+ },
+ {
+  "word": "while",
+  "start": 59.23,
+  "end": 59.63
+ },
+ {
+  "word": "both",
+  "start": 59.63,
+  "end": 59.95
+ },
+ {
+  "word": "sides",
+  "start": 59.95,
+  "end": 60.29
+ },
+ {
+  "word": "remain",
+  "start": 60.29,
+  "end": 60.62
+ },
+ {
+  "word": "far",
+  "start": 60.62,
+  "end": 61.13
+ },
+ {
+  "word": "apart",
+  "start": 61.13,
+  "end": 61.45
+ },
+ {
+  "word": "on",
+  "start": 61.45,
+  "end": 61.58
+ },
+ {
+  "word": "territory",
+  "start": 61.58,
+  "end": 62.2
+ },
+ {
+  "word": "Will",
+  "start": 62.35,
+  "end": 62.5
+ },
+ {
+  "word": "the",
+  "start": 62.5,
+  "end": 62.69
+ },
+ {
+  "word": "New",
+  "start": 62.69,
+  "end": 62.93
+ },
+ {
+  "word": "Year",
+  "start": 62.93,
+  "end": 63.16
+ },
+ {
+  "word": "silence",
+  "start": 63.16,
+  "end": 63.72
+ },
+ {
+  "word": "actually",
+  "start": 63.72,
+  "end": 64.15
+ },
+ {
+  "word": "hold",
+  "start": 64.15,
+  "end": 64.62
+ }
+]
