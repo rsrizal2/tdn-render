@@ -1,0 +1,552 @@
+[
+ {
+  "word": "Silver",
+  "start": 0.0,
+  "end": 0.43
+ },
+ {
+  "word": "is",
+  "start": 0.43,
+  "end": 0.52
+ },
+ {
+  "word": "down",
+  "start": 0.52,
+  "end": 0.77
+ },
+ {
+  "word": "sixty-three",
+  "start": 0.77,
+  "end": 1.32
+ },
+ {
+  "word": "percent",
+  "start": 1.32,
+  "end": 1.68
+ },
+ {
+  "word": "from",
+  "start": 1.68,
+  "end": 1.82
+ },
+ {
+  "word": "its",
+  "start": 1.82,
+  "end": 1.92
+ },
+ {
+  "word": "January",
+  "start": 1.92,
+  "end": 2.37
+ },
+ {
+  "word": "record",
+  "start": 2.37,
+  "end": 2.66
+ },
+ {
+  "word": "in",
+  "start": 2.66,
+  "end": 2.75
+ },
+ {
+  "word": "India",
+  "start": 2.75,
+  "end": 3.04
+ },
+ {
+  "word": "Gold",
+  "start": 3.21,
+  "end": 3.59
+ },
+ {
+  "word": "is",
+  "start": 3.59,
+  "end": 3.67
+ },
+ {
+  "word": "down",
+  "start": 3.67,
+  "end": 3.91
+ },
+ {
+  "word": "thirty-one",
+  "start": 3.91,
+  "end": 4.45
+ },
+ {
+  "word": "percent",
+  "start": 4.45,
+  "end": 4.96
+ },
+ {
+  "word": "On",
+  "start": 4.96,
+  "end": 5.2
+ },
+ {
+  "word": "December",
+  "start": 5.2,
+  "end": 5.49
+ },
+ {
+  "word": "twenty-ninth",
+  "start": 5.49,
+  "end": 6.07
+ },
+ {
+  "word": "C",
+  "start": 6.07,
+  "end": 6.32
+ },
+ {
+  "word": "N",
+  "start": 6.32,
+  "end": 6.45
+ },
+ {
+  "word": "B",
+  "start": 6.45,
+  "end": 6.62
+ },
+ {
+  "word": "C",
+  "start": 6.62,
+  "end": 6.88
+ },
+ {
+  "word": "T",
+  "start": 6.88,
+  "end": 7.08
+ },
+ {
+  "word": "V",
+  "start": 7.08,
+  "end": 7.26
+ },
+ {
+  "word": "eighteen",
+  "start": 7.26,
+  "end": 7.75
+ },
+ {
+  "word": "put",
+  "start": 7.75,
+  "end": 8.06
+ },
+ {
+  "word": "M",
+  "start": 8.06,
+  "end": 8.24
+ },
+ {
+  "word": "C",
+  "start": 8.24,
+  "end": 8.44
+ },
+ {
+  "word": "X",
+  "start": 8.44,
+  "end": 8.64
+ },
+ {
+  "word": "silver",
+  "start": 8.64,
+  "end": 8.99
+ },
+ {
+  "word": "near",
+  "start": 8.99,
+  "end": 9.28
+ },
+ {
+  "word": "one",
+  "start": 9.28,
+  "end": 9.51
+ },
+ {
+  "word": "hundred",
+  "start": 9.51,
+  "end": 9.72
+ },
+ {
+  "word": "fifty",
+  "start": 9.72,
+  "end": 10.05
+ },
+ {
+  "word": "thousand",
+  "start": 10.05,
+  "end": 10.44
+ },
+ {
+  "word": "rupees",
+  "start": 10.44,
+  "end": 10.79
+ },
+ {
+  "word": "per",
+  "start": 10.79,
+  "end": 10.91
+ },
+ {
+  "word": "kilo",
+  "start": 10.91,
+  "end": 11.35
+ },
+ {
+  "word": "versus",
+  "start": 11.46,
+  "end": 11.74
+ },
+ {
+  "word": "a",
+  "start": 11.74,
+  "end": 11.93
+ },
+ {
+  "word": "four",
+  "start": 11.93,
+  "end": 12.27
+ },
+ {
+  "word": "hundred",
+  "start": 12.27,
+  "end": 12.49
+ },
+ {
+  "word": "four",
+  "start": 12.49,
+  "end": 12.75
+ },
+ {
+  "word": "thousand",
+  "start": 12.75,
+  "end": 13.19
+ },
+ {
+  "word": "rupee",
+  "start": 13.19,
+  "end": 13.5
+ },
+ {
+  "word": "January",
+  "start": 13.5,
+  "end": 13.99
+ },
+ {
+  "word": "twenty-ninth",
+  "start": 13.99,
+  "end": 14.43
+ },
+ {
+  "word": "high",
+  "start": 14.43,
+  "end": 14.7
+ },
+ {
+  "word": "M",
+  "start": 14.89,
+  "end": 15.0
+ },
+ {
+  "word": "C",
+  "start": 15.0,
+  "end": 15.15
+ },
+ {
+  "word": "X",
+  "start": 15.15,
+  "end": 15.31
+ },
+ {
+  "word": "gold",
+  "start": 15.31,
+  "end": 15.75
+ },
+ {
+  "word": "was",
+  "start": 15.75,
+  "end": 15.88
+ },
+ {
+  "word": "about",
+  "start": 15.88,
+  "end": 16.23
+ },
+ {
+  "word": "one",
+  "start": 16.23,
+  "end": 16.5
+ },
+ {
+  "word": "hundred",
+  "start": 16.5,
+  "end": 16.72
+ },
+ {
+  "word": "twenty-five",
+  "start": 16.72,
+  "end": 17.29
+ },
+ {
+  "word": "thousand",
+  "start": 17.29,
+  "end": 17.59
+ },
+ {
+  "word": "rupees",
+  "start": 17.59,
+  "end": 17.95
+ },
+ {
+  "word": "per",
+  "start": 17.95,
+  "end": 18.15
+ },
+ {
+  "word": "ten",
+  "start": 18.15,
+  "end": 18.41
+ },
+ {
+  "word": "grams",
+  "start": 18.41,
+  "end": 18.76
+ },
+ {
+  "word": "versus",
+  "start": 18.89,
+  "end": 19.28
+ },
+ {
+  "word": "one",
+  "start": 19.28,
+  "end": 19.48
+ },
+ {
+  "word": "hundred",
+  "start": 19.48,
+  "end": 19.68
+ },
+ {
+  "word": "eighty-three",
+  "start": 19.68,
+  "end": 20.29
+ },
+ {
+  "word": "thousand",
+  "start": 20.29,
+  "end": 20.82
+ },
+ {
+  "word": "That",
+  "start": 20.82,
+  "end": 21.06
+ },
+ {
+  "word": "is",
+  "start": 21.06,
+  "end": 21.17
+ },
+ {
+  "word": "the",
+  "start": 21.17,
+  "end": 21.23
+ },
+ {
+  "word": "payoff",
+  "start": 21.23,
+  "end": 21.74
+ },
+ {
+  "word": "silver",
+  "start": 21.74,
+  "end": 22.04
+ },
+ {
+  "word": "fell",
+  "start": 22.04,
+  "end": 22.24
+ },
+ {
+  "word": "about",
+  "start": 22.24,
+  "end": 22.44
+ },
+ {
+  "word": "twice",
+  "start": 22.44,
+  "end": 22.86
+ },
+ {
+  "word": "as",
+  "start": 22.86,
+  "end": 22.96
+ },
+ {
+  "word": "hard",
+  "start": 22.96,
+  "end": 23.38
+ },
+ {
+  "word": "In",
+  "start": 23.38,
+  "end": 23.53
+ },
+ {
+  "word": "U",
+  "start": 23.53,
+  "end": 23.72
+ },
+ {
+  "word": "S",
+  "start": 23.72,
+  "end": 23.84
+ },
+ {
+  "word": "spot",
+  "start": 23.84,
+  "end": 24.23
+ },
+ {
+  "word": "on",
+  "start": 24.23,
+  "end": 24.41
+ },
+ {
+  "word": "December",
+  "start": 24.41,
+  "end": 24.69
+ },
+ {
+  "word": "twenty-ninth",
+  "start": 24.69,
+  "end": 25.32
+ },
+ {
+  "word": "silver",
+  "start": 25.32,
+  "end": 25.61
+ },
+ {
+  "word": "closed",
+  "start": 25.61,
+  "end": 25.92
+ },
+ {
+  "word": "near",
+  "start": 25.92,
+  "end": 26.19
+ },
+ {
+  "word": "forty-one",
+  "start": 26.19,
+  "end": 26.72
+ },
+ {
+  "word": "point",
+  "start": 26.72,
+  "end": 26.98
+ },
+ {
+  "word": "four",
+  "start": 26.98,
+  "end": 27.24
+ },
+ {
+  "word": "dollars",
+  "start": 27.24,
+  "end": 27.56
+ },
+ {
+  "word": "an",
+  "start": 27.56,
+  "end": 27.65
+ },
+ {
+  "word": "ounce",
+  "start": 27.65,
+  "end": 27.98
+ },
+ {
+  "word": "and",
+  "start": 27.98,
+  "end": 28.27
+ },
+ {
+  "word": "gold",
+  "start": 28.27,
+  "end": 28.68
+ },
+ {
+  "word": "near",
+  "start": 28.68,
+  "end": 28.99
+ },
+ {
+  "word": "three",
+  "start": 28.99,
+  "end": 29.33
+ },
+ {
+  "word": "thousand",
+  "start": 29.33,
+  "end": 29.72
+ },
+ {
+  "word": "five",
+  "start": 29.72,
+  "end": 29.97
+ },
+ {
+  "word": "hundred",
+  "start": 29.97,
+  "end": 30.19
+ },
+ {
+  "word": "fifty-seven",
+  "start": 30.19,
+  "end": 30.77
+ },
+ {
+  "word": "dollars",
+  "start": 30.77,
+  "end": 31.15
+ },
+ {
+  "word": "Which",
+  "start": 31.3,
+  "end": 31.46
+ },
+ {
+  "word": "metal",
+  "start": 31.46,
+  "end": 31.65
+ },
+ {
+  "word": "recovers",
+  "start": 31.65,
+  "end": 32.02
+ },
+ {
+  "word": "first",
+  "start": 32.02,
+  "end": 32.47
+ },
+ {
+  "word": "Not",
+  "start": 32.47,
+  "end": 32.7
+ },
+ {
+  "word": "financial",
+  "start": 32.7,
+  "end": 33.1
+ },
+ {
+  "word": "advice",
+  "start": 33.1,
+  "end": 33.5
+ }
+]
