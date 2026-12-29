@@ -98,10 +98,10 @@ const Vault: React.FC<{ p: V3; s?: number; label: string }> = ({ p, s = 1, label
   <group position={p} scale={[s,s,s]}>
     <Box p={[0,1.7,0]} s={[5.6,3.4,2.4]} color="#2a1f3d" line={2} />
     <Box p={[0,3.62,0]} s={[6.1,0.5,2.8]} color="#7a4a8c" line={2} />
-    <Cyl p={[0,1.85,1.28]} rt={1.05} h={0.28} color="#c9a227" line={2} rot={[Math.PI/2,0,0]} />
-    <Ball p={[0,1.85,1.48]} r={0.3} color="#14141c" />
-    <Box p={[0,1.35,1.48]} s={[0.3,0.75,0.1]} color="#14141c" line={0} />
-    <CanvasPlane p={[0,0.55,1.26]} s={[4.9,0.8]} px={[900,148]} draw={(c,W,H)=>{c.textAlign="center";c.textBaseline="middle";c.fillStyle="#ffd36a";let fs=92;c.font=`900 ${fs}px Inter, Arial`;const tw=c.measureText(label).width;if(tw>W-24){fs=Math.floor(fs*(W-24)/tw);c.font=`900 ${fs}px Inter, Arial`;}c.fillText(label,W/2,H/2+3);}} />
+    <Cyl p={[0,1.5,1.28]} rt={1.05} h={0.28} color="#c9a227" line={2} rot={[Math.PI/2,0,0]} />
+    <Ball p={[0,1.5,1.48]} r={0.3} color="#14141c" />
+    <Box p={[0,1.0,1.48]} s={[0.3,0.75,0.1]} color="#14141c" line={0} />
+    <CanvasPlane p={[0,2.98,1.26]} s={[4.9,0.8]} px={[900,148]} draw={(c,W,H)=>{c.textAlign="center";c.textBaseline="middle";c.fillStyle="#ffd36a";let fs=92;c.font=`900 ${fs}px Inter, Arial`;const tw=c.measureText(label).width;if(tw>W-24){fs=Math.floor(fs*(W-24)/tw);c.font=`900 ${fs}px Inter, Arial`;}c.fillText(label,W/2,H/2+3);}} />
   </group>
 );
 /* Hero: security shield */
@@ -172,9 +172,9 @@ const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 12.7, 13.15, Easing.out(Easing.back(1.6)));
   return (<>
     <Cam t={t} keys={K3} impacts={[[9.6,0.07],[11.2,0.07],[13.0,0.06]]} /><Lights warm="#ffe9c4" /><Lab t={t} />
-    <Laptop p={[-1.9,0.35,-6.8]} s={0.94} title="153 QUERIES" rows={["HARDWARE IDs","TPM KEYS","DEFENDER STATUS","BITLOCKER","SECURE BOOT"]} accent="#3aff8a" />
-    <Shield p={[4.6,0.6,-5.4]} s={0.82} label="DEFENDER" />
-    <Person p={[-4.1,0,-2.7]} h={4.8} look={researcher} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
+    <Laptop p={[-1.25,0.35,-6.8]} s={0.9} title="153 QUERIES" rows={["HARDWARE IDs","TPM KEYS","DEFENDER STATUS","BITLOCKER","SECURE BOOT"]} accent="#3aff8a" />
+    <Shield p={[4.15,0.6,-5.6]} s={0.7} label="DEFENDER" />
+    <Person p={[-4.25,0,-2.6]} h={4.6} look={researcher} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
     <Glow p={[0,4.4,-6.4]} r={5.4} color="#3aff8a" o={0.2} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#08140c" frame="#3aff8a" lines={[{t:"153 SYSTEM QUERIES",s:98,c:"#f5f7fa"},{t:"RUN OFFLINE BY RESEARCHERS",s:66,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="CAPABILITY, NOT PROOF OF COLLECTION" bg="#08140c" fg="#ffd36a" size={108} frame="#3aff8a" /></group>:null}
@@ -186,7 +186,7 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 18.3, 18.75, Easing.out(Easing.back(1.6)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[14.5,0.07],[16.0,0.06],[17.8,0.06]]} /><Lights warm="#fff2d0" /><Lab t={t} wall="#0d1a12" />
-    <Keys p={[0,1.5,-6.2]} s={1.05} count="EVENTS / 5 SECONDS" />
+    <Keys p={[0,1.5,-6.2]} s={1.05} count="EVENTS / 5 SEC" />
     <Laptop p={[0,4.6,-9.2]} s={0.72} title="LISTENING PORTS" rows={["VIRTUAL MACHINE?","PROXY / VPN?","REMOTE ACCESS?"]} accent="#8ae8ff" />
     <Person p={[-4.0,0,-2.8]} h={4.9} look={user} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.4 }} />
     <Person p={[4.0,0,-2.8]} h={4.9} look={researcher} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[-1,0.3], lookX:-0.4 }} />
@@ -216,11 +216,11 @@ const S6 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 32.3, 32.7, Easing.out(Easing.back(1.6)));
   return (<>
     <Cam t={t} keys={K6} impacts={[[26.5,0.06],[28.8,0.06],[31.8,0.06]]} /><Lights warm="#fff2d0" /><Lab t={t} wall="#0d1a12" />
-    <Shield p={[-3.4,0.5,-6.0]} s={0.95} label="TEST OFF" tint="#123a7a" />
-    <Phone p={[3.6,0.3,-5.8]} s={0.92} label="SIMILAR CODE STOPPING" />
-    <Finch p={[0,7.9,-6.2]} s={0.8} bob={Math.sin(t*4)*0.12} />
-    <Person p={[-4.0,0,-2.8]} h={4.9} look={exec} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[1,0.35], lookX:0.4 }} />
-    <Person p={[4.0,0,-2.8]} h={4.9} look={user} f={f} pose={{ mood:"deadpan", arms:"head", lookX:-0.4 }} />
+    <Shield p={[-2.85,0.5,-6.2]} s={0.8} label="TEST OFF" tint="#123a7a" />
+    <Phone p={[3.05,0.3,-6.0]} s={0.8} label="SIMILAR CODE STOPPING" />
+    <Finch p={[-3.7,7.75,-6.2]} s={0.72} bob={Math.sin(t*4)*0.12} />
+    <Person p={[-4.25,0,-2.6]} h={4.6} look={exec} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.8, armR:[1,0.35], lookX:0.4 }} />
+    <Person p={[4.25,0,-2.6]} h={4.6} look={user} f={f} pose={{ mood:"deadpan", arms:"head", lookX:-0.4 }} />
     <Glow p={[0,4.4,-6.2]} r={5.4} color="#3aff8a" o={0.22} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#08140c" frame="#3aff8a" lines={[{t:"CHATS NEVER READ, IT SAYS",s:82,c:"#f5f7fa"},{t:"TEST OFF · DATA DELETING",s:84,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.8,1.15]} text="MODULE REMOVED 28 DECEMBER" bg="#08140c" fg="#f5f7fa" size={120} frame="#3aff8a" /></group>:null}
