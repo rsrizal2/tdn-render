@@ -117,9 +117,9 @@ const S1 = ({t,f}:Ctx)=>(<>
 const K2: Key[] = [{t:4.01,pos:[-2.2,5.2,14.8],look:[0,5.4,-6],fov:60},{t:9.76,pos:[0.6,4.8,12.6],look:[0,5.4,-6],fov:57}];
 const S2 = ({t,f}:Ctx)=>{ const bK=seg(t,8.4,8.85,Easing.out(Easing.back(1.6))); const bob=Math.sin(t*1.4)*0.15; return (<>
  <Cam t={t} keys={K2} impacts={[[4.4,0.06],[6.4,0.07],[8.6,0.06]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} wall="#0c1c30" />
- <Plane p={[0,4.9+bob,-6.4]} s={1.05} rotY={-0.12} />
- <Person p={[-4.6,0,-3.6]} h={4.8} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[1,0.25],lookX:0.4}} />
- <Person p={[4.6,0,-3.6]} h={4.8} look={mourner} f={f} pose={{mood:"worry",arms:"head",lookX:-0.4,nerv:0.35}} />
+ <Plane p={[0,4.9+bob,-6.4]} s={0.92} rotY={-0.12} />
+ <Person p={[-3.9,0,-3.6]} h={4.8} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[1,0.25],lookX:0.4}} />
+ <Person p={[3.9,0,-3.6]} h={4.8} look={mourner} f={f} pose={{mood:"worry",arms:"head",lookX:-0.4,nerv:0.35}} />
  <Glow p={[0,4.6,-6.8]} r={5} color="#8ae8ff" o={0.2} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1c30" frame="#8ae8ff" lines={[{t:"DEPORTATION FLIGHTS",s:92,c:"#f5f7fa"},{t:"SUSPENDED BY HAVANA",s:84,c:"#ffd36a"}]} />
  {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="NO DEADLINE ANNOUNCED" bg="#160d10" fg="#f5f7fa" size={128} frame="#c0392b" /></group>:null}
@@ -128,8 +128,8 @@ const K3: Key[] = [{t:9.76,pos:[2.2,5.2,14.8],look:[0,5.4,-6],fov:60},{t:14.26,p
 const S3 = ({t,f}:Ctx)=>{ const bK=seg(t,13.2,13.65,Easing.out(Easing.back(1.6))); return (<>
  <Cam t={t} keys={K3} impacts={[[10.1,0.06],[11.4,0.07],[13.4,0.06]]} /><Lights warm="#dfe9ff" /><Backdrop t={t} />
  <Clock p={[0,4.9,-6.6]} s={1.15} />
- <Person p={[-4.6,0,-3.6]} h={4.8} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[1,0.25],lookX:0.4}} />
- <Person p={[4.6,0,-3.6]} h={4.8} look={mourner2} f={f} pose={{mood:"worry",arms:"point",armK:0.8,armR:[-1,0.25],lookX:-0.4}} />
+ <Person p={[-3.9,0,-3.6]} h={4.8} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[1,0.25],lookX:0.4}} />
+ <Person p={[3.9,0,-3.6]} h={4.8} look={mourner2} f={f} pose={{mood:"worry",arms:"point",armK:0.8,armR:[-1,0.25],lookX:-0.4}} />
  <Glow p={[0,4.8,-7]} r={5.2} color="#ffd36a" o={0.22} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#120f08" frame="#ffd36a" lines={[{t:"FOX REPORTED: 72-96 HOURS",s:80,c:"#f5f7fa"},{t:"UNCONFIRMED DEADLINE",s:84,c:"#ffd36a"}]} />
  {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="UN EMERGENCY SESSION" bg="#0c1c30" fg="#8ae8ff" size={128} frame="#8ae8ff" /></group>:null}
@@ -145,9 +145,9 @@ const S4 = ({t,f}:Ctx)=>{ const bK=seg(t,17.8,18.25,Easing.out(Easing.back(1.6))
 const K5: Key[] = [{t:19.26,pos:[2.0,5.2,14.8],look:[0,5.5,-6],fov:60},{t:24.22,pos:[-0.8,4.8,12.4],look:[0,5.5,-6],fov:56}];
 const S5 = ({t,f}:Ctx)=>{ const bK=seg(t,22.4,22.85,Easing.out(Easing.back(1.6))); const bob=Math.sin(t*2)*0.18; return (<>
  <Cam t={t} keys={K5} impacts={[[19.6,0.06],[21.4,0.07],[22.7,0.07]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} />
- <Drone p={[0,5.2+bob,-6.4]} s={1.25} t={t} />
- <Person p={[-4.6,0,-3.6]} h={4.8} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[1,0.25],lookX:0.4}} />
- <Person p={[4.6,0,-3.6]} h={4.8} look={mourner} f={f} pose={{mood:"worry",arms:"head",lookX:-0.4,nerv:0.4}} />
+ <Drone p={[0,4.9+bob,-6.4]} s={1.55} t={t} />
+ <Person p={[-3.9,0,-3.6]} h={4.8} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[1,0.25],lookX:0.4}} />
+ <Person p={[3.9,0,-3.6]} h={4.8} look={mourner} f={f} pose={{mood:"worry",arms:"head",lookX:-0.4,nerv:0.4}} />
  <Glow p={[0,5,-6.8]} r={5.2} color="#ff8a6a" o={0.22} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#160d10" frame="#ff8a6a" lines={[{t:"BRITAIN: CANNOT SUPPORT",s:86,c:"#f5f7fa"},{t:"US: DRONE THREAT CLAIM",s:88,c:"#ffd36a"}]} />
  {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="90 MILES FROM FLORIDA" bg="#120f08" fg="#ffd36a" size={128} frame="#ffd36a" /></group>:null}
@@ -156,7 +156,7 @@ const K6: Key[] = [{t:24.22,pos:[-2.0,5.2,14.8],look:[0,5.4,-6],fov:60},{t:27.83
 const S6 = ({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K6} impacts={[[24.5,0.07],[26.8,0.07]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} wall="#141021" />
  <Embassy p={[0,0.4,-7.4]} s={0.95} label="MAR-A-LAGO WARNING" />
- <Person p={[-4.6,0,-3.6]} h={4.9} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[1,0.3],lookX:0.4}} />
+ <Person p={[-3.9,0,-3.6]} h={4.9} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[1,0.3],lookX:0.4}} />
  <Glow p={[0,4.4,-7]} r={5.2} color="#ffd36a" o={0.24} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#120f08" frame="#ffd36a" lines={[{t:"TRUMP: WE'RE NOT FINISHED",s:82,c:"#f5f7fa"},{t:"IF NO RIGHT ANSWERS",s:88,c:"#ffd36a"}]} />
 </>);
@@ -164,8 +164,8 @@ const K7: Key[] = [{t:27.83,pos:[0,5.2,14.8],look:[0,5.4,-6],fov:60},{t:31.33,po
 const S7 = ({t,f}:Ctx)=>{ const brandK=seg(t,30.5,30.9,Easing.out(Easing.back(1.6))); return (<>
  <Cam t={t} keys={K7} impacts={[[28.1,0.06],[29.7,0.07]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} wall="#0d1424" />
  <Embassy p={[0,0.4,-8.2]} s={0.88} label="HAVANA" />
- <Person p={[-4.4,0,-3.6]} h={4.9} look={mourner2} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[1,0.3],lookX:0.4}} />
- <Person p={[4.6,0,-3.6]} h={4.8} look={mourner} f={f} pose={{mood:"worry",arms:"head",lookX:-0.4,nerv:0.35}} />
+ <Person p={[-3.9,0,-3.6]} h={4.9} look={mourner2} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[1,0.3],lookX:0.4}} />
+ <Person p={[3.9,0,-3.6]} h={4.8} look={mourner} f={f} pose={{mood:"worry",arms:"head",lookX:-0.4,nerv:0.35}} />
  <Glow p={[0,3.8,-6]} r={5.2} color="#ffb84a" o={0.26} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#160d10" frame="#c0392b" lines={[{t:"CASTRO'S DAUGHTER ALINA:",s:80,c:"#f5f7fa"},{t:"REALIZE YOU HAVE LOST",s:92,c:"#ffd36a"}]} />
  {brandK>0.02?<group position={[0,8.6,-6.4]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
