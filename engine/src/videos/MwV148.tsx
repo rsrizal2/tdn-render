@@ -146,7 +146,7 @@ const Yield: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.8
     ))}
     <Box p={[0, 7.55, 0.5]} s={[11.2, 0.22, 0.3]} color="#ffd36a" line={1} />
     <Sign p={[-3.4, 8.35, 0.7]} s={[4.2, 0.9]} text="5% LINE" bg="#241a03" fg="#ffd36a" size={80} frame="#c9a227" />
-    <Sign p={[3.2, 9.55, 0.7]} s={[5.2, 1.05]} text="5.04% · DEC 28" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" />
+    <Sign p={[2.5, 9.55, 0.7]} s={[4.6, 1.05]} text="5.04% · DEC 28" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" />
     <Sign p={[0, 1.6, 1.6]} s={[9.6, 1.05]} text="FIRST YEAR-END >5% SINCE 2001?" bg="#101828" fg="#f5f7fa" size={62} frame="#38b6d9" />
     <group position={[4.4, 8.9 + Math.sin(t * 2.4) * 0.14, 1.2]} rotation={[0, 0, -0.3]}>
       <Box p={[0, 0, 0]} s={[0.55, 1.9, 0.4]} color="#ffd36a" line={2} />
@@ -192,7 +192,7 @@ const K3: Key[] = [{ t: 12.69, pos: [-1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 
 const S3 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K3} impacts={[[12.8, 0.1], [17.48, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#0d1430" />
   <Yield t={t} p={[0.4, 0, -6.8]} s={1.0} />
-  <Bull p={[-4.7, 0, -3.8]} t={t} pose="point" s={0.78} />
+  <Bull p={[-4.35, 0, -3.8]} t={t} pose="point" s={0.78} />
   <Glow p={[0, 5, -6.8]} r={5} color="#38b6d9" o={0.24} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0d1430" frame="#38b6d9" lines={[{ t: "5% FIRST SINCE 2001?", s: 116, c: "#8ae8ff" }, { t: "10-YEAR CLOSED 5.04% DEC 28", s: 68, c: "#ffd36a" }]} />
 </>);
