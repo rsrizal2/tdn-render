@@ -140,7 +140,7 @@ const Cliff: React.FC<{ t: number; gold?: boolean; p?: V3; s?: number }> = ({ t,
       <Cyl p={[5.9, 0, 0]} rt={0.02} rb={0.9} h={1.5} color="#e5233a" line={2} rot={[0, 0, -Math.PI / 2]} />
     </group>
     <Sign p={[-4.4, 9.15, 1.4]} s={[4.2, 0.95]} text={gold ? "₹1.83 LAKH" : "₹4.04 LAKH"} bg={col} fg={dark} size={72} frame={dark} />
-    <Sign p={[4.4, 1.55, 1.6]} s={[4.6, 1.05]} text={gold ? "₹1.25 LAKH" : "₹1.50 LAKH"} bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" />
+    <Sign p={[2.4, 1.55, 1.6]} s={[4.6, 1.05]} text={gold ? "₹1.25 LAKH" : "₹1.50 LAKH"} bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" />
     <Sign p={[-1.6, 1.55, 1.6]} s={[4.2, 0.9]} text={gold ? "PER 10 GRAMS" : "PER KILO"} bg="#101828" fg="#f5f7fa" size={62} frame="#c9a227" />
   </group>
   );
