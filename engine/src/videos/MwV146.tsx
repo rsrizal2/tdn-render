@@ -104,7 +104,7 @@ const Coin: React.FC<{ t: number; p?: V3; s?: number; zero?: boolean }> = ({ t, 
       <Cyl p={[0, 0, 0.38]} rt={2.65} rb={2.65} h={0.18} color="#ffb84d" line={1} rot={[Math.PI / 2, 0, 0]} />
       <CanvasPlane p={[0, 0, 0.55]} s={[3.4, 3.4]} px={[320, 320]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#7a3c00"; c.font = "900 250px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("B", W / 2, H / 2 + 12); c.fillRect(W / 2 - 52, 18, 26, 60); c.fillRect(W / 2 + 26, 18, 26, 60); c.fillRect(W / 2 - 52, H - 78, 26, 60); c.fillRect(W / 2 + 26, H - 78, 26, 60); }} />
     </group>
-    {zero ? <group position={[2.9, 2.0, 1.6]} rotation={[0, 0, -0.18]}>
+    {zero ? <group position={[2.2, 1.7, 2.7]} rotation={[0, 0, -0.18]}>
       <Box p={[0, 0, 0]} s={[4.6, 1.7, 0.3]} color="#2a0f14" line={3} />
       <Sign p={[0, 0, 0.2]} s={[4.3, 1.4]} text="0 BOUGHT" bg="#2a0f14" fg="#ff9a8a" size={92} frame="#e5233a" />
     </group> : null}
@@ -191,8 +191,8 @@ const S1 = ({ t }: Ctx) => (<>
 const K2: Key[] = [{ t: 3.19, pos: [1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 60 }, { t: 16.07, pos: [0, 4.2, 14.2], look: [0, 4.8, -6], fov: 56 }];
 const S2 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[3.3, 0.09], [8.12, 0.1], [13.21, 0.08]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#0a1a14" />
-  <Split t={t} p={[0.7, 0, -6.8]} s={1.0} />
-  <Bull p={[4.5, 0, -3.8]} t={t} pose="point" s={0.82} />
+  <Split t={t} p={[-0.2, 0, -6.8]} s={1.0} />
+  <Bull p={[4.9, 0, -3.8]} t={t} pose="point" s={0.72} />
   <Glow p={[0, 5, -6.8]} r={5} color="#2fd46a" o={0.24} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0a1a14" frame="#2fd46a" lines={[{ t: "WHERE DID IT GO?", s: 116, c: "#8affc1" }, { t: "STRC BUYBACK + CASH", s: 80, c: "#f5f7fa" }]} />
 </>);
@@ -206,8 +206,8 @@ const S3 = ({ t }: Ctx) => (<>
 const K4: Key[] = [{ t: 19.2, pos: [1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 60 }, { t: 28.77, pos: [0, 4.2, 14], look: [0, 4.8, -6], fov: 56 }];
 const S4 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K4} impacts={[[19.3, 0.1], [22.24, 0.08], [25.44, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#0d1430" />
-  <Stack t={t} p={[0.7, 0, -6.8]} s={1.0} />
-  <Bull p={[4.5, 0, -3.8]} t={t} pose="point" s={0.82} />
+  <Stack t={t} p={[-0.2, 0, -6.8]} s={1.0} />
+  <Bull p={[4.9, 0, -3.8]} t={t} pose="point" s={0.72} />
   <Glow p={[0, 5, -6.8]} r={5} color="#f7931a" o={0.24} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0d1430" frame="#f7931a" lines={[{ t: "855,000 BTC HELD", s: 116, c: "#ffd36a" }, { t: "AVG $75,340 · BTC ~$47,800", s: 72, c: "#ff9a8a" }]} />
 </>);
