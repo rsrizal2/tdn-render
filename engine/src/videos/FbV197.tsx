@@ -125,7 +125,7 @@ const S2 = ({ t, f }: Ctx) => {
   const bK = seg(t, 7.6, 8.05, Easing.out(Easing.back(1.6)));
   return (<>
     <Cam t={t} keys={K2} impacts={[[4.0,0.06],[6.2,0.07],[8.0,0.06]]} /><Lights warm="#ffe9c4" /><Sea t={t} />
-    <Tanker p={[0,0.2,-6.6]} s={0.95} label="OUTBOUND" hit t={t} />
+    <Tanker p={[0,0.2,-6.6]} s={0.95} label="EXITING" hit t={t} />
     <Person p={[-3.5,0,-2.6]} h={4.9} look={sailor} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.45], lookX:0.4, nerv:0.3 }} />
     <Person p={[3.5,0,-2.6]} h={4.9} look={officer} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.7, armR:[-1,0.3], lookX:-0.4 }} />
     <Glow p={[3.9,5.1,-4.9]} r={2.2} color="#ff7a2a" o={0.3} />
@@ -137,7 +137,7 @@ const S2 = ({ t, f }: Ctx) => {
 const K3: Key[] = [{ t: 9.43, pos: [2.2,5.2,14.8], look: [0,5.0,-6], fov: 60 }, { t: 11.63, pos: [-0.8,4.8,12.4], look: [0,5.0,-6], fov: 56 }];
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K3} impacts={[[9.7,0.07],[10.8,0.06]]} /><Lights warm="#ffe9c4" /><Sea t={t} />
-  <Tanker p={[-1.6+seg(t,9.43,11.63,Easing.out(Easing.cubic))*2.6,0.2,-6.6]} s={0.95} label="KEPT SAILING" t={t} />
+  <Tanker p={[-1.6+seg(t,9.43,11.63,Easing.out(Easing.cubic))*2.6,0.2,-6.6]} s={0.95} label="SAILING" t={t} />
   <Person p={[-3.5,0,-2.6]} h={4.9} look={sailor} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.3 }} />
   <Person p={[3.5,0,-2.6]} h={4.9} look={officer} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[-1,0.4], lookX:-0.4 }} />
   <Board p={[0,12.9,-10.6]} w={13.8} bg="#160b06" frame="#ffd36a" lines={[{t:"1 CREW INJURED",s:104,c:"#f5f7fa"},{t:"BUT THE SHIP KEPT SAILING",s:72,c:"#ffd36a"}]} />
@@ -148,7 +148,7 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 15.6, 16.05, Easing.out(Easing.back(1.6)));
   return (<>
     <Cam t={t} keys={K4} impacts={[[11.9,0.07],[14.2,0.06],[16.0,0.07]]} /><Lights warm="#ffe9c4" /><Sea t={t} />
-    <Tanker p={[0,0.2,-6.6]} s={0.95} hull="#123a5a" label="SECOND TANKER" hit t={t} />
+    <Tanker p={[0,0.2,-6.6]} s={0.95} hull="#123a5a" label="TANKER 2" hit t={t} />
     <Person p={[-3.5,0,-2.6]} h={4.9} look={officer} f={f} pose={{ mood:"worry", arms:"point", armK:0.85, armR:[1,0.45], lookX:0.4, nerv:0.3 }} />
     <Person p={[3.5,0,-2.6]} h={4.9} look={sailor} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.7, armR:[-1,0.3], lookX:-0.4 }} />
     <Glow p={[0,4.6,-5.6]} r={5.2} color="#3ec6e0" o={0.22} />
@@ -160,11 +160,11 @@ const S4 = ({ t, f }: Ctx) => {
 const K5: Key[] = [{ t: 18.3, pos: [2.0,5.2,14.8], look: [0,5.4,-6], fov: 60 }, { t: 24.09, pos: [-0.8,4.8,12.4], look: [0,5.4,-6], fov: 56 }];
 const S5 = ({ t, f }: Ctx) => {
   const bK = seg(t, 21.8, 22.25, Easing.out(Easing.back(1.6)));
-  const jx = -6 + seg(t, 18.6, 23.6, Easing.out(Easing.cubic)) * 10;
+  const jx = -4.5 + seg(t, 18.6, 23.6, Easing.out(Easing.cubic)) * 7.5;
   return (<>
     <Cam t={t} keys={K5} impacts={[[18.7,0.06],[21.0,0.07],[22.6,0.06]]} /><Lights warm="#ffe9c4" /><Sea t={t} />
     <DroneBoat p={[0,0.3,-5.8]} s={1.05} t={t} />
-    <Jet p={[jx,8.6,-7.6]} s={0.95} />
+    <Jet p={[jx,7.7,-7.6]} s={0.95} />
     <Glow p={[0,2.6,-5.2]} r={3.4} color="#ff7a2a" o={0.3} />
     <Person p={[-3.5,0,-2.6]} h={4.9} look={officer} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.55], lookX:0.4 }} />
     <Person p={[3.5,0,-2.6]} h={4.9} look={sailor} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.3 }} />
