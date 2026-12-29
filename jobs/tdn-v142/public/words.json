@@ -1,0 +1,972 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "Gemini",
+  "start": 0.22,
+  "end": 0.5
+ },
+ {
+  "word": "4",
+  "start": 0.5,
+  "end": 0.73
+ },
+ {
+  "word": "models",
+  "start": 0.73,
+  "end": 1.07
+ },
+ {
+  "word": "had",
+  "start": 1.07,
+  "end": 1.22
+ },
+ {
+  "word": "their",
+  "start": 1.22,
+  "end": 1.38
+ },
+ {
+  "word": "code",
+  "start": 1.38,
+  "end": 1.69
+ },
+ {
+  "word": "stolen",
+  "start": 1.69,
+  "end": 2.06
+ },
+ {
+  "word": "over",
+  "start": 2.06,
+  "end": 2.2
+ },
+ {
+  "word": "Christmas",
+  "start": 2.2,
+  "end": 2.74
+ },
+ {
+  "word": "and",
+  "start": 2.74,
+  "end": 3.09
+ },
+ {
+  "word": "Google",
+  "start": 3.09,
+  "end": 3.46
+ },
+ {
+  "word": "only",
+  "start": 3.46,
+  "end": 3.75
+ },
+ {
+  "word": "told",
+  "start": 3.75,
+  "end": 3.94
+ },
+ {
+  "word": "the",
+  "start": 3.94,
+  "end": 4.0
+ },
+ {
+  "word": "world",
+  "start": 4.0,
+  "end": 4.27
+ },
+ {
+  "word": "on",
+  "start": 4.27,
+  "end": 4.4
+ },
+ {
+  "word": "Tuesday",
+  "start": 4.4,
+  "end": 4.9
+ },
+ {
+  "word": "Alphabet",
+  "start": 5.06,
+  "end": 5.43
+ },
+ {
+  "word": "says",
+  "start": 5.43,
+  "end": 5.77
+ },
+ {
+  "word": "an",
+  "start": 5.77,
+  "end": 5.83
+ },
+ {
+  "word": "attacker",
+  "start": 5.83,
+  "end": 6.31
+ },
+ {
+  "word": "exploited",
+  "start": 6.31,
+  "end": 6.81
+ },
+ {
+  "word": "a",
+  "start": 6.81,
+  "end": 6.85
+ },
+ {
+  "word": "vulnerability",
+  "start": 6.85,
+  "end": 7.59
+ },
+ {
+  "word": "involving",
+  "start": 7.59,
+  "end": 7.98
+ },
+ {
+  "word": "an",
+  "start": 7.98,
+  "end": 8.13
+ },
+ {
+  "word": "employee",
+  "start": 8.13,
+  "end": 8.5
+ },
+ {
+  "word": "credential",
+  "start": 8.5,
+  "end": 9.02
+ },
+ {
+  "word": "on",
+  "start": 9.24,
+  "end": 9.46
+ },
+ {
+  "word": "December",
+  "start": 9.46,
+  "end": 9.76
+ },
+ {
+  "word": "twenty",
+  "start": 9.76,
+  "end": 9.97
+ },
+ {
+  "word": "fourth",
+  "start": 9.97,
+  "end": 10.32
+ },
+ {
+  "word": "and",
+  "start": 10.32,
+  "end": 10.43
+ },
+ {
+  "word": "twenty",
+  "start": 10.43,
+  "end": 10.63
+ },
+ {
+  "word": "fifth",
+  "start": 10.63,
+  "end": 11.13
+ },
+ {
+  "word": "The",
+  "start": 11.13,
+  "end": 11.23
+ },
+ {
+  "word": "target",
+  "start": 11.23,
+  "end": 11.52
+ },
+ {
+  "word": "was",
+  "start": 11.52,
+  "end": 11.83
+ },
+ {
+  "word": "not",
+  "start": 11.83,
+  "end": 12.03
+ },
+ {
+  "word": "your",
+  "start": 12.03,
+  "end": 12.12
+ },
+ {
+  "word": "phone",
+  "start": 12.12,
+  "end": 12.49
+ },
+ {
+  "word": "or",
+  "start": 12.49,
+  "end": 12.63
+ },
+ {
+  "word": "your",
+  "start": 12.63,
+  "end": 12.8
+ },
+ {
+  "word": "account",
+  "start": 12.8,
+  "end": 13.34
+ },
+ {
+  "word": "It",
+  "start": 13.34,
+  "end": 13.43
+ },
+ {
+  "word": "was",
+  "start": 13.43,
+  "end": 13.54
+ },
+ {
+  "word": "a",
+  "start": 13.54,
+  "end": 13.64
+ },
+ {
+  "word": "standalone",
+  "start": 13.64,
+  "end": 14.28
+ },
+ {
+  "word": "cloud",
+  "start": 14.28,
+  "end": 14.73
+ },
+ {
+  "word": "testing",
+  "start": 14.73,
+  "end": 15.08
+ },
+ {
+  "word": "environment",
+  "start": 15.08,
+  "end": 15.58
+ },
+ {
+  "word": "hosting",
+  "start": 15.58,
+  "end": 16.03
+ },
+ {
+  "word": "Gemini",
+  "start": 16.03,
+  "end": 16.36
+ },
+ {
+  "word": "models",
+  "start": 16.36,
+  "end": 16.97
+ },
+ {
+  "word": "From",
+  "start": 16.97,
+  "end": 17.12
+ },
+ {
+  "word": "inside",
+  "start": 17.12,
+  "end": 17.76
+ },
+ {
+  "word": "the",
+  "start": 17.76,
+  "end": 17.97
+ },
+ {
+  "word": "attacker",
+  "start": 17.97,
+  "end": 18.29
+ },
+ {
+  "word": "obtained",
+  "start": 18.29,
+  "end": 18.56
+ },
+ {
+  "word": "copies",
+  "start": 18.56,
+  "end": 18.91
+ },
+ {
+  "word": "of",
+  "start": 18.91,
+  "end": 19.0
+ },
+ {
+  "word": "code",
+  "start": 19.0,
+  "end": 19.34
+ },
+ {
+  "word": "from",
+  "start": 19.34,
+  "end": 19.64
+ },
+ {
+  "word": "versions",
+  "start": 19.64,
+  "end": 20.01
+ },
+ {
+  "word": "of",
+  "start": 20.01,
+  "end": 20.14
+ },
+ {
+  "word": "Gemini",
+  "start": 20.14,
+  "end": 20.46
+ },
+ {
+  "word": "4",
+  "start": 20.46,
+  "end": 20.67
+ },
+ {
+  "word": "Hydrogen",
+  "start": 20.67,
+  "end": 21.23
+ },
+ {
+  "word": "and",
+  "start": 21.46,
+  "end": 21.81
+ },
+ {
+  "word": "Gemini",
+  "start": 21.81,
+  "end": 22.09
+ },
+ {
+  "word": "4",
+  "start": 22.09,
+  "end": 22.29
+ },
+ {
+  "word": "Carbon",
+  "start": 22.29,
+  "end": 22.87
+ },
+ {
+  "word": "two",
+  "start": 22.87,
+  "end": 23.1
+ },
+ {
+  "word": "widely",
+  "start": 23.1,
+  "end": 23.69
+ },
+ {
+  "word": "available",
+  "start": 23.69,
+  "end": 24.03
+ },
+ {
+  "word": "models",
+  "start": 24.03,
+  "end": 24.45
+ },
+ {
+  "word": "Alphabet",
+  "start": 24.65,
+  "end": 25.09
+ },
+ {
+  "word": "disclosed",
+  "start": 25.09,
+  "end": 25.55
+ },
+ {
+  "word": "it",
+  "start": 25.55,
+  "end": 25.66
+ },
+ {
+  "word": "in",
+  "start": 25.66,
+  "end": 25.8
+ },
+ {
+  "word": "a",
+  "start": 25.8,
+  "end": 25.93
+ },
+ {
+  "word": "Form",
+  "start": 25.93,
+  "end": 26.22
+ },
+ {
+  "word": "eight",
+  "start": 26.31,
+  "end": 26.45
+ },
+ {
+  "word": "K",
+  "start": 26.45,
+  "end": 26.9
+ },
+ {
+  "word": "under",
+  "start": 26.9,
+  "end": 27.26
+ },
+ {
+  "word": "Item",
+  "start": 27.26,
+  "end": 27.47
+ },
+ {
+  "word": "one",
+  "start": 27.47,
+  "end": 27.72
+ },
+ {
+  "word": "point",
+  "start": 27.72,
+  "end": 27.95
+ },
+ {
+  "word": "zero",
+  "start": 27.95,
+  "end": 28.21
+ },
+ {
+  "word": "five",
+  "start": 28.21,
+  "end": 28.73
+ },
+ {
+  "word": "for",
+  "start": 28.73,
+  "end": 28.95
+ },
+ {
+  "word": "material",
+  "start": 28.95,
+  "end": 29.54
+ },
+ {
+  "word": "cybersecurity",
+  "start": 29.54,
+  "end": 30.29
+ },
+ {
+  "word": "incidents",
+  "start": 30.29,
+  "end": 30.73
+ },
+ {
+  "word": "That",
+  "start": 30.91,
+  "end": 31.04
+ },
+ {
+  "word": "word",
+  "start": 31.04,
+  "end": 31.33
+ },
+ {
+  "word": "material",
+  "start": 31.33,
+  "end": 32.01
+ },
+ {
+  "word": "means",
+  "start": 32.2,
+  "end": 32.54
+ },
+ {
+  "word": "investors",
+  "start": 32.54,
+  "end": 32.98
+ },
+ {
+  "word": "were",
+  "start": 32.98,
+  "end": 33.07
+ },
+ {
+  "word": "told",
+  "start": 33.07,
+  "end": 33.3
+ },
+ {
+  "word": "this",
+  "start": 33.3,
+  "end": 33.45
+ },
+ {
+  "word": "mattered",
+  "start": 33.45,
+  "end": 34.07
+ },
+ {
+  "word": "Google",
+  "start": 34.07,
+  "end": 34.31
+ },
+ {
+  "word": "says",
+  "start": 34.31,
+  "end": 34.55
+ },
+ {
+  "word": "its",
+  "start": 34.55,
+  "end": 34.8
+ },
+ {
+  "word": "security",
+  "start": 34.8,
+  "end": 35.16
+ },
+ {
+  "word": "teams",
+  "start": 35.16,
+  "end": 35.45
+ },
+ {
+  "word": "blocked",
+  "start": 35.45,
+  "end": 35.86
+ },
+ {
+  "word": "the",
+  "start": 35.86,
+  "end": 35.97
+ },
+ {
+  "word": "attacker",
+  "start": 35.97,
+  "end": 36.32
+ },
+ {
+  "word": "access",
+  "start": 36.32,
+  "end": 36.7
+ },
+ {
+  "word": "to",
+  "start": 36.7,
+  "end": 36.78
+ },
+ {
+  "word": "the",
+  "start": 36.78,
+  "end": 36.85
+ },
+ {
+  "word": "testing",
+  "start": 36.85,
+  "end": 37.16
+ },
+ {
+  "word": "environment",
+  "start": 37.16,
+  "end": 37.71
+ },
+ {
+  "word": "There",
+  "start": 37.71,
+  "end": 37.85
+ },
+ {
+  "word": "are",
+  "start": 37.85,
+  "end": 37.94
+ },
+ {
+  "word": "no",
+  "start": 37.94,
+  "end": 38.29
+ },
+ {
+  "word": "signs",
+  "start": 38.29,
+  "end": 38.61
+ },
+ {
+  "word": "of",
+  "start": 38.61,
+  "end": 38.73
+ },
+ {
+  "word": "model",
+  "start": 38.73,
+  "end": 39.03
+ },
+ {
+  "word": "tampering",
+  "start": 39.03,
+  "end": 39.74
+ },
+ {
+  "word": "insider",
+  "start": 39.74,
+  "end": 40.19
+ },
+ {
+  "word": "involvement",
+  "start": 40.19,
+  "end": 40.72
+ },
+ {
+  "word": "or",
+  "start": 40.72,
+  "end": 40.9
+ },
+ {
+  "word": "unauthorized",
+  "start": 41.16,
+  "end": 41.68
+ },
+ {
+  "word": "access",
+  "start": 41.68,
+  "end": 42.08
+ },
+ {
+  "word": "to",
+  "start": 42.08,
+  "end": 42.31
+ },
+ {
+  "word": "customer",
+  "start": 42.31,
+  "end": 42.83
+ },
+ {
+  "word": "user",
+  "start": 42.83,
+  "end": 43.3
+ },
+ {
+  "word": "or",
+  "start": 43.3,
+  "end": 43.43
+ },
+ {
+  "word": "training",
+  "start": 43.43,
+  "end": 43.8
+ },
+ {
+  "word": "data",
+  "start": 43.8,
+  "end": 44.08
+ },
+ {
+  "word": "And",
+  "start": 44.23,
+  "end": 44.5
+ },
+ {
+  "word": "Google",
+  "start": 44.5,
+  "end": 44.8
+ },
+ {
+  "word": "has",
+  "start": 44.8,
+  "end": 44.91
+ },
+ {
+  "word": "seen",
+  "start": 44.91,
+  "end": 45.13
+ },
+ {
+  "word": "no",
+  "start": 45.13,
+  "end": 45.53
+ },
+ {
+  "word": "indication",
+  "start": 45.53,
+  "end": 46.14
+ },
+ {
+  "word": "the",
+  "start": 46.14,
+  "end": 46.26
+ },
+ {
+  "word": "attacker",
+  "start": 46.26,
+  "end": 46.59
+ },
+ {
+  "word": "reached",
+  "start": 46.59,
+  "end": 46.97
+ },
+ {
+  "word": "other",
+  "start": 46.97,
+  "end": 47.17
+ },
+ {
+  "word": "models",
+  "start": 47.17,
+  "end": 47.67
+ },
+ {
+  "word": "including",
+  "start": 47.67,
+  "end": 48.09
+ },
+ {
+  "word": "unreleased",
+  "start": 48.21,
+  "end": 48.72
+ },
+ {
+  "word": "next",
+  "start": 48.72,
+  "end": 49.05
+ },
+ {
+  "word": "generation",
+  "start": 49.05,
+  "end": 49.48
+ },
+ {
+  "word": "offerings",
+  "start": 49.48,
+  "end": 49.94
+ },
+ {
+  "word": "Products",
+  "start": 50.1,
+  "end": 50.48
+ },
+ {
+  "word": "and",
+  "start": 50.48,
+  "end": 50.68
+ },
+ {
+  "word": "operations",
+  "start": 50.68,
+  "end": 51.17
+ },
+ {
+  "word": "continue",
+  "start": 51.17,
+  "end": 51.5
+ },
+ {
+  "word": "normally",
+  "start": 51.5,
+  "end": 52.02
+ },
+ {
+  "word": "and",
+  "start": 52.02,
+  "end": 52.42
+ },
+ {
+  "word": "law",
+  "start": 52.42,
+  "end": 52.57
+ },
+ {
+  "word": "enforcement",
+  "start": 52.57,
+  "end": 53.06
+ },
+ {
+  "word": "is",
+  "start": 53.06,
+  "end": 53.31
+ },
+ {
+  "word": "helping",
+  "start": 53.31,
+  "end": 53.57
+ },
+ {
+  "word": "identify",
+  "start": 53.57,
+  "end": 53.98
+ },
+ {
+  "word": "the",
+  "start": 53.98,
+  "end": 54.08
+ },
+ {
+  "word": "attacker",
+  "start": 54.08,
+  "end": 54.52
+ },
+ {
+  "word": "So",
+  "start": 54.65,
+  "end": 54.9
+ },
+ {
+  "word": "the",
+  "start": 54.9,
+  "end": 55.17
+ },
+ {
+  "word": "Christmas",
+  "start": 55.17,
+  "end": 55.5
+ },
+ {
+  "word": "break",
+  "start": 55.5,
+  "end": 55.74
+ },
+ {
+  "word": "in",
+  "start": 55.74,
+  "end": 55.91
+ },
+ {
+  "word": "did",
+  "start": 55.91,
+  "end": 56.12
+ },
+ {
+  "word": "not",
+  "start": 56.12,
+  "end": 56.52
+ },
+ {
+  "word": "touch",
+  "start": 56.52,
+  "end": 56.74
+ },
+ {
+  "word": "your",
+  "start": 56.74,
+  "end": 56.84
+ },
+ {
+  "word": "data",
+  "start": 56.84,
+  "end": 57.18
+ },
+ {
+  "word": "says",
+  "start": 57.18,
+  "end": 57.42
+ },
+ {
+  "word": "Google",
+  "start": 57.42,
+  "end": 57.82
+ },
+ {
+  "word": "But",
+  "start": 57.82,
+  "end": 58.1
+ },
+ {
+  "word": "copies",
+  "start": 58.1,
+  "end": 58.46
+ },
+ {
+  "word": "of",
+  "start": 58.46,
+  "end": 58.6
+ },
+ {
+  "word": "Gemini",
+  "start": 58.6,
+  "end": 58.94
+ },
+ {
+  "word": "4",
+  "start": 58.94,
+  "end": 59.19
+ },
+ {
+  "word": "code",
+  "start": 59.19,
+  "end": 59.52
+ },
+ {
+  "word": "are",
+  "start": 59.52,
+  "end": 59.79
+ },
+ {
+  "word": "out",
+  "start": 59.79,
+  "end": 60.18
+ },
+ {
+  "word": "Contained",
+  "start": 60.18,
+  "end": 60.55
+ },
+ {
+  "word": "theft",
+  "start": 60.55,
+  "end": 61.12
+ },
+ {
+  "word": "or",
+  "start": 61.12,
+  "end": 61.53
+ },
+ {
+  "word": "the",
+  "start": 61.53,
+  "end": 61.61
+ },
+ {
+  "word": "start",
+  "start": 61.61,
+  "end": 61.85
+ },
+ {
+  "word": "of",
+  "start": 61.85,
+  "end": 61.92
+ },
+ {
+  "word": "a",
+  "start": 61.92,
+  "end": 61.99
+ },
+ {
+  "word": "bigger",
+  "start": 61.99,
+  "end": 62.42
+ },
+ {
+  "word": "AI",
+  "start": 62.42,
+  "end": 62.73
+ },
+ {
+  "word": "leak",
+  "start": 62.73,
+  "end": 63.18
+ }
+]
