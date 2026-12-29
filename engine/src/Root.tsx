@@ -1,7 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import "@fontsource/inter/900.css";
-import { FbV195 } from "./videos/FbV195";
+import { TdnV144 } from "./videos/TdnV144";
 export const Root: React.FC = () => <>
-  <Composition id="FbV195" component={FbV195} width={720} height={1280} fps={30} durationInFrames={784} />
+  <Composition id="TdnV144" component={TdnV144} width={720} height={1280} fps={30} durationInFrames={1941} />
 </>;
