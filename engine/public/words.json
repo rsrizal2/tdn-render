@@ -1,452 +1,472 @@
 [
  {
-  "word": "Max",
+  "word": "Cuba",
   "start": 0.0,
-  "end": 0.33
+  "end": 0.31
  },
  {
-  "word": "Verstappen",
-  "start": 0.33,
-  "end": 0.84
+  "word": "cut",
+  "start": 0.31,
+  "end": 0.52
  },
  {
-  "word": "nearly",
-  "start": 0.84,
-  "end": 1.21
- },
- {
-  "word": "quit",
-  "start": 1.21,
-  "end": 1.47
- },
- {
-  "word": "Formula",
-  "start": 1.47,
-  "end": 1.81
- },
- {
-  "word": "One",
-  "start": 1.81,
-  "end": 2.15
- },
- {
-  "word": "The",
-  "start": 2.15,
-  "end": 2.33
- },
- {
-  "word": "four-time",
-  "start": 2.33,
-  "end": 2.77
- },
- {
-  "word": "champion",
-  "start": 2.77,
-  "end": 3.18
- },
- {
-  "word": "told",
-  "start": 3.18,
-  "end": 3.43
- },
- {
-  "word": "Autosport",
-  "start": 3.43,
-  "end": 4.02
- },
- {
-  "word": "he",
-  "start": 4.02,
-  "end": 4.16
- },
- {
-  "word": "seriously",
-  "start": 4.32,
-  "end": 4.97
- },
- {
-  "word": "thought",
-  "start": 4.97,
-  "end": 5.17
- },
- {
-  "word": "about",
-  "start": 5.17,
-  "end": 5.37
- },
- {
-  "word": "retiring",
-  "start": 5.37,
-  "end": 5.87
- },
- {
-  "word": "quite",
-  "start": 6.1,
-  "end": 6.35
- },
- {
-  "word": "often",
-  "start": 6.35,
-  "end": 6.81
- },
- {
-  "word": "early",
-  "start": 6.81,
-  "end": 7.08
- },
- {
-  "word": "in",
-  "start": 7.08,
-  "end": 7.28
- },
- {
-  "word": "twenty",
-  "start": 7.28,
-  "end": 7.52
- },
- {
-  "word": "twenty-six",
-  "start": 7.52,
-  "end": 8.12
- },
- {
-  "word": "and",
-  "start": 8.12,
-  "end": 8.37
- },
- {
-  "word": "told",
-  "start": 8.37,
-  "end": 8.55
- },
- {
-  "word": "Kelly",
-  "start": 8.55,
-  "end": 8.99
- },
- {
-  "word": "his",
-  "start": 8.99,
-  "end": 9.16
- },
- {
-  "word": "father",
-  "start": 9.16,
-  "end": 9.4
- },
- {
-  "word": "Jos",
-  "start": 9.4,
-  "end": 9.87
- },
- {
-  "word": "and",
-  "start": 9.87,
-  "end": 10.15
- },
- {
-  "word": "manager",
-  "start": 10.15,
-  "end": 10.47
- },
- {
-  "word": "Raymond",
-  "start": 10.47,
-  "end": 10.84
- },
- {
-  "word": "this",
-  "start": 10.84,
-  "end": 11.12
- },
- {
-  "word": "might",
-  "start": 11.12,
-  "end": 11.49
- },
- {
-  "word": "be",
-  "start": 11.49,
-  "end": 11.71
- },
- {
-  "word": "his",
-  "start": 11.71,
-  "end": 11.87
- },
- {
-  "word": "final",
-  "start": 11.87,
-  "end": 12.18
- },
- {
-  "word": "year",
-  "start": 12.18,
-  "end": 12.47
- },
- {
-  "word": "He",
-  "start": 12.65,
-  "end": 12.77
- },
- {
-  "word": "even",
-  "start": 12.77,
-  "end": 12.96
- },
- {
-  "word": "asked",
-  "start": 12.96,
-  "end": 13.35
- },
- {
-  "word": "Red",
-  "start": 13.35,
-  "end": 13.59
- },
- {
-  "word": "Bull",
-  "start": 13.59,
-  "end": 13.79
- },
- {
-  "word": "to",
-  "start": 13.79,
-  "end": 14.02
- },
- {
-  "word": "hold",
-  "start": 14.02,
-  "end": 14.23
- },
- {
-  "word": "contract",
-  "start": 14.23,
-  "end": 14.73
- },
- {
-  "word": "talks",
-  "start": 14.73,
-  "end": 15.05
- },
- {
-  "word": "Why",
-  "start": 15.25,
-  "end": 15.5
- },
- {
-  "word": "The",
-  "start": 15.65,
-  "end": 15.73
- },
- {
-  "word": "new",
-  "start": 15.73,
-  "end": 15.92
- },
- {
-  "word": "engine",
-  "start": 15.92,
-  "end": 16.18
- },
- {
-  "word": "formula",
-  "start": 16.18,
-  "end": 16.57
- },
- {
-  "word": "split",
-  "start": 16.73,
-  "end": 17.13
- },
- {
-  "word": "almost",
-  "start": 17.13,
-  "end": 17.54
- },
- {
-  "word": "fifty-fifty",
-  "start": 17.54,
-  "end": 18.19
- },
- {
-  "word": "between",
-  "start": 18.19,
-  "end": 18.6
- },
- {
-  "word": "combustion",
-  "start": 18.6,
-  "end": 19.26
- },
- {
-  "word": "and",
-  "start": 19.26,
-  "end": 19.37
- },
- {
-  "word": "electric",
-  "start": 19.37,
-  "end": 19.73
- },
- {
-  "word": "power",
-  "start": 19.73,
-  "end": 20.08
- },
- {
-  "word": "which",
-  "start": 20.08,
-  "end": 20.34
- },
- {
-  "word": "he",
-  "start": 20.34,
-  "end": 20.41
- },
- {
-  "word": "called",
-  "start": 20.41,
-  "end": 20.65
- },
- {
-  "word": "unbearable",
-  "start": 20.82,
-  "end": 21.59
- },
- {
-  "word": "But",
-  "start": 21.59,
-  "end": 21.88
- },
- {
-  "word": "he",
-  "start": 21.88,
-  "end": 22.0
- },
- {
-  "word": "did",
-  "start": 22.0,
-  "end": 22.14
- },
- {
-  "word": "not",
-  "start": 22.14,
-  "end": 22.45
- },
- {
-  "word": "retire",
-  "start": 22.45,
-  "end": 22.97
- },
- {
-  "word": "He",
-  "start": 22.97,
-  "end": 23.22
- },
- {
-  "word": "extended",
-  "start": 23.22,
-  "end": 23.67
+  "word": "ties",
+  "start": 0.52,
+  "end": 0.78
  },
  {
   "word": "with",
-  "start": 23.67,
-  "end": 23.8
+  "start": 0.78,
+  "end": 0.87
  },
  {
-  "word": "Red",
-  "start": 23.8,
-  "end": 23.98
+  "word": "America",
+  "start": 0.87,
+  "end": 1.22
  },
  {
-  "word": "Bull",
-  "start": 23.98,
-  "end": 24.16
+  "word": "after",
+  "start": 1.22,
+  "end": 1.49
  },
  {
-  "word": "through",
-  "start": 24.16,
-  "end": 24.32
+  "word": "eleven",
+  "start": 1.49,
+  "end": 2.0
  },
  {
-  "word": "twenty",
-  "start": 24.32,
-  "end": 24.62
+  "word": "years",
+  "start": 2.0,
+  "end": 2.38
  },
  {
-  "word": "thirty",
-  "start": 24.62,
-  "end": 25.03
+  "word": "and",
+  "start": 2.38,
+  "end": 2.58
  },
  {
-  "word": "then",
-  "start": 25.03,
-  "end": 25.38
+  "word": "ordered",
+  "start": 2.58,
+  "end": 2.87
+ },
+ {
+  "word": "US",
+  "start": 2.87,
+  "end": 3.18
+ },
+ {
+  "word": "diplomats",
+  "start": 3.18,
+  "end": 3.63
+ },
+ {
+  "word": "out",
+  "start": 3.63,
+  "end": 4.01
+ },
+ {
+  "word": "Havana",
+  "start": 4.01,
+  "end": 4.34
+ },
+ {
+  "word": "severed",
+  "start": 4.34,
+  "end": 4.7
+ },
+ {
+  "word": "relations",
+  "start": 4.7,
+  "end": 5.17
+ },
+ {
+  "word": "and",
+  "start": 5.17,
+  "end": 5.32
+ },
+ {
+  "word": "suspended",
+  "start": 5.32,
+  "end": 5.8
+ },
+ {
+  "word": "deportation",
+  "start": 5.8,
+  "end": 6.37
+ },
+ {
+  "word": "flights",
+  "start": 6.37,
+  "end": 6.66
+ },
+ {
+  "word": "after",
+  "start": 6.81,
+  "end": 7.0
+ },
+ {
+  "word": "Monday's",
+  "start": 7.0,
+  "end": 7.37
+ },
+ {
+  "word": "US",
+  "start": 7.37,
+  "end": 7.65
+ },
+ {
+  "word": "strikes",
+  "start": 7.65,
+  "end": 8.02
+ },
+ {
+  "word": "but",
+  "start": 8.02,
+  "end": 8.31
+ },
+ {
+  "word": "announced",
+  "start": 8.31,
+  "end": 8.61
+ },
+ {
+  "word": "no",
+  "start": 8.61,
+  "end": 8.91
+ },
+ {
+  "word": "departure",
+  "start": 8.91,
+  "end": 9.35
+ },
+ {
+  "word": "deadline",
+  "start": 9.35,
+  "end": 9.76
+ },
+ {
+  "word": "Fox",
+  "start": 9.89,
+  "end": 10.13
+ },
+ {
+  "word": "reported",
+  "start": 10.13,
+  "end": 10.47
+ },
+ {
+  "word": "diplomats",
+  "start": 10.47,
+  "end": 10.88
+ },
+ {
+  "word": "may",
+  "start": 10.88,
+  "end": 11.02
+ },
+ {
+  "word": "get",
+  "start": 11.02,
+  "end": 11.25
+ },
+ {
+  "word": "seventy-two",
+  "start": 11.25,
+  "end": 11.87
+ },
+ {
+  "word": "to",
+  "start": 11.87,
+  "end": 12.01
+ },
+ {
+  "word": "ninety-six",
+  "start": 12.01,
+  "end": 12.56
+ },
+ {
+  "word": "hours",
+  "start": 12.56,
+  "end": 12.9
+ },
+ {
+  "word": "At",
+  "start": 13.05,
+  "end": 13.17
+ },
+ {
+  "word": "the",
+  "start": 13.17,
+  "end": 13.24
+ },
+ {
+  "word": "UN",
+  "start": 13.24,
+  "end": 13.5
+ },
+ {
+  "word": "emergency",
+  "start": 13.5,
+  "end": 13.91
+ },
+ {
+  "word": "session",
+  "start": 13.91,
+  "end": 14.26
+ },
+ {
+  "word": "Guterres",
+  "start": 14.39,
+  "end": 14.88
+ },
+ {
+  "word": "condemned",
+  "start": 14.88,
+  "end": 15.39
+ },
+ {
+  "word": "the",
+  "start": 15.39,
+  "end": 15.48
+ },
+ {
+  "word": "strikes",
+  "start": 15.48,
+  "end": 15.82
+ },
+ {
+  "word": "as",
+  "start": 15.82,
+  "end": 15.91
+ },
+ {
+  "word": "a",
+  "start": 15.91,
+  "end": 15.94
+ },
+ {
+  "word": "violation",
+  "start": 15.94,
+  "end": 16.55
+ },
+ {
+  "word": "of",
+  "start": 16.55,
+  "end": 16.63
+ },
+ {
+  "word": "international",
+  "start": 16.63,
+  "end": 17.18
+ },
+ {
+  "word": "law",
+  "start": 17.18,
+  "end": 17.64
+ },
+ {
+  "word": "Russia",
+  "start": 17.64,
+  "end": 18.01
+ },
+ {
+  "word": "and",
+  "start": 18.01,
+  "end": 18.19
+ },
+ {
+  "word": "China",
+  "start": 18.19,
+  "end": 18.54
+ },
+ {
+  "word": "backed",
+  "start": 18.54,
+  "end": 18.9
+ },
+ {
+  "word": "Cuba",
+  "start": 18.9,
+  "end": 19.26
+ },
+ {
+  "word": "Britain",
+  "start": 19.42,
+  "end": 19.74
+ },
+ {
+  "word": "said",
+  "start": 19.74,
+  "end": 19.94
+ },
+ {
+  "word": "it",
+  "start": 19.94,
+  "end": 20.05
+ },
+ {
+  "word": "cannot",
+  "start": 20.05,
+  "end": 20.44
+ },
+ {
+  "word": "support",
+  "start": 20.44,
+  "end": 20.75
+ },
+ {
+  "word": "them",
+  "start": 20.75,
+  "end": 20.92
+ },
+ {
+  "word": "and",
+  "start": 20.92,
+  "end": 21.26
+ },
+ {
+  "word": "Washington",
+  "start": 21.26,
+  "end": 21.77
+ },
+ {
+  "word": "defended",
+  "start": 21.77,
+  "end": 22.2
+ },
+ {
+  "word": "a",
+  "start": 22.2,
+  "end": 22.26
+ },
+ {
+  "word": "drone",
+  "start": 22.26,
+  "end": 22.66
+ },
+ {
+  "word": "threat",
+  "start": 22.66,
+  "end": 22.92
+ },
+ {
+  "word": "ninety",
+  "start": 22.92,
+  "end": 23.36
+ },
+ {
+  "word": "miles",
+  "start": 23.36,
+  "end": 23.7
+ },
+ {
+  "word": "from",
+  "start": 23.7,
+  "end": 23.83
+ },
+ {
+  "word": "Florida",
+  "start": 23.83,
+  "end": 24.22
+ },
+ {
+  "word": "Trump",
+  "start": 24.36,
+  "end": 24.58
+ },
+ {
+  "word": "warns",
+  "start": 24.58,
+  "end": 25.01
+ },
+ {
+  "word": "if",
+  "start": 25.01,
+  "end": 25.13
+ },
+ {
+  "word": "Havana",
+  "start": 25.13,
+  "end": 25.48
+ },
+ {
+  "word": "gives",
+  "start": 25.48,
+  "end": 25.7
+ },
+ {
+  "word": "no",
+  "start": 25.7,
+  "end": 26.01
+ },
+ {
+  "word": "right",
+  "start": 26.01,
+  "end": 26.26
+ },
+ {
+  "word": "answers",
+  "start": 26.26,
+  "end": 26.66
+ },
+ {
+  "word": "we're",
+  "start": 26.66,
+  "end": 26.96
+ },
+ {
+  "word": "not",
+  "start": 26.96,
+  "end": 27.3
  },
  {
   "word": "finished",
-  "start": 25.38,
-  "end": 25.67
+  "start": 27.3,
+  "end": 27.83
  },
  {
-  "word": "runner-up",
-  "start": 25.67,
-  "end": 26.19
+  "word": "Fidel",
+  "start": 27.83,
+  "end": 28.07
  },
  {
-  "word": "on",
-  "start": 26.19,
-  "end": 26.41
- },
- {
-  "word": "three",
-  "start": 26.41,
-  "end": 26.67
- },
- {
-  "word": "hundred",
-  "start": 26.67,
-  "end": 26.9
- },
- {
-  "word": "forty-one",
-  "start": 26.9,
-  "end": 27.32
- },
- {
-  "word": "points",
-  "start": 27.32,
-  "end": 27.69
- },
- {
-  "word": "behind",
-  "start": 27.69,
-  "end": 28.14
- },
- {
-  "word": "Kimi",
-  "start": 28.14,
+  "word": "Castro's",
+  "start": 28.07,
   "end": 28.46
  },
  {
-  "word": "Antonelli's",
+  "word": "daughter",
   "start": 28.46,
-  "end": 28.99
+  "end": 28.78
  },
  {
-  "word": "four",
-  "start": 28.99,
-  "end": 29.24
+  "word": "Alina",
+  "start": 28.78,
+  "end": 29.14
  },
  {
-  "word": "hundred",
-  "start": 29.24,
-  "end": 29.44
+  "word": "says",
+  "start": 29.14,
+  "end": 29.49
  },
  {
-  "word": "forty-two",
-  "start": 29.44,
-  "end": 30.0
+  "word": "realize",
+  "start": 29.57,
+  "end": 30.22
+ },
+ {
+  "word": "you",
+  "start": 30.22,
+  "end": 30.36
+ },
+ {
+  "word": "have",
+  "start": 30.36,
+  "end": 30.52
+ },
+ {
+  "word": "lost",
+  "start": 30.52,
+  "end": 31.18
  }
 ]
