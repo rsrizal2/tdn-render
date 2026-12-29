@@ -107,7 +107,7 @@ const Container: React.FC<{ p: V3; s?: number; tint?: string; label: string }> =
 const K1: Key[] = [{ t: 0, pos: [2.0,5.0,14.8], look: [0,5.4,-6], fov: 60 }, { t: 5.23, pos: [-1.2,4.7,12.8], look: [0,5.4,-6], fov: 57 }];
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.08,0.07],[1.9,0.07],[3.2,0.07]]} /><Lights warm="#fff2d0" /><Border t={t} />
-  <Gate p={[0,0.4,-7.0]} s={0.96} label="PETRAPOLE-BENAPOLE" />
+  <Gate p={[0,0.4,-7.0]} s={0.96} label="BORDER GATE" />
   <Person p={[-3.5,0,-3.2]} h={4.9} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
   <Person p={[3.5,0,-3.2]} h={4.9} look={guard} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.7, armR:[-1,0.2], lookX:-0.4 }} />
   <Glow p={[0,4.2,-6.8]} r={5.2} color="#ffd36a" o={0.22} />
@@ -136,7 +136,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K3} impacts={[[12.4,0.07],[13.5,0.07],[14.6,0.06]]} /><Lights warm="#ffe9c4" /><Border t={t} />
     <Gate p={[0,0.3,-8.4]} s={0.88} label="LOCKED" />
     <Truck p={[-6.5+slide*3.2,0.1,-5.2]} s={0.95} />
-    <Container p={[7.2-slide*3.4,0.1,-4.6]} s={0.9} label="BLOCKED" />
+    <Container p={[7.2-slide*3.9,0.1,-4.6]} s={0.9} label="BLOCKED" />
     <Person p={[-2.7,0,-1.9]} h={4.8} look={leader} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.3 }} />
     <Glow p={[0,4.4,-6.4]} r={5.2} color="#ffd36a" o={0.22} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{t:"TRUCKS + CONTAINERS",s:96,c:"#f5f7fa"},{t:"BLOCKED THE GATE",s:88,c:"#ffd36a"}]} />
