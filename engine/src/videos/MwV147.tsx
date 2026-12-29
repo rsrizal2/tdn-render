@@ -98,7 +98,7 @@ const Bull: React.FC<{ p: V3; t: number; pose?: BullPose; flip?: boolean; headTi
 };
 
 /* Hero: giant silver bar + smaller gold bar, red cliff arrows */
-const Bars: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.6], s = 1 }) => (
+const Bars: React.FC<{ t: number; p?: V3; s?: number; arrows?: boolean }> = ({ t, p = [0, 0, -6.6], s = 1, arrows = true }) => (
   <group position={p} scale={[s, s, s]}>
     <Box p={[0, 0.3, 0]} s={[11.5, 0.6, 3.8]} color="#101828" line={2} />
     <group position={[-2.2, 3.4 + Math.sin(t * 1.8) * 0.1, 0]} rotation={[0, Math.sin(t * 0.7) * 0.1, -0.06]}>
@@ -113,12 +113,12 @@ const Bars: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.6]
       <Sign p={[0, 0.3, 1.04]} s={[3.4, 0.9]} text="GOLD" bg="#e8b93c" fg="#4a3203" size={92} frame="#4a3203" />
       <Sign p={[0, -0.65, 1.04]} s={[2.9, 0.75]} text="-31%" bg="#2a0f14" fg="#ff9a8a" size={88} frame="#e5233a" />
     </group>
-    {[[-4.6, 7.6], [4.4, 6.6]].map(([x, y], i) => (
+    {arrows ? [[-4.6, 7.6], [4.4, 6.6]].map(([x, y], i) => (
       <group key={i} position={[x, y + Math.sin(t * 2.2 + i) * 0.15, 0.8]} rotation={[0, 0, -2.2]}>
         <Box p={[0, 0, 0]} s={[3.4, 0.5, 0.5]} color="#e5233a" line={2} />
         <Cyl p={[2.1, 0, 0]} rt={0.02} rb={0.85} h={1.4} color="#e5233a" line={2} rot={[0, 0, -Math.PI / 2]} />
       </group>
-    ))}
+    )) : null}
     <Sign p={[0, 1.05, 2.0]} s={[6.8, 0.95]} text="BELOW JAN RECORDS · INDIA" bg="#101828" fg="#f5f7fa" size={58} frame="#c9a227" />
   </group>
 );
@@ -139,9 +139,9 @@ const Cliff: React.FC<{ t: number; gold?: boolean; p?: V3; s?: number }> = ({ t,
       <Box p={[0, 0, 0]} s={[10.6, 0.5, 0.5]} color="#e5233a" line={2} />
       <Cyl p={[5.9, 0, 0]} rt={0.02} rb={0.9} h={1.5} color="#e5233a" line={2} rot={[0, 0, -Math.PI / 2]} />
     </group>
-    <Sign p={[-4.4, 10.35, 0.6]} s={[4.6, 1.05]} text={gold ? "₹1.83 LAKH" : "₹4.04 LAKH"} bg={col} fg={dark} size={72} frame={dark} />
+    <Sign p={[-4.4, 9.95, 1.4]} s={[4.2, 0.95]} text={gold ? "₹1.83 LAKH" : "₹4.04 LAKH"} bg={col} fg={dark} size={72} frame={dark} />
     <Sign p={[4.4, 1.55, 1.6]} s={[4.6, 1.05]} text={gold ? "₹1.25 LAKH" : "₹1.50 LAKH"} bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" />
-    <Sign p={[-3.2, 1.55, 1.6]} s={[4.2, 0.9]} text={gold ? "PER 10 GRAMS" : "PER KILO"} bg="#101828" fg="#f5f7fa" size={62} frame="#c9a227" />
+    <Sign p={[-1.6, 1.55, 1.6]} s={[4.2, 0.9]} text={gold ? "PER 10 GRAMS" : "PER KILO"} bg="#101828" fg="#f5f7fa" size={62} frame="#c9a227" />
   </group>
   );
 };
@@ -199,7 +199,7 @@ const S5 = ({ t }: Ctx) => {
   const nK = seg(t, 32.35, 32.85, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[31.4, 0.09], [32.47, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#101828" />
-    <Bars t={t} p={[3.4, 0, -7.6]} s={0.78} />
+    <Bars t={t} p={[3.4, 0, -7.6]} s={0.78} arrows={false} />
     <Bull p={[-4.4, 0, -3.6]} t={t} pose="shrug" s={0.72} />
     <Board p={[0, 12.55, -10.2]} w={13.6} bg="#101828" frame="#d7dee8" lines={[{ t: "WHICH RECOVERS FIRST?", s: 104, c: "#f2f6fb" }, { t: "SILVER OR GOLD?", s: 80, c: "#ffd36a" }]} />
     {nK > 0.02 ? <group position={[1.4, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
