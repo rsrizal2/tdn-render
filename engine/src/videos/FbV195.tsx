@@ -107,9 +107,9 @@ const Container: React.FC<{ p: V3; s?: number; tint?: string; label: string }> =
 const K1: Key[] = [{ t: 0, pos: [2.0,5.0,14.8], look: [0,5.4,-6], fov: 60 }, { t: 5.23, pos: [-1.2,4.7,12.8], look: [0,5.4,-6], fov: 57 }];
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.08,0.07],[1.9,0.07],[3.2,0.07]]} /><Lights warm="#fff2d0" /><Border t={t} />
-  <Gate p={[0,0.4,-6.4]} s={1.02} label="PETRAPOLE - BENAPOLE" />
-  <Person p={[-4.4,0,-3.4]} h={4.9} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
-  <Person p={[4.4,0,-3.4]} h={4.9} look={guard} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.7, armR:[-1,0.2], lookX:-0.4 }} />
+  <Gate p={[0,0.4,-7.0]} s={0.96} label="PETRAPOLE-BENAPOLE" />
+  <Person p={[-3.5,0,-3.2]} h={4.9} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
+  <Person p={[3.5,0,-3.2]} h={4.9} look={guard} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.7, armR:[-1,0.2], lookX:-0.4 }} />
   <Glow p={[0,4.2,-6.8]} r={5.2} color="#ffd36a" o={0.22} />
   <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1a12" frame="#c9a227" lines={[{t:"79 · DEATH SENTENCE",s:104,c:"#f5f7fa"},{t:"LOCKED GATE: HASINA VOWS RETURN",s:66,c:"#ffd36a"}]} />
 </>);
@@ -120,8 +120,8 @@ const S2 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K2} impacts={[[5.6,0.06],[7.0,0.07],[9.5,0.06]]} /><Lights warm="#fff2d0" /><Border t={t} wall="#0c1f14" />
     <Gate p={[0,0.4,-7.6]} s={0.92} label="BENAPOLE" />
-    <Person p={[-4.4,0,-3.4]} h={4.9} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
-    <Person p={[4.4,0,-3.4]} h={4.9} look={guard} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.35 }} />
+    <Person p={[-3.5,0,-3.2]} h={4.9} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
+    <Person p={[3.5,0,-3.2]} h={4.9} look={guard} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.35 }} />
     <Glow p={[0,3.6,-5.5]} r={5} color="#8ae8a8" o={0.24} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0c1f14" frame="#8ae8a8" lines={[{t:"FIRST APPEARANCE IN 2.5 YEARS",s:76,c:"#f5f7fa"},{t:"OUSTED PM REACHES THE BORDER",s:72,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.6,1.15]} text="PETRAPOLE-BENAPOLE · MONDAY" bg="#0d1a12" fg="#f5f7fa" size={124} frame="#8ae8a8" /></group>:null}
@@ -137,7 +137,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Gate p={[0,0.3,-8.4]} s={0.88} label="LOCKED" />
     <Truck p={[-6.5+slide*3.2,0.1,-5.2]} s={0.95} />
     <Container p={[7.2-slide*3.4,0.1,-4.6]} s={0.9} label="BLOCKED" />
-    <Person p={[-4.4,0,-2.6]} h={4.8} look={leader} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.3 }} />
+    <Person p={[-2.7,0,-1.9]} h={4.8} look={leader} f={f} pose={{ mood:"worry", arms:"head", lookX:0.4, nerv:0.3 }} />
     <Glow p={[0,4.4,-6.4]} r={5.2} color="#ffd36a" o={0.22} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{t:"TRUCKS + CONTAINERS",s:96,c:"#f5f7fa"},{t:"BLOCKED THE GATE",s:88,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.2,1.15]} text="ESCORTED BACK INTO INDIA" bg="#140f08" fg="#ffd36a" size={128} frame="#ffd36a" /></group>:null}
@@ -149,8 +149,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K4} impacts={[[16.1,0.07],[17.1,0.06]]} /><Lights warm="#fff2d0" /><Border t={t} wall="#0d2418" />
   <Gate p={[0,0.4,-7.8]} s={0.94} label="PETRAPOLE" />
   <Person p={[0,0,-3.2]} h={5.4} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.9, armR:[1,0.45], lookX:0 }} />
-  <Person p={[-4.6,0,-3.6]} h={4.8} look={guard} f={f} pose={{ mood:"deadpan", arms:"head", lookX:0.4 }} />
-  <Person p={[4.6,0,-3.6]} h={4.8} look={guard} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.3 }} />
+  <Person p={[-3.7,0,-3.4]} h={4.8} look={guard} f={f} pose={{ mood:"deadpan", arms:"head", lookX:0.4 }} />
+  <Person p={[3.7,0,-3.4]} h={4.8} look={guard} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.3 }} />
   <Glow p={[0,4.6,-5.8]} r={5.4} color="#8ae8a8" o={0.26} />
   <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1a12" frame="#8ae8a8" lines={[{t:"\"I DON'T CARE WHAT IS",s:92,c:"#f5f7fa"},{t:"IN MY DESTINY\"",s:104,c:"#ffd36a"}]} />
 </>);
@@ -161,8 +161,8 @@ const S5 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K5} impacts={[[18.3,0.06],[20.1,0.07]]} /><Lights warm="#ffe9c4" /><Border t={t} />
     <Container p={[0,0.2,-6.0]} s={1.05} tint="#0e5a3a" label="EXTRADITION" />
-    <Person p={[-4.6,0,-3.4]} h={4.9} look={guard} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
-    <Person p={[4.6,0,-3.4]} h={4.9} look={leader} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.35 }} />
+    <Person p={[-3.7,0,-3.2]} h={4.9} look={guard} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.3], lookX:0.4 }} />
+    <Person p={[3.7,0,-3.2]} h={4.9} look={leader} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.35 }} />
     <Glow p={[0,4.6,-6.4]} r={5.2} color="#ffd36a" o={0.22} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f08" frame="#ffd36a" lines={[{t:"BANGLADESH CONDEMNED IT",s:84,c:"#f5f7fa"},{t:"DEMANDED HER EXTRADITION",s:80,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[11.8,1.15]} text="DHAKA: EXTRADITE HER" bg="#140f08" fg="#ffd36a" size={132} frame="#ffd36a" /></group>:null}
@@ -176,9 +176,9 @@ const S6 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K6} impacts={[[21.7,0.06],[22.8,0.06],[25.0,0.06]]} /><Lights warm="#fff2d0" /><Border t={t} wall="#0d1a12" />
     <Gate p={[0,0.4,-8.2]} s={0.86} label="NEXT MONTH?" />
-    <Truck p={[-3.4,0.1,-5.4]} s={0.8} tint="#7a4a8c" />
-    <Person p={[-4.4,0,-3.2]} h={4.9} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.4], lookX:0.4 }} />
-    <Person p={[4.4,0,-3.2]} h={4.9} look={guard} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.35 }} />
+    <Container p={[3.9,0.1,-5.6]} s={0.72} tint="#7a4a8c" label="WAIT" />
+    <Person p={[-3.5,0,-3.0]} h={4.9} look={leader} f={f} pose={{ mood:"deadpan", arms:"point", armK:0.85, armR:[1,0.4], lookX:0.4 }} />
+    <Person p={[3.5,0,-3.0]} h={4.9} look={guard} f={f} pose={{ mood:"worry", arms:"head", lookX:-0.4, nerv:0.35 }} />
     <Glow p={[0,4.2,-6.4]} r={5.2} color="#8ae8a8" o={0.24} />
     <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1a12" frame="#8ae8a8" lines={[{t:"\"TRY AGAIN NEXT MONTH\"",s:88,c:"#f5f7fa"},{t:"SON: UNLIKELY UNTIL GOVT CHANGES",s:62,c:"#ffd36a"}]} />
     {bK>0.02?<group position={[0,9.55,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="REPEAT UNLIKELY, SAYS HER SON" bg="#0d1a12" fg="#f5f7fa" size={124} frame="#8ae8a8" /></group>:null}
