@@ -1,0 +1,532 @@
+[
+ {
+  "word": "Eighty",
+  "start": 0.07,
+  "end": 0.23
+ },
+ {
+  "word": "five",
+  "start": 0.23,
+  "end": 0.42
+ },
+ {
+  "word": "percent",
+  "start": 0.42,
+  "end": 0.97
+ },
+ {
+  "word": "Markets",
+  "start": 0.97,
+  "end": 1.35
+ },
+ {
+  "word": "now",
+  "start": 1.35,
+  "end": 1.56
+ },
+ {
+  "word": "price",
+  "start": 1.56,
+  "end": 1.93
+ },
+ {
+  "word": "a",
+  "start": 1.93,
+  "end": 2.07
+ },
+ {
+  "word": "Fed",
+  "start": 2.07,
+  "end": 2.38
+ },
+ {
+  "word": "rate",
+  "start": 2.38,
+  "end": 2.61
+ },
+ {
+  "word": "hike",
+  "start": 2.61,
+  "end": 2.83
+ },
+ {
+  "word": "in",
+  "start": 2.83,
+  "end": 2.91
+ },
+ {
+  "word": "January",
+  "start": 2.91,
+  "end": 3.4
+ },
+ {
+  "word": "C",
+  "start": 3.57,
+  "end": 3.71
+ },
+ {
+  "word": "M",
+  "start": 3.71,
+  "end": 3.8
+ },
+ {
+  "word": "E",
+  "start": 3.8,
+  "end": 3.88
+ },
+ {
+  "word": "Fed",
+  "start": 3.88,
+  "end": 4.1
+ },
+ {
+  "word": "Watch",
+  "start": 4.1,
+  "end": 4.42
+ },
+ {
+  "word": "put",
+  "start": 4.42,
+  "end": 4.56
+ },
+ {
+  "word": "the",
+  "start": 4.56,
+  "end": 4.67
+ },
+ {
+  "word": "odds",
+  "start": 4.67,
+  "end": 4.93
+ },
+ {
+  "word": "at",
+  "start": 4.93,
+  "end": 5.04
+ },
+ {
+  "word": "eighty",
+  "start": 5.04,
+  "end": 5.35
+ },
+ {
+  "word": "five",
+  "start": 5.35,
+  "end": 5.59
+ },
+ {
+  "word": "percent",
+  "start": 5.59,
+  "end": 6.05
+ },
+ {
+  "word": "on",
+  "start": 6.05,
+  "end": 6.19
+ },
+ {
+  "word": "December",
+  "start": 6.19,
+  "end": 6.49
+ },
+ {
+  "word": "twenty",
+  "start": 6.49,
+  "end": 6.71
+ },
+ {
+  "word": "ninth",
+  "start": 6.71,
+  "end": 7.12
+ },
+ {
+  "word": "up",
+  "start": 7.12,
+  "end": 7.31
+ },
+ {
+  "word": "from",
+  "start": 7.31,
+  "end": 7.72
+ },
+ {
+  "word": "eighty",
+  "start": 7.72,
+  "end": 7.92
+ },
+ {
+  "word": "two",
+  "start": 7.92,
+  "end": 8.1
+ },
+ {
+  "word": "point",
+  "start": 8.1,
+  "end": 8.33
+ },
+ {
+  "word": "seven",
+  "start": 8.33,
+  "end": 8.65
+ },
+ {
+  "word": "percent",
+  "start": 8.65,
+  "end": 8.95
+ },
+ {
+  "word": "Monday",
+  "start": 8.95,
+  "end": 9.39
+ },
+ {
+  "word": "for",
+  "start": 9.5,
+  "end": 9.61
+ },
+ {
+  "word": "another",
+  "start": 9.61,
+  "end": 9.92
+ },
+ {
+  "word": "quarter",
+  "start": 9.92,
+  "end": 10.26
+ },
+ {
+  "word": "point",
+  "start": 10.26,
+  "end": 10.49
+ },
+ {
+  "word": "hike",
+  "start": 10.49,
+  "end": 10.74
+ },
+ {
+  "word": "on",
+  "start": 10.74,
+  "end": 10.97
+ },
+ {
+  "word": "January",
+  "start": 10.97,
+  "end": 11.34
+ },
+ {
+  "word": "twenty",
+  "start": 11.34,
+  "end": 11.55
+ },
+ {
+  "word": "sixth",
+  "start": 11.55,
+  "end": 11.9
+ },
+ {
+  "word": "to",
+  "start": 11.9,
+  "end": 11.96
+ },
+ {
+  "word": "twenty",
+  "start": 11.96,
+  "end": 12.19
+ },
+ {
+  "word": "seventh",
+  "start": 12.19,
+  "end": 12.69
+ },
+ {
+  "word": "The",
+  "start": 12.69,
+  "end": 12.78
+ },
+ {
+  "word": "ten",
+  "start": 12.78,
+  "end": 13.0
+ },
+ {
+  "word": "year",
+  "start": 13.0,
+  "end": 13.14
+ },
+ {
+  "word": "Treasury",
+  "start": 13.14,
+  "end": 13.65
+ },
+ {
+  "word": "closed",
+  "start": 13.65,
+  "end": 14.09
+ },
+ {
+  "word": "December",
+  "start": 14.09,
+  "end": 14.4
+ },
+ {
+  "word": "twenty",
+  "start": 14.4,
+  "end": 14.67
+ },
+ {
+  "word": "eighth",
+  "start": 14.67,
+  "end": 15.0
+ },
+ {
+  "word": "at",
+  "start": 15.0,
+  "end": 15.22
+ },
+ {
+  "word": "five",
+  "start": 15.22,
+  "end": 15.57
+ },
+ {
+  "word": "point",
+  "start": 15.57,
+  "end": 15.8
+ },
+ {
+  "word": "zero",
+  "start": 15.8,
+  "end": 16.11
+ },
+ {
+  "word": "four",
+  "start": 16.11,
+  "end": 16.33
+ },
+ {
+  "word": "percent",
+  "start": 16.33,
+  "end": 16.82
+ },
+ {
+  "word": "on",
+  "start": 16.82,
+  "end": 16.98
+ },
+ {
+  "word": "track",
+  "start": 16.98,
+  "end": 17.21
+ },
+ {
+  "word": "for",
+  "start": 17.21,
+  "end": 17.34
+ },
+ {
+  "word": "its",
+  "start": 17.34,
+  "end": 17.48
+ },
+ {
+  "word": "first",
+  "start": 17.48,
+  "end": 17.95
+ },
+ {
+  "word": "year",
+  "start": 17.95,
+  "end": 18.27
+ },
+ {
+  "word": "end",
+  "start": 18.27,
+  "end": 18.48
+ },
+ {
+  "word": "above",
+  "start": 18.48,
+  "end": 18.87
+ },
+ {
+  "word": "five",
+  "start": 18.87,
+  "end": 19.11
+ },
+ {
+  "word": "percent",
+  "start": 19.11,
+  "end": 19.51
+ },
+ {
+  "word": "since",
+  "start": 19.51,
+  "end": 19.77
+ },
+ {
+  "word": "two",
+  "start": 19.77,
+  "end": 19.94
+ },
+ {
+  "word": "thousand",
+  "start": 19.94,
+  "end": 20.22
+ },
+ {
+  "word": "one",
+  "start": 20.22,
+  "end": 20.69
+ },
+ {
+  "word": "The",
+  "start": 20.69,
+  "end": 20.76
+ },
+ {
+  "word": "Fed",
+  "start": 20.76,
+  "end": 20.98
+ },
+ {
+  "word": "already",
+  "start": 20.98,
+  "end": 21.45
+ },
+ {
+  "word": "hiked",
+  "start": 21.45,
+  "end": 21.76
+ },
+ {
+  "word": "December",
+  "start": 21.76,
+  "end": 22.08
+ },
+ {
+  "word": "ninth",
+  "start": 22.08,
+  "end": 22.48
+ },
+ {
+  "word": "to",
+  "start": 22.48,
+  "end": 22.69
+ },
+ {
+  "word": "four",
+  "start": 22.69,
+  "end": 22.94
+ },
+ {
+  "word": "percent",
+  "start": 22.94,
+  "end": 23.42
+ },
+ {
+  "word": "to",
+  "start": 23.42,
+  "end": 23.62
+ },
+ {
+  "word": "four",
+  "start": 23.62,
+  "end": 23.85
+ },
+ {
+  "word": "point",
+  "start": 23.85,
+  "end": 24.06
+ },
+ {
+  "word": "two",
+  "start": 24.06,
+  "end": 24.19
+ },
+ {
+  "word": "five",
+  "start": 24.19,
+  "end": 24.39
+ },
+ {
+  "word": "percent",
+  "start": 24.39,
+  "end": 24.84
+ },
+ {
+  "word": "unanimously",
+  "start": 24.84,
+  "end": 25.68
+ },
+ {
+  "word": "December",
+  "start": 25.68,
+  "end": 26.0
+ },
+ {
+  "word": "minutes",
+  "start": 26.0,
+  "end": 26.38
+ },
+ {
+  "word": "land",
+  "start": 26.38,
+  "end": 26.76
+ },
+ {
+  "word": "December",
+  "start": 26.76,
+  "end": 27.06
+ },
+ {
+  "word": "thirtieth",
+  "start": 27.06,
+  "end": 27.65
+ },
+ {
+  "word": "Market",
+  "start": 27.65,
+  "end": 27.96
+ },
+ {
+  "word": "pricing",
+  "start": 27.96,
+  "end": 28.58
+ },
+ {
+  "word": "not",
+  "start": 28.58,
+  "end": 28.95
+ },
+ {
+  "word": "a",
+  "start": 28.95,
+  "end": 29.0
+ },
+ {
+  "word": "Fed",
+  "start": 29.0,
+  "end": 29.25
+ },
+ {
+  "word": "promise",
+  "start": 29.25,
+  "end": 29.69
+ },
+ {
+  "word": "Not",
+  "start": 29.81,
+  "end": 30.27
+ },
+ {
+  "word": "financial",
+  "start": 30.27,
+  "end": 30.7
+ },
+ {
+  "word": "advice",
+  "start": 30.7,
+  "end": 31.14
+ }
+]
