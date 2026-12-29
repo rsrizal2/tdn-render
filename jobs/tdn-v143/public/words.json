@@ -1,0 +1,947 @@
+[
+ {
+  "word": "Forty",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "word": "six",
+  "start": 0.42,
+  "end": 0.7
+ },
+ {
+  "word": "point",
+  "start": 0.7,
+  "end": 0.97
+ },
+ {
+  "word": "eight",
+  "start": 0.97,
+  "end": 1.16
+ },
+ {
+  "word": "million",
+  "start": 1.16,
+  "end": 1.71
+ },
+ {
+  "word": "people",
+  "start": 1.71,
+  "end": 2.07
+ },
+ {
+  "word": "watched",
+  "start": 2.07,
+  "end": 2.41
+ },
+ {
+  "word": "Harry",
+  "start": 2.41,
+  "end": 2.67
+ },
+ {
+  "word": "Potter",
+  "start": 2.67,
+  "end": 3.06
+ },
+ {
+  "word": "in",
+  "start": 3.06,
+  "end": 3.2
+ },
+ {
+  "word": "just",
+  "start": 3.2,
+  "end": 3.48
+ },
+ {
+  "word": "three",
+  "start": 3.48,
+  "end": 3.91
+ },
+ {
+  "word": "days",
+  "start": 3.91,
+  "end": 4.37
+ },
+ {
+  "word": "and",
+  "start": 4.37,
+  "end": 4.74
+ },
+ {
+  "word": "HBO",
+  "start": 4.74,
+  "end": 5.16
+ },
+ {
+  "word": "says",
+  "start": 5.16,
+  "end": 5.43
+ },
+ {
+  "word": "that",
+  "start": 5.43,
+  "end": 5.57
+ },
+ {
+  "word": "makes",
+  "start": 5.57,
+  "end": 5.78
+ },
+ {
+  "word": "it",
+  "start": 5.78,
+  "end": 5.88
+ },
+ {
+  "word": "the",
+  "start": 5.88,
+  "end": 5.96
+ },
+ {
+  "word": "biggest",
+  "start": 5.96,
+  "end": 6.49
+ },
+ {
+  "word": "series",
+  "start": 6.49,
+  "end": 6.84
+ },
+ {
+  "word": "premiere",
+  "start": 6.84,
+  "end": 7.19
+ },
+ {
+  "word": "in",
+  "start": 7.19,
+  "end": 7.26
+ },
+ {
+  "word": "its",
+  "start": 7.26,
+  "end": 7.39
+ },
+ {
+  "word": "history",
+  "start": 7.39,
+  "end": 7.94
+ },
+ {
+  "word": "The",
+  "start": 8.07,
+  "end": 8.14
+ },
+ {
+  "word": "first",
+  "start": 8.14,
+  "end": 8.43
+ },
+ {
+  "word": "two",
+  "start": 8.43,
+  "end": 8.68
+ },
+ {
+  "word": "episodes",
+  "start": 8.68,
+  "end": 9.2
+ },
+ {
+  "word": "landed",
+  "start": 9.2,
+  "end": 9.53
+ },
+ {
+  "word": "on",
+  "start": 9.53,
+  "end": 9.77
+ },
+ {
+  "word": "Christmas",
+  "start": 9.77,
+  "end": 10.16
+ },
+ {
+  "word": "Day",
+  "start": 10.16,
+  "end": 10.52
+ },
+ {
+  "word": "and",
+  "start": 10.52,
+  "end": 10.99
+ },
+ {
+  "word": "episode",
+  "start": 10.99,
+  "end": 11.35
+ },
+ {
+  "word": "one",
+  "start": 11.35,
+  "end": 11.63
+ },
+ {
+  "word": "alone",
+  "start": 11.63,
+  "end": 12.18
+ },
+ {
+  "word": "beat",
+  "start": 12.18,
+  "end": 12.48
+ },
+ {
+  "word": "House",
+  "start": 12.48,
+  "end": 12.75
+ },
+ {
+  "word": "of",
+  "start": 12.75,
+  "end": 12.83
+ },
+ {
+  "word": "the",
+  "start": 12.83,
+  "end": 12.89
+ },
+ {
+  "word": "Dragon",
+  "start": 12.89,
+  "end": 13.35
+ },
+ {
+  "word": "by",
+  "start": 13.35,
+  "end": 13.55
+ },
+ {
+  "word": "eighteen",
+  "start": 13.71,
+  "end": 14.26
+ },
+ {
+  "word": "million",
+  "start": 14.26,
+  "end": 14.84
+ },
+ {
+  "word": "viewers",
+  "start": 14.84,
+  "end": 15.27
+ },
+ {
+  "word": "That",
+  "start": 15.41,
+  "end": 15.57
+ },
+ {
+  "word": "old",
+  "start": 15.57,
+  "end": 15.75
+ },
+ {
+  "word": "record",
+  "start": 15.75,
+  "end": 16.08
+ },
+ {
+  "word": "was",
+  "start": 16.08,
+  "end": 16.32
+ },
+ {
+  "word": "twenty",
+  "start": 16.32,
+  "end": 16.81
+ },
+ {
+  "word": "eight",
+  "start": 16.81,
+  "end": 16.97
+ },
+ {
+  "word": "point",
+  "start": 16.97,
+  "end": 17.28
+ },
+ {
+  "word": "eight",
+  "start": 17.28,
+  "end": 17.48
+ },
+ {
+  "word": "million",
+  "start": 17.48,
+  "end": 17.87
+ },
+ {
+  "word": "in",
+  "start": 17.87,
+  "end": 18.09
+ },
+ {
+  "word": "twenty",
+  "start": 18.09,
+  "end": 18.36
+ },
+ {
+  "word": "twenty",
+  "start": 18.36,
+  "end": 18.61
+ },
+ {
+  "word": "two",
+  "start": 18.61,
+  "end": 18.94
+ },
+ {
+  "word": "Episode",
+  "start": 19.09,
+  "end": 19.52
+ },
+ {
+  "word": "two",
+  "start": 19.52,
+  "end": 19.84
+ },
+ {
+  "word": "still",
+  "start": 19.84,
+  "end": 20.27
+ },
+ {
+  "word": "held",
+  "start": 20.27,
+  "end": 20.53
+ },
+ {
+  "word": "forty",
+  "start": 20.53,
+  "end": 21.0
+ },
+ {
+  "word": "three",
+  "start": 21.0,
+  "end": 21.24
+ },
+ {
+  "word": "point",
+  "start": 21.24,
+  "end": 21.49
+ },
+ {
+  "word": "one",
+  "start": 21.49,
+  "end": 21.87
+ },
+ {
+  "word": "million",
+  "start": 21.87,
+  "end": 22.28
+ },
+ {
+  "word": "viewers",
+  "start": 22.28,
+  "end": 22.6
+ },
+ {
+  "word": "worldwide",
+  "start": 22.6,
+  "end": 23.2
+ },
+ {
+  "word": "HBO",
+  "start": 23.39,
+  "end": 23.73
+ },
+ {
+  "word": "Max",
+  "start": 23.73,
+  "end": 24.08
+ },
+ {
+  "word": "also",
+  "start": 24.08,
+  "end": 24.58
+ },
+ {
+  "word": "set",
+  "start": 24.58,
+  "end": 24.77
+ },
+ {
+  "word": "a",
+  "start": 24.77,
+  "end": 24.8
+ },
+ {
+  "word": "record",
+  "start": 24.8,
+  "end": 25.18
+ },
+ {
+  "word": "for",
+  "start": 25.18,
+  "end": 25.32
+ },
+ {
+  "word": "sign",
+  "start": 25.32,
+  "end": 25.68
+ },
+ {
+  "word": "ups",
+  "start": 25.68,
+  "end": 25.87
+ },
+ {
+  "word": "in",
+  "start": 25.87,
+  "end": 25.94
+ },
+ {
+  "word": "a",
+  "start": 25.94,
+  "end": 26.0
+ },
+ {
+  "word": "single",
+  "start": 26.0,
+  "end": 26.5
+ },
+ {
+  "word": "day",
+  "start": 26.5,
+  "end": 26.9
+ },
+ {
+  "word": "while",
+  "start": 26.9,
+  "end": 27.34
+ },
+ {
+  "word": "viewing",
+  "start": 27.34,
+  "end": 27.73
+ },
+ {
+  "word": "of",
+  "start": 27.73,
+  "end": 27.79
+ },
+ {
+  "word": "the",
+  "start": 27.79,
+  "end": 27.93
+ },
+ {
+  "word": "original",
+  "start": 27.93,
+  "end": 28.39
+ },
+ {
+  "word": "films",
+  "start": 28.39,
+  "end": 28.79
+ },
+ {
+  "word": "jumped",
+  "start": 28.79,
+  "end": 29.12
+ },
+ {
+  "word": "one",
+  "start": 29.12,
+  "end": 29.58
+ },
+ {
+  "word": "hundred",
+  "start": 29.58,
+  "end": 30.06
+ },
+ {
+  "word": "ten",
+  "start": 30.06,
+  "end": 30.44
+ },
+ {
+  "word": "percent",
+  "start": 30.44,
+  "end": 30.93
+ },
+ {
+  "word": "in",
+  "start": 30.93,
+  "end": 31.02
+ },
+ {
+  "word": "one",
+  "start": 31.02,
+  "end": 31.37
+ },
+ {
+  "word": "week",
+  "start": 31.37,
+  "end": 31.7
+ },
+ {
+  "word": "The",
+  "start": 31.91,
+  "end": 32.0
+ },
+ {
+  "word": "new",
+  "start": 32.0,
+  "end": 32.18
+ },
+ {
+  "word": "trio",
+  "start": 32.18,
+  "end": 32.66
+ },
+ {
+  "word": "is",
+  "start": 32.66,
+  "end": 33.02
+ },
+ {
+  "word": "Dominic",
+  "start": 33.02,
+  "end": 33.43
+ },
+ {
+  "word": "McLaughlin",
+  "start": 33.43,
+  "end": 34.35
+ },
+ {
+  "word": "Arabella",
+  "start": 34.35,
+  "end": 34.8
+ },
+ {
+  "word": "Stanton",
+  "start": 34.8,
+  "end": 35.39
+ },
+ {
+  "word": "and",
+  "start": 35.39,
+  "end": 35.64
+ },
+ {
+  "word": "Alastair",
+  "start": 35.64,
+  "end": 36.1
+ },
+ {
+  "word": "Stout",
+  "start": 36.1,
+  "end": 36.69
+ },
+ {
+  "word": "Almost",
+  "start": 36.69,
+  "end": 37.12
+ },
+ {
+  "word": "everyone",
+  "start": 37.12,
+  "end": 37.64
+ },
+ {
+  "word": "is",
+  "start": 37.64,
+  "end": 37.79
+ },
+ {
+  "word": "new",
+  "start": 37.79,
+  "end": 38.02
+ },
+ {
+  "word": "Warwick",
+  "start": 38.19,
+  "end": 38.6
+ },
+ {
+  "word": "Davis",
+  "start": 38.6,
+  "end": 39.15
+ },
+ {
+  "word": "is",
+  "start": 39.15,
+  "end": 39.31
+ },
+ {
+  "word": "the",
+  "start": 39.31,
+  "end": 39.57
+ },
+ {
+  "word": "only",
+  "start": 39.57,
+  "end": 39.95
+ },
+ {
+  "word": "returning",
+  "start": 39.95,
+  "end": 40.52
+ },
+ {
+  "word": "film",
+  "start": 40.52,
+  "end": 40.83
+ },
+ {
+  "word": "cast",
+  "start": 40.83,
+  "end": 41.16
+ },
+ {
+  "word": "member",
+  "start": 41.16,
+  "end": 41.54
+ },
+ {
+  "word": "back",
+  "start": 41.54,
+  "end": 41.82
+ },
+ {
+  "word": "as",
+  "start": 41.82,
+  "end": 42.04
+ },
+ {
+  "word": "Professor",
+  "start": 42.04,
+  "end": 42.46
+ },
+ {
+  "word": "Flitwick",
+  "start": 42.46,
+  "end": 42.96
+ },
+ {
+  "word": "And",
+  "start": 42.96,
+  "end": 43.44
+ },
+ {
+  "word": "that",
+  "start": 43.44,
+  "end": 43.75
+ },
+ {
+  "word": "hooded",
+  "start": 43.75,
+  "end": 44.17
+ },
+ {
+  "word": "villain",
+  "start": 44.17,
+  "end": 44.62
+ },
+ {
+  "word": "everyone",
+  "start": 44.62,
+  "end": 44.98
+ },
+ {
+  "word": "is",
+  "start": 44.98,
+  "end": 45.08
+ },
+ {
+  "word": "guessing",
+  "start": 45.08,
+  "end": 45.41
+ },
+ {
+  "word": "about",
+  "start": 45.41,
+  "end": 45.9
+ },
+ {
+  "word": "It",
+  "start": 45.9,
+  "end": 46.02
+ },
+ {
+  "word": "is",
+  "start": 46.02,
+  "end": 46.15
+ },
+ {
+  "word": "not",
+  "start": 46.15,
+  "end": 46.92
+ },
+ {
+  "word": "Cillian",
+  "start": 46.92,
+  "end": 47.24
+ },
+ {
+  "word": "Murphy",
+  "start": 47.24,
+  "end": 47.6
+ },
+ {
+  "word": "Episode",
+  "start": 47.82,
+  "end": 48.17
+ },
+ {
+  "word": "one",
+  "start": 48.17,
+  "end": 48.51
+ },
+ {
+  "word": "credits",
+  "start": 48.51,
+  "end": 48.88
+ },
+ {
+  "word": "the",
+  "start": 48.88,
+  "end": 49.08
+ },
+ {
+  "word": "Dark",
+  "start": 49.08,
+  "end": 49.45
+ },
+ {
+  "word": "Figure",
+  "start": 49.45,
+  "end": 49.84
+ },
+ {
+  "word": "to",
+  "start": 49.84,
+  "end": 50.14
+ },
+ {
+  "word": "Ashley",
+  "start": 50.14,
+  "end": 50.56
+ },
+ {
+  "word": "Bagley",
+  "start": 50.56,
+  "end": 51.09
+ },
+ {
+  "word": "and",
+  "start": 51.09,
+  "end": 51.55
+ },
+ {
+  "word": "director",
+  "start": 51.55,
+  "end": 51.93
+ },
+ {
+  "word": "Mark",
+  "start": 51.93,
+  "end": 52.18
+ },
+ {
+  "word": "Mylod",
+  "start": 52.18,
+  "end": 52.68
+ },
+ {
+  "word": "says",
+  "start": 52.68,
+  "end": 53.23
+ },
+ {
+  "word": "adult",
+  "start": 53.23,
+  "end": 53.67
+ },
+ {
+  "word": "Voldemort",
+  "start": 53.67,
+  "end": 54.16
+ },
+ {
+  "word": "casting",
+  "start": 54.16,
+  "end": 54.64
+ },
+ {
+  "word": "for",
+  "start": 54.64,
+  "end": 54.86
+ },
+ {
+  "word": "season",
+  "start": 54.86,
+  "end": 55.2
+ },
+ {
+  "word": "four",
+  "start": 55.2,
+  "end": 55.55
+ },
+ {
+  "word": "has",
+  "start": 55.55,
+  "end": 55.78
+ },
+ {
+  "word": "not",
+  "start": 55.78,
+  "end": 56.2
+ },
+ {
+  "word": "even",
+  "start": 56.2,
+  "end": 56.42
+ },
+ {
+  "word": "started",
+  "start": 56.42,
+  "end": 57.14
+ },
+ {
+  "word": "So",
+  "start": 57.14,
+  "end": 57.41
+ },
+ {
+  "word": "the",
+  "start": 57.41,
+  "end": 57.63
+ },
+ {
+  "word": "boy",
+  "start": 57.63,
+  "end": 57.85
+ },
+ {
+  "word": "wizard",
+  "start": 57.85,
+  "end": 58.19
+ },
+ {
+  "word": "did",
+  "start": 58.19,
+  "end": 58.36
+ },
+ {
+  "word": "not",
+  "start": 58.36,
+  "end": 58.73
+ },
+ {
+  "word": "just",
+  "start": 58.73,
+  "end": 58.96
+ },
+ {
+  "word": "return",
+  "start": 58.96,
+  "end": 59.38
+ },
+ {
+  "word": "He",
+  "start": 59.53,
+  "end": 59.66
+ },
+ {
+  "word": "smashed",
+  "start": 59.66,
+  "end": 60.5
+ },
+ {
+  "word": "HBO's",
+  "start": 60.5,
+  "end": 61.0
+ },
+ {
+  "word": "record",
+  "start": 61.0,
+  "end": 61.4
+ },
+ {
+  "word": "by",
+  "start": 61.4,
+  "end": 61.54
+ },
+ {
+  "word": "sixty",
+  "start": 61.54,
+  "end": 62.2
+ },
+ {
+  "word": "two",
+  "start": 62.2,
+  "end": 62.53
+ },
+ {
+  "word": "point",
+  "start": 62.53,
+  "end": 62.82
+ },
+ {
+  "word": "five",
+  "start": 62.82,
+  "end": 63.21
+ },
+ {
+  "word": "percent",
+  "start": 63.21,
+  "end": 63.9
+ },
+ {
+  "word": "New",
+  "start": 63.9,
+  "end": 64.09
+ },
+ {
+  "word": "magic",
+  "start": 64.09,
+  "end": 64.69
+ },
+ {
+  "word": "or",
+  "start": 64.69,
+  "end": 65.07
+ },
+ {
+  "word": "nostalgia",
+  "start": 65.19,
+  "end": 65.84
+ },
+ {
+  "word": "doing",
+  "start": 65.84,
+  "end": 66.12
+ },
+ {
+  "word": "the",
+  "start": 66.12,
+  "end": 66.18
+ },
+ {
+  "word": "heavy",
+  "start": 66.18,
+  "end": 66.44
+ },
+ {
+  "word": "lifting",
+  "start": 66.44,
+  "end": 66.92
+ }
+]
