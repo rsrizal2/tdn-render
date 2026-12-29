@@ -139,7 +139,7 @@ const Cliff: React.FC<{ t: number; gold?: boolean; p?: V3; s?: number }> = ({ t,
       <Box p={[0, 0, 0]} s={[10.6, 0.5, 0.5]} color="#e5233a" line={2} />
       <Cyl p={[5.9, 0, 0]} rt={0.02} rb={0.9} h={1.5} color="#e5233a" line={2} rot={[0, 0, -Math.PI / 2]} />
     </group>
-    <Sign p={[-4.4, 9.95, 1.4]} s={[4.2, 0.95]} text={gold ? "₹1.83 LAKH" : "₹4.04 LAKH"} bg={col} fg={dark} size={72} frame={dark} />
+    <Sign p={[-4.4, 9.15, 1.4]} s={[4.2, 0.95]} text={gold ? "₹1.83 LAKH" : "₹4.04 LAKH"} bg={col} fg={dark} size={72} frame={dark} />
     <Sign p={[4.4, 1.55, 1.6]} s={[4.6, 1.05]} text={gold ? "₹1.25 LAKH" : "₹1.50 LAKH"} bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" />
     <Sign p={[-1.6, 1.55, 1.6]} s={[4.2, 0.9]} text={gold ? "PER 10 GRAMS" : "PER KILO"} bg="#101828" fg="#f5f7fa" size={62} frame="#c9a227" />
   </group>
@@ -151,11 +151,11 @@ const Spot: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.8]
     <Box p={[0, 0.3, 0]} s={[11.5, 0.6, 3.8]} color="#0d1430" line={2} />
     <group position={[-3.0, 0, 0]}>
       {[8.8, 6.2, 3.3].map((h, i) => <Box key={i} p={[-1.7 + i * 1.7, 0.6 + h / 2, -0.4]} s={[1.45, h, 1.5]} color={["#d7dee8", "#8fa3bd", "#e5233a"][i]} line={2} />)}
-      <Sign p={[0, 10.1, 0.4]} s={[4.8, 1.0]} text="SILVER -63%" bg="#22304a" fg="#f2f6fb" size={72} frame="#d7dee8" />
+      <Sign p={[0, 9.15, 0.9]} s={[4.8, 1.0]} text="SILVER -63%" bg="#22304a" fg="#f2f6fb" size={72} frame="#d7dee8" />
     </group>
     <group position={[3.0, 0, 0]}>
       {[8.8, 7.4, 6.1].map((h, i) => <Box key={i} p={[-1.7 + i * 1.7, 0.6 + h / 2, -0.4]} s={[1.45, h, 1.5]} color={["#e8b93c", "#c99a2e", "#ff9a8a"][i]} line={2} />)}
-      <Sign p={[0, 10.1, 0.4]} s={[4.8, 1.0]} text="GOLD -31%" bg="#4a3203" fg="#ffd36a" size={76} frame="#e8b93c" />
+      <Sign p={[0, 9.15, 0.9]} s={[4.8, 1.0]} text="GOLD -31%" bg="#4a3203" fg="#ffd36a" size={76} frame="#e8b93c" />
     </group>
     <Sign p={[0, 2.3, 2.0]} s={[8.6, 1.15]} text="US SPOT DEC 29: Ag $41.4 · Au $3,557" bg="#101828" fg="#8ae8ff" size={52} frame="#38b6d9" />
     <Sign p={[0, 1.05, 2.0]} s={[6.4, 0.9]} text="SILVER FELL 2x AS HARD" bg="#2a0f14" fg="#ff9a8a" size={62} frame="#e5233a" />
