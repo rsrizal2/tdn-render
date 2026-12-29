@@ -55,7 +55,7 @@ const Strip: React.FC<{ text: string; bg: string; fg: string; frame: string }> =
 /* Server hall: floor grid, rack rows depth, hanging lights */
 const Hall: React.FC<{ t: number }> = ({ t }) => (<>
   <Stars p={[0, 11, -12]} s={[30, 12]} t={t} />
-  <Box p={[0, -1.55, -4]} s={[34, 0.5, 16]} color="#14263a" line={0} />
+  <Box p={[0, -1.55, -4]} s={[34, 0.5, 16]} color="#234a72" line={0} />
   {[-8,-4,0,4,8].map((x,i)=>(<Box key={i} p={[x,-1.28,-4]} s={[0.22,0.06,13]} color="#2a7ab8" line={0} />))}
   {[-7.5,7.5].map((x,i)=>(<group key={i}>
     <Box p={[x,2.6,-9]} s={[2.6,7.6,1.2]} color="#1c2f4a" line={2} />
@@ -93,7 +93,7 @@ const KeyCard: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s=1, t }) => (
 );
 /* AI chip core hero, generic, labelled by colour only */
 const Chip: React.FC<{ p: V3; s?: number; t: number; color: string; glow: string }> = ({ p, s=1, t, color, glow }) => (
-  <group position={[p[0],p[1]+Math.sin(t*1.5)*0.12,p[2]]} scale={[s,s,s]} rotation={[Math.sin(t*0.4)*0.12,t*0.55,0]}>
+  <group position={[p[0],p[1]+Math.sin(t*1.5)*0.12,p[2]]} scale={[s,s,s]} rotation={[Math.sin(t*0.4)*0.12,Math.sin(t*0.8)*0.45,0]}>
     <Box p={[0,0,0]} s={[3.6,3.6,0.7]} color="#101828" line={2} />
     <Box p={[0,0,0.42]} s={[2.2,2.2,0.25]} color={color} line={1} />
     <Ball p={[0,0,0.75]} r={0.55} color="#f5f7fa" />
