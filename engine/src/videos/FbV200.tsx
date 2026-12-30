@@ -137,11 +137,11 @@ const S3 = ({t,f}:Ctx)=>{ const bK=seg(t,12.3,12.75,Easing.out(Easing.back(1.6))
 const K4: Key[] = [{t:13.82,pos:[-2.4,5.4,15.2],look:[0,5.6,-6],fov:60},{t:18.11,pos:[0.8,4.9,12.6],look:[0,5.6,-6],fov:56}];
 const S4 = ({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K4} impacts={[[14.2,0.06],[15.7,0.06],[17.5,0.07]]} /><Lights warm="#fff2c8" /><Stadium t={t} wall="#1a1030" />
- {[-4.95,-1.65,1.65,4.95].map((x,i)=><Box key={i} p={[x,0.55,-5.6]} s={[2.7,1.1,2.2]} color="#24344d" line={2} />)}
- <Person p={[-4.95,1.1,-5.6]} h={4.7} look={young1} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[0.4,0.6],lookX:0.2}} />
- <Person p={[-1.65,1.1,-5.6]} h={4.7} look={young2} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[-0.4,0.6],lookX:-0.2}} />
- <Person p={[1.65,1.1,-5.6]} h={4.7} look={young3} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[0.4,0.6],lookX:0.2}} />
- <Person p={[4.95,1.1,-5.6]} h={4.7} look={young4} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[-0.4,0.6],lookX:-0.2}} />
+ {[-4.2,-1.4,1.4,4.2].map((x,i)=><Box key={i} p={[x,0.55,-5.6]} s={[2.7,1.1,2.2]} color="#24344d" line={2} />)}
+ <Person p={[-4.2,1.1,-5.6]} h={4.7} look={young1} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[0.4,0.6],lookX:0.2}} />
+ <Person p={[-1.4,1.1,-5.6]} h={4.7} look={young2} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[-0.4,0.6],lookX:-0.2}} />
+ <Person p={[1.4,1.1,-5.6]} h={4.7} look={young3} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[0.4,0.6],lookX:0.2}} />
+ <Person p={[4.2,1.1,-5.6]} h={4.7} look={young4} f={f} pose={{mood:"deadpan",arms:"point",armK:0.8,armR:[-0.4,0.6],lookX:-0.2}} />
  <GiantBall p={[0,8.35,-7.4]} s={0.62} t={t} />
  <Board p={[0,13.1,-10.8]} w={14.2} bg="#12081f" frame="#7a4a8c" lines={[{t:"THE FUTURE, HE SAYS",s:96,c:"#f5f7fa"},{t:"MBAPPE · YAMAL · GULER · FELIX",s:68,c:"#ffd36a"}]} />
 </>);
@@ -156,11 +156,11 @@ const S5 = ({t,f}:Ctx)=>(<>
 const K6: Key[] = [{t:20.47,pos:[-2.2,5.4,15.0],look:[0,5.6,-6],fov:60},{t:27.3,pos:[0,4.8,12.4],look:[0,5.6,-6],fov:56}];
 const S6 = ({t,f}:Ctx)=>{ const bK=seg(t,24.6,25.05,Easing.out(Easing.back(1.6))); const brandK=seg(t,26.3,26.7,Easing.out(Easing.back(1.6))); return (<>
  <Cam t={t} keys={K6} impacts={[[20.8,0.06],[22.6,0.07],[24.8,0.06]]} /><Lights warm="#fff2c8" /><Stadium t={t} wall="#160d10" />
- <Jersey p={[-3.4,0.7,-6.4]} s={1.05} color="#c0392b" trim="#2a6a4a" />
- <Jersey p={[3.4,0.7,-6.4]} s={1.05} color="#e88ab8" trim="#14141c" />
+ <Jersey p={[-3.9,0.9,-7.3]} s={0.92} color="#c0392b" trim="#2a6a4a" />
+ <Jersey p={[3.9,0.9,-7.3]} s={0.92} color="#e88ab8" trim="#14141c" />
  <Trophy p={[0,1.9,-6.0]} s={0.95} t={t} />
- <Person p={[-4.4,0,-3.3]} h={4.8} look={redKit} f={f} pose={{mood:"deadpan",arms:"point",armK:0.85,armR:[1,0.3],lookX:0.4}} />
- <Person p={[4.4,0,-3.3]} h={4.8} look={skyKit} f={f} pose={{mood:"deadpan",arms:"point",armK:0.85,armR:[-1,0.3],lookX:-0.4}} />
+ <Person p={[-3.9,0,-3.3]} h={4.8} look={redKit} f={f} pose={{mood:"deadpan",arms:"point",armK:0.85,armR:[1,0.3],lookX:0.4}} />
+ <Person p={[3.9,0,-3.3]} h={4.8} look={skyKit} f={f} pose={{mood:"deadpan",arms:"point",armK:0.85,armR:[-1,0.3],lookX:-0.4}} />
  <Board p={[0,13.1,-10.8]} w={14.2} bg="#160d10" frame="#c0392b" lines={[{t:"146 GOALS · 234 CAPS",s:100,c:"#f5f7fa"},{t:"PORTUGAL RECORDS, RONALDO",s:70,c:"#ffd36a"}]} />
  {bK>0.02?<group position={[0,9.75,-7.0]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[12.4,1.15]} text="MESSI: MIAMI THROUGH 2028" bg="#2a0d1c" fg="#ffd8ec" size={112} frame="#e88ab8" /></group>:null}
  {brandK>0.02?<group position={[0,8.35,-6.2]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
