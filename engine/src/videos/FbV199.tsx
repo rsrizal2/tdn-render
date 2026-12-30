@@ -160,7 +160,6 @@ const K7: Key[] = [{t:27.4,pos:[0,5.2,14.8],look:[0,5.4,-6],fov:60},{t:32.1,pos:
 const S7 = ({t,f}:Ctx)=>{ const brandK=seg(t,31.0,31.4,Easing.out(Easing.back(1.6))); const bob=Math.sin(t*1.8)*0.14; return (<>
  <Cam t={t} keys={K7} impacts={[[27.7,0.06],[29.8,0.06],[31.2,0.06]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} wall="#0d1424" />
  <Stage p={[0,0.2,-7.6]} s={0.9} t={t} label="REPORTED" />
- <Plane p={[0,10.55+bob,-5.2]} s={0.5} rotY={-0.15} />
  <Glow p={[0,4.2,-6]} r={5.2} color="#ffd36a" o={0.24} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#120f08" frame="#ffd36a" lines={[{t:"ERAS FIGURES NEVER SUBMITTED",s:72,c:"#f5f7fa"},{t:"SO: THE REPORTED RECORD",s:84,c:"#ffd36a"}]} />
  {brandK>0.02?<group position={[0,8.35,-6.4]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
