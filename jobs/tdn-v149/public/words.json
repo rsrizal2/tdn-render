@@ -1,0 +1,977 @@
+[
+ {
+  "word": "Sixty",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "nine",
+  "start": 0.4,
+  "end": 0.65
+ },
+ {
+  "word": "years",
+  "start": 0.65,
+  "end": 1.01
+ },
+ {
+  "word": "after",
+  "start": 1.01,
+  "end": 1.28
+ },
+ {
+  "word": "his",
+  "start": 1.28,
+  "end": 1.41
+ },
+ {
+  "word": "last",
+  "start": 1.41,
+  "end": 1.78
+ },
+ {
+  "word": "number",
+  "start": 1.78,
+  "end": 2.06
+ },
+ {
+  "word": "one",
+  "start": 2.06,
+  "end": 2.49
+ },
+ {
+  "word": "Bing",
+  "start": 2.49,
+  "end": 2.73
+ },
+ {
+  "word": "Crosby",
+  "start": 2.73,
+  "end": 3.17
+ },
+ {
+  "word": "is",
+  "start": 3.17,
+  "end": 3.32
+ },
+ {
+  "word": "back",
+  "start": 3.32,
+  "end": 3.67
+ },
+ {
+  "word": "on",
+  "start": 3.67,
+  "end": 3.83
+ },
+ {
+  "word": "top",
+  "start": 3.83,
+  "end": 4.08
+ },
+ {
+  "word": "of",
+  "start": 4.08,
+  "end": 4.18
+ },
+ {
+  "word": "the",
+  "start": 4.18,
+  "end": 4.24
+ },
+ {
+  "word": "Billboard",
+  "start": 4.24,
+  "end": 4.66
+ },
+ {
+  "word": "two",
+  "start": 4.66,
+  "end": 4.84
+ },
+ {
+  "word": "hundred",
+  "start": 4.84,
+  "end": 5.23
+ },
+ {
+  "word": "and",
+  "start": 5.23,
+  "end": 5.52
+ },
+ {
+  "word": "he",
+  "start": 5.52,
+  "end": 5.74
+ },
+ {
+  "word": "has",
+  "start": 5.74,
+  "end": 5.85
+ },
+ {
+  "word": "been",
+  "start": 5.85,
+  "end": 6.0
+ },
+ {
+  "word": "dead",
+  "start": 6.0,
+  "end": 6.32
+ },
+ {
+  "word": "since",
+  "start": 6.32,
+  "end": 6.6
+ },
+ {
+  "word": "nineteen",
+  "start": 6.6,
+  "end": 7.13
+ },
+ {
+  "word": "seventy",
+  "start": 7.13,
+  "end": 7.49
+ },
+ {
+  "word": "seven",
+  "start": 7.49,
+  "end": 7.94
+ },
+ {
+  "word": "His",
+  "start": 8.09,
+  "end": 8.24
+ },
+ {
+  "word": "collection",
+  "start": 8.24,
+  "end": 8.75
+ },
+ {
+  "word": "Ultimate",
+  "start": 8.91,
+  "end": 9.29
+ },
+ {
+  "word": "Christmas",
+  "start": 9.29,
+  "end": 9.85
+ },
+ {
+  "word": "climbs",
+  "start": 9.85,
+  "end": 10.23
+ },
+ {
+  "word": "from",
+  "start": 10.23,
+  "end": 10.51
+ },
+ {
+  "word": "number",
+  "start": 10.51,
+  "end": 10.76
+ },
+ {
+  "word": "two",
+  "start": 10.76,
+  "end": 11.1
+ },
+ {
+  "word": "to",
+  "start": 11.28,
+  "end": 11.38
+ },
+ {
+  "word": "number",
+  "start": 11.38,
+  "end": 11.76
+ },
+ {
+  "word": "one",
+  "start": 11.76,
+  "end": 12.09
+ },
+ {
+  "word": "on",
+  "start": 12.09,
+  "end": 12.25
+ },
+ {
+  "word": "the",
+  "start": 12.25,
+  "end": 12.32
+ },
+ {
+  "word": "chart",
+  "start": 12.32,
+  "end": 12.64
+ },
+ {
+  "word": "dated",
+  "start": 12.64,
+  "end": 13.01
+ },
+ {
+  "word": "January",
+  "start": 13.01,
+  "end": 13.5
+ },
+ {
+  "word": "second",
+  "start": 13.5,
+  "end": 14.0
+ },
+ {
+  "word": "twenty",
+  "start": 14.0,
+  "end": 14.28
+ },
+ {
+  "word": "twenty",
+  "start": 14.28,
+  "end": 14.5
+ },
+ {
+  "word": "seven",
+  "start": 14.5,
+  "end": 14.85
+ },
+ {
+  "word": "In",
+  "start": 15.03,
+  "end": 15.14
+ },
+ {
+  "word": "the",
+  "start": 15.14,
+  "end": 15.21
+ },
+ {
+  "word": "tracking",
+  "start": 15.21,
+  "end": 15.59
+ },
+ {
+  "word": "week",
+  "start": 15.59,
+  "end": 15.82
+ },
+ {
+  "word": "from",
+  "start": 15.82,
+  "end": 16.17
+ },
+ {
+  "word": "December",
+  "start": 16.17,
+  "end": 16.58
+ },
+ {
+  "word": "eighteenth",
+  "start": 16.58,
+  "end": 17.16
+ },
+ {
+  "word": "through",
+  "start": 17.16,
+  "end": 17.44
+ },
+ {
+  "word": "twenty",
+  "start": 17.44,
+  "end": 17.69
+ },
+ {
+  "word": "fourth",
+  "start": 17.69,
+  "end": 18.25
+ },
+ {
+  "word": "it",
+  "start": 18.25,
+  "end": 18.39
+ },
+ {
+  "word": "earned",
+  "start": 18.39,
+  "end": 18.61
+ },
+ {
+  "word": "one",
+  "start": 18.61,
+  "end": 18.94
+ },
+ {
+  "word": "hundred",
+  "start": 18.94,
+  "end": 19.26
+ },
+ {
+  "word": "thirteen",
+  "start": 19.26,
+  "end": 19.68
+ },
+ {
+  "word": "thousand",
+  "start": 19.68,
+  "end": 20.35
+ },
+ {
+  "word": "equivalent",
+  "start": 20.35,
+  "end": 20.9
+ },
+ {
+  "word": "album",
+  "start": 20.9,
+  "end": 21.25
+ },
+ {
+  "word": "units",
+  "start": 21.25,
+  "end": 21.59
+ },
+ {
+  "word": "in",
+  "start": 21.59,
+  "end": 21.67
+ },
+ {
+  "word": "the",
+  "start": 21.67,
+  "end": 21.83
+ },
+ {
+  "word": "United",
+  "start": 21.83,
+  "end": 22.16
+ },
+ {
+  "word": "States",
+  "start": 22.16,
+  "end": 22.58
+ },
+ {
+  "word": "up",
+  "start": 22.7,
+  "end": 22.93
+ },
+ {
+  "word": "forty",
+  "start": 22.93,
+  "end": 23.32
+ },
+ {
+  "word": "five",
+  "start": 23.32,
+  "end": 23.61
+ },
+ {
+  "word": "percent",
+  "start": 23.61,
+  "end": 24.18
+ },
+ {
+  "word": "Almost",
+  "start": 24.18,
+  "end": 24.5
+ },
+ {
+  "word": "all",
+  "start": 24.5,
+  "end": 24.84
+ },
+ {
+  "word": "of",
+  "start": 24.84,
+  "end": 24.92
+ },
+ {
+  "word": "that",
+  "start": 24.92,
+  "end": 25.12
+ },
+ {
+  "word": "came",
+  "start": 25.12,
+  "end": 25.33
+ },
+ {
+  "word": "from",
+  "start": 25.33,
+  "end": 25.45
+ },
+ {
+  "word": "streaming",
+  "start": 25.45,
+  "end": 25.9
+ },
+ {
+  "word": "one",
+  "start": 25.99,
+  "end": 26.25
+ },
+ {
+  "word": "hundred",
+  "start": 26.25,
+  "end": 26.49
+ },
+ {
+  "word": "fourteen",
+  "start": 26.49,
+  "end": 27.03
+ },
+ {
+  "word": "point",
+  "start": 27.03,
+  "end": 27.29
+ },
+ {
+  "word": "two",
+  "start": 27.29,
+  "end": 27.61
+ },
+ {
+  "word": "three",
+  "start": 27.61,
+  "end": 27.89
+ },
+ {
+  "word": "million",
+  "start": 27.89,
+  "end": 28.64
+ },
+ {
+  "word": "on",
+  "start": 28.64,
+  "end": 28.87
+ },
+ {
+  "word": "demand",
+  "start": 28.87,
+  "end": 29.18
+ },
+ {
+  "word": "streams",
+  "start": 29.18,
+  "end": 29.64
+ },
+ {
+  "word": "while",
+  "start": 29.78,
+  "end": 30.19
+ },
+ {
+  "word": "album",
+  "start": 30.19,
+  "end": 30.5
+ },
+ {
+  "word": "sales",
+  "start": 30.5,
+  "end": 30.91
+ },
+ {
+  "word": "added",
+  "start": 30.91,
+  "end": 31.27
+ },
+ {
+  "word": "only",
+  "start": 31.27,
+  "end": 31.49
+ },
+ {
+  "word": "about",
+  "start": 31.49,
+  "end": 31.7
+ },
+ {
+  "word": "four",
+  "start": 31.7,
+  "end": 32.06
+ },
+ {
+  "word": "thousand",
+  "start": 32.06,
+  "end": 32.57
+ },
+ {
+  "word": "units",
+  "start": 32.57,
+  "end": 33.02
+ },
+ {
+  "word": "The",
+  "start": 33.2,
+  "end": 33.27
+ },
+ {
+  "word": "last",
+  "start": 33.27,
+  "end": 33.58
+ },
+ {
+  "word": "time",
+  "start": 33.58,
+  "end": 33.82
+ },
+ {
+  "word": "Crosby",
+  "start": 33.82,
+  "end": 34.17
+ },
+ {
+  "word": "led",
+  "start": 34.17,
+  "end": 34.48
+ },
+ {
+  "word": "this",
+  "start": 34.48,
+  "end": 34.65
+ },
+ {
+  "word": "chart",
+  "start": 34.65,
+  "end": 35.05
+ },
+ {
+  "word": "Merry",
+  "start": 35.05,
+  "end": 35.44
+ },
+ {
+  "word": "Christmas",
+  "start": 35.44,
+  "end": 35.94
+ },
+ {
+  "word": "was",
+  "start": 35.94,
+  "end": 36.2
+ },
+ {
+  "word": "number",
+  "start": 36.2,
+  "end": 36.5
+ },
+ {
+  "word": "one",
+  "start": 36.5,
+  "end": 36.84
+ },
+ {
+  "word": "dated",
+  "start": 36.84,
+  "end": 37.16
+ },
+ {
+  "word": "January",
+  "start": 37.16,
+  "end": 37.78
+ },
+ {
+  "word": "sixth",
+  "start": 37.78,
+  "end": 38.26
+ },
+ {
+  "word": "nineteen",
+  "start": 38.26,
+  "end": 38.82
+ },
+ {
+  "word": "fifty",
+  "start": 38.82,
+  "end": 39.17
+ },
+ {
+  "word": "eight",
+  "start": 39.17,
+  "end": 39.6
+ },
+ {
+  "word": "That",
+  "start": 39.6,
+  "end": 39.73
+ },
+ {
+  "word": "makes",
+  "start": 39.73,
+  "end": 39.91
+ },
+ {
+  "word": "the",
+  "start": 39.91,
+  "end": 39.99
+ },
+ {
+  "word": "gap",
+  "start": 39.99,
+  "end": 40.34
+ },
+ {
+  "word": "sixty",
+  "start": 40.34,
+  "end": 40.92
+ },
+ {
+  "word": "eight",
+  "start": 40.92,
+  "end": 41.09
+ },
+ {
+  "word": "years",
+  "start": 41.09,
+  "end": 41.51
+ },
+ {
+  "word": "eleven",
+  "start": 41.51,
+  "end": 42.01
+ },
+ {
+  "word": "months",
+  "start": 42.01,
+  "end": 42.39
+ },
+ {
+  "word": "and",
+  "start": 42.39,
+  "end": 42.61
+ },
+ {
+  "word": "twenty",
+  "start": 42.61,
+  "end": 43.01
+ },
+ {
+  "word": "seven",
+  "start": 43.01,
+  "end": 43.32
+ },
+ {
+  "word": "days",
+  "start": 43.32,
+  "end": 43.85
+ },
+ {
+  "word": "It",
+  "start": 43.85,
+  "end": 43.95
+ },
+ {
+  "word": "is",
+  "start": 43.95,
+  "end": 44.03
+ },
+ {
+  "word": "now",
+  "start": 44.03,
+  "end": 44.19
+ },
+ {
+  "word": "the",
+  "start": 44.19,
+  "end": 44.26
+ },
+ {
+  "word": "longest",
+  "start": 44.26,
+  "end": 44.93
+ },
+ {
+  "word": "wait",
+  "start": 44.93,
+  "end": 45.24
+ },
+ {
+  "word": "between",
+  "start": 45.24,
+  "end": 45.6
+ },
+ {
+  "word": "number",
+  "start": 45.6,
+  "end": 45.99
+ },
+ {
+  "word": "one",
+  "start": 45.99,
+  "end": 46.16
+ },
+ {
+  "word": "albums",
+  "start": 46.16,
+  "end": 46.62
+ },
+ {
+  "word": "in",
+  "start": 46.62,
+  "end": 46.77
+ },
+ {
+  "word": "Billboard",
+  "start": 46.77,
+  "end": 47.29
+ },
+ {
+  "word": "two",
+  "start": 47.29,
+  "end": 47.48
+ },
+ {
+  "word": "hundred",
+  "start": 47.48,
+  "end": 47.72
+ },
+ {
+  "word": "history",
+  "start": 47.72,
+  "end": 48.3
+ },
+ {
+  "word": "The",
+  "start": 48.3,
+  "end": 48.51
+ },
+ {
+  "word": "old",
+  "start": 48.51,
+  "end": 48.71
+ },
+ {
+  "word": "record",
+  "start": 48.71,
+  "end": 49.02
+ },
+ {
+  "word": "belonged",
+  "start": 49.02,
+  "end": 49.29
+ },
+ {
+  "word": "to",
+  "start": 49.29,
+  "end": 49.45
+ },
+ {
+  "word": "Ray",
+  "start": 49.45,
+  "end": 49.69
+ },
+ {
+  "word": "Charles",
+  "start": 49.69,
+  "end": 50.28
+ },
+ {
+  "word": "at",
+  "start": 50.28,
+  "end": 50.51
+ },
+ {
+  "word": "just",
+  "start": 50.51,
+  "end": 50.76
+ },
+ {
+  "word": "over",
+  "start": 50.76,
+  "end": 50.91
+ },
+ {
+  "word": "forty",
+  "start": 50.91,
+  "end": 51.35
+ },
+ {
+  "word": "two",
+  "start": 51.35,
+  "end": 51.57
+ },
+ {
+  "word": "years",
+  "start": 51.57,
+  "end": 52.03
+ },
+ {
+  "word": "Ultimate",
+  "start": 52.24,
+  "end": 52.54
+ },
+ {
+  "word": "Christmas",
+  "start": 52.54,
+  "end": 52.96
+ },
+ {
+  "word": "is",
+  "start": 52.96,
+  "end": 53.33
+ },
+ {
+  "word": "only",
+  "start": 53.33,
+  "end": 53.58
+ },
+ {
+  "word": "the",
+  "start": 53.58,
+  "end": 53.74
+ },
+ {
+  "word": "eleventh",
+  "start": 53.74,
+  "end": 54.4
+ },
+ {
+  "word": "holiday",
+  "start": 54.4,
+  "end": 54.84
+ },
+ {
+  "word": "album",
+  "start": 54.84,
+  "end": 55.23
+ },
+ {
+  "word": "to",
+  "start": 55.23,
+  "end": 55.44
+ },
+ {
+  "word": "lead",
+  "start": 55.44,
+  "end": 55.7
+ },
+ {
+  "word": "the",
+  "start": 55.7,
+  "end": 55.77
+ },
+ {
+  "word": "chart",
+  "start": 55.77,
+  "end": 56.22
+ },
+ {
+  "word": "and",
+  "start": 56.22,
+  "end": 56.48
+ },
+ {
+  "word": "the",
+  "start": 56.48,
+  "end": 56.56
+ },
+ {
+  "word": "first",
+  "start": 56.56,
+  "end": 56.89
+ },
+ {
+  "word": "in",
+  "start": 56.89,
+  "end": 56.97
+ },
+ {
+  "word": "a",
+  "start": 56.97,
+  "end": 57.02
+ },
+ {
+  "word": "decade",
+  "start": 57.02,
+  "end": 57.78
+ },
+ {
+  "word": "A",
+  "start": 57.78,
+  "end": 57.86
+ },
+ {
+  "word": "voice",
+  "start": 57.86,
+  "end": 58.22
+ },
+ {
+  "word": "from",
+  "start": 58.22,
+  "end": 58.47
+ },
+ {
+  "word": "another",
+  "start": 58.47,
+  "end": 58.94
+ },
+ {
+  "word": "century",
+  "start": 58.94,
+  "end": 59.47
+ },
+ {
+  "word": "beat",
+  "start": 59.47,
+  "end": 59.82
+ },
+ {
+  "word": "every",
+  "start": 59.82,
+  "end": 60.23
+ },
+ {
+  "word": "living",
+  "start": 60.23,
+  "end": 60.67
+ },
+ {
+  "word": "star",
+  "start": 60.67,
+  "end": 60.99
+ },
+ {
+  "word": "this",
+  "start": 60.99,
+  "end": 61.2
+ },
+ {
+  "word": "Christmas",
+  "start": 61.2,
+  "end": 61.67
+ },
+ {
+  "word": "Timeless",
+  "start": 61.85,
+  "end": 62.22
+ },
+ {
+  "word": "classic",
+  "start": 62.22,
+  "end": 62.82
+ },
+ {
+  "word": "or",
+  "start": 62.82,
+  "end": 63.17
+ },
+ {
+  "word": "streaming",
+  "start": 63.29,
+  "end": 63.83
+ },
+ {
+  "word": "algorithm",
+  "start": 63.83,
+  "end": 64.41
+ },
+ {
+  "word": "magic",
+  "start": 64.41,
+  "end": 64.96
+ }
+]
