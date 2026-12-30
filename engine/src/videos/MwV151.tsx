@@ -111,9 +111,9 @@ const Bars: React.FC<{ t: number; p?: V3; s?: number; labels?: [string,string,st
         <Sign p={[0,1.15+h,0.6]} s={[3.3,0.85]} text={labels[i]} bg="#101828" fg={i===2?"#8affc1":"#f5f7fa"} size={62} frame={i===2?"#2fd46a":"#c9a227"} />
       </group>
     ))}
-    <group position={[0.4,9.3+Math.sin(t*2)*0.12,0.7]} rotation={[0,0,fade?-0.35:0.5]}>
-      <Box p={[0,0,0]} s={[7.6,0.55,0.55]} color={fade?"#ffd36a":"#2fd46a"} line={2} />
-      <Cyl p={[4.4,0,0]} rt={0.02} rb={0.95} h={1.6} color={fade?"#ffd36a":"#2fd46a"} line={2} rot={[0,0,-Math.PI/2]} />
+    <group position={[0.2,8.35+Math.sin(t*2)*0.12,0.7]} rotation={[0,0,fade?-0.35:0.5]}>
+      <Box p={[0,0,0]} s={[6.4,0.55,0.55]} color={fade?"#ffd36a":"#2fd46a"} line={2} />
+      <Cyl p={[3.8,0,0]} rt={0.02} rb={0.95} h={1.6} color={fade?"#ffd36a":"#2fd46a"} line={2} rot={[0,0,-Math.PI/2]} />
     </group>
     {[-4.9,4.9].map((x,i)=>(<group key={i} position={[x,0.6,1.9]}>
       {[0,0.42,0.84].map((y,j)=><Cyl key={j} p={[0,0.25+y,0]} rt={0.72} rb={0.72} h={0.36} color="#c9a227" line={2} />)}
@@ -164,7 +164,7 @@ const S5 = ({t}:Ctx)=>{
     <Bars t={t} p={[3.2,0,-7.6]} s={0.78} fade labels={["JUNE ~$107","OCT $212.94","$216.18 HIGH"]}/>
     <Bull p={[-4.4,0,-3.6]} t={t} pose="shrug" s={0.72}/>
     <Board p={[0,12.55,-10.2]} w={13.6} bg="#0d1430" frame="#38b6d9" lines={[{t:"INTRADAY RECORD",s:116,c:"#8ae8ff"},{t:"NOT YET A RECORD CLOSE",s:72,c:"#f5f7fa"}]}/>
-    {nK>0.02?<group position={[1.4,7.6,-9.4]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:116,c:"#ff9a8a"},{t:"ADVICE",s:116,c:"#ff9a8a"}]}/></group>:null}
+    {nK>0.02?<group position={[1.4,7.6,-6.0]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:116,c:"#ff9a8a"},{t:"ADVICE",s:116,c:"#ff9a8a"}]}/></group>:null}
   </>);
 };
 const CUTS=[0,3.47,14.29,21.71,27.33,34.5];
