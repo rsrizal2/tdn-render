@@ -171,7 +171,7 @@ const S5 = ({t}:Ctx)=>{
     <Chip t={t} p={[3.2,0,-7.6]} s={0.72} crack/>
     <Bull p={[-4.4,0,-3.6]} t={t} pose="shrug" s={0.72}/>
     <Board p={[0,12.55,-10.2]} w={13.6} bg="#0d1430" frame="#38b6d9" lines={[{t:"CRACK, OR NOISE?",s:124,c:"#8ae8ff"},{t:"NVIDIA DID NOT RESPOND",s:72,c:"#f5f7fa"}]}/>
-    {nK>0.02?<group position={[1.4,7.6,-6.0]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:116,c:"#ff9a8a"},{t:"ADVICE",s:116,c:"#ff9a8a"}]}/></group>:null}
+    {nK>0.02?<group position={[0.4,7.6,-6.0]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={10.6} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:116,c:"#ff9a8a"},{t:"ADVICE",s:116,c:"#ff9a8a"}]}/></group>:null}
   </>);
 };
 const CUTS=[0,6.89,13.33,21.49,29.55,33.8];
