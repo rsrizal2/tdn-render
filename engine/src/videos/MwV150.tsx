@@ -151,8 +151,8 @@ const FallBars: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -
       <Box p={[0, 0, 0]} s={[9.6, 0.5, 0.5]} color="#ffd36a" line={2} />
       <Cyl p={[5.45, 0, 0]} rt={0.02} rb={0.9} h={1.5} color="#ffd36a" line={2} rot={[0, 0, -Math.PI / 2]} />
     </group>
-    <Sign p={[-3.6, 9.35, 0.6]} s={[4.4, 0.95]} text="$859.81 · DEC 17" bg="#101828" fg="#f5f7fa" size={62} frame="#c9a227" />
-    <Sign p={[3.7, 5.6, 0.9]} s={[4.4, 0.95]} text="$712.35 · DEC 29" bg="#2a0f14" fg="#ff9a8a" size={62} frame="#e5233a" />
+    <Sign p={[-3.8, 8.95, 1.6]} s={[4.4, 0.95]} text="$859.81 · DEC 17" bg="#101828" fg="#f5f7fa" size={62} frame="#c9a227" />
+    <Sign p={[3.7, 5.6, 1.8]} s={[4.4, 0.95]} text="$712.35 · DEC 29" bg="#2a0f14" fg="#ff9a8a" size={62} frame="#e5233a" />
     <Sign p={[0, 2.0, 1.9]} s={[6.2, 0.95]} text="7 STRAIGHT FALLS" bg="#2a0f14" fg="#ffd36a" size={72} frame="#e5233a" />
   </group>
 );
@@ -166,7 +166,7 @@ const Gauge: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.8
         <Box p={[0, 0, 0]} s={[4.2, 0.45, 0.45]} color="#2fd46a" line={2} />
         <Cyl p={[2.45, 0, 0]} rt={0.02} rb={0.75} h={1.25} color="#2fd46a" line={2} rot={[0, 0, -Math.PI / 2]} />
       </group>
-      <Sign p={[0, 9.5, 0.5]} s={[4.5, 0.95]} text="Q4: +10-15%" bg="#06351a" fg="#8affc1" size={74} frame="#2fd46a" />
+      <Sign p={[0, 8.8, 0.9]} s={[4.5, 0.95]} text="Q4: +10-15%" bg="#06351a" fg="#8affc1" size={74} frame="#2fd46a" />
     </group>
     <group position={[3.0, 0, 0]}>
       {[2.6, 3.2, 3.9].map((h, i) => <Box key={i} p={[-1.4 + i * 1.4, 0.6 + h / 2, -0.4]} s={[1.2, h, 1.5]} color={["#8a6a12", "#c9a227", "#ffd36a"][i]} line={2} />)}
@@ -177,7 +177,7 @@ const Gauge: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.8
       <Sign p={[0, 7.6, 0.5]} s={[4.5, 0.95]} text="Q1: +3-8%" bg="#241a03" fg="#ffd36a" size={80} frame="#c9a227" />
     </group>
     <Sign p={[0, 2.1, 1.9]} s={[7.4, 0.95]} text="STILL RISING, SLOWER" bg="#101828" fg="#f5f7fa" size={66} frame="#38b6d9" />
-    <Sign p={[0, 10.35, 0.2]} s={[5.6, 0.9]} text="TRENDFORCE" bg="#0a3a52" fg="#8ae8ff" size={76} frame="#38b6d9" />
+    <Sign p={[0, 3.35, 1.9]} s={[5.6, 0.9]} text="TRENDFORCE" bg="#0a3a52" fg="#8ae8ff" size={76} frame="#38b6d9" />
   </group>
 );
 /* Hero: Pentagon block + CXMT list scroll struck through, intraday tag */
@@ -240,10 +240,10 @@ const S5 = ({ t }: Ctx) => {
   const nK = seg(t, 31.55, 32.05, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[30.25, 0.09], [31.78, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#0a1428" />
-    <Chip t={t} p={[3.4, 0, -7.6]} s={0.78} />
+    <Chip t={t} p={[4.1, 0, -8.4]} s={0.7} />
     <Bull p={[-4.4, 0, -3.6]} t={t} pose="shrug" s={0.72} />
     <Board p={[0, 12.55, -10.2]} w={13.6} bg="#0a1428" frame="#38b6d9" lines={[{ t: "TOP OR DIP?", s: 124, c: "#8ae8ff" }, { t: "7 FALLS · $167B GONE", s: 80, c: "#f5f7fa" }]} />
-    {nK > 0.02 ? <group position={[1.4, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
+    {nK > 0.02 ? <group position={[0.8, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
   </>);
 };
 const CUTS = [0, 3.24, 14.05, 22.66, 30.14, 34.05];
