@@ -1,0 +1,992 @@
+[
+ {
+  "word": "Twenty",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "word": "two",
+  "start": 0.36,
+  "end": 0.55
+ },
+ {
+  "word": "minutes",
+  "start": 0.55,
+  "end": 0.9
+ },
+ {
+  "word": "thirty",
+  "start": 0.9,
+  "end": 1.26
+ },
+ {
+  "word": "seconds",
+  "start": 1.26,
+  "end": 1.76
+ },
+ {
+  "word": "That",
+  "start": 1.76,
+  "end": 1.99
+ },
+ {
+  "word": "is",
+  "start": 1.99,
+  "end": 2.14
+ },
+ {
+  "word": "all",
+  "start": 2.14,
+  "end": 2.44
+ },
+ {
+  "word": "LeBron",
+  "start": 2.44,
+  "end": 2.76
+ },
+ {
+  "word": "James",
+  "start": 2.76,
+  "end": 3.03
+ },
+ {
+  "word": "needed",
+  "start": 3.03,
+  "end": 3.31
+ },
+ {
+  "word": "for",
+  "start": 3.31,
+  "end": 3.42
+ },
+ {
+  "word": "the",
+  "start": 3.42,
+  "end": 3.51
+ },
+ {
+  "word": "fastest",
+  "start": 3.51,
+  "end": 4.17
+ },
+ {
+  "word": "triple",
+  "start": 4.17,
+  "end": 4.46
+ },
+ {
+  "word": "double",
+  "start": 4.46,
+  "end": 4.78
+ },
+ {
+  "word": "of",
+  "start": 4.78,
+  "end": 4.86
+ },
+ {
+  "word": "his",
+  "start": 4.86,
+  "end": 5.03
+ },
+ {
+  "word": "entire",
+  "start": 5.03,
+  "end": 5.73
+ },
+ {
+  "word": "career",
+  "start": 5.73,
+  "end": 6.15
+ },
+ {
+  "word": "And",
+  "start": 6.15,
+  "end": 6.41
+ },
+ {
+  "word": "he",
+  "start": 6.41,
+  "end": 6.49
+ },
+ {
+  "word": "did",
+  "start": 6.49,
+  "end": 6.65
+ },
+ {
+  "word": "it",
+  "start": 6.65,
+  "end": 6.77
+ },
+ {
+  "word": "at",
+  "start": 6.77,
+  "end": 6.89
+ },
+ {
+  "word": "forty",
+  "start": 6.89,
+  "end": 7.34
+ },
+ {
+  "word": "one",
+  "start": 7.34,
+  "end": 7.57
+ },
+ {
+  "word": "years",
+  "start": 7.57,
+  "end": 7.97
+ },
+ {
+  "word": "and",
+  "start": 7.97,
+  "end": 8.13
+ },
+ {
+  "word": "three",
+  "start": 8.13,
+  "end": 8.47
+ },
+ {
+  "word": "hundred",
+  "start": 8.47,
+  "end": 8.72
+ },
+ {
+  "word": "sixty",
+  "start": 8.72,
+  "end": 9.14
+ },
+ {
+  "word": "four",
+  "start": 9.14,
+  "end": 9.35
+ },
+ {
+  "word": "days",
+  "start": 9.35,
+  "end": 9.6
+ },
+ {
+  "word": "old",
+  "start": 9.6,
+  "end": 9.91
+ },
+ {
+  "word": "the",
+  "start": 9.91,
+  "end": 10.03
+ },
+ {
+  "word": "night",
+  "start": 10.03,
+  "end": 10.38
+ },
+ {
+  "word": "before",
+  "start": 10.38,
+  "end": 10.71
+ },
+ {
+  "word": "his",
+  "start": 10.71,
+  "end": 10.86
+ },
+ {
+  "word": "forty",
+  "start": 10.86,
+  "end": 11.11
+ },
+ {
+  "word": "second",
+  "start": 11.11,
+  "end": 11.39
+ },
+ {
+  "word": "birthday",
+  "start": 11.39,
+  "end": 11.81
+ },
+ {
+  "word": "Philadelphia",
+  "start": 12.02,
+  "end": 12.52
+ },
+ {
+  "word": "crushed",
+  "start": 12.52,
+  "end": 13.06
+ },
+ {
+  "word": "Sacramento",
+  "start": 13.06,
+  "end": 13.73
+ },
+ {
+  "word": "one",
+  "start": 13.73,
+  "end": 14.01
+ },
+ {
+  "word": "hundred",
+  "start": 14.01,
+  "end": 14.25
+ },
+ {
+  "word": "twenty",
+  "start": 14.25,
+  "end": 14.54
+ },
+ {
+  "word": "eight",
+  "start": 14.54,
+  "end": 14.69
+ },
+ {
+  "word": "to",
+  "start": 14.69,
+  "end": 14.91
+ },
+ {
+  "word": "eighty",
+  "start": 14.91,
+  "end": 15.15
+ },
+ {
+  "word": "five",
+  "start": 15.15,
+  "end": 15.48
+ },
+ {
+  "word": "on",
+  "start": 15.48,
+  "end": 15.59
+ },
+ {
+  "word": "Tuesday",
+  "start": 15.59,
+  "end": 15.93
+ },
+ {
+  "word": "night",
+  "start": 15.93,
+  "end": 16.35
+ },
+ {
+  "word": "LeBron",
+  "start": 16.35,
+  "end": 16.66
+ },
+ {
+  "word": "finished",
+  "start": 16.66,
+  "end": 16.93
+ },
+ {
+  "word": "with",
+  "start": 16.93,
+  "end": 17.07
+ },
+ {
+  "word": "sixteen",
+  "start": 17.07,
+  "end": 17.58
+ },
+ {
+  "word": "points",
+  "start": 17.58,
+  "end": 18.02
+ },
+ {
+  "word": "ten",
+  "start": 18.02,
+  "end": 18.32
+ },
+ {
+  "word": "rebounds",
+  "start": 18.32,
+  "end": 18.88
+ },
+ {
+  "word": "and",
+  "start": 18.88,
+  "end": 19.15
+ },
+ {
+  "word": "eleven",
+  "start": 19.15,
+  "end": 19.54
+ },
+ {
+  "word": "assists",
+  "start": 19.54,
+  "end": 20.03
+ },
+ {
+  "word": "in",
+  "start": 20.03,
+  "end": 20.3
+ },
+ {
+  "word": "just",
+  "start": 20.3,
+  "end": 20.52
+ },
+ {
+  "word": "twenty",
+  "start": 20.52,
+  "end": 20.88
+ },
+ {
+  "word": "three",
+  "start": 20.88,
+  "end": 21.1
+ },
+ {
+  "word": "minutes",
+  "start": 21.1,
+  "end": 21.49
+ },
+ {
+  "word": "He",
+  "start": 21.64,
+  "end": 21.72
+ },
+ {
+  "word": "grabbed",
+  "start": 21.72,
+  "end": 21.98
+ },
+ {
+  "word": "that",
+  "start": 21.98,
+  "end": 22.19
+ },
+ {
+  "word": "tenth",
+  "start": 22.19,
+  "end": 22.53
+ },
+ {
+  "word": "rebound",
+  "start": 22.53,
+  "end": 22.97
+ },
+ {
+  "word": "at",
+  "start": 22.97,
+  "end": 23.1
+ },
+ {
+  "word": "twenty",
+  "start": 23.1,
+  "end": 23.51
+ },
+ {
+  "word": "two",
+  "start": 23.51,
+  "end": 23.72
+ },
+ {
+  "word": "thirty",
+  "start": 23.72,
+  "end": 24.05
+ },
+ {
+  "word": "played",
+  "start": 24.05,
+  "end": 24.52
+ },
+ {
+  "word": "clinching",
+  "start": 24.52,
+  "end": 24.88
+ },
+ {
+  "word": "it",
+  "start": 24.88,
+  "end": 24.97
+ },
+ {
+  "word": "faster",
+  "start": 24.97,
+  "end": 25.46
+ },
+ {
+  "word": "than",
+  "start": 25.46,
+  "end": 25.6
+ },
+ {
+  "word": "ever",
+  "start": 25.76,
+  "end": 26.02
+ },
+ {
+  "word": "before",
+  "start": 26.02,
+  "end": 26.41
+ },
+ {
+  "word": "in",
+  "start": 26.41,
+  "end": 26.54
+ },
+ {
+  "word": "twenty",
+  "start": 26.54,
+  "end": 26.95
+ },
+ {
+  "word": "four",
+  "start": 26.95,
+  "end": 27.2
+ },
+ {
+  "word": "seasons",
+  "start": 27.2,
+  "end": 27.68
+ },
+ {
+  "word": "This",
+  "start": 27.68,
+  "end": 28.0
+ },
+ {
+  "word": "was",
+  "start": 28.0,
+  "end": 28.16
+ },
+ {
+  "word": "the",
+  "start": 28.16,
+  "end": 28.3
+ },
+ {
+  "word": "one",
+  "start": 28.3,
+  "end": 28.66
+ },
+ {
+  "word": "hundred",
+  "start": 28.66,
+  "end": 29.0
+ },
+ {
+  "word": "twenty",
+  "start": 29.0,
+  "end": 29.34
+ },
+ {
+  "word": "seventh",
+  "start": 29.34,
+  "end": 29.9
+ },
+ {
+  "word": "triple",
+  "start": 29.9,
+  "end": 30.21
+ },
+ {
+  "word": "double",
+  "start": 30.21,
+  "end": 30.45
+ },
+ {
+  "word": "of",
+  "start": 30.45,
+  "end": 30.51
+ },
+ {
+  "word": "his",
+  "start": 30.51,
+  "end": 30.66
+ },
+ {
+  "word": "career",
+  "start": 30.66,
+  "end": 31.14
+ },
+ {
+  "word": "fifth",
+  "start": 31.14,
+  "end": 31.45
+ },
+ {
+  "word": "most",
+  "start": 31.45,
+  "end": 31.78
+ },
+ {
+  "word": "in",
+  "start": 31.78,
+  "end": 31.88
+ },
+ {
+  "word": "league",
+  "start": 31.88,
+  "end": 32.16
+ },
+ {
+  "word": "history",
+  "start": 32.16,
+  "end": 32.63
+ },
+ {
+  "word": "And",
+  "start": 32.63,
+  "end": 32.99
+ },
+ {
+  "word": "it",
+  "start": 32.99,
+  "end": 33.05
+ },
+ {
+  "word": "was",
+  "start": 33.05,
+  "end": 33.19
+ },
+ {
+  "word": "his",
+  "start": 33.19,
+  "end": 33.34
+ },
+ {
+  "word": "seventh",
+  "start": 33.34,
+  "end": 33.92
+ },
+ {
+  "word": "since",
+  "start": 33.92,
+  "end": 34.16
+ },
+ {
+  "word": "turning",
+  "start": 34.16,
+  "end": 34.44
+ },
+ {
+  "word": "forty",
+  "start": 34.44,
+  "end": 34.86
+ },
+ {
+  "word": "another",
+  "start": 34.98,
+  "end": 35.37
+ },
+ {
+  "word": "record",
+  "start": 35.37,
+  "end": 35.71
+ },
+ {
+  "word": "nobody",
+  "start": 35.71,
+  "end": 36.2
+ },
+ {
+  "word": "else",
+  "start": 36.2,
+  "end": 36.42
+ },
+ {
+  "word": "owns",
+  "start": 36.42,
+  "end": 36.75
+ },
+ {
+  "word": "He",
+  "start": 36.91,
+  "end": 37.0
+ },
+ {
+  "word": "broke",
+  "start": 37.0,
+  "end": 37.19
+ },
+ {
+  "word": "his",
+  "start": 37.19,
+  "end": 37.39
+ },
+ {
+  "word": "own",
+  "start": 37.39,
+  "end": 37.66
+ },
+ {
+  "word": "mark",
+  "start": 37.66,
+  "end": 37.98
+ },
+ {
+  "word": "as",
+  "start": 37.98,
+  "end": 38.1
+ },
+ {
+  "word": "the",
+  "start": 38.1,
+  "end": 38.33
+ },
+ {
+  "word": "oldest",
+  "start": 38.33,
+  "end": 38.69
+ },
+ {
+  "word": "player",
+  "start": 38.69,
+  "end": 39.01
+ },
+ {
+  "word": "ever",
+  "start": 39.13,
+  "end": 39.39
+ },
+ {
+  "word": "to",
+  "start": 39.39,
+  "end": 39.48
+ },
+ {
+  "word": "record",
+  "start": 39.48,
+  "end": 39.87
+ },
+ {
+  "word": "one",
+  "start": 39.87,
+  "end": 40.22
+ },
+ {
+  "word": "a",
+  "start": 40.22,
+  "end": 40.26
+ },
+ {
+  "word": "record",
+  "start": 40.26,
+  "end": 40.55
+ },
+ {
+  "word": "he",
+  "start": 40.55,
+  "end": 40.62
+ },
+ {
+  "word": "had",
+  "start": 40.62,
+  "end": 40.8
+ },
+ {
+  "word": "already",
+  "start": 40.8,
+  "end": 41.19
+ },
+ {
+  "word": "set",
+  "start": 41.19,
+  "end": 41.42
+ },
+ {
+  "word": "four",
+  "start": 41.42,
+  "end": 41.84
+ },
+ {
+  "word": "times",
+  "start": 41.84,
+  "end": 42.3
+ },
+ {
+  "word": "Sacramento",
+  "start": 42.45,
+  "end": 42.94
+ },
+ {
+  "word": "is",
+  "start": 42.94,
+  "end": 43.07
+ },
+ {
+  "word": "also",
+  "start": 43.07,
+  "end": 43.5
+ },
+ {
+  "word": "where",
+  "start": 43.5,
+  "end": 43.62
+ },
+ {
+  "word": "his",
+  "start": 43.62,
+  "end": 43.76
+ },
+ {
+  "word": "career",
+  "start": 43.76,
+  "end": 44.0
+ },
+ {
+  "word": "began",
+  "start": 44.0,
+  "end": 44.48
+ },
+ {
+  "word": "in",
+  "start": 44.48,
+  "end": 44.62
+ },
+ {
+  "word": "two",
+  "start": 44.62,
+  "end": 44.8
+ },
+ {
+  "word": "thousand",
+  "start": 44.8,
+  "end": 45.16
+ },
+ {
+  "word": "three",
+  "start": 45.16,
+  "end": 45.56
+ },
+ {
+  "word": "as",
+  "start": 45.56,
+  "end": 45.67
+ },
+ {
+  "word": "an",
+  "start": 45.67,
+  "end": 45.92
+ },
+ {
+  "word": "eighteen",
+  "start": 45.92,
+  "end": 46.31
+ },
+ {
+  "word": "year",
+  "start": 46.31,
+  "end": 46.47
+ },
+ {
+  "word": "old",
+  "start": 46.47,
+  "end": 46.82
+ },
+ {
+  "word": "Now",
+  "start": 46.82,
+  "end": 47.14
+ },
+ {
+  "word": "the",
+  "start": 47.14,
+  "end": 47.31
+ },
+ {
+  "word": "kid",
+  "start": 47.31,
+  "end": 47.61
+ },
+ {
+  "word": "who",
+  "start": 47.61,
+  "end": 47.72
+ },
+ {
+  "word": "debuted",
+  "start": 47.72,
+  "end": 48.13
+ },
+ {
+  "word": "there",
+  "start": 48.13,
+  "end": 48.49
+ },
+ {
+  "word": "owns",
+  "start": 48.49,
+  "end": 48.73
+ },
+ {
+  "word": "the",
+  "start": 48.73,
+  "end": 48.82
+ },
+ {
+  "word": "five",
+  "start": 48.82,
+  "end": 49.34
+ },
+ {
+  "word": "oldest",
+  "start": 49.53,
+  "end": 49.97
+ },
+ {
+  "word": "triple",
+  "start": 49.97,
+  "end": 50.26
+ },
+ {
+  "word": "doubles",
+  "start": 50.26,
+  "end": 50.59
+ },
+ {
+  "word": "ever",
+  "start": 50.73,
+  "end": 51.08
+ },
+ {
+  "word": "So",
+  "start": 51.22,
+  "end": 51.46
+ },
+ {
+  "word": "on",
+  "start": 51.46,
+  "end": 51.62
+ },
+ {
+  "word": "his",
+  "start": 51.62,
+  "end": 51.73
+ },
+ {
+  "word": "last",
+  "start": 51.73,
+  "end": 52.1
+ },
+ {
+  "word": "night",
+  "start": 52.1,
+  "end": 52.36
+ },
+ {
+  "word": "as",
+  "start": 52.36,
+  "end": 52.47
+ },
+ {
+  "word": "a",
+  "start": 52.47,
+  "end": 52.6
+ },
+ {
+  "word": "forty",
+  "start": 52.6,
+  "end": 52.91
+ },
+ {
+  "word": "one",
+  "start": 52.91,
+  "end": 53.09
+ },
+ {
+  "word": "year",
+  "start": 53.09,
+  "end": 53.25
+ },
+ {
+  "word": "old",
+  "start": 53.25,
+  "end": 53.55
+ },
+ {
+  "word": "LeBron",
+  "start": 53.55,
+  "end": 53.85
+ },
+ {
+  "word": "did",
+  "start": 53.85,
+  "end": 54.01
+ },
+ {
+  "word": "not",
+  "start": 54.01,
+  "end": 54.47
+ },
+ {
+  "word": "slow",
+  "start": 54.47,
+  "end": 54.74
+ },
+ {
+  "word": "down",
+  "start": 54.74,
+  "end": 55.1
+ },
+ {
+  "word": "He",
+  "start": 55.1,
+  "end": 55.18
+ },
+ {
+  "word": "got",
+  "start": 55.18,
+  "end": 55.37
+ },
+ {
+  "word": "faster",
+  "start": 55.37,
+  "end": 56.05
+ },
+ {
+  "word": "King",
+  "start": 56.18,
+  "end": 56.39
+ },
+ {
+  "word": "still",
+  "start": 56.39,
+  "end": 56.65
+ },
+ {
+  "word": "reigning",
+  "start": 56.65,
+  "end": 57.12
+ },
+ {
+  "word": "or",
+  "start": 57.12,
+  "end": 57.64
+ },
+ {
+  "word": "is",
+  "start": 57.64,
+  "end": 57.92
+ },
+ {
+  "word": "father",
+  "start": 57.92,
+  "end": 58.24
+ },
+ {
+  "word": "time",
+  "start": 58.24,
+  "end": 58.6
+ },
+ {
+  "word": "finally",
+  "start": 58.6,
+  "end": 59.11
+ },
+ {
+  "word": "next",
+  "start": 59.11,
+  "end": 59.68
+ }
+]
