@@ -158,12 +158,12 @@ const Coin: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.8]
         c.moveTo(70, 20); c.lineTo(140, 110); c.lineTo(105, 175); c.lineTo(190, 255); c.lineTo(165, 305); c.stroke();
       }} />
     </group>
-    <group position={[0, 9.35, 0.6]}>
+    <group position={[0, 8.85, 0.6]}>
       <Box p={[0, 0, 0]} s={[10.6, 0.3, 0.3]} color="#ffffff" line={1} />
-      <Sign p={[3.6, 0.85, 0]} s={[4.2, 0.9]} text="$50,000 LINE" bg="#101828" fg="#f5f7fa" size={70} frame="#ffffff" />
+      <Sign p={[-3.7, 0.8, 0]} s={[4.2, 0.9]} text="$50,000 LINE" bg="#101828" fg="#f5f7fa" size={70} frame="#ffffff" />
     </group>
     <Sign p={[-3.2, 1.55, 1.9]} s={[4.8, 1.0]} text="BTC $48,700" bg="#241a03" fg="#ffd36a" size={84} frame="#f7931a" />
-    <Sign p={[3.3, 1.55, 1.9]} s={[4.8, 1.0]} text="$4.25M WIPEOUT" bg="#2a0f14" fg="#ff9a8a" size={70} frame="#e5233a" />
+    <Sign p={[2.35, 1.55, 1.9]} s={[4.4, 1.0]} text="$4.25M WIPEOUT" bg="#2a0f14" fg="#ff9a8a" size={70} frame="#e5233a" />
   </group>
 );
 
