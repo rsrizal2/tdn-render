@@ -1,0 +1,462 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "point",
+  "start": 0.29,
+  "end": 0.53
+ },
+ {
+  "word": "two",
+  "start": 0.53,
+  "end": 0.69
+ },
+ {
+  "word": "three",
+  "start": 0.69,
+  "end": 0.89
+ },
+ {
+  "word": "billion",
+  "start": 0.89,
+  "end": 1.38
+ },
+ {
+  "word": "naira",
+  "start": 1.38,
+  "end": 1.78
+ },
+ {
+  "word": "Funke",
+  "start": 1.92,
+  "end": 2.23
+ },
+ {
+  "word": "Akindele",
+  "start": 2.23,
+  "end": 2.73
+ },
+ {
+  "word": "just",
+  "start": 2.73,
+  "end": 3.04
+ },
+ {
+  "word": "beat",
+  "start": 3.04,
+  "end": 3.23
+ },
+ {
+  "word": "the",
+  "start": 3.23,
+  "end": 3.35
+ },
+ {
+  "word": "Avengers",
+  "start": 3.35,
+  "end": 3.79
+ },
+ {
+  "word": "in",
+  "start": 3.79,
+  "end": 3.85
+ },
+ {
+  "word": "Nigeria",
+  "start": 3.85,
+  "end": 4.34
+ },
+ {
+  "word": "Her",
+  "start": 4.46,
+  "end": 4.54
+ },
+ {
+  "word": "film",
+  "start": 4.54,
+  "end": 4.85
+ },
+ {
+  "word": "The",
+  "start": 4.85,
+  "end": 4.94
+ },
+ {
+  "word": "Four",
+  "start": 4.94,
+  "end": 5.36
+ },
+ {
+  "word": "took",
+  "start": 5.36,
+  "end": 5.61
+ },
+ {
+  "word": "three",
+  "start": 5.61,
+  "end": 5.83
+ },
+ {
+  "word": "hundred",
+  "start": 5.83,
+  "end": 6.06
+ },
+ {
+  "word": "sixty-five",
+  "start": 6.06,
+  "end": 6.59
+ },
+ {
+  "word": "million",
+  "start": 6.59,
+  "end": 7.08
+ },
+ {
+  "word": "naira",
+  "start": 7.08,
+  "end": 7.44
+ },
+ {
+  "word": "over",
+  "start": 7.44,
+  "end": 7.6
+ },
+ {
+  "word": "Christmas",
+  "start": 7.6,
+  "end": 7.91
+ },
+ {
+  "word": "weekend",
+  "start": 7.91,
+  "end": 8.36
+ },
+ {
+  "word": "December",
+  "start": 8.36,
+  "end": 8.7
+ },
+ {
+  "word": "twenty-fifth",
+  "start": 8.7,
+  "end": 9.17
+ },
+ {
+  "word": "to",
+  "start": 9.17,
+  "end": 9.32
+ },
+ {
+  "word": "twenty-seventh",
+  "start": 9.32,
+  "end": 9.83
+ },
+ {
+  "word": "topping",
+  "start": 9.83,
+  "end": 10.26
+ },
+ {
+  "word": "Avengers",
+  "start": 10.26,
+  "end": 10.71
+ },
+ {
+  "word": "Doomsday",
+  "start": 10.71,
+  "end": 11.22
+ },
+ {
+  "word": "at",
+  "start": 11.22,
+  "end": 11.35
+ },
+ {
+  "word": "three",
+  "start": 11.35,
+  "end": 11.56
+ },
+ {
+  "word": "hundred",
+  "start": 11.56,
+  "end": 11.76
+ },
+ {
+  "word": "fifty",
+  "start": 11.76,
+  "end": 12.04
+ },
+ {
+  "word": "million",
+  "start": 12.04,
+  "end": 12.46
+ },
+ {
+  "word": "She",
+  "start": 12.46,
+  "end": 12.62
+ },
+ {
+  "word": "sold",
+  "start": 12.62,
+  "end": 12.94
+ },
+ {
+  "word": "fifty-one",
+  "start": 12.94,
+  "end": 13.48
+ },
+ {
+  "word": "thousand",
+  "start": 13.48,
+  "end": 13.86
+ },
+ {
+  "word": "one",
+  "start": 13.86,
+  "end": 14.1
+ },
+ {
+  "word": "hundred",
+  "start": 14.1,
+  "end": 14.37
+ },
+ {
+  "word": "sixty-seven",
+  "start": 14.37,
+  "end": 14.91
+ },
+ {
+  "word": "tickets",
+  "start": 14.91,
+  "end": 15.23
+ },
+ {
+  "word": "over",
+  "start": 15.23,
+  "end": 15.51
+ },
+ {
+  "word": "ten",
+  "start": 15.51,
+  "end": 15.88
+ },
+ {
+  "word": "thousand",
+  "start": 15.88,
+  "end": 16.28
+ },
+ {
+  "word": "more",
+  "start": 16.28,
+  "end": 16.59
+ },
+ {
+  "word": "In",
+  "start": 16.9,
+  "end": 16.96
+ },
+ {
+  "word": "eighteen",
+  "start": 16.96,
+  "end": 17.26
+ },
+ {
+  "word": "days",
+  "start": 17.26,
+  "end": 17.58
+ },
+ {
+  "word": "The",
+  "start": 17.58,
+  "end": 17.66
+ },
+ {
+  "word": "Four",
+  "start": 17.66,
+  "end": 17.89
+ },
+ {
+  "word": "crossed",
+  "start": 17.89,
+  "end": 18.17
+ },
+ {
+  "word": "one",
+  "start": 18.17,
+  "end": 18.54
+ },
+ {
+  "word": "billion",
+  "start": 18.54,
+  "end": 19.0
+ },
+ {
+  "word": "naira",
+  "start": 19.0,
+  "end": 19.35
+ },
+ {
+  "word": "the",
+  "start": 19.35,
+  "end": 19.53
+ },
+ {
+  "word": "fastest",
+  "start": 19.53,
+  "end": 20.06
+ },
+ {
+  "word": "Nollywood",
+  "start": 20.06,
+  "end": 20.49
+ },
+ {
+  "word": "film",
+  "start": 20.49,
+  "end": 20.73
+ },
+ {
+  "word": "ever",
+  "start": 20.83,
+  "end": 21.17
+ },
+ {
+  "word": "says",
+  "start": 21.17,
+  "end": 21.46
+ },
+ {
+  "word": "distributor",
+  "start": 21.46,
+  "end": 21.86
+ },
+ {
+  "word": "FilmOne",
+  "start": 21.86,
+  "end": 22.38
+ },
+ {
+  "word": "and",
+  "start": 22.38,
+  "end": 22.64
+ },
+ {
+  "word": "her",
+  "start": 22.64,
+  "end": 22.73
+ },
+ {
+  "word": "fourth",
+  "start": 22.73,
+  "end": 23.16
+ },
+ {
+  "word": "straight",
+  "start": 23.16,
+  "end": 23.68
+ },
+ {
+  "word": "billion-naira",
+  "start": 23.68,
+  "end": 24.43
+ },
+ {
+  "word": "hit",
+  "start": 24.43,
+  "end": 24.79
+ },
+ {
+  "word": "But",
+  "start": 24.79,
+  "end": 25.13
+ },
+ {
+  "word": "Doomsday",
+  "start": 25.13,
+  "end": 25.58
+ },
+ {
+  "word": "still",
+  "start": 25.58,
+  "end": 25.92
+ },
+ {
+  "word": "leads",
+  "start": 25.92,
+  "end": 26.17
+ },
+ {
+  "word": "overall",
+  "start": 26.17,
+  "end": 26.55
+ },
+ {
+  "word": "with",
+  "start": 26.55,
+  "end": 26.69
+ },
+ {
+  "word": "one",
+  "start": 26.69,
+  "end": 26.94
+ },
+ {
+  "word": "point",
+  "start": 26.94,
+  "end": 27.17
+ },
+ {
+  "word": "six",
+  "start": 27.17,
+  "end": 27.46
+ },
+ {
+  "word": "six",
+  "start": 27.46,
+  "end": 27.68
+ },
+ {
+  "word": "billion",
+  "start": 27.68,
+  "end": 28.22
+ },
+ {
+  "word": "Weekend",
+  "start": 28.22,
+  "end": 28.49
+ },
+ {
+  "word": "crown",
+  "start": 28.49,
+  "end": 28.83
+ },
+ {
+  "word": "Funke",
+  "start": 28.96,
+  "end": 29.43
+ },
+ {
+  "word": "Total",
+  "start": 29.43,
+  "end": 29.66
+ },
+ {
+  "word": "crown",
+  "start": 29.66,
+  "end": 29.98
+ },
+ {
+  "word": "still",
+  "start": 30.09,
+  "end": 30.61
+ },
+ {
+  "word": "Avengers",
+  "start": 30.61,
+  "end": 31.19
+ }
+]
