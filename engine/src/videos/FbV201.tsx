@@ -42,14 +42,6 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 );
 
 
-const Backdrop: React.FC<{t:number; wall?:string}> = ({t, wall="#10233f"}) => (<>
-  <Floor kind="tile" a="#1c2a3a" b="#152231" unit={2.0} w={60} d={52} />
-  <Box p={[0,0.06,-7.8]} s={[30,0.1,0.5]} color="#8a97ad" line={0} />
-  {[-10.5,10.5].map((x,i)=>(<group key={i}>
-    <Box p={[x,4.2,-11]} s={[5.5,8.4,1.2]} color="#1c3a5a" line={2} />
-    {[1.8,3.4,5.0,6.6].map((y,j)=><Box key={j} p={[x,y,-10.32]} s={[4.8,0.85,0.1]} color={["#2a6a8a","#245a78","#337a9a","#1e4a66"][(j+i)%4]} line={0} />)}
-  </group>))}
-
 const Backdrop: React.FC<{t:number; wall?:string}> = ({t, wall="#1a0f2e"}) => (<>
   <Floor kind="tile" a="#241436" b="#1a0f28" unit={2.0} w={60} d={52} />
   <Box p={[0,0.06,-7.8]} s={[30,0.1,0.5]} color="#c9a227" line={0} />
