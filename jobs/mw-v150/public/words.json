@@ -1,0 +1,527 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "hundred",
+  "start": 0.27,
+  "end": 0.49
+ },
+ {
+  "word": "sixty",
+  "start": 0.49,
+  "end": 0.8
+ },
+ {
+  "word": "seven",
+  "start": 0.8,
+  "end": 1.09
+ },
+ {
+  "word": "billion",
+  "start": 1.09,
+  "end": 1.55
+ },
+ {
+  "word": "dollars",
+  "start": 1.55,
+  "end": 1.89
+ },
+ {
+  "word": "gone",
+  "start": 1.89,
+  "end": 2.18
+ },
+ {
+  "word": "in",
+  "start": 2.18,
+  "end": 2.27
+ },
+ {
+  "word": "seven",
+  "start": 2.27,
+  "end": 2.65
+ },
+ {
+  "word": "sessions",
+  "start": 2.65,
+  "end": 3.09
+ },
+ {
+  "word": "Micron",
+  "start": 3.24,
+  "end": 3.62
+ },
+ {
+  "word": "closed",
+  "start": 3.62,
+  "end": 3.94
+ },
+ {
+  "word": "December",
+  "start": 3.94,
+  "end": 4.25
+ },
+ {
+  "word": "twenty",
+  "start": 4.25,
+  "end": 4.46
+ },
+ {
+  "word": "ninth",
+  "start": 4.46,
+  "end": 4.78
+ },
+ {
+  "word": "at",
+  "start": 4.78,
+  "end": 4.93
+ },
+ {
+  "word": "seven",
+  "start": 4.93,
+  "end": 5.24
+ },
+ {
+  "word": "hundred",
+  "start": 5.24,
+  "end": 5.5
+ },
+ {
+  "word": "twelve",
+  "start": 5.5,
+  "end": 5.81
+ },
+ {
+  "word": "dollars",
+  "start": 5.81,
+  "end": 6.13
+ },
+ {
+  "word": "thirty-five",
+  "start": 6.13,
+  "end": 6.61
+ },
+ {
+  "word": "down",
+  "start": 6.61,
+  "end": 6.97
+ },
+ {
+  "word": "four",
+  "start": 6.97,
+  "end": 7.28
+ },
+ {
+  "word": "point",
+  "start": 7.28,
+  "end": 7.52
+ },
+ {
+  "word": "five",
+  "start": 7.52,
+  "end": 7.82
+ },
+ {
+  "word": "four",
+  "start": 7.82,
+  "end": 8.02
+ },
+ {
+  "word": "percent",
+  "start": 8.02,
+  "end": 8.48
+ },
+ {
+  "word": "its",
+  "start": 8.48,
+  "end": 8.64
+ },
+ {
+  "word": "seventh",
+  "start": 8.64,
+  "end": 9.02
+ },
+ {
+  "word": "straight",
+  "start": 9.02,
+  "end": 9.29
+ },
+ {
+  "word": "fall",
+  "start": 9.29,
+  "end": 9.59
+ },
+ {
+  "word": "and",
+  "start": 9.59,
+  "end": 9.78
+ },
+ {
+  "word": "seventeen",
+  "start": 9.78,
+  "end": 10.36
+ },
+ {
+  "word": "point",
+  "start": 10.36,
+  "end": 10.64
+ },
+ {
+  "word": "two",
+  "start": 10.64,
+  "end": 10.83
+ },
+ {
+  "word": "percent",
+  "start": 10.83,
+  "end": 11.17
+ },
+ {
+  "word": "below",
+  "start": 11.17,
+  "end": 11.42
+ },
+ {
+  "word": "December",
+  "start": 11.42,
+  "end": 11.74
+ },
+ {
+  "word": "seventeenth",
+  "start": 11.74,
+  "end": 12.21
+ },
+ {
+  "word": "at",
+  "start": 12.21,
+  "end": 12.6
+ },
+ {
+  "word": "eight",
+  "start": 12.6,
+  "end": 12.76
+ },
+ {
+  "word": "hundred",
+  "start": 12.76,
+  "end": 12.97
+ },
+ {
+  "word": "fifty",
+  "start": 12.97,
+  "end": 13.21
+ },
+ {
+  "word": "nine",
+  "start": 13.21,
+  "end": 13.45
+ },
+ {
+  "word": "eighty",
+  "start": 13.45,
+  "end": 13.6
+ },
+ {
+  "word": "one",
+  "start": 13.6,
+  "end": 13.87
+ },
+ {
+  "word": "Why",
+  "start": 14.05,
+  "end": 14.36
+ },
+ {
+  "word": "TrendForce",
+  "start": 14.53,
+  "end": 14.98
+ },
+ {
+  "word": "now",
+  "start": 14.98,
+  "end": 15.19
+ },
+ {
+  "word": "sees",
+  "start": 15.19,
+  "end": 15.48
+ },
+ {
+  "word": "DRAM",
+  "start": 15.48,
+  "end": 15.9
+ },
+ {
+  "word": "prices",
+  "start": 15.9,
+  "end": 16.26
+ },
+ {
+  "word": "rising",
+  "start": 16.26,
+  "end": 16.59
+ },
+ {
+  "word": "only",
+  "start": 16.59,
+  "end": 16.89
+ },
+ {
+  "word": "three",
+  "start": 16.89,
+  "end": 17.27
+ },
+ {
+  "word": "to",
+  "start": 17.27,
+  "end": 17.47
+ },
+ {
+  "word": "eight",
+  "start": 17.47,
+  "end": 17.65
+ },
+ {
+  "word": "percent",
+  "start": 17.65,
+  "end": 18.02
+ },
+ {
+  "word": "next",
+  "start": 18.02,
+  "end": 18.25
+ },
+ {
+  "word": "quarter",
+  "start": 18.25,
+  "end": 18.61
+ },
+ {
+  "word": "down",
+  "start": 18.61,
+  "end": 18.85
+ },
+ {
+  "word": "from",
+  "start": 18.85,
+  "end": 19.06
+ },
+ {
+  "word": "ten",
+  "start": 19.06,
+  "end": 19.34
+ },
+ {
+  "word": "to",
+  "start": 19.34,
+  "end": 19.41
+ },
+ {
+  "word": "fifteen",
+  "start": 19.41,
+  "end": 19.9
+ },
+ {
+  "word": "percent",
+  "start": 19.9,
+  "end": 20.21
+ },
+ {
+  "word": "this",
+  "start": 20.21,
+  "end": 20.36
+ },
+ {
+  "word": "quarter",
+  "start": 20.36,
+  "end": 20.76
+ },
+ {
+  "word": "Prices",
+  "start": 20.76,
+  "end": 21.08
+ },
+ {
+  "word": "still",
+  "start": 21.08,
+  "end": 21.27
+ },
+ {
+  "word": "rise",
+  "start": 21.27,
+  "end": 21.73
+ },
+ {
+  "word": "just",
+  "start": 21.73,
+  "end": 22.04
+ },
+ {
+  "word": "slower",
+  "start": 22.04,
+  "end": 22.66
+ },
+ {
+  "word": "Reports",
+  "start": 22.66,
+  "end": 22.94
+ },
+ {
+  "word": "also",
+  "start": 22.94,
+  "end": 23.17
+ },
+ {
+  "word": "cited",
+  "start": 23.17,
+  "end": 23.49
+ },
+ {
+  "word": "China's",
+  "start": 23.49,
+  "end": 23.86
+ },
+ {
+  "word": "CXMT",
+  "start": 23.86,
+  "end": 24.75
+ },
+ {
+  "word": "leaving",
+  "start": 24.75,
+  "end": 25.08
+ },
+ {
+  "word": "a",
+  "start": 25.08,
+  "end": 25.13
+ },
+ {
+  "word": "Pentagon",
+  "start": 25.13,
+  "end": 25.58
+ },
+ {
+  "word": "list",
+  "start": 25.58,
+  "end": 26.01
+ },
+ {
+  "word": "By",
+  "start": 26.01,
+  "end": 26.24
+ },
+ {
+  "word": "early",
+  "start": 26.24,
+  "end": 26.58
+ },
+ {
+  "word": "afternoon",
+  "start": 26.58,
+  "end": 26.96
+ },
+ {
+  "word": "December",
+  "start": 26.96,
+  "end": 27.25
+ },
+ {
+  "word": "thirtieth",
+  "start": 27.25,
+  "end": 27.55
+ },
+ {
+  "word": "Micron",
+  "start": 27.74,
+  "end": 28.08
+ },
+ {
+  "word": "was",
+  "start": 28.08,
+  "end": 28.2
+ },
+ {
+  "word": "down",
+  "start": 28.2,
+  "end": 28.36
+ },
+ {
+  "word": "about",
+  "start": 28.36,
+  "end": 28.6
+ },
+ {
+  "word": "two",
+  "start": 28.6,
+  "end": 28.9
+ },
+ {
+  "word": "percent",
+  "start": 28.9,
+  "end": 29.25
+ },
+ {
+  "word": "more",
+  "start": 29.25,
+  "end": 29.52
+ },
+ {
+  "word": "intraday",
+  "start": 29.52,
+  "end": 29.99
+ },
+ {
+  "word": "Is",
+  "start": 30.14,
+  "end": 30.23
+ },
+ {
+  "word": "this",
+  "start": 30.23,
+  "end": 30.38
+ },
+ {
+  "word": "a",
+  "start": 30.38,
+  "end": 30.42
+ },
+ {
+  "word": "top",
+  "start": 30.42,
+  "end": 30.91
+ },
+ {
+  "word": "or",
+  "start": 30.91,
+  "end": 31.26
+ },
+ {
+  "word": "a",
+  "start": 31.26,
+  "end": 31.32
+ },
+ {
+  "word": "dip",
+  "start": 31.32,
+  "end": 31.78
+ },
+ {
+  "word": "Not",
+  "start": 31.78,
+  "end": 32.04
+ },
+ {
+  "word": "financial",
+  "start": 32.04,
+  "end": 32.44
+ },
+ {
+  "word": "advice",
+  "start": 32.44,
+  "end": 32.85
+ }
+]
