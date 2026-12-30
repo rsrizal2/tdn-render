@@ -113,9 +113,9 @@ const Gauge: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6.6
         <Box p={[0, 1.35, 0.45]} s={[0.3, 2.9, 0.18]} color="#ffffff" line={1} />
       </group>
       <Ball p={[0, 0, 0.55]} r={0.52} color="#e5233a" ink={0.04} />
-      <Sign p={[0, -1.75, 0.3]} s={[4.6, 1.15]} text="10 / 100" bg="#e5233a" fg="#ffffff" size={96} frame="#ffffff" />
-      <Sign p={[-2.15, 1.5, 0.3]} s={[2.2, 0.75]} text="FEAR" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" />
-      <Sign p={[2.15, 1.5, 0.3]} s={[2.4, 0.75]} text="GREED" bg="#06351a" fg="#8affc1" size={72} frame="#2fd46a" />
+      <Sign p={[0.55, -1.75, 0.7]} s={[4.2, 1.15]} text="10 / 100" bg="#e5233a" fg="#ffffff" size={96} frame="#ffffff" />
+      <Sign p={[-2.15, 1.5, 0.65]} s={[2.2, 0.75]} text="FEAR" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" />
+      <Sign p={[2.15, 1.5, 0.65]} s={[2.4, 0.75]} text="GREED" bg="#06351a" fg="#8affc1" size={72} frame="#2fd46a" />
     </group>
     <group position={[-4.3, 1.75 + Math.sin(t * 2.3) * 0.14, 1.5]} rotation={[0, Math.sin(t * 1.4) * 0.35, 0]}>
       <Cyl p={[0, 0, 0]} rt={1.25} rb={1.25} h={0.34} color="#f7931a" line={3} rot={[Math.PI / 2, 0, 0]} />
@@ -134,7 +134,7 @@ const Cascade: React.FC<{ t: number; p?: V3; s?: number }> = ({ t, p = [0, 0, -6
         <Box p={[-4.4 + i * 1.78, 0.6 + h + 0.14, -0.5]} s={[1.5, 0.22, 1.55]} color="#ffffff" line={1} />
       </group>
     ))}
-    <group position={[0.4, 8.9 + Math.sin(t * 2) * 0.1, 0.4]} rotation={[0, 0, -0.5]}>
+    <group position={[0.4, 8.15 + Math.sin(t * 2) * 0.1, 0.4]} rotation={[0, 0, -0.5]}>
       <Box p={[0, 0, 0]} s={[7.6, 0.55, 0.55]} color="#e5233a" line={2} />
       <Cyl p={[4.35, 0, 0]} rt={0.02} rb={0.95} h={1.6} color="#e5233a" line={2} rot={[0, 0, -Math.PI / 2]} />
     </group>
@@ -187,7 +187,7 @@ const K3: Key[] = [{ t: 8.79, pos: [-1.4, 4.6, 17.6], look: [0, 4.8, -6], fov: 6
 const S3 = ({ t }: Ctx) => (<>
   <Cam t={t} keys={K3} impacts={[[8.9, 0.1], [11.35, 0.1], [15.4, 0.08]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#160a10" />
   <Cascade t={t} p={[0.6, 0, -6.8]} s={1.0} />
-  <Bull p={[-4.5, 0, -3.8]} t={t} pose="down" s={0.82} />
+  <Bull p={[-3.9, 0, -3.8]} t={t} pose="down" s={0.82} />
   <Board p={[0, 12.55, -10.2]} w={13.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "$229M LIQUIDATED", s: 118, c: "#ff9a8a" }, { t: "24H · COINGLASS", s: 80, c: "#f5f7fa" }]} />
 </>);
 const K4: Key[] = [{ t: 17.93, pos: [1.2, 4.6, 17.4], look: [0, 4.8, -6], fov: 60 }, { t: 27.64, pos: [0, 4.2, 14], look: [0, 4.8, -6], fov: 56 }];
@@ -203,7 +203,7 @@ const S5 = ({ t }: Ctx) => {
   const nK = seg(t, 30.3, 30.8, Easing.out(Easing.back(1.8)));
   return (<>
     <Cam t={t} keys={K5} impacts={[[27.8, 0.09], [29.11, 0.09], [30.45, 0.1]]} /><Lights warm="#ffe9c4" /><Set t={t} wall="#1a0a14" />
-    <Gauge t={t} p={[3.4, 0, -7.6]} s={0.78} />
+    <Gauge t={t} p={[4.1, -0.4, -7.8]} s={0.66} />
     <Bull p={[-4.4, 0, -3.6]} t={t} pose="shrug" s={0.72} />
     <Board p={[0, 12.55, -10.2]} w={13.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "PANIC, OR THE BOTTOM?", s: 104, c: "#ff9a8a" }, { t: "SENTIMENT, NOT A FORECAST", s: 68, c: "#f5f7fa" }]} />
     {nK > 0.02 ? <group position={[1.4, 7.6, -9.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 116, c: "#ff9a8a" }, { t: "ADVICE", s: 116, c: "#ff9a8a" }]} /></group> : null}
