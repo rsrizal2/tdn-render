@@ -1,0 +1,592 @@
+[
+ {
+  "word": "All",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "time",
+  "start": 0.22,
+  "end": 0.41
+ },
+ {
+  "word": "high",
+  "start": 0.41,
+  "end": 0.76
+ },
+ {
+  "word": "Palantir",
+  "start": 0.76,
+  "end": 1.16
+ },
+ {
+  "word": "just",
+  "start": 1.16,
+  "end": 1.4
+ },
+ {
+  "word": "smashed",
+  "start": 1.4,
+  "end": 1.91
+ },
+ {
+  "word": "through",
+  "start": 1.91,
+  "end": 2.11
+ },
+ {
+  "word": "two",
+  "start": 2.11,
+  "end": 2.32
+ },
+ {
+  "word": "hundred",
+  "start": 2.32,
+  "end": 2.54
+ },
+ {
+  "word": "sixteen",
+  "start": 2.54,
+  "end": 2.93
+ },
+ {
+  "word": "dollars",
+  "start": 2.93,
+  "end": 3.32
+ },
+ {
+  "word": "On",
+  "start": 3.47,
+  "end": 3.6
+ },
+ {
+  "word": "December",
+  "start": 3.6,
+  "end": 3.87
+ },
+ {
+  "word": "thirtieth",
+  "start": 3.87,
+  "end": 4.21
+ },
+ {
+  "word": "shares",
+  "start": 4.39,
+  "end": 4.64
+ },
+ {
+  "word": "traded",
+  "start": 4.64,
+  "end": 4.9
+ },
+ {
+  "word": "as",
+  "start": 4.9,
+  "end": 4.99
+ },
+ {
+  "word": "high",
+  "start": 4.99,
+  "end": 5.2
+ },
+ {
+  "word": "as",
+  "start": 5.2,
+  "end": 5.38
+ },
+ {
+  "word": "two",
+  "start": 5.38,
+  "end": 5.57
+ },
+ {
+  "word": "hundred",
+  "start": 5.57,
+  "end": 5.78
+ },
+ {
+  "word": "sixteen",
+  "start": 5.78,
+  "end": 6.15
+ },
+ {
+  "word": "dollars",
+  "start": 6.15,
+  "end": 6.52
+ },
+ {
+  "word": "eighteen",
+  "start": 6.52,
+  "end": 6.87
+ },
+ {
+  "word": "cents",
+  "start": 6.87,
+  "end": 7.21
+ },
+ {
+  "word": "beating",
+  "start": 7.37,
+  "end": 7.61
+ },
+ {
+  "word": "the",
+  "start": 7.61,
+  "end": 7.78
+ },
+ {
+  "word": "October",
+  "start": 7.78,
+  "end": 8.19
+ },
+ {
+  "word": "record",
+  "start": 8.19,
+  "end": 8.48
+ },
+ {
+  "word": "of",
+  "start": 8.48,
+  "end": 8.59
+ },
+ {
+  "word": "two",
+  "start": 8.59,
+  "end": 8.83
+ },
+ {
+  "word": "hundred",
+  "start": 8.83,
+  "end": 9.03
+ },
+ {
+  "word": "twelve",
+  "start": 9.03,
+  "end": 9.31
+ },
+ {
+  "word": "dollars",
+  "start": 9.31,
+  "end": 9.64
+ },
+ {
+  "word": "ninety",
+  "start": 9.64,
+  "end": 9.86
+ },
+ {
+  "word": "four",
+  "start": 9.86,
+  "end": 10.12
+ },
+ {
+  "word": "cents",
+  "start": 10.12,
+  "end": 10.44
+ },
+ {
+  "word": "after",
+  "start": 10.57,
+  "end": 10.77
+ },
+ {
+  "word": "closing",
+  "start": 10.77,
+  "end": 11.23
+ },
+ {
+  "word": "December",
+  "start": 11.23,
+  "end": 11.54
+ },
+ {
+  "word": "twenty",
+  "start": 11.54,
+  "end": 11.76
+ },
+ {
+  "word": "ninth",
+  "start": 11.76,
+  "end": 12.14
+ },
+ {
+  "word": "at",
+  "start": 12.14,
+  "end": 12.4
+ },
+ {
+  "word": "two",
+  "start": 12.4,
+  "end": 12.56
+ },
+ {
+  "word": "hundred",
+  "start": 12.56,
+  "end": 12.85
+ },
+ {
+  "word": "eight",
+  "start": 12.85,
+  "end": 13.01
+ },
+ {
+  "word": "dollars",
+  "start": 13.01,
+  "end": 13.37
+ },
+ {
+  "word": "fifty",
+  "start": 13.37,
+  "end": 13.58
+ },
+ {
+  "word": "three",
+  "start": 13.58,
+  "end": 13.83
+ },
+ {
+  "word": "cents",
+  "start": 13.83,
+  "end": 14.17
+ },
+ {
+  "word": "At",
+  "start": 14.29,
+  "end": 14.54
+ },
+ {
+  "word": "nine",
+  "start": 14.54,
+  "end": 14.87
+ },
+ {
+  "word": "fifty",
+  "start": 14.87,
+  "end": 15.15
+ },
+ {
+  "word": "eight",
+  "start": 15.15,
+  "end": 15.26
+ },
+ {
+  "word": "a",
+  "start": 15.26,
+  "end": 15.38
+ },
+ {
+  "word": "m",
+  "start": 15.38,
+  "end": 15.53
+ },
+ {
+  "word": "Eastern",
+  "start": 15.53,
+  "end": 15.95
+ },
+ {
+  "word": "Palantir",
+  "start": 15.95,
+  "end": 16.45
+ },
+ {
+  "word": "was",
+  "start": 16.45,
+  "end": 16.72
+ },
+ {
+  "word": "two",
+  "start": 16.72,
+  "end": 16.89
+ },
+ {
+  "word": "hundred",
+  "start": 16.89,
+  "end": 17.08
+ },
+ {
+  "word": "fourteen",
+  "start": 17.08,
+  "end": 17.51
+ },
+ {
+  "word": "dollars",
+  "start": 17.51,
+  "end": 17.82
+ },
+ {
+  "word": "ninety",
+  "start": 17.82,
+  "end": 18.12
+ },
+ {
+  "word": "nine",
+  "start": 18.12,
+  "end": 18.34
+ },
+ {
+  "word": "cents",
+  "start": 18.34,
+  "end": 18.81
+ },
+ {
+  "word": "up",
+  "start": 18.81,
+  "end": 18.96
+ },
+ {
+  "word": "three",
+  "start": 18.96,
+  "end": 19.28
+ },
+ {
+  "word": "point",
+  "start": 19.28,
+  "end": 19.51
+ },
+ {
+  "word": "one",
+  "start": 19.51,
+  "end": 19.68
+ },
+ {
+  "word": "percent",
+  "start": 19.68,
+  "end": 20.14
+ },
+ {
+  "word": "and",
+  "start": 20.14,
+  "end": 20.3
+ },
+ {
+  "word": "on",
+  "start": 20.3,
+  "end": 20.47
+ },
+ {
+  "word": "pace",
+  "start": 20.47,
+  "end": 20.69
+ },
+ {
+  "word": "for",
+  "start": 20.69,
+  "end": 20.81
+ },
+ {
+  "word": "a",
+  "start": 20.81,
+  "end": 20.84
+ },
+ {
+  "word": "record",
+  "start": 20.84,
+  "end": 21.2
+ },
+ {
+  "word": "close",
+  "start": 21.2,
+  "end": 21.71
+ },
+ {
+  "word": "That",
+  "start": 21.71,
+  "end": 21.83
+ },
+ {
+  "word": "is",
+  "start": 21.83,
+  "end": 21.91
+ },
+ {
+  "word": "more",
+  "start": 21.91,
+  "end": 22.04
+ },
+ {
+  "word": "than",
+  "start": 22.04,
+  "end": 22.17
+ },
+ {
+  "word": "double",
+  "start": 22.17,
+  "end": 22.67
+ },
+ {
+  "word": "where",
+  "start": 22.67,
+  "end": 22.84
+ },
+ {
+  "word": "it",
+  "start": 22.84,
+  "end": 22.9
+ },
+ {
+  "word": "closed",
+  "start": 22.9,
+  "end": 23.25
+ },
+ {
+  "word": "at",
+  "start": 23.25,
+  "end": 23.33
+ },
+ {
+  "word": "its",
+  "start": 23.33,
+  "end": 23.48
+ },
+ {
+  "word": "June",
+  "start": 23.48,
+  "end": 23.78
+ },
+ {
+  "word": "low",
+  "start": 23.78,
+  "end": 24.2
+ },
+ {
+  "word": "But",
+  "start": 24.2,
+  "end": 24.48
+ },
+ {
+  "word": "by",
+  "start": 24.48,
+  "end": 24.66
+ },
+ {
+  "word": "early",
+  "start": 24.66,
+  "end": 24.89
+ },
+ {
+  "word": "afternoon",
+  "start": 24.89,
+  "end": 25.42
+ },
+ {
+  "word": "it",
+  "start": 25.42,
+  "end": 25.52
+ },
+ {
+  "word": "had",
+  "start": 25.52,
+  "end": 25.7
+ },
+ {
+  "word": "faded",
+  "start": 25.7,
+  "end": 26.09
+ },
+ {
+  "word": "toward",
+  "start": 26.09,
+  "end": 26.37
+ },
+ {
+  "word": "two",
+  "start": 26.37,
+  "end": 26.49
+ },
+ {
+  "word": "hundred",
+  "start": 26.49,
+  "end": 26.73
+ },
+ {
+  "word": "ten",
+  "start": 26.73,
+  "end": 26.97
+ },
+ {
+  "word": "dollars",
+  "start": 26.97,
+  "end": 27.33
+ },
+ {
+  "word": "so",
+  "start": 27.33,
+  "end": 27.54
+ },
+ {
+  "word": "the",
+  "start": 27.54,
+  "end": 27.83
+ },
+ {
+  "word": "intraday",
+  "start": 27.83,
+  "end": 28.23
+ },
+ {
+  "word": "record",
+  "start": 28.23,
+  "end": 28.52
+ },
+ {
+  "word": "stood",
+  "start": 28.52,
+  "end": 29.03
+ },
+ {
+  "word": "not",
+  "start": 29.03,
+  "end": 29.23
+ },
+ {
+  "word": "yet",
+  "start": 29.23,
+  "end": 29.35
+ },
+ {
+  "word": "a",
+  "start": 29.35,
+  "end": 29.38
+ },
+ {
+  "word": "record",
+  "start": 29.38,
+  "end": 29.7
+ },
+ {
+  "word": "close",
+  "start": 29.7,
+  "end": 30.14
+ },
+ {
+  "word": "Momentum",
+  "start": 30.27,
+  "end": 30.85
+ },
+ {
+  "word": "or",
+  "start": 30.85,
+  "end": 31.13
+ },
+ {
+  "word": "mania",
+  "start": 31.13,
+  "end": 31.65
+ },
+ {
+  "word": "Not",
+  "start": 31.79,
+  "end": 32.12
+ },
+ {
+  "word": "financial",
+  "start": 32.12,
+  "end": 32.57
+ },
+ {
+  "word": "advice",
+  "start": 32.57,
+  "end": 32.99
+ }
+]
