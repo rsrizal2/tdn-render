@@ -66,8 +66,8 @@ const Vault: React.FC<{ t: number }> = ({ t }) => (<>
     </group>))}
   </group>))}
   {[-6,0,6].map((x,i)=>(<group key={i}>
-    <Box p={[x,11.2,-7]} s={[3.4,0.22,0.5]} color="#dff4ff" line={1} />
-    <Glow p={[x,10.8,-6.4]} r={1.7} color="#bfe8ff" o={0.4} />
+    <Box p={[x,14.6,-9]} s={[3.4,0.22,0.5]} color="#dff4ff" line={1} />
+    <Glow p={[x,14.2,-8.4]} r={1.7} color="#bfe8ff" o={0.4} />
   </group>))}
   {Array.from({length:12},(_,i)=>(<Ball key={i} p={[-8.5+i*1.55,7.6+Math.sin(i*1.7+t*1.3)*0.5,-8.8]} r={0.14} color={["#8ae8ff","#ffd36a","#ff9ad8","#38d97a"][i%4]} />))}
 </>);
