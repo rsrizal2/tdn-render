@@ -52,12 +52,6 @@ const Strip: React.FC<{ text: string; bg: string; fg: string; frame: string }> =
 
 
 
-/* Christmas stage: curtain, floor boards, trees, string lights, snow depth */
-const Stage: React.FC<{ t: number }> = ({ t }) => (<>
-  <Stars p={[0, 11, -12]} s={[30, 12]} t={t} />
-  <Box p={[0, -1.55, -4]} s={[36, 0.5, 17]} color="#3a1a12" line={0} />
-  {[-9,-4.5,0,4.5,9].map((x,i)=>(<Box key={i} p={[x,-1.28,-4]} s={[0.28,0.06,14]} color="#c98a4a" line={0} />))}
-
 /* Havana night port: skyline depth, sea, cranes, foreground waves */
 const Port: React.FC<{ t: number }> = ({ t }) => (<>
   <Stars p={[0, 11, -12]} s={[30, 12]} t={t} />
