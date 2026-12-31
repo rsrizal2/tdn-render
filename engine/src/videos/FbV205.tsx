@@ -56,9 +56,9 @@ const Thermometer: React.FC<{ p: V3; s?: number; k: number }> = ({ p, s = 1, k }
   <group position={p} scale={[s, s, s]}>
     <Box p={[0, 4.4, -0.35]} s={[2.6, 9.6, 0.5]} color="#f2ead8" line={2} />
     <Cyl p={[0, 5.2, 0]} rt={0.62} h={7.6} color="#dfe9f2" line={2} />
-    <Cyl p={[0, 1.9 + 3.3 * k, 0.02]} rt={0.42} h={0.4 + 6.6 * k} color="#d92b1e" line={0} />
-    <Ball p={[0, 1.55, 0.02]} r={1.05} color="#d92b1e" />
-    <Ball p={[-0.35, 1.9, 0.85]} r={0.3} color="#ff8a7a" />
+    <Cyl p={[0, 1.9 + 3.3 * k, 0.42]} rt={0.4} h={0.4 + 6.6 * k} color="#d92b1e" line={0} />
+    <Ball p={[0, 1.55, 0.35]} r={1.05} color="#d92b1e" />
+    <Ball p={[-0.35, 1.9, 1.15]} r={0.3} color="#ff8a7a" />
     {[2.6, 3.8, 5.0, 6.2, 7.4, 8.6].map((y, i) => <Box key={i} p={[1.0, y, 0.05]} s={[i % 2 ? 0.55 : 0.85, 0.12, 0.08]} color="#2a1a10" line={0} />)}
     <CanvasPlane p={[0, 9.55, 0.05]} s={[2.4, 0.85]} px={[512, 182]} draw={(c, W, H) => { c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#d92b1e"; c.font = "900 118px Inter, Arial"; c.fillText("55°", W / 2, H / 2 + 4); }} />
     <Box p={[0, 0.35, 0]} s={[3.4, 0.7, 1.8]} color="#4a2e1a" line={2} />
@@ -78,7 +78,7 @@ const Sun: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) => (
 const House: React.FC<{ p: V3; s?: number; c: string }> = ({ p, s = 1, c }) => (
   <group position={p} scale={[s, s, s]}>
     <Box p={[0, 1.5, 0]} s={[3.4, 3.0, 2.2]} color={c} line={2} />
-    <Box p={[0, 3.55, 0]} s={[2.9, 2.9, 2.6]} color="#8a3a20" line={2} rot={[0, 0, Math.PI / 4]} />
+    <Box p={[0, 3.35, 0]} s={[2.15, 2.15, 2.6]} color="#8a3a20" line={2} rot={[0, 0, Math.PI / 4]} />
     <Box p={[0, 1.05, 1.14]} s={[0.95, 2.1, 0.1]} color="#3a2412" line={1} />
     {[-1.05, 1.05].map((x, i) => <Box key={i} p={[x, 2.0, 1.14]} s={[0.85, 0.85, 0.1]} color="#ffe9b0" line={1} />)}
   </group>
@@ -133,7 +133,7 @@ const Bottle: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
 const K1: Key[] = [{ t: 0, pos: [2.0, 5.0, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 3.45, pos: [-1.2, 4.7, 12.8], look: [0, 5.4, -6], fov: 57 }];
 const S1 = ({ t, f }: Ctx) => { const k = seg(t, 0.2, 2.6, Easing.out(Easing.cubic)); return (<>
   <Cam t={t} keys={K1} impacts={[[0.08, 0.06]]} /><Lights warm="#ffd9a0" /><Backdrop t={t} />
-  <Sun p={[4.6, 9.6, -9.5]} s={1.05} t={t} />
+  <Sun p={[5.5, 8.0, -9.5]} s={0.78} t={t} />
   <Thermometer p={[-1.6, 0.3, -6.6]} s={1.02} k={Math.max(k, 0.08)} />
   <House p={[3.6, 0.2, -7.6]} s={0.95} c="#e8d8b8" />
   <House p={[6.4, 0.2, -9.2]} s={0.8} c="#d8c8a8" />
@@ -146,9 +146,9 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 4.85, 5.3, Easing.out(Easing.b
   <Cam t={t} keys={K2} impacts={[[4.9, 0.06]]} /><Lights warm="#ffd9a0" /><Backdrop t={t} wall="#2e1206" />
   <House p={[-4.3, 0.2, -7.4]} s={1.05} c="#e8d8b8" />
   <House p={[4.3, 0.2, -7.4]} s={1.05} c="#dcc9a4" />
-  <Sign p={[-4.3, 6.1, -6.6]} s={[5.6, 1.2]} text="JUJUY" bg="#2a0d04" fg="#ffb84a" size={130} frame="#ff7a3a" />
-  <Sign p={[4.3, 6.1, -6.6]} s={[5.6, 1.2]} text="SALTA" bg="#2a0d04" fg="#ffb84a" size={130} frame="#ff7a3a" />
-  <Sun p={[0, 9.8, -10]} s={0.85} t={t} />
+  <Sign p={[-4.3, 6.55, -6.6]} s={[5.6, 1.2]} text="JUJUY" bg="#2a0d04" fg="#ffb84a" size={130} frame="#ff7a3a" />
+  <Sign p={[4.3, 6.55, -6.6]} s={[5.6, 1.2]} text="SALTA" bg="#2a0d04" fg="#ffb84a" size={130} frame="#ff7a3a" />
+  <Sun p={[0, 8.75, -10.5]} s={0.58} t={t} />
   <Person p={[0, 0, -3.9]} h={4.8} look={medic} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [1, 0.3], lookX: 0.3 }} />
   <Glow p={[0, 4.6, -7]} r={5.2} color="#ff7a3a" o={0.2} />
   <Board p={[0, 12.9, -10.6]} w={13.8} bg="#2a0d04" frame="#d92b1e" lines={[{ t: "AT LEAST 37 DEATHS", s: 104, c: "#f5f7fa" }, { t: "LINKED TO THE HEAT*", s: 92, c: "#ffb84a" }]} />
@@ -169,16 +169,17 @@ const S4 = ({ t, f }: Ctx) => { const k = seg(t, 17.6, 19.6, Easing.out(Easing.c
   <Cam t={t} keys={K4} impacts={[[19.0, 0.06]]} /><Lights warm="#ffd9a0" /><Backdrop t={t} wall="#2e1206" />
   <Thermometer p={[-2.9, 0.3, -6.8]} s={1.05} k={Math.max(k, 0.55)} />
   <Box p={[2.9, 0.3 + 2.55 * Math.max(k, 0.3), -6.8]} s={[2.7, 5.1 * Math.max(k, 0.3), 1.9]} color="#e07830" line={2} />
-  <Sign p={[2.9, 6.6, -6.4]} s={[5.4, 1.15]} text="USUAL 43°C" bg="#2a1a0a" fg="#ffd9a0" size={122} frame="#e07830" />
-  <Sign p={[-2.9, 10.75, -6.4]} s={[5.8, 1.15]} text="EL TALAR 55°C" bg="#3a0a04" fg="#ffb84a" size={122} frame="#d92b1e" />
-  <Sun p={[5.2, 10.2, -10]} s={0.8} t={t} />
+  <Sign p={[2.9, 6.15, -6.4]} s={[5.4, 1.15]} text="USUAL 43°C" bg="#2a1a0a" fg="#ffd9a0" size={122} frame="#e07830" />
+  <Sign p={[-2.9, 10.05, -6.4]} s={[5.8, 1.15]} text="EL TALAR 55°C" bg="#3a0a04" fg="#ffb84a" size={122} frame="#d92b1e" />
+  <Sun p={[5.7, 8.7, -10]} s={0.62} t={t} />
   <Glow p={[0, 5.0, -7]} r={5.4} color="#ff7a3a" o={0.24} />
   <Board p={[0, 12.9, -10.6]} w={13.8} bg="#2a0d04" frame="#ff7a3a" lines={[{ t: "FEELS-LIKE, NOT AIR TEMP", s: 90, c: "#f5f7fa" }, { t: "55°C vs USUAL 43°C", s: 100, c: "#ffb84a" }]} />
 </>); };
 const K5: Key[] = [{ t: 22.19, pos: [2.0, 5.2, 14.8], look: [0, 5.5, -6], fov: 60 }, { t: 26.48, pos: [-0.8, 4.8, 12.4], look: [0, 5.5, -6], fov: 56 }];
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K5} impacts={[[22.4, 0.06], [24.8, 0.06]]} /><Lights warm="#ffd9a0" /><Backdrop t={t} wall="#38100a" />
-  <PoleTap p={[0, 0.2, -7.0]} s={1.05} />
+  <PoleTap p={[0.9, 0.2, -7.0]} s={1.28} />
+  <House p={[5.9, 0.2, -9.4]} s={0.85} c="#e8d8b8" />
   <House p={[-5.6, 0.2, -9.0]} s={0.85} c="#dcc9a4" />
   <Person p={[-3.8, 0, -3.9]} h={4.6} look={neighbour} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [1, 0.3], lookX: 0.4 }} />
   <Glow p={[0, 5.0, -7]} r={5.2} color="#d92b1e" o={0.2} />
