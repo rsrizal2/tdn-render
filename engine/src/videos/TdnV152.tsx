@@ -132,7 +132,7 @@ const S1 = ({ t, f }: Ctx) => { const bK = seg(t, 3.2, 3.7, Easing.out(Easing.ba
   <Cam t={t} keys={mk(0, 7.46, 0, 0)} impacts={[[0.08, 0.12], [3.25, 0.12]]} /><Lights warm="#ffe9c4" /><Arena t={t} />
   <Piece p={[-1.9, 3.6, -6.2]} s={1.1} t={t} />
   <Medal p={[3.6, 4.6, -6.4]} s={0.95} t={t} />
-  <Person p={[1.2, -1.15, -3.6]} h={3.1} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.3 }} />
+  <Person p={[1.2, -1.15, -3.6]} h={4.1} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.3 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160608" frame="#ffd36a" lines={[{ t: "11 YEARS OLD", s: 148, c: "#ffd36a" }, { t: "BODHANA SIVANANDAN", s: 104, c: "#ff9a8a" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="SEEDED 29TH — WORLD BLITZ SILVER" bg="#2a0e14" fg="#ffd36a" frame="#ff5a4a" /></group> : null}
 </>); };
@@ -142,7 +142,7 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 10.4, 10.9, Easing.out(Easing.
   <Piece p={[0, 3.6, -6.2]} s={1.15} t={t} color="#e8dcc0" accent="#1d4a9a" />
   <Piece p={[-4.4, 2.2, -5.4]} s={0.62} t={t + 1} color="#2a2a34" accent="#ffd36a" king />
   <Piece p={[4.4, 2.2, -5.4]} s={0.62} t={t + 2} color="#2a2a34" accent="#ff5a4a" />
-  <Person p={[0, -1.15, -3.4]} h={3.0} look={girl} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.5], lookX: 0.2 }} />
+  <Person p={[0, -1.15, -3.4]} h={4.0} look={girl} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.5], lookX: 0.2 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#8ae8ff" lines={[{ t: "LEARNED CHESS", s: 122, c: "#f5f7fa" }, { t: "ONLY 6 YEARS AGO", s: 118, c: "#8ae8ff" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="FOUND A SET DAD ALMOST THREW AWAY" bg="#14263a" fg="#8ae8ff" frame="#8ae8ff" /></group> : null}
 </>); };
@@ -152,7 +152,7 @@ const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 18.2, 18.7, Easing.out(Easing.
   <Piece p={[-4.3, 2.6, -6.0]} s={0.95} t={t} color="#2a2a34" accent="#ffd36a" king tilt={0.5} />
   <Piece p={[0, 3.4, -6.4]} s={1.05} t={t + 1} color="#3a3a46" accent="#8ae8ff" king tilt={-0.35} />
   <Piece p={[4.3, 2.6, -6.0]} s={0.95} t={t + 2} color="#24242e" accent="#ff5a4a" tilt={0.55} />
-  <Person p={[0, -1.15, -3.4]} h={3.1} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up" }} />
+  <Person p={[0, -1.15, -3.4]} h={4.1} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up" }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160608" frame="#ff5a4a" lines={[{ t: "3 WORLD CHAMPIONS", s: 116, c: "#ffd36a" }, { t: "BEATEN ON DAY ONE", s: 112, c: "#ff9a8a" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="INCL. THE DEFENDING BLITZ CHAMPION" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
 </>); };
@@ -160,8 +160,8 @@ const S3 = ({ t, f }: Ctx) => { const bK = seg(t, 18.2, 18.7, Easing.out(Easing.
 const S4 = ({ t, f }: Ctx) => { const bK = seg(t, 25.8, 26.3, Easing.out(Easing.back(1.8))); return (<>
   <Cam t={t} keys={mk(22.2, 29.19, -1.2, 0.6)} impacts={[[22.4, 0.1], [25.9, 0.12]]} /><Lights warm="#ffd9c4" /><Arena t={t} />
   <Bars p={[0, 3.6, -6.2]} s={1.05} t={t} />
-  <Person p={[-5.2, -1.15, -3.8]} h={3.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
-  <Person p={[5.2, -1.15, -3.6]} h={4.0} look={opA} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+  <Person p={[-5.2, -1.15, -3.8]} h={4.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
+  <Person p={[5.2, -1.15, -3.6]} h={4.7} look={opA} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#0a1a10" frame="#38d97a" lines={[{ t: "11.5 / 15 POINTS", s: 126, c: "#8affc0" }, { t: "FINISHED 2ND", s: 128, c: "#ffd36a" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="HALF A POINT BEHIND ZHU JINER" bg="#0a2018" fg="#8affc0" frame="#38d97a" /></group> : null}
 </>); };
@@ -170,8 +170,8 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 31.8, 32.3, Easing.out(Easing.
   <Cam t={t} keys={mk(29.19, 34.42, 1.0, -0.6)} impacts={[[29.4, 0.1], [31.9, 0.12]]} /><Lights warm="#cfe8ff" /><Arena t={t} />
   <Piece p={[-2.6, 3.6, -6.2]} s={1.1} t={t} />
   <Piece p={[3.2, 2.9, -6.4]} s={0.95} t={t + 1} color="#2a2a34" accent="#8ae8ff" tilt={0.45} />
-  <Person p={[-5.0, -1.15, -3.8]} h={3.1} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up" }} />
-  <Person p={[5.4, -1.15, -3.6]} h={3.7} look={opB} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+  <Person p={[-5.0, -1.15, -3.8]} h={4.1} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up" }} />
+  <Person p={[5.4, -1.15, -3.6]} h={4.5} look={opB} f={f} shadow pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#ffd36a" lines={[{ t: "SEMIFINAL", s: 128, c: "#f5f7fa" }, { t: "2.5 — 0.5", s: 150, c: "#ffd36a" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="BEAT 16-YEAR-OLD LU MIAOYI" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
 </>); };
@@ -179,8 +179,8 @@ const S5 = ({ t, f }: Ctx) => { const bK = seg(t, 31.8, 32.3, Easing.out(Easing.
 const S6 = ({ t, f }: Ctx) => { const bK = seg(t, 35.8, 36.3, Easing.out(Easing.back(1.8))); return (<>
   <Cam t={t} keys={mk(34.42, 37.54, -0.8, 0.4)} impacts={[[34.6, 0.1], [35.9, 0.1]]} /><Lights warm="#ffe9c4" /><Arena t={t} />
   <Clock p={[0, 4.2, -6.2]} s={1.15} t={t} />
-  <Person p={[-4.8, -1.15, -3.8]} h={3.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
-  <Person p={[4.8, -1.15, -3.6]} h={4.0} look={opA} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.5 }} />
+  <Person p={[-4.8, -1.15, -3.8]} h={4.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [1, 0.4], lookX: 0.5 }} />
+  <Person p={[4.8, -1.15, -3.6]} h={4.7} look={opA} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.5 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160608" frame="#ffd36a" lines={[{ t: "THE FINAL", s: 136, c: "#f5f7fa" }, { t: "DRAW, THEN ZHU", s: 120, c: "#ffd36a" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="GAME 3 WOULD EXPLODE" bg="#2a1a08" fg="#ffd36a" frame="#ffd36a" /></group> : null}
 </>); };
@@ -193,8 +193,8 @@ const S7 = ({ t, f }: Ctx) => { const bK = seg(t, 42.5, 43.0, Easing.out(Easing.
     <Ball p={[0, 0, 0.35]} r={0.3} color="#f5f7fa" />
   </group>))}
   <Piece p={[0, 1.6, -6.6]} s={0.85} t={t} />
-  <Person p={[-5.2, -1.15, -3.8]} h={3.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "head" }} />
-  <Person p={[5.2, -1.15, -3.6]} h={4.0} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
+  <Person p={[-5.2, -1.15, -3.8]} h={4.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "head" }} />
+  <Person p={[5.2, -1.15, -3.6]} h={4.7} look={opB} f={f} shadow pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.4], lookX: -0.5 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160608" frame="#ff5a4a" lines={[{ t: "CONTROVERSIAL", s: 124, c: "#ff9a8a" }, { t: "DRAW CLAIM", s: 140, c: "#ffd36a" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="STRONGER POSITION — PROCEDURE QUESTIONED" bg="#2a0e14" fg="#ff9a8a" frame="#ff5a4a" /></group> : null}
 </>); };
@@ -203,8 +203,8 @@ const S8 = ({ t, f }: Ctx) => { const bK = seg(t, 50.6, 51.1, Easing.out(Easing.
   <Cam t={t} keys={mk(47.12, 53.42, -1.2, 0.6)} impacts={[[47.3, 0.1], [50.7, 0.12]]} /><Lights warm="#cfe8ff" /><Arena t={t} />
   <Piece p={[-2.4, 3.2, -6.2]} s={1.1} t={t} color="#24242e" accent="#c8102e" tilt={0.38} />
   <Piece p={[3.4, 3.8, -6.4]} s={1.05} t={t + 1} color="#f5f0d8" accent="#c9a227" king />
-  <Person p={[-5.0, -1.15, -3.8]} h={3.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "head", nerv: 0.3 }} />
-  <Person p={[5.4, -1.15, -3.6]} h={4.0} look={opA} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.5 }} />
+  <Person p={[-5.0, -1.15, -3.8]} h={4.1} look={girl} f={f} shadow pose={{ mood: "shock", arms: "head", nerv: 0.3 }} />
+  <Person p={[5.4, -1.15, -3.6]} h={4.7} look={opA} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.5 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#081426" frame="#8ae8ff" lines={[{ t: "MUST WIN", s: 140, c: "#f5f7fa" }, { t: "WITH BLACK", s: 136, c: "#8ae8ff" }]} />
   {bK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[bK, bK, 1]}><Strip text="ZHU CLOSES THE MATCH 3–1" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
 </>); };
@@ -213,7 +213,7 @@ const S9 = ({ t, f }: Ctx) => { const qK = seg(t, 59.4, 59.9, Easing.out(Easing.
   <Cam t={t} keys={mk(53.42, 63.4, 0, 0)} impacts={[[53.6, 0.1], [59.5, 0.12]]} /><Lights warm="#ffe9c4" /><Arena t={t} />
   <Medal p={[-2.0, 4.0, -6.2]} s={1.25} t={t} />
   <Piece p={[3.8, 3.0, -6.4]} s={0.9} t={t} />
-  <Person p={[1.4, -1.15, -3.6]} h={3.2} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.3 }} />
+  <Person p={[1.4, -1.15, -3.6]} h={4.2} look={girl} f={f} shadow pose={{ mood: "happy", arms: "up", lookX: -0.3 }} />
   <Board p={[0, 12.6, -10.2]} w={13.8} bg="#160608" frame="#ffd36a" lines={[{ t: "SILVER BEFORE 12", s: 124, c: "#ffd36a" }, { t: "FIRST WORLD BLITZ", s: 110, c: "#ff9a8a" }]} />
   {qK > 0.02 && t < 62.5 ? <group position={[0, 8.5, -3.2]} scale={[qK, qK, 1]}><Strip text="FUTURE CHAMPION, OR ROBBED BY THE CLAIM?" bg="#14263a" fg="#ffd36a" frame="#ffd36a" /></group> : null}
   {brandK > 0.02 ? <group position={[0, 8.5, -3.2]} scale={[brandK, brandK, 1]}><Strip text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" frame="#7a4a8c" /></group> : null}
