@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV150",
+ "durationInFrames": 2172,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v150",
+ "output": "tdn-150-cuba-f35-havana.mp4",
+ "render": {"scale": 1.5, "gl": "swangle", "concurrency": 3, "crf": 16, "x264Preset": "medium", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
+ "stills": {"frames": [15, 450, 900, 1350, 1800, 2130], "scale": 1},
+ "video": "TDN #150 — Cuba F-35 Havana (1 Jan 2027) HQ-FALLBACK slot protection",
+ "width": 720
+}
