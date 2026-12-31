@@ -141,7 +141,7 @@ const S2 = ({ t, f }: Ctx) => { const bK = seg(t, 6.2, 6.65, Easing.out(Easing.b
   <Person p={[4.2, 0, -3.4]} h={4.8} look={red} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0, 4.4, -7]} r={5.2} color="#7ad0ff" o={0.18} />
   <Board p={[0, 13.1, -10.8]} w={13.8} bg="#160a24" frame="#7ad0ff" lines={[{ t: "VILLA 2-0 UP", s: 112, c: "#7ad0ff" }, { t: "TORRES 21' · McGINN PEN 26'", s: 78, c: "#f5f7fa" }]} />
-  {bK > 0.02 ? <group position={[0, 10.7, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 1.1]} text="26 MINUTES: CRUISING" bg="#160a24" fg="#ffd36a" size={126} frame="#ffd36a" /></group> : null}
+  {bK > 0.02 ? <group position={[0, 9.85, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 1.1]} text="26 MINUTES: CRUISING" bg="#160a24" fg="#ffd36a" size={126} frame="#ffd36a" /></group> : null}
 </>); };
 const K3: Key[] = [{ t: 7.7, pos: [2.2, 5.2, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 12.5, pos: [-0.8, 4.8, 12.4], look: [0, 5.4, -6], fov: 56 }];
 const S3 = ({ t, f }: Ctx) => { const k = seg(t, 8.6, 9.15, Easing.out(Easing.back(1.5))); const bK = seg(t, 11.3, 11.75, Easing.out(Easing.back(1.6))); return (<>
@@ -151,7 +151,7 @@ const S3 = ({ t, f }: Ctx) => { const k = seg(t, 8.6, 9.15, Easing.out(Easing.ba
   <Person p={[4.3, 0, -3.4]} h={4.8} look={claret} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0, 5, -7]} r={5.2} color="#ff2a3c" o={0.24} />
   <Board p={[0, 13.1, -10.8]} w={13.8} bg="#20060c" frame="#ff2a3c" lines={[{ t: "MINGS SENT OFF 40'", s: 100, c: "#ff5a6a" }, { t: "VAR REVIEW · VILLA 10 MEN", s: 80, c: "#f5f7fa" }]} />
-  {bK > 0.02 ? <group position={[0, 10.7, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 1.1]} text="10 vs 11 FROM HERE" bg="#20060c" fg="#ffd36a" size={126} frame="#ffd36a" /></group> : null}
+  {bK > 0.02 ? <group position={[0, 9.85, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 1.1]} text="10 vs 11 FROM HERE" bg="#20060c" fg="#ffd36a" size={126} frame="#ffd36a" /></group> : null}
 </>); };
 const K4: Key[] = [{ t: 12.5, pos: [-2.0, 5.2, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 15.03, pos: [0.8, 4.8, 12.4], look: [0, 5.4, -6], fov: 56 }];
 const S4 = ({ t, f }: Ctx) => (<>
@@ -169,7 +169,7 @@ const S5 = ({ t, f }: Ctx) => { const k = seg(t, 15.4, 19.9, Easing.out(Easing.c
   <Person p={[-4.6, 0, -3.2]} h={4.8} look={red} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.4 }} />
   <Glow p={[0, 4.6, -7]} r={5.4} color="#ff5a6a" o={0.22} />
   <Board p={[0, 13.1, -10.8]} w={13.8} bg="#12081f" frame="#ff5a6a" lines={[{ t: "MAC ALLISTER · CHIESA", s: 92, c: "#f5f7fa" }, { t: "KOUMAS · WIRTZ — 5-2!", s: 96, c: "#ffd36a" }]} />
-  {bK > 0.02 ? <group position={[0, 10.7, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.1]} text="CHIESA: FIRST TOUCH, GOAL!" bg="#1a0508" fg="#ffd36a" size={122} frame="#ffd36a" /></group> : null}
+  {bK > 0.02 ? <group position={[0, 9.85, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.1]} text="CHIESA: FIRST TOUCH, GOAL!" bg="#1a0508" fg="#ffd36a" size={122} frame="#ffd36a" /></group> : null}
 </>); };
 const K6: Key[] = [{ t: 20.55, pos: [0, 5.2, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 27.87, pos: [0, 4.8, 12.4], look: [0, 5.4, -6], fov: 56 }];
 const S6 = ({ t, f }: Ctx) => { const brandK = seg(t, 26.3, 26.7, Easing.out(Easing.back(1.6))); const bK = seg(t, 24.9, 25.35, Easing.out(Easing.back(1.6))); return (<>
@@ -179,7 +179,7 @@ const S6 = ({ t, f }: Ctx) => { const brandK = seg(t, 26.3, 26.7, Easing.out(Eas
   <Person p={[4.1, 0, -3.4]} h={4.8} look={claret} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0, 4.8, -7]} r={5.6} color="#ffd36a" o={0.26} />
   <Board p={[0, 13.1, -10.8]} w={13.8} bg="#0d1a12" frame="#ffd36a" lines={[{ t: "FIRST EVER IN THE PL*", s: 96, c: "#ffd36a" }, { t: "AWAY WIN BY 3 FROM 2 DOWN", s: 80, c: "#f5f7fa" }]} />
-  {bK > 0.02 ? <group position={[0, 10.7, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.1]} text="13-GAME UNBEATEN RUN ENDED" bg="#0d1a12" fg="#7ae8b0" size={120} frame="#1e9a5a" /></group> : null}
+  {bK > 0.02 ? <group position={[0, 9.85, -7.2]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.1]} text="13-GAME UNBEATEN RUN ENDED" bg="#0d1a12" fg="#7ae8b0" size={120} frame="#1e9a5a" /></group> : null}
   {brandK > 0.02 ? <group position={[0, 8.7, -6.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group> : null}
 </>); };
 const CUTS = [0, 3.73, 7.7, 12.5, 15.03, 20.55, 27.87];
