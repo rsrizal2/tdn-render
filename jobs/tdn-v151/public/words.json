@@ -1,0 +1,957 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "Gemini",
+  "start": 0.39,
+  "end": 0.8
+ },
+ {
+  "word": "models",
+  "start": 0.8,
+  "end": 1.22
+ },
+ {
+  "word": "were",
+  "start": 1.22,
+  "end": 1.43
+ },
+ {
+  "word": "copied",
+  "start": 1.43,
+  "end": 1.81
+ },
+ {
+  "word": "over",
+  "start": 1.81,
+  "end": 1.99
+ },
+ {
+  "word": "Christmas",
+  "start": 1.99,
+  "end": 2.64
+ },
+ {
+  "word": "and",
+  "start": 2.64,
+  "end": 3.0
+ },
+ {
+  "word": "Google",
+  "start": 3.0,
+  "end": 3.51
+ },
+ {
+  "word": "only",
+  "start": 3.51,
+  "end": 3.81
+ },
+ {
+  "word": "admitted",
+  "start": 3.81,
+  "end": 4.22
+ },
+ {
+  "word": "it",
+  "start": 4.22,
+  "end": 4.39
+ },
+ {
+  "word": "on",
+  "start": 4.39,
+  "end": 4.65
+ },
+ {
+  "word": "December",
+  "start": 4.65,
+  "end": 5.02
+ },
+ {
+  "word": "twenty",
+  "start": 5.02,
+  "end": 5.27
+ },
+ {
+  "word": "ninth",
+  "start": 5.27,
+  "end": 5.71
+ },
+ {
+  "word": "The",
+  "start": 5.85,
+  "end": 5.95
+ },
+ {
+  "word": "attacker",
+  "start": 5.95,
+  "end": 6.33
+ },
+ {
+  "word": "broke",
+  "start": 6.33,
+  "end": 6.62
+ },
+ {
+  "word": "into",
+  "start": 6.62,
+  "end": 6.87
+ },
+ {
+  "word": "a",
+  "start": 6.87,
+  "end": 6.97
+ },
+ {
+  "word": "standalone",
+  "start": 6.97,
+  "end": 7.76
+ },
+ {
+  "word": "cloud",
+  "start": 7.76,
+  "end": 8.23
+ },
+ {
+  "word": "testing",
+  "start": 8.23,
+  "end": 8.59
+ },
+ {
+  "word": "environment",
+  "start": 8.59,
+  "end": 9.18
+ },
+ {
+  "word": "on",
+  "start": 9.18,
+  "end": 9.41
+ },
+ {
+  "word": "December",
+  "start": 9.41,
+  "end": 9.75
+ },
+ {
+  "word": "twenty",
+  "start": 9.75,
+  "end": 9.96
+ },
+ {
+  "word": "fourth",
+  "start": 9.96,
+  "end": 10.4
+ },
+ {
+  "word": "and",
+  "start": 10.4,
+  "end": 10.52
+ },
+ {
+  "word": "twenty",
+  "start": 10.52,
+  "end": 10.72
+ },
+ {
+  "word": "fifth",
+  "start": 10.72,
+  "end": 11.2
+ },
+ {
+  "word": "They",
+  "start": 11.2,
+  "end": 11.32
+ },
+ {
+  "word": "exploited",
+  "start": 11.32,
+  "end": 11.81
+ },
+ {
+  "word": "a",
+  "start": 11.81,
+  "end": 11.97
+ },
+ {
+  "word": "vulnerability",
+  "start": 11.97,
+  "end": 12.75
+ },
+ {
+  "word": "involving",
+  "start": 12.75,
+  "end": 13.28
+ },
+ {
+  "word": "one",
+  "start": 13.28,
+  "end": 13.8
+ },
+ {
+  "word": "employee",
+  "start": 13.8,
+  "end": 14.31
+ },
+ {
+  "word": "credential",
+  "start": 14.31,
+  "end": 14.81
+ },
+ {
+  "word": "Inside",
+  "start": 14.95,
+  "end": 15.6
+ },
+ {
+  "word": "they",
+  "start": 15.6,
+  "end": 15.87
+ },
+ {
+  "word": "obtained",
+  "start": 15.87,
+  "end": 16.19
+ },
+ {
+  "word": "copies",
+  "start": 16.19,
+  "end": 16.6
+ },
+ {
+  "word": "of",
+  "start": 16.6,
+  "end": 16.68
+ },
+ {
+  "word": "code",
+  "start": 16.68,
+  "end": 17.11
+ },
+ {
+  "word": "from",
+  "start": 17.11,
+  "end": 17.44
+ },
+ {
+  "word": "versions",
+  "start": 17.44,
+  "end": 17.87
+ },
+ {
+  "word": "of",
+  "start": 17.87,
+  "end": 17.99
+ },
+ {
+  "word": "Gemini",
+  "start": 18.13,
+  "end": 18.47
+ },
+ {
+  "word": "four",
+  "start": 18.47,
+  "end": 18.83
+ },
+ {
+  "word": "Hydrogen",
+  "start": 18.83,
+  "end": 19.55
+ },
+ {
+  "word": "and",
+  "start": 19.55,
+  "end": 19.9
+ },
+ {
+  "word": "Gemini",
+  "start": 19.9,
+  "end": 20.24
+ },
+ {
+  "word": "four",
+  "start": 20.24,
+  "end": 20.52
+ },
+ {
+  "word": "Carbon",
+  "start": 20.52,
+  "end": 21.05
+ },
+ {
+  "word": "two",
+  "start": 21.18,
+  "end": 21.4
+ },
+ {
+  "word": "widely",
+  "start": 21.4,
+  "end": 22.07
+ },
+ {
+  "word": "available",
+  "start": 22.07,
+  "end": 22.45
+ },
+ {
+  "word": "models",
+  "start": 22.45,
+  "end": 22.88
+ },
+ {
+  "word": "Carbon",
+  "start": 22.88,
+  "end": 23.53
+ },
+ {
+  "word": "had",
+  "start": 23.53,
+  "end": 23.84
+ },
+ {
+  "word": "only",
+  "start": 23.84,
+  "end": 24.09
+ },
+ {
+  "word": "launched",
+  "start": 24.09,
+  "end": 24.49
+ },
+ {
+  "word": "for",
+  "start": 24.49,
+  "end": 24.61
+ },
+ {
+  "word": "cyber",
+  "start": 24.61,
+  "end": 24.96
+ },
+ {
+  "word": "defenders",
+  "start": 24.96,
+  "end": 25.45
+ },
+ {
+  "word": "in",
+  "start": 25.45,
+  "end": 25.57
+ },
+ {
+  "word": "late",
+  "start": 25.57,
+  "end": 25.8
+ },
+ {
+  "word": "October",
+  "start": 25.8,
+  "end": 26.54
+ },
+ {
+  "word": "Google",
+  "start": 26.54,
+  "end": 26.78
+ },
+ {
+  "word": "says",
+  "start": 26.78,
+  "end": 27.11
+ },
+ {
+  "word": "its",
+  "start": 27.11,
+  "end": 27.43
+ },
+ {
+  "word": "security",
+  "start": 27.43,
+  "end": 27.89
+ },
+ {
+  "word": "teams",
+  "start": 27.89,
+  "end": 28.22
+ },
+ {
+  "word": "blocked",
+  "start": 28.22,
+  "end": 28.74
+ },
+ {
+  "word": "the",
+  "start": 28.74,
+  "end": 28.87
+ },
+ {
+  "word": "access",
+  "start": 28.87,
+  "end": 29.42
+ },
+ {
+  "word": "It",
+  "start": 29.56,
+  "end": 29.66
+ },
+ {
+  "word": "found",
+  "start": 29.66,
+  "end": 30.01
+ },
+ {
+  "word": "no",
+  "start": 30.01,
+  "end": 30.41
+ },
+ {
+  "word": "signs",
+  "start": 30.41,
+  "end": 30.86
+ },
+ {
+  "word": "of",
+  "start": 30.86,
+  "end": 31.01
+ },
+ {
+  "word": "model",
+  "start": 31.01,
+  "end": 31.4
+ },
+ {
+  "word": "tampering",
+  "start": 31.4,
+  "end": 32.17
+ },
+ {
+  "word": "insider",
+  "start": 32.17,
+  "end": 32.63
+ },
+ {
+  "word": "involvement",
+  "start": 32.63,
+  "end": 33.23
+ },
+ {
+  "word": "or",
+  "start": 33.23,
+  "end": 33.43
+ },
+ {
+  "word": "unauthorized",
+  "start": 33.57,
+  "end": 34.18
+ },
+ {
+  "word": "access",
+  "start": 34.18,
+  "end": 34.65
+ },
+ {
+  "word": "to",
+  "start": 34.65,
+  "end": 34.74
+ },
+ {
+  "word": "customer",
+  "start": 34.74,
+  "end": 35.48
+ },
+ {
+  "word": "user",
+  "start": 35.48,
+  "end": 36.03
+ },
+ {
+  "word": "or",
+  "start": 36.03,
+  "end": 36.19
+ },
+ {
+  "word": "training",
+  "start": 36.19,
+  "end": 36.67
+ },
+ {
+  "word": "data",
+  "start": 36.67,
+  "end": 36.93
+ },
+ {
+  "word": "It",
+  "start": 37.18,
+  "end": 37.25
+ },
+ {
+  "word": "also",
+  "start": 37.25,
+  "end": 37.47
+ },
+ {
+  "word": "saw",
+  "start": 37.47,
+  "end": 37.72
+ },
+ {
+  "word": "no",
+  "start": 37.72,
+  "end": 38.29
+ },
+ {
+  "word": "indication",
+  "start": 38.29,
+  "end": 38.87
+ },
+ {
+  "word": "that",
+  "start": 38.87,
+  "end": 39.12
+ },
+ {
+  "word": "unreleased",
+  "start": 39.12,
+  "end": 39.67
+ },
+ {
+  "word": "models",
+  "start": 39.67,
+  "end": 40.06
+ },
+ {
+  "word": "were",
+  "start": 40.06,
+  "end": 40.15
+ },
+ {
+  "word": "reached",
+  "start": 40.15,
+  "end": 40.64
+ },
+ {
+  "word": "and",
+  "start": 40.64,
+  "end": 41.02
+ },
+ {
+  "word": "its",
+  "start": 41.02,
+  "end": 41.14
+ },
+ {
+  "word": "products",
+  "start": 41.14,
+  "end": 41.51
+ },
+ {
+  "word": "kept",
+  "start": 41.51,
+  "end": 41.71
+ },
+ {
+  "word": "running",
+  "start": 41.71,
+  "end": 42.07
+ },
+ {
+  "word": "normally",
+  "start": 42.07,
+  "end": 42.51
+ },
+ {
+  "word": "Alphabet",
+  "start": 42.71,
+  "end": 43.27
+ },
+ {
+  "word": "reported",
+  "start": 43.27,
+  "end": 43.8
+ },
+ {
+  "word": "the",
+  "start": 43.8,
+  "end": 43.86
+ },
+ {
+  "word": "break",
+  "start": 43.86,
+  "end": 44.18
+ },
+ {
+  "word": "in",
+  "start": 44.18,
+  "end": 44.42
+ },
+ {
+  "word": "to",
+  "start": 44.42,
+  "end": 44.73
+ },
+ {
+  "word": "United",
+  "start": 44.73,
+  "end": 45.09
+ },
+ {
+  "word": "States",
+  "start": 45.09,
+  "end": 45.35
+ },
+ {
+  "word": "regulators",
+  "start": 45.35,
+  "end": 45.98
+ },
+ {
+  "word": "as",
+  "start": 45.98,
+  "end": 46.1
+ },
+ {
+  "word": "a",
+  "start": 46.1,
+  "end": 46.33
+ },
+ {
+  "word": "material",
+  "start": 46.33,
+  "end": 47.0
+ },
+ {
+  "word": "cybersecurity",
+  "start": 47.0,
+  "end": 47.84
+ },
+ {
+  "word": "incident",
+  "start": 47.84,
+  "end": 48.34
+ },
+ {
+  "word": "and",
+  "start": 48.34,
+  "end": 48.56
+ },
+ {
+  "word": "Google",
+  "start": 48.56,
+  "end": 48.95
+ },
+ {
+  "word": "is",
+  "start": 48.95,
+  "end": 49.04
+ },
+ {
+  "word": "working",
+  "start": 49.04,
+  "end": 49.36
+ },
+ {
+  "word": "with",
+  "start": 49.36,
+  "end": 49.47
+ },
+ {
+  "word": "law",
+  "start": 49.47,
+  "end": 49.71
+ },
+ {
+  "word": "enforcement",
+  "start": 49.71,
+  "end": 50.29
+ },
+ {
+  "word": "to",
+  "start": 50.29,
+  "end": 50.54
+ },
+ {
+  "word": "identify",
+  "start": 50.54,
+  "end": 51.09
+ },
+ {
+  "word": "the",
+  "start": 51.09,
+  "end": 51.22
+ },
+ {
+  "word": "attacker",
+  "start": 51.22,
+  "end": 51.72
+ },
+ {
+  "word": "Experts",
+  "start": 51.89,
+  "end": 52.26
+ },
+ {
+  "word": "told",
+  "start": 52.26,
+  "end": 52.45
+ },
+ {
+  "word": "Reuters",
+  "start": 52.45,
+  "end": 52.95
+ },
+ {
+  "word": "this",
+  "start": 52.95,
+  "end": 53.1
+ },
+ {
+  "word": "is",
+  "start": 53.1,
+  "end": 53.23
+ },
+ {
+  "word": "the",
+  "start": 53.23,
+  "end": 53.32
+ },
+ {
+  "word": "first",
+  "start": 53.32,
+  "end": 53.87
+ },
+ {
+  "word": "disclosed",
+  "start": 53.87,
+  "end": 54.62
+ },
+ {
+  "word": "theft",
+  "start": 54.62,
+  "end": 55.05
+ },
+ {
+  "word": "of",
+  "start": 55.05,
+  "end": 55.21
+ },
+ {
+  "word": "AI",
+  "start": 55.21,
+  "end": 55.55
+ },
+ {
+  "word": "technology",
+  "start": 55.55,
+  "end": 56.16
+ },
+ {
+  "word": "from",
+  "start": 56.16,
+  "end": 56.34
+ },
+ {
+  "word": "a",
+  "start": 56.34,
+  "end": 56.52
+ },
+ {
+  "word": "major",
+  "start": 56.52,
+  "end": 57.16
+ },
+ {
+  "word": "Silicon",
+  "start": 57.16,
+  "end": 57.63
+ },
+ {
+  "word": "Valley",
+  "start": 57.63,
+  "end": 57.87
+ },
+ {
+  "word": "company",
+  "start": 57.87,
+  "end": 58.27
+ },
+ {
+  "word": "But",
+  "start": 58.4,
+  "end": 58.7
+ },
+ {
+  "word": "here",
+  "start": 58.7,
+  "end": 59.01
+ },
+ {
+  "word": "is",
+  "start": 59.01,
+  "end": 59.11
+ },
+ {
+  "word": "the",
+  "start": 59.11,
+  "end": 59.24
+ },
+ {
+  "word": "unanswered",
+  "start": 59.4,
+  "end": 59.9
+ },
+ {
+  "word": "question",
+  "start": 59.9,
+  "end": 60.36
+ },
+ {
+  "word": "that",
+  "start": 60.36,
+  "end": 60.54
+ },
+ {
+  "word": "decides",
+  "start": 60.54,
+  "end": 61.01
+ },
+ {
+  "word": "everything",
+  "start": 61.13,
+  "end": 61.75
+ },
+ {
+  "word": "Google",
+  "start": 61.92,
+  "end": 62.2
+ },
+ {
+  "word": "has",
+  "start": 62.2,
+  "end": 62.37
+ },
+ {
+  "word": "not",
+  "start": 62.37,
+  "end": 62.8
+ },
+ {
+  "word": "said",
+  "start": 62.8,
+  "end": 63.14
+ },
+ {
+  "word": "whether",
+  "start": 63.14,
+  "end": 63.4
+ },
+ {
+  "word": "the",
+  "start": 63.4,
+  "end": 63.53
+ },
+ {
+  "word": "model",
+  "start": 63.53,
+  "end": 64.01
+ },
+ {
+  "word": "weights",
+  "start": 64.01,
+  "end": 64.46
+ },
+ {
+  "word": "were",
+  "start": 64.46,
+  "end": 64.59
+ },
+ {
+  "word": "taken",
+  "start": 64.59,
+  "end": 64.99
+ },
+ {
+  "word": "the",
+  "start": 65.15,
+  "end": 65.27
+ },
+ {
+  "word": "trained",
+  "start": 65.27,
+  "end": 65.73
+ },
+ {
+  "word": "numbers",
+  "start": 65.73,
+  "end": 66.18
+ },
+ {
+  "word": "a",
+  "start": 66.18,
+  "end": 66.22
+ },
+ {
+  "word": "rival",
+  "start": 66.22,
+  "end": 66.65
+ },
+ {
+  "word": "could",
+  "start": 66.65,
+  "end": 66.79
+ },
+ {
+  "word": "use",
+  "start": 66.79,
+  "end": 67.06
+ },
+ {
+  "word": "to",
+  "start": 67.06,
+  "end": 67.22
+ },
+ {
+  "word": "rebuild",
+  "start": 67.22,
+  "end": 67.79
+ },
+ {
+  "word": "Gemini",
+  "start": 67.79,
+  "end": 68.28
+ },
+ {
+  "word": "Code",
+  "start": 68.43,
+  "end": 68.74
+ },
+ {
+  "word": "only",
+  "start": 68.74,
+  "end": 69.27
+ },
+ {
+  "word": "or",
+  "start": 69.27,
+  "end": 69.56
+ },
+ {
+  "word": "the",
+  "start": 69.77,
+  "end": 69.84
+ },
+ {
+  "word": "crown",
+  "start": 69.84,
+  "end": 70.3
+ },
+ {
+  "word": "jewels",
+  "start": 70.3,
+  "end": 70.81
+ },
+ {
+  "word": "too",
+  "start": 70.81,
+  "end": 71.26
+ }
+]
