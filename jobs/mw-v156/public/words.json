@@ -1,0 +1,612 @@
+[
+ {
+  "word": "Below",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "word": "fifty",
+  "start": 0.36,
+  "end": 0.61
+ },
+ {
+  "word": "thousand",
+  "start": 0.61,
+  "end": 0.92
+ },
+ {
+  "word": "The",
+  "start": 0.92,
+  "end": 1.08
+ },
+ {
+  "word": "Dow",
+  "start": 1.08,
+  "end": 1.27
+ },
+ {
+  "word": "closed",
+  "start": 1.27,
+  "end": 1.64
+ },
+ {
+  "word": "December",
+  "start": 1.64,
+  "end": 1.92
+ },
+ {
+  "word": "thirtieth",
+  "start": 1.92,
+  "end": 2.23
+ },
+ {
+  "word": "at",
+  "start": 2.23,
+  "end": 2.54
+ },
+ {
+  "word": "forty",
+  "start": 2.54,
+  "end": 2.81
+ },
+ {
+  "word": "nine",
+  "start": 2.81,
+  "end": 2.98
+ },
+ {
+  "word": "thousand",
+  "start": 2.98,
+  "end": 3.25
+ },
+ {
+  "word": "nine",
+  "start": 3.25,
+  "end": 3.41
+ },
+ {
+  "word": "hundred",
+  "start": 3.41,
+  "end": 3.6
+ },
+ {
+  "word": "sixty",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "word": "two",
+  "start": 3.84,
+  "end": 4.12
+ },
+ {
+  "word": "down",
+  "start": 4.23,
+  "end": 4.43
+ },
+ {
+  "word": "four",
+  "start": 4.43,
+  "end": 4.64
+ },
+ {
+  "word": "hundred",
+  "start": 4.64,
+  "end": 4.83
+ },
+ {
+  "word": "ninety",
+  "start": 4.83,
+  "end": 5.05
+ },
+ {
+  "word": "three",
+  "start": 5.05,
+  "end": 5.21
+ },
+ {
+  "word": "points",
+  "start": 5.21,
+  "end": 5.54
+ },
+ {
+  "word": "its",
+  "start": 5.66,
+  "end": 5.86
+ },
+ {
+  "word": "first",
+  "start": 5.86,
+  "end": 6.15
+ },
+ {
+  "word": "close",
+  "start": 6.15,
+  "end": 6.48
+ },
+ {
+  "word": "under",
+  "start": 6.48,
+  "end": 6.83
+ },
+ {
+  "word": "fifty",
+  "start": 6.83,
+  "end": 7.07
+ },
+ {
+  "word": "thousand",
+  "start": 7.07,
+  "end": 7.41
+ },
+ {
+  "word": "since",
+  "start": 7.41,
+  "end": 7.67
+ },
+ {
+  "word": "December",
+  "start": 7.67,
+  "end": 7.98
+ },
+ {
+  "word": "twenty",
+  "start": 7.98,
+  "end": 8.18
+ },
+ {
+  "word": "second",
+  "start": 8.18,
+  "end": 8.63
+ },
+ {
+  "word": "Here",
+  "start": 8.63,
+  "end": 8.78
+ },
+ {
+  "word": "is",
+  "start": 8.78,
+  "end": 8.84
+ },
+ {
+  "word": "the",
+  "start": 8.84,
+  "end": 8.9
+ },
+ {
+  "word": "payoff",
+  "start": 8.9,
+  "end": 9.24
+ },
+ {
+  "word": "by",
+  "start": 9.24,
+  "end": 9.44
+ },
+ {
+  "word": "midday",
+  "start": 9.44,
+  "end": 9.95
+ },
+ {
+  "word": "December",
+  "start": 9.95,
+  "end": 10.25
+ },
+ {
+  "word": "thirty",
+  "start": 10.25,
+  "end": 10.45
+ },
+ {
+  "word": "first",
+  "start": 10.45,
+  "end": 10.95
+ },
+ {
+  "word": "it",
+  "start": 10.95,
+  "end": 11.03
+ },
+ {
+  "word": "had",
+  "start": 11.03,
+  "end": 11.12
+ },
+ {
+  "word": "fallen",
+  "start": 11.12,
+  "end": 11.42
+ },
+ {
+  "word": "another",
+  "start": 11.42,
+  "end": 11.91
+ },
+ {
+  "word": "seven",
+  "start": 11.91,
+  "end": 12.23
+ },
+ {
+  "word": "hundred",
+  "start": 12.23,
+  "end": 12.47
+ },
+ {
+  "word": "twelve",
+  "start": 12.47,
+  "end": 12.72
+ },
+ {
+  "word": "points",
+  "start": 12.72,
+  "end": 13.05
+ },
+ {
+  "word": "to",
+  "start": 13.05,
+  "end": 13.19
+ },
+ {
+  "word": "about",
+  "start": 13.19,
+  "end": 13.53
+ },
+ {
+  "word": "forty",
+  "start": 13.53,
+  "end": 13.78
+ },
+ {
+  "word": "nine",
+  "start": 13.78,
+  "end": 13.95
+ },
+ {
+  "word": "thousand",
+  "start": 13.95,
+  "end": 14.29
+ },
+ {
+  "word": "two",
+  "start": 14.29,
+  "end": 14.46
+ },
+ {
+  "word": "hundred",
+  "start": 14.46,
+  "end": 14.64
+ },
+ {
+  "word": "fifty",
+  "start": 14.64,
+  "end": 14.87
+ },
+ {
+  "word": "one",
+  "start": 14.87,
+  "end": 15.12
+ },
+ {
+  "word": "All",
+  "start": 15.27,
+  "end": 15.53
+ },
+ {
+  "word": "eleven",
+  "start": 15.53,
+  "end": 16.03
+ },
+ {
+  "word": "S",
+  "start": 16.03,
+  "end": 16.22
+ },
+ {
+  "word": "and",
+  "start": 16.22,
+  "end": 16.31
+ },
+ {
+  "word": "P",
+  "start": 16.31,
+  "end": 16.43
+ },
+ {
+  "word": "sectors",
+  "start": 16.43,
+  "end": 16.82
+ },
+ {
+  "word": "fell",
+  "start": 16.82,
+  "end": 17.03
+ },
+ {
+  "word": "Wednesday",
+  "start": 17.03,
+  "end": 17.49
+ },
+ {
+  "word": "and",
+  "start": 17.49,
+  "end": 17.84
+ },
+ {
+  "word": "about",
+  "start": 17.84,
+  "end": 18.09
+ },
+ {
+  "word": "eighty",
+  "start": 18.09,
+  "end": 18.34
+ },
+ {
+  "word": "six",
+  "start": 18.34,
+  "end": 18.56
+ },
+ {
+  "word": "percent",
+  "start": 18.56,
+  "end": 18.92
+ },
+ {
+  "word": "of",
+  "start": 18.92,
+  "end": 18.98
+ },
+ {
+  "word": "stocks",
+  "start": 18.98,
+  "end": 19.33
+ },
+ {
+  "word": "closed",
+  "start": 19.33,
+  "end": 19.56
+ },
+ {
+  "word": "red",
+  "start": 19.56,
+  "end": 19.84
+ },
+ {
+  "word": "Hawkish",
+  "start": 20.02,
+  "end": 20.35
+ },
+ {
+  "word": "Fed",
+  "start": 20.35,
+  "end": 20.54
+ },
+ {
+  "word": "minutes",
+  "start": 20.54,
+  "end": 20.83
+ },
+ {
+  "word": "point",
+  "start": 20.83,
+  "end": 21.06
+ },
+ {
+  "word": "to",
+  "start": 21.06,
+  "end": 21.24
+ },
+ {
+  "word": "more",
+  "start": 21.24,
+  "end": 21.54
+ },
+ {
+  "word": "twenty",
+  "start": 21.54,
+  "end": 21.79
+ },
+ {
+  "word": "twenty",
+  "start": 21.79,
+  "end": 21.98
+ },
+ {
+  "word": "seven",
+  "start": 21.98,
+  "end": 22.25
+ },
+ {
+  "word": "hikes",
+  "start": 22.25,
+  "end": 22.63
+ },
+ {
+  "word": "with",
+  "start": 22.63,
+  "end": 22.86
+ },
+ {
+  "word": "January",
+  "start": 22.86,
+  "end": 23.34
+ },
+ {
+  "word": "hike",
+  "start": 23.34,
+  "end": 23.53
+ },
+ {
+  "word": "odds",
+  "start": 23.53,
+  "end": 23.76
+ },
+ {
+  "word": "near",
+  "start": 23.76,
+  "end": 23.95
+ },
+ {
+  "word": "eighty",
+  "start": 24.03,
+  "end": 24.26
+ },
+ {
+  "word": "five",
+  "start": 24.26,
+  "end": 24.51
+ },
+ {
+  "word": "percent",
+  "start": 24.51,
+  "end": 25.08
+ },
+ {
+  "word": "The",
+  "start": 25.08,
+  "end": 25.16
+ },
+ {
+  "word": "ten",
+  "start": 25.16,
+  "end": 25.4
+ },
+ {
+  "word": "year",
+  "start": 25.4,
+  "end": 25.58
+ },
+ {
+  "word": "yield",
+  "start": 25.58,
+  "end": 25.9
+ },
+ {
+  "word": "jumped",
+  "start": 25.9,
+  "end": 26.15
+ },
+ {
+  "word": "to",
+  "start": 26.15,
+  "end": 26.31
+ },
+ {
+  "word": "five",
+  "start": 26.31,
+  "end": 26.64
+ },
+ {
+  "word": "point",
+  "start": 26.64,
+  "end": 26.87
+ },
+ {
+  "word": "one",
+  "start": 26.87,
+  "end": 27.03
+ },
+ {
+  "word": "nine",
+  "start": 27.03,
+  "end": 27.25
+ },
+ {
+  "word": "percent",
+  "start": 27.25,
+  "end": 27.7
+ },
+ {
+  "word": "and",
+  "start": 27.7,
+  "end": 27.82
+ },
+ {
+  "word": "the",
+  "start": 27.82,
+  "end": 27.88
+ },
+ {
+  "word": "dollar",
+  "start": 27.88,
+  "end": 28.27
+ },
+ {
+  "word": "sat",
+  "start": 28.27,
+  "end": 28.48
+ },
+ {
+  "word": "near",
+  "start": 28.48,
+  "end": 28.67
+ },
+ {
+  "word": "a",
+  "start": 28.67,
+  "end": 28.76
+ },
+ {
+  "word": "twenty",
+  "start": 28.76,
+  "end": 29.13
+ },
+ {
+  "word": "two",
+  "start": 29.13,
+  "end": 29.28
+ },
+ {
+  "word": "month",
+  "start": 29.28,
+  "end": 29.51
+ },
+ {
+  "word": "high",
+  "start": 29.51,
+  "end": 29.76
+ },
+ {
+  "word": "Santa",
+  "start": 29.94,
+  "end": 30.2
+ },
+ {
+  "word": "rally",
+  "start": 30.2,
+  "end": 30.59
+ },
+ {
+  "word": "or",
+  "start": 30.59,
+  "end": 30.85
+ },
+ {
+  "word": "rate",
+  "start": 30.85,
+  "end": 31.11
+ },
+ {
+  "word": "shock",
+  "start": 31.11,
+  "end": 31.58
+ },
+ {
+  "word": "Not",
+  "start": 31.58,
+  "end": 31.83
+ },
+ {
+  "word": "financial",
+  "start": 31.83,
+  "end": 32.2
+ },
+ {
+  "word": "advice",
+  "start": 32.2,
+  "end": 32.57
+ }
+]
