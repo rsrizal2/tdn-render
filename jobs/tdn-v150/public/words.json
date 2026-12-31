@@ -1,0 +1,977 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "F",
+  "start": 0.31,
+  "end": 0.49
+ },
+ {
+  "word": "thirty",
+  "start": 0.49,
+  "end": 0.71
+ },
+ {
+  "word": "five",
+  "start": 0.71,
+  "end": 0.95
+ },
+ {
+  "word": "jets",
+  "start": 0.95,
+  "end": 1.24
+ },
+ {
+  "word": "struck",
+  "start": 1.24,
+  "end": 1.56
+ },
+ {
+  "word": "Havana",
+  "start": 1.56,
+  "end": 2.04
+ },
+ {
+  "word": "before",
+  "start": 2.04,
+  "end": 2.3
+ },
+ {
+  "word": "dawn",
+  "start": 2.3,
+  "end": 2.66
+ },
+ {
+  "word": "on",
+  "start": 2.66,
+  "end": 2.86
+ },
+ {
+  "word": "December",
+  "start": 2.86,
+  "end": 3.18
+ },
+ {
+  "word": "twenty",
+  "start": 3.18,
+  "end": 3.49
+ },
+ {
+  "word": "eighth",
+  "start": 3.49,
+  "end": 3.79
+ },
+ {
+  "word": "and",
+  "start": 3.79,
+  "end": 4.06
+ },
+ {
+  "word": "President",
+  "start": 4.06,
+  "end": 4.45
+ },
+ {
+  "word": "Trump",
+  "start": 4.45,
+  "end": 4.74
+ },
+ {
+  "word": "said",
+  "start": 4.74,
+  "end": 4.97
+ },
+ {
+  "word": "they",
+  "start": 4.97,
+  "end": 5.08
+ },
+ {
+  "word": "destroyed",
+  "start": 5.08,
+  "end": 5.49
+ },
+ {
+  "word": "a",
+  "start": 5.49,
+  "end": 5.53
+ },
+ {
+  "word": "secret",
+  "start": 5.53,
+  "end": 6.01
+ },
+ {
+  "word": "Cuban",
+  "start": 6.01,
+  "end": 6.42
+ },
+ {
+  "word": "missile",
+  "start": 6.42,
+  "end": 6.73
+ },
+ {
+  "word": "program",
+  "start": 6.73,
+  "end": 7.2
+ },
+ {
+  "word": "He",
+  "start": 7.34,
+  "end": 7.42
+ },
+ {
+  "word": "called",
+  "start": 7.42,
+  "end": 7.77
+ },
+ {
+  "word": "missiles",
+  "start": 7.77,
+  "end": 8.19
+ },
+ {
+  "word": "within",
+  "start": 8.19,
+  "end": 8.55
+ },
+ {
+  "word": "immediate",
+  "start": 8.55,
+  "end": 9.13
+ },
+ {
+  "word": "striking",
+  "start": 9.13,
+  "end": 9.6
+ },
+ {
+  "word": "distance",
+  "start": 9.6,
+  "end": 9.96
+ },
+ {
+  "word": "of",
+  "start": 9.96,
+  "end": 10.03
+ },
+ {
+  "word": "American",
+  "start": 10.03,
+  "end": 10.39
+ },
+ {
+  "word": "soil",
+  "start": 10.39,
+  "end": 10.73
+ },
+ {
+  "word": "completely",
+  "start": 10.73,
+  "end": 11.71
+ },
+ {
+  "word": "intolerable",
+  "start": 11.71,
+  "end": 12.43
+ },
+ {
+  "word": "Trump",
+  "start": 12.56,
+  "end": 12.76
+ },
+ {
+  "word": "said",
+  "start": 12.76,
+  "end": 13.07
+ },
+ {
+  "word": "Cuba",
+  "start": 13.07,
+  "end": 13.45
+ },
+ {
+  "word": "was",
+  "start": 13.45,
+  "end": 13.61
+ },
+ {
+  "word": "building",
+  "start": 13.61,
+  "end": 14.02
+ },
+ {
+  "word": "aerial",
+  "start": 14.02,
+  "end": 14.45
+ },
+ {
+  "word": "drones",
+  "start": 14.45,
+  "end": 15.09
+ },
+ {
+  "word": "menacing",
+  "start": 15.09,
+  "end": 15.65
+ },
+ {
+  "word": "missiles",
+  "start": 15.65,
+  "end": 16.15
+ },
+ {
+  "word": "and",
+  "start": 16.15,
+  "end": 16.4
+ },
+ {
+  "word": "unmanned",
+  "start": 16.4,
+  "end": 16.91
+ },
+ {
+  "word": "underwater",
+  "start": 16.91,
+  "end": 17.37
+ },
+ {
+  "word": "attack",
+  "start": 17.37,
+  "end": 17.69
+ },
+ {
+  "word": "systems",
+  "start": 17.69,
+  "end": 18.16
+ },
+ {
+  "word": "The",
+  "start": 18.3,
+  "end": 18.37
+ },
+ {
+  "word": "jets",
+  "start": 18.37,
+  "end": 18.66
+ },
+ {
+  "word": "hit",
+  "start": 18.66,
+  "end": 18.8
+ },
+ {
+  "word": "a",
+  "start": 18.8,
+  "end": 19.05
+ },
+ {
+  "word": "Havana",
+  "start": 19.05,
+  "end": 19.46
+ },
+ {
+  "word": "naval",
+  "start": 19.46,
+  "end": 19.79
+ },
+ {
+  "word": "shipyard",
+  "start": 19.79,
+  "end": 20.35
+ },
+ {
+  "word": "and",
+  "start": 20.35,
+  "end": 20.49
+ },
+ {
+  "word": "port",
+  "start": 20.49,
+  "end": 20.79
+ },
+ {
+  "word": "warehouses",
+  "start": 20.79,
+  "end": 21.37
+ },
+ {
+  "word": "Cuba's",
+  "start": 21.37,
+  "end": 21.81
+ },
+ {
+  "word": "president",
+  "start": 21.81,
+  "end": 22.31
+ },
+ {
+  "word": "Miguel",
+  "start": 22.31,
+  "end": 22.65
+ },
+ {
+  "word": "Diaz",
+  "start": 22.65,
+  "end": 22.97
+ },
+ {
+  "word": "Canel",
+  "start": 22.97,
+  "end": 23.44
+ },
+ {
+  "word": "denied",
+  "start": 23.44,
+  "end": 23.85
+ },
+ {
+  "word": "it",
+  "start": 23.85,
+  "end": 24.04
+ },
+ {
+  "word": "all",
+  "start": 24.04,
+  "end": 24.48
+ },
+ {
+  "word": "calling",
+  "start": 24.48,
+  "end": 24.78
+ },
+ {
+  "word": "the",
+  "start": 24.78,
+  "end": 24.84
+ },
+ {
+  "word": "claims",
+  "start": 24.84,
+  "end": 25.31
+ },
+ {
+  "word": "ridiculous",
+  "start": 25.31,
+  "end": 26.2
+ },
+ {
+  "word": "slanderous",
+  "start": 26.2,
+  "end": 26.94
+ },
+ {
+  "word": "and",
+  "start": 26.94,
+  "end": 27.05
+ },
+ {
+  "word": "false",
+  "start": 27.05,
+  "end": 27.72
+ },
+ {
+  "word": "He",
+  "start": 27.72,
+  "end": 27.79
+ },
+ {
+  "word": "said",
+  "start": 27.79,
+  "end": 28.09
+ },
+ {
+  "word": "Cuba",
+  "start": 28.09,
+  "end": 28.33
+ },
+ {
+  "word": "never",
+  "start": 28.33,
+  "end": 28.89
+ },
+ {
+  "word": "acquired",
+  "start": 28.89,
+  "end": 29.35
+ },
+ {
+  "word": "or",
+  "start": 29.35,
+  "end": 29.58
+ },
+ {
+  "word": "developed",
+  "start": 29.58,
+  "end": 30.02
+ },
+ {
+  "word": "offensive",
+  "start": 30.02,
+  "end": 30.38
+ },
+ {
+  "word": "weapons",
+  "start": 30.38,
+  "end": 30.75
+ },
+ {
+  "word": "against",
+  "start": 30.75,
+  "end": 31.21
+ },
+ {
+  "word": "United",
+  "start": 31.21,
+  "end": 31.54
+ },
+ {
+  "word": "States",
+  "start": 31.54,
+  "end": 31.82
+ },
+ {
+  "word": "territory",
+  "start": 31.82,
+  "end": 32.36
+ },
+ {
+  "word": "Then",
+  "start": 32.36,
+  "end": 33.01
+ },
+ {
+  "word": "came",
+  "start": 33.01,
+  "end": 33.22
+ },
+ {
+  "word": "the",
+  "start": 33.22,
+  "end": 33.39
+ },
+ {
+  "word": "evidence",
+  "start": 33.39,
+  "end": 33.8
+ },
+ {
+  "word": "problem",
+  "start": 33.8,
+  "end": 34.16
+ },
+ {
+  "word": "Administration",
+  "start": 34.35,
+  "end": 34.88
+ },
+ {
+  "word": "photos",
+  "start": 34.88,
+  "end": 35.26
+ },
+ {
+  "word": "showed",
+  "start": 35.26,
+  "end": 35.66
+ },
+ {
+  "word": "aerial",
+  "start": 35.66,
+  "end": 36.02
+ },
+ {
+  "word": "drones",
+  "start": 36.02,
+  "end": 36.55
+ },
+ {
+  "word": "and",
+  "start": 36.55,
+  "end": 36.64
+ },
+ {
+  "word": "a",
+  "start": 36.64,
+  "end": 36.8
+ },
+ {
+  "word": "torpedo",
+  "start": 36.8,
+  "end": 37.38
+ },
+ {
+  "word": "shaped",
+  "start": 37.38,
+  "end": 37.73
+ },
+ {
+  "word": "underwater",
+  "start": 37.73,
+  "end": 38.13
+ },
+ {
+  "word": "weapon",
+  "start": 38.13,
+  "end": 38.51
+ },
+ {
+  "word": "But",
+  "start": 38.51,
+  "end": 38.88
+ },
+ {
+  "word": "no",
+  "start": 38.88,
+  "end": 39.25
+ },
+ {
+  "word": "missiles",
+  "start": 39.25,
+  "end": 39.62
+ },
+ {
+  "word": "at",
+  "start": 39.62,
+  "end": 39.69
+ },
+ {
+  "word": "all",
+  "start": 39.69,
+  "end": 39.95
+ },
+ {
+  "word": "in",
+  "start": 39.95,
+  "end": 40.03
+ },
+ {
+  "word": "those",
+  "start": 40.03,
+  "end": 40.22
+ },
+ {
+  "word": "photos",
+  "start": 40.22,
+  "end": 40.77
+ },
+ {
+  "word": "Five",
+  "start": 40.77,
+  "end": 41.12
+ },
+ {
+  "word": "independent",
+  "start": 41.12,
+  "end": 41.62
+ },
+ {
+  "word": "experts",
+  "start": 41.62,
+  "end": 42.01
+ },
+ {
+  "word": "called",
+  "start": 42.01,
+  "end": 42.21
+ },
+ {
+  "word": "the",
+  "start": 42.21,
+  "end": 42.27
+ },
+ {
+  "word": "drones",
+  "start": 42.27,
+  "end": 42.65
+ },
+ {
+  "word": "crude",
+  "start": 42.65,
+  "end": 43.34
+ },
+ {
+  "word": "and",
+  "start": 43.34,
+  "end": 43.54
+ },
+ {
+  "word": "that",
+  "start": 43.54,
+  "end": 43.77
+ },
+ {
+  "word": "weapon",
+  "start": 43.77,
+  "end": 44.06
+ },
+ {
+  "word": "a",
+  "start": 44.06,
+  "end": 44.1
+ },
+ {
+  "word": "prototype",
+  "start": 44.1,
+  "end": 44.99
+ },
+ {
+  "word": "A",
+  "start": 44.99,
+  "end": 45.05
+ },
+ {
+  "word": "satellite",
+  "start": 45.05,
+  "end": 45.54
+ },
+ {
+  "word": "expert",
+  "start": 45.54,
+  "end": 45.84
+ },
+ {
+  "word": "found",
+  "start": 45.84,
+  "end": 46.14
+ },
+ {
+  "word": "no",
+  "start": 46.14,
+  "end": 46.58
+ },
+ {
+  "word": "sites",
+  "start": 46.58,
+  "end": 46.94
+ },
+ {
+  "word": "resembling",
+  "start": 46.94,
+  "end": 47.47
+ },
+ {
+  "word": "missile",
+  "start": 47.47,
+  "end": 47.73
+ },
+ {
+  "word": "production",
+  "start": 47.73,
+  "end": 48.13
+ },
+ {
+  "word": "facilities",
+  "start": 48.13,
+  "end": 48.79
+ },
+ {
+  "word": "Wednesday",
+  "start": 48.79,
+  "end": 49.39
+ },
+ {
+  "word": "the",
+  "start": 49.39,
+  "end": 49.63
+ },
+ {
+  "word": "United",
+  "start": 49.63,
+  "end": 49.95
+ },
+ {
+  "word": "States",
+  "start": 49.95,
+  "end": 50.19
+ },
+ {
+  "word": "embassy",
+  "start": 50.19,
+  "end": 50.57
+ },
+ {
+  "word": "told",
+  "start": 50.57,
+  "end": 50.77
+ },
+ {
+  "word": "Americans",
+  "start": 50.77,
+  "end": 51.23
+ },
+ {
+  "word": "in",
+  "start": 51.23,
+  "end": 51.32
+ },
+ {
+  "word": "Cuba",
+  "start": 51.32,
+  "end": 51.66
+ },
+ {
+  "word": "limit",
+  "start": 51.81,
+  "end": 52.22
+ },
+ {
+  "word": "visibility",
+  "start": 52.22,
+  "end": 53.06
+ },
+ {
+  "word": "shelter",
+  "start": 53.06,
+  "end": 53.53
+ },
+ {
+  "word": "in",
+  "start": 53.53,
+  "end": 53.62
+ },
+ {
+  "word": "place",
+  "start": 53.62,
+  "end": 54.07
+ },
+ {
+  "word": "consider",
+  "start": 54.07,
+  "end": 54.61
+ },
+ {
+  "word": "departing",
+  "start": 54.61,
+  "end": 55.14
+ },
+ {
+  "word": "And",
+  "start": 55.14,
+  "end": 55.56
+ },
+ {
+  "word": "here",
+  "start": 55.56,
+  "end": 55.88
+ },
+ {
+  "word": "is",
+  "start": 55.88,
+  "end": 55.98
+ },
+ {
+  "word": "the",
+  "start": 55.98,
+  "end": 56.06
+ },
+ {
+  "word": "payoff",
+  "start": 56.06,
+  "end": 56.5
+ },
+ {
+  "word": "Three",
+  "start": 56.64,
+  "end": 57.09
+ },
+ {
+  "word": "anonymous",
+  "start": 57.09,
+  "end": 57.65
+ },
+ {
+  "word": "sources",
+  "start": 57.65,
+  "end": 58.07
+ },
+ {
+  "word": "familiar",
+  "start": 58.07,
+  "end": 58.4
+ },
+ {
+  "word": "with",
+  "start": 58.4,
+  "end": 58.51
+ },
+ {
+  "word": "the",
+  "start": 58.51,
+  "end": 58.57
+ },
+ {
+  "word": "findings",
+  "start": 58.57,
+  "end": 59.05
+ },
+ {
+  "word": "told",
+  "start": 59.05,
+  "end": 59.27
+ },
+ {
+  "word": "Reuters",
+  "start": 59.27,
+  "end": 59.71
+ },
+ {
+  "word": "United",
+  "start": 59.84,
+  "end": 60.29
+ },
+ {
+  "word": "States",
+  "start": 60.29,
+  "end": 60.58
+ },
+ {
+  "word": "intelligence",
+  "start": 60.58,
+  "end": 61.14
+ },
+ {
+  "word": "has",
+  "start": 61.14,
+  "end": 61.34
+ },
+ {
+  "word": "not",
+  "start": 61.34,
+  "end": 61.73
+ },
+ {
+  "word": "determined",
+  "start": 61.73,
+  "end": 62.22
+ },
+ {
+  "word": "Cuba",
+  "start": 62.22,
+  "end": 62.52
+ },
+ {
+  "word": "even",
+  "start": 62.69,
+  "end": 62.95
+ },
+ {
+  "word": "has",
+  "start": 62.95,
+  "end": 63.49
+ },
+ {
+  "word": "a",
+  "start": 63.49,
+  "end": 63.53
+ },
+ {
+  "word": "missile",
+  "start": 63.53,
+  "end": 63.91
+ },
+ {
+  "word": "development",
+  "start": 63.91,
+  "end": 64.38
+ },
+ {
+  "word": "program",
+  "start": 64.38,
+  "end": 64.8
+ },
+ {
+  "word": "Miami",
+  "start": 64.98,
+  "end": 65.32
+ },
+ {
+  "word": "sits",
+  "start": 65.32,
+  "end": 65.59
+ },
+ {
+  "word": "two",
+  "start": 65.59,
+  "end": 65.84
+ },
+ {
+  "word": "hundred",
+  "start": 65.84,
+  "end": 66.09
+ },
+ {
+  "word": "thirty",
+  "start": 66.09,
+  "end": 66.4
+ },
+ {
+  "word": "miles",
+  "start": 66.4,
+  "end": 66.72
+ },
+ {
+  "word": "north",
+  "start": 66.72,
+  "end": 67.04
+ },
+ {
+  "word": "Necessary",
+  "start": 67.16,
+  "end": 67.62
+ },
+ {
+  "word": "strike",
+  "start": 67.62,
+  "end": 68.2
+ },
+ {
+  "word": "or",
+  "start": 68.2,
+  "end": 68.56
+ },
+ {
+  "word": "war",
+  "start": 68.56,
+  "end": 69.0
+ },
+ {
+  "word": "started",
+  "start": 69.0,
+  "end": 69.37
+ },
+ {
+  "word": "on",
+  "start": 69.37,
+  "end": 69.49
+ },
+ {
+  "word": "a",
+  "start": 69.49,
+  "end": 69.63
+ },
+ {
+  "word": "claim",
+  "start": 69.63,
+  "end": 70.15
+ },
+ {
+  "word": "intelligence",
+  "start": 70.15,
+  "end": 70.74
+ },
+ {
+  "word": "never",
+  "start": 70.74,
+  "end": 71.15
+ },
+ {
+  "word": "confirmed",
+  "start": 71.15,
+  "end": 71.81
+ }
+]
