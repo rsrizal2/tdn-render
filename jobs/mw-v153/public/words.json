@@ -1,0 +1,477 @@
+[
+ {
+  "word": "Oil",
+  "start": 0.04,
+  "end": 0.25
+ },
+ {
+  "word": "jumped",
+  "start": 0.25,
+  "end": 0.46
+ },
+ {
+  "word": "more",
+  "start": 0.46,
+  "end": 0.6
+ },
+ {
+  "word": "than",
+  "start": 0.6,
+  "end": 0.71
+ },
+ {
+  "word": "six",
+  "start": 0.71,
+  "end": 1.07
+ },
+ {
+  "word": "percent",
+  "start": 1.07,
+  "end": 1.47
+ },
+ {
+  "word": "in",
+  "start": 1.47,
+  "end": 1.53
+ },
+ {
+  "word": "a",
+  "start": 1.53,
+  "end": 1.56
+ },
+ {
+  "word": "single",
+  "start": 1.56,
+  "end": 1.91
+ },
+ {
+  "word": "day",
+  "start": 1.91,
+  "end": 2.14
+ },
+ {
+  "word": "By",
+  "start": 2.26,
+  "end": 2.39
+ },
+ {
+  "word": "eleven",
+  "start": 2.39,
+  "end": 2.69
+ },
+ {
+  "word": "thirty",
+  "start": 2.69,
+  "end": 2.94
+ },
+ {
+  "word": "GMT",
+  "start": 2.94,
+  "end": 3.45
+ },
+ {
+  "word": "on",
+  "start": 3.45,
+  "end": 3.58
+ },
+ {
+  "word": "December",
+  "start": 3.58,
+  "end": 3.85
+ },
+ {
+  "word": "thirty",
+  "start": 3.85,
+  "end": 4.04
+ },
+ {
+  "word": "first",
+  "start": 4.04,
+  "end": 4.49
+ },
+ {
+  "word": "Brent",
+  "start": 4.49,
+  "end": 4.78
+ },
+ {
+  "word": "reached",
+  "start": 4.78,
+  "end": 5.16
+ },
+ {
+  "word": "eighty",
+  "start": 5.16,
+  "end": 5.38
+ },
+ {
+  "word": "nine",
+  "start": 5.38,
+  "end": 5.58
+ },
+ {
+  "word": "dollars",
+  "start": 5.58,
+  "end": 5.88
+ },
+ {
+  "word": "forty",
+  "start": 5.88,
+  "end": 6.08
+ },
+ {
+  "word": "six",
+  "start": 6.08,
+  "end": 6.29
+ },
+ {
+  "word": "cents",
+  "start": 6.29,
+  "end": 6.6
+ },
+ {
+  "word": "and",
+  "start": 6.6,
+  "end": 6.87
+ },
+ {
+  "word": "WTI",
+  "start": 6.87,
+  "end": 7.47
+ },
+ {
+  "word": "eighty",
+  "start": 7.47,
+  "end": 7.84
+ },
+ {
+  "word": "one",
+  "start": 7.84,
+  "end": 8.09
+ },
+ {
+  "word": "dollars",
+  "start": 8.09,
+  "end": 8.38
+ },
+ {
+  "word": "twelve",
+  "start": 8.38,
+  "end": 8.6
+ },
+ {
+  "word": "cents",
+  "start": 8.6,
+  "end": 8.9
+ },
+ {
+  "word": "The",
+  "start": 8.9,
+  "end": 9.09
+ },
+ {
+  "word": "trigger",
+  "start": 9.09,
+  "end": 9.42
+ },
+ {
+  "word": "the",
+  "start": 9.42,
+  "end": 9.64
+ },
+ {
+  "word": "New",
+  "start": 9.64,
+  "end": 9.77
+ },
+ {
+  "word": "York",
+  "start": 9.77,
+  "end": 9.96
+ },
+ {
+  "word": "Times",
+  "start": 9.96,
+  "end": 10.3
+ },
+ {
+  "word": "reported",
+  "start": 10.3,
+  "end": 10.6
+ },
+ {
+  "word": "Trump",
+  "start": 10.6,
+  "end": 10.85
+ },
+ {
+  "word": "is",
+  "start": 10.85,
+  "end": 10.95
+ },
+ {
+  "word": "seriously",
+  "start": 10.95,
+  "end": 11.56
+ },
+ {
+  "word": "weighing",
+  "start": 11.56,
+  "end": 12.03
+ },
+ {
+  "word": "major",
+  "start": 12.03,
+  "end": 12.39
+ },
+ {
+  "word": "new",
+  "start": 12.39,
+  "end": 12.55
+ },
+ {
+  "word": "strikes",
+  "start": 12.55,
+  "end": 12.88
+ },
+ {
+  "word": "on",
+  "start": 12.88,
+  "end": 12.96
+ },
+ {
+  "word": "Iran",
+  "start": 12.96,
+  "end": 13.34
+ },
+ {
+  "word": "but",
+  "start": 13.34,
+  "end": 13.62
+ },
+ {
+  "word": "has",
+  "start": 13.62,
+  "end": 13.75
+ },
+ {
+  "word": "made",
+  "start": 13.75,
+  "end": 13.91
+ },
+ {
+  "word": "no",
+  "start": 13.91,
+  "end": 14.21
+ },
+ {
+  "word": "final",
+  "start": 14.21,
+  "end": 14.5
+ },
+ {
+  "word": "decision",
+  "start": 14.5,
+  "end": 15.04
+ },
+ {
+  "word": "Iran's",
+  "start": 15.04,
+  "end": 15.36
+ },
+ {
+  "word": "foreign",
+  "start": 15.36,
+  "end": 15.61
+ },
+ {
+  "word": "minister",
+  "start": 15.61,
+  "end": 15.9
+ },
+ {
+  "word": "fired",
+  "start": 15.9,
+  "end": 16.22
+ },
+ {
+  "word": "back",
+  "start": 16.22,
+  "end": 16.5
+ },
+ {
+  "word": "that",
+  "start": 16.5,
+  "end": 16.67
+ },
+ {
+  "word": "its",
+  "start": 16.67,
+  "end": 16.89
+ },
+ {
+  "word": "forces",
+  "start": 16.89,
+  "end": 17.2
+ },
+ {
+  "word": "are",
+  "start": 17.2,
+  "end": 17.3
+ },
+ {
+  "word": "locked",
+  "start": 17.3,
+  "end": 17.75
+ },
+ {
+  "word": "and",
+  "start": 17.75,
+  "end": 17.88
+ },
+ {
+  "word": "loaded",
+  "start": 17.88,
+  "end": 18.48
+ },
+ {
+  "word": "The",
+  "start": 18.48,
+  "end": 18.55
+ },
+ {
+  "word": "payoff",
+  "start": 18.55,
+  "end": 18.95
+ },
+ {
+  "word": "Hormuz",
+  "start": 18.95,
+  "end": 19.44
+ },
+ {
+  "word": "normally",
+  "start": 19.44,
+  "end": 19.82
+ },
+ {
+  "word": "carries",
+  "start": 19.82,
+  "end": 20.06
+ },
+ {
+  "word": "about",
+  "start": 20.06,
+  "end": 20.21
+ },
+ {
+  "word": "a",
+  "start": 20.21,
+  "end": 20.24
+ },
+ {
+  "word": "fifth",
+  "start": 20.24,
+  "end": 20.67
+ },
+ {
+  "word": "of",
+  "start": 20.67,
+  "end": 20.79
+ },
+ {
+  "word": "global",
+  "start": 20.79,
+  "end": 21.21
+ },
+ {
+  "word": "oil",
+  "start": 21.21,
+  "end": 21.43
+ },
+ {
+  "word": "and",
+  "start": 21.43,
+  "end": 21.54
+ },
+ {
+  "word": "gas",
+  "start": 21.54,
+  "end": 21.76
+ },
+ {
+  "word": "shipments",
+  "start": 21.76,
+  "end": 22.15
+ },
+ {
+  "word": "so",
+  "start": 22.15,
+  "end": 22.37
+ },
+ {
+  "word": "one",
+  "start": 22.6,
+  "end": 22.85
+ },
+ {
+  "word": "unmade",
+  "start": 22.85,
+  "end": 23.39
+ },
+ {
+  "word": "decision",
+  "start": 23.39,
+  "end": 23.83
+ },
+ {
+  "word": "repriced",
+  "start": 23.83,
+  "end": 24.39
+ },
+ {
+  "word": "energy",
+  "start": 24.39,
+  "end": 24.77
+ },
+ {
+  "word": "Real",
+  "start": 24.86,
+  "end": 25.08
+ },
+ {
+  "word": "risk",
+  "start": 25.08,
+  "end": 25.58
+ },
+ {
+  "word": "or",
+  "start": 25.58,
+  "end": 25.9
+ },
+ {
+  "word": "fear",
+  "start": 25.9,
+  "end": 26.22
+ },
+ {
+  "word": "premium",
+  "start": 26.22,
+  "end": 26.63
+ },
+ {
+  "word": "Not",
+  "start": 26.8,
+  "end": 27.11
+ },
+ {
+  "word": "financial",
+  "start": 27.11,
+  "end": 27.54
+ },
+ {
+  "word": "advice",
+  "start": 27.54,
+  "end": 28.01
+ }
+]
