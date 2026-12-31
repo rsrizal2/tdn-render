@@ -1,972 +1,957 @@
 [
  {
-  "word": "Twelve",
+  "word": "Two",
   "start": 0.0,
-  "end": 0.32
+  "end": 0.39
  },
  {
-  "word": "years",
-  "start": 0.32,
-  "end": 0.53
+  "word": "Gemini",
+  "start": 0.39,
+  "end": 0.8
  },
  {
-  "word": "later",
-  "start": 0.53,
-  "end": 1.06
+  "word": "models",
+  "start": 0.8,
+  "end": 1.22
  },
  {
-  "word": "Erislandy",
-  "start": 1.06,
-  "end": 1.59
+  "word": "were",
+  "start": 1.22,
+  "end": 1.43
  },
  {
-  "word": "Lara",
-  "start": 1.59,
-  "end": 1.98
+  "word": "copied",
+  "start": 1.43,
+  "end": 1.81
  },
  {
-  "word": "is",
-  "start": 1.98,
-  "end": 2.24
+  "word": "over",
+  "start": 1.81,
+  "end": 1.99
  },
  {
-  "word": "calling",
-  "start": 2.24,
-  "end": 2.58
- },
- {
-  "word": "out",
-  "start": 2.58,
-  "end": 2.75
- },
- {
-  "word": "Canelo",
-  "start": 2.75,
-  "end": 3.2
- },
- {
-  "word": "Alvarez",
-  "start": 3.2,
-  "end": 3.84
- },
- {
-  "word": "saying",
-  "start": 3.84,
-  "end": 4.11
- },
- {
-  "word": "their",
-  "start": 4.11,
-  "end": 4.24
- },
- {
-  "word": "business",
-  "start": 4.24,
-  "end": 4.73
- },
- {
-  "word": "is",
-  "start": 4.73,
-  "end": 4.85
- },
- {
-  "word": "still",
-  "start": 4.85,
-  "end": 5.28
- },
- {
-  "word": "unfinished",
-  "start": 5.28,
-  "end": 5.87
- },
- {
-  "word": "Lara",
-  "start": 6.03,
-  "end": 6.32
- },
- {
-  "word": "is",
-  "start": 6.32,
-  "end": 6.6
- },
- {
-  "word": "forty",
-  "start": 6.6,
-  "end": 6.83
- },
- {
-  "word": "three",
-  "start": 6.83,
-  "end": 7.3
- },
- {
-  "word": "turns",
-  "start": 7.3,
-  "end": 7.56
- },
- {
-  "word": "forty",
-  "start": 7.56,
-  "end": 7.75
- },
- {
-  "word": "four",
-  "start": 7.75,
-  "end": 7.98
- },
- {
-  "word": "in",
-  "start": 7.98,
-  "end": 8.05
- },
- {
-  "word": "April",
-  "start": 8.05,
-  "end": 8.48
+  "word": "Christmas",
+  "start": 1.99,
+  "end": 2.64
  },
  {
   "word": "and",
-  "start": 8.48,
-  "end": 8.69
+  "start": 2.64,
+  "end": 3.0
  },
  {
-  "word": "is",
-  "start": 8.69,
-  "end": 8.84
- },
- {
-  "word": "boxing's",
-  "start": 8.84,
-  "end": 9.36
- },
- {
-  "word": "oldest",
-  "start": 9.5,
-  "end": 9.98
- },
- {
-  "word": "active",
-  "start": 9.98,
-  "end": 10.42
- },
- {
-  "word": "world",
-  "start": 10.42,
-  "end": 10.68
- },
- {
-  "word": "champion",
-  "start": 10.68,
-  "end": 11.11
- },
- {
-  "word": "This",
-  "start": 11.29,
-  "end": 11.5
- },
- {
-  "word": "month",
-  "start": 11.5,
-  "end": 11.76
- },
- {
-  "word": "in",
-  "start": 11.76,
-  "end": 11.88
- },
- {
-  "word": "Australia",
-  "start": 11.88,
-  "end": 12.47
- },
- {
-  "word": "he",
-  "start": 12.59,
-  "end": 12.66
- },
- {
-  "word": "defended",
-  "start": 12.66,
-  "end": 13.07
- },
- {
-  "word": "his",
-  "start": 13.07,
-  "end": 13.34
- },
- {
-  "word": "W",
-  "start": 13.34,
-  "end": 13.71
- },
- {
-  "word": "B",
-  "start": 13.71,
-  "end": 13.93
- },
- {
-  "word": "A",
-  "start": 13.93,
-  "end": 14.06
- },
- {
-  "word": "middleweight",
-  "start": 14.06,
-  "end": 14.61
- },
- {
-  "word": "title",
-  "start": 14.61,
-  "end": 15.14
- },
- {
-  "word": "knocking",
-  "start": 15.14,
-  "end": 15.48
- },
- {
-  "word": "out",
-  "start": 15.48,
-  "end": 15.68
- },
- {
-  "word": "Tim",
-  "start": 15.68,
-  "end": 15.96
- },
- {
-  "word": "Tszyu",
-  "start": 15.96,
-  "end": 16.38
- },
- {
-  "word": "in",
-  "start": 16.38,
-  "end": 16.55
- },
- {
-  "word": "round",
-  "start": 16.55,
-  "end": 16.85
- },
- {
-  "word": "ten",
-  "start": 16.85,
-  "end": 17.22
- },
- {
-  "word": "while",
-  "start": 17.22,
-  "end": 17.49
- },
- {
-  "word": "behind",
-  "start": 17.49,
-  "end": 17.99
- },
- {
-  "word": "on",
-  "start": 17.99,
-  "end": 18.1
- },
- {
-  "word": "all",
-  "start": 18.1,
-  "end": 18.45
- },
- {
-  "word": "three",
-  "start": 18.45,
-  "end": 18.69
- },
- {
-  "word": "scorecards",
-  "start": 18.69,
-  "end": 19.44
- },
- {
-  "word": "It",
-  "start": 19.44,
-  "end": 19.53
- },
- {
-  "word": "was",
-  "start": 19.53,
-  "end": 19.65
- },
- {
-  "word": "his",
-  "start": 19.65,
-  "end": 19.8
- },
- {
-  "word": "sixth",
-  "start": 19.8,
-  "end": 20.31
- },
- {
-  "word": "stoppage",
-  "start": 20.31,
-  "end": 20.8
- },
- {
-  "word": "in",
-  "start": 20.8,
-  "end": 20.9
- },
- {
-  "word": "eight",
-  "start": 21.02,
-  "end": 21.2
- },
- {
-  "word": "fights",
-  "start": 21.2,
-  "end": 21.65
- },
- {
-  "word": "Then",
-  "start": 21.78,
-  "end": 22.1
- },
- {
-  "word": "came",
-  "start": 22.1,
-  "end": 22.29
- },
- {
-  "word": "his",
-  "start": 22.29,
-  "end": 22.43
- },
- {
-  "word": "pitch",
-  "start": 22.43,
-  "end": 22.8
- },
- {
-  "word": "many",
-  "start": 22.95,
-  "end": 23.28
- },
- {
-  "word": "people",
-  "start": 23.28,
-  "end": 23.54
- },
- {
-  "word": "felt",
-  "start": 23.54,
-  "end": 23.82
- },
- {
-  "word": "I",
-  "start": 23.82,
-  "end": 23.89
- },
- {
-  "word": "won",
-  "start": 23.89,
-  "end": 24.26
- },
- {
-  "word": "our",
-  "start": 24.26,
-  "end": 24.37
- },
- {
-  "word": "first",
-  "start": 24.37,
-  "end": 24.75
- },
- {
-  "word": "fight",
-  "start": 24.75,
-  "end": 25.06
- },
- {
-  "word": "That",
-  "start": 25.06,
-  "end": 25.35
- },
- {
-  "word": "fight",
-  "start": 25.35,
-  "end": 25.56
- },
- {
-  "word": "was",
-  "start": 25.56,
-  "end": 25.83
- },
- {
-  "word": "July",
-  "start": 25.83,
-  "end": 26.14
- },
- {
-  "word": "twelfth",
-  "start": 26.14,
-  "end": 26.6
- },
- {
-  "word": "twenty",
-  "start": 26.6,
-  "end": 26.87
- },
- {
-  "word": "fourteen",
-  "start": 26.87,
-  "end": 27.46
- },
- {
-  "word": "in",
-  "start": 27.46,
-  "end": 27.62
- },
- {
-  "word": "Las",
-  "start": 27.62,
-  "end": 27.85
- },
- {
-  "word": "Vegas",
-  "start": 27.85,
-  "end": 28.31
- },
- {
-  "word": "Canelo",
-  "start": 28.45,
-  "end": 28.85
- },
- {
-  "word": "won",
-  "start": 28.85,
-  "end": 29.06
- },
- {
-  "word": "a",
-  "start": 29.06,
-  "end": 29.18
- },
- {
-  "word": "disputed",
-  "start": 29.18,
-  "end": 29.86
- },
- {
-  "word": "split",
-  "start": 29.86,
-  "end": 30.23
- },
- {
-  "word": "decision",
-  "start": 30.23,
-  "end": 30.7
- },
- {
-  "word": "one",
-  "start": 30.8,
-  "end": 30.99
- },
- {
-  "word": "fifteen",
-  "start": 30.99,
-  "end": 31.43
- },
- {
-  "word": "to",
-  "start": 31.43,
-  "end": 31.49
- },
- {
-  "word": "one",
-  "start": 31.49,
-  "end": 31.68
- },
- {
-  "word": "thirteen",
-  "start": 31.68,
-  "end": 32.25
- },
- {
-  "word": "one",
-  "start": 32.42,
-  "end": 32.56
- },
- {
-  "word": "seventeen",
-  "start": 32.56,
-  "end": 33.23
- },
- {
-  "word": "to",
-  "start": 33.23,
-  "end": 33.3
- },
- {
-  "word": "one",
-  "start": 33.3,
-  "end": 33.48
- },
- {
-  "word": "eleven",
-  "start": 33.48,
-  "end": 34.01
- },
- {
-  "word": "one",
-  "start": 34.15,
-  "end": 34.29
- },
- {
-  "word": "thirteen",
-  "start": 34.29,
-  "end": 34.77
- },
- {
-  "word": "to",
-  "start": 34.77,
-  "end": 34.84
- },
- {
-  "word": "one",
-  "start": 34.84,
-  "end": 35.01
- },
- {
-  "word": "fifteen",
-  "start": 35.01,
-  "end": 35.54
- },
- {
-  "word": "Lara",
-  "start": 35.7,
-  "end": 35.99
- },
- {
-  "word": "even",
-  "start": 35.99,
-  "end": 36.36
- },
- {
-  "word": "outlanded",
-  "start": 36.36,
-  "end": 36.98
- },
- {
-  "word": "him",
-  "start": 36.98,
-  "end": 37.34
- },
- {
-  "word": "one",
-  "start": 37.34,
-  "end": 37.46
- },
- {
-  "word": "hundred",
-  "start": 37.46,
-  "end": 37.7
- },
- {
-  "word": "seven",
-  "start": 37.7,
-  "end": 38.1
- },
- {
-  "word": "punches",
-  "start": 38.1,
-  "end": 38.5
- },
- {
-  "word": "to",
-  "start": 38.5,
-  "end": 38.64
- },
- {
-  "word": "ninety",
-  "start": 38.64,
-  "end": 39.0
- },
- {
-  "word": "seven",
-  "start": 39.0,
-  "end": 39.48
- },
- {
-  "word": "per",
-  "start": 39.48,
-  "end": 39.71
- },
- {
-  "word": "CompuBox",
-  "start": 39.71,
-  "end": 40.36
- },
- {
-  "word": "But",
-  "start": 40.51,
-  "end": 40.8
- },
- {
-  "word": "here",
-  "start": 40.8,
-  "end": 41.1
- },
- {
-  "word": "is",
-  "start": 41.1,
-  "end": 41.2
- },
- {
-  "word": "the",
-  "start": 41.2,
-  "end": 41.27
- },
- {
-  "word": "catch",
-  "start": 41.27,
-  "end": 41.66
- },
- {
-  "word": "this",
-  "start": 41.78,
-  "end": 41.95
- },
- {
-  "word": "is",
-  "start": 41.95,
-  "end": 42.13
+  "word": "Google",
+  "start": 3.0,
+  "end": 3.51
  },
  {
   "word": "only",
-  "start": 42.13,
-  "end": 42.49
+  "start": 3.51,
+  "end": 3.81
  },
  {
-  "word": "a",
-  "start": 42.49,
-  "end": 42.54
- },
- {
-  "word": "callout",
-  "start": 42.54,
-  "end": 43.33
- },
- {
-  "word": "No",
-  "start": 43.33,
-  "end": 43.64
- },
- {
-  "word": "negotiations",
-  "start": 43.64,
-  "end": 44.32
- },
- {
-  "word": "have",
-  "start": 44.32,
-  "end": 44.41
- },
- {
-  "word": "been",
-  "start": 44.41,
-  "end": 44.52
- },
- {
-  "word": "reported",
-  "start": 44.52,
-  "end": 45.12
- },
- {
-  "word": "and",
-  "start": 45.12,
-  "end": 45.41
- },
- {
-  "word": "Canelo",
-  "start": 45.41,
-  "end": 45.81
- },
- {
-  "word": "has",
-  "start": 45.81,
-  "end": 45.96
- },
- {
-  "word": "not",
-  "start": 45.96,
-  "end": 46.36
- },
- {
-  "word": "publicly",
-  "start": 46.36,
-  "end": 46.79
- },
- {
-  "word": "answered",
-  "start": 46.79,
-  "end": 47.22
- },
- {
-  "word": "Reports",
-  "start": 47.38,
-  "end": 47.71
- },
- {
-  "word": "instead",
-  "start": 47.71,
-  "end": 48.22
- },
- {
-  "word": "name",
-  "start": 48.22,
-  "end": 48.47
- },
- {
-  "word": "Jermall",
-  "start": 48.47,
-  "end": 48.94
- },
- {
-  "word": "Charlo",
-  "start": 48.94,
-  "end": 49.53
- },
- {
-  "word": "the",
-  "start": 49.53,
-  "end": 49.66
- },
- {
-  "word": "front",
-  "start": 49.66,
-  "end": 49.98
- },
- {
-  "word": "runner",
-  "start": 49.98,
-  "end": 50.26
- },
- {
-  "word": "for",
-  "start": 50.26,
-  "end": 50.46
- },
- {
-  "word": "a",
-  "start": 50.46,
-  "end": 50.56
- },
- {
-  "word": "possible",
-  "start": 50.56,
-  "end": 51.03
- },
- {
-  "word": "Tokyo",
-  "start": 51.03,
-  "end": 51.52
- },
- {
-  "word": "return",
-  "start": 51.52,
-  "end": 51.88
- },
- {
-  "word": "in",
-  "start": 51.88,
-  "end": 51.99
- },
- {
-  "word": "March",
-  "start": 51.99,
-  "end": 52.52
- },
- {
-  "word": "after",
-  "start": 52.52,
-  "end": 52.85
- },
- {
-  "word": "Canelo",
-  "start": 52.85,
-  "end": 53.21
- },
- {
-  "word": "regained",
-  "start": 53.21,
-  "end": 53.82
- },
- {
-  "word": "the",
-  "start": 53.82,
-  "end": 53.99
- },
- {
-  "word": "W",
-  "start": 53.99,
-  "end": 54.34
- },
- {
-  "word": "B",
-  "start": 54.34,
-  "end": 54.49
- },
- {
-  "word": "C",
-  "start": 54.49,
-  "end": 54.72
- },
- {
-  "word": "super",
-  "start": 54.72,
-  "end": 55.11
- },
- {
-  "word": "middleweight",
-  "start": 55.11,
-  "end": 55.54
- },
- {
-  "word": "title",
-  "start": 55.54,
-  "end": 55.85
- },
- {
-  "word": "from",
-  "start": 55.85,
-  "end": 56.1
- },
- {
-  "word": "Christian",
-  "start": 56.19,
-  "end": 56.56
- },
- {
-  "word": "Mbilli",
-  "start": 56.56,
-  "end": 57.15
- },
- {
-  "word": "on",
-  "start": 57.15,
-  "end": 57.41
- },
- {
-  "word": "October",
-  "start": 57.41,
-  "end": 57.8
- },
- {
-  "word": "thirty",
-  "start": 57.8,
-  "end": 58.05
- },
- {
-  "word": "first",
-  "start": 58.05,
-  "end": 58.65
- },
- {
-  "word": "Lara",
-  "start": 58.65,
-  "end": 58.91
- },
- {
-  "word": "would",
-  "start": 58.91,
-  "end": 59.07
- },
- {
-  "word": "also",
-  "start": 59.07,
-  "end": 59.49
- },
- {
-  "word": "move",
-  "start": 59.49,
-  "end": 59.76
- },
- {
-  "word": "from",
-  "start": 59.76,
-  "end": 60.09
- },
- {
-  "word": "one",
-  "start": 60.09,
-  "end": 60.29
- },
- {
-  "word": "sixty",
-  "start": 60.29,
-  "end": 60.8
- },
- {
-  "word": "to",
-  "start": 60.8,
-  "end": 60.97
- },
- {
-  "word": "one",
-  "start": 60.97,
-  "end": 61.19
- },
- {
-  "word": "sixty",
-  "start": 61.19,
-  "end": 61.56
- },
- {
-  "word": "eight",
-  "start": 61.56,
-  "end": 61.9
- },
- {
-  "word": "So",
-  "start": 61.9,
-  "end": 62.15
- },
- {
-  "word": "after",
-  "start": 62.31,
-  "end": 62.51
- },
- {
-  "word": "twelve",
-  "start": 62.51,
-  "end": 62.91
- },
- {
-  "word": "years",
-  "start": 62.91,
-  "end": 63.47
- },
- {
-  "word": "should",
-  "start": 63.47,
-  "end": 63.76
- },
- {
-  "word": "Canelo",
-  "start": 63.76,
-  "end": 64.19
- },
- {
-  "word": "finally",
-  "start": 64.19,
-  "end": 64.66
- },
- {
-  "word": "settle",
-  "start": 64.66,
-  "end": 65.0
+  "word": "admitted",
+  "start": 3.81,
+  "end": 4.22
  },
  {
   "word": "it",
-  "start": 65.0,
-  "end": 65.16
+  "start": 4.22,
+  "end": 4.39
+ },
+ {
+  "word": "on",
+  "start": 4.39,
+  "end": 4.65
+ },
+ {
+  "word": "December",
+  "start": 4.65,
+  "end": 5.02
+ },
+ {
+  "word": "twenty",
+  "start": 5.02,
+  "end": 5.27
+ },
+ {
+  "word": "ninth",
+  "start": 5.27,
+  "end": 5.71
+ },
+ {
+  "word": "The",
+  "start": 5.85,
+  "end": 5.95
+ },
+ {
+  "word": "attacker",
+  "start": 5.95,
+  "end": 6.33
+ },
+ {
+  "word": "broke",
+  "start": 6.33,
+  "end": 6.62
+ },
+ {
+  "word": "into",
+  "start": 6.62,
+  "end": 6.87
+ },
+ {
+  "word": "a",
+  "start": 6.87,
+  "end": 6.97
+ },
+ {
+  "word": "standalone",
+  "start": 6.97,
+  "end": 7.76
+ },
+ {
+  "word": "cloud",
+  "start": 7.76,
+  "end": 8.23
+ },
+ {
+  "word": "testing",
+  "start": 8.23,
+  "end": 8.59
+ },
+ {
+  "word": "environment",
+  "start": 8.59,
+  "end": 9.18
+ },
+ {
+  "word": "on",
+  "start": 9.18,
+  "end": 9.41
+ },
+ {
+  "word": "December",
+  "start": 9.41,
+  "end": 9.75
+ },
+ {
+  "word": "twenty",
+  "start": 9.75,
+  "end": 9.96
+ },
+ {
+  "word": "fourth",
+  "start": 9.96,
+  "end": 10.4
+ },
+ {
+  "word": "and",
+  "start": 10.4,
+  "end": 10.52
+ },
+ {
+  "word": "twenty",
+  "start": 10.52,
+  "end": 10.72
+ },
+ {
+  "word": "fifth",
+  "start": 10.72,
+  "end": 11.2
+ },
+ {
+  "word": "They",
+  "start": 11.2,
+  "end": 11.32
+ },
+ {
+  "word": "exploited",
+  "start": 11.32,
+  "end": 11.81
+ },
+ {
+  "word": "a",
+  "start": 11.81,
+  "end": 11.97
+ },
+ {
+  "word": "vulnerability",
+  "start": 11.97,
+  "end": 12.75
+ },
+ {
+  "word": "involving",
+  "start": 12.75,
+  "end": 13.28
+ },
+ {
+  "word": "one",
+  "start": 13.28,
+  "end": 13.8
+ },
+ {
+  "word": "employee",
+  "start": 13.8,
+  "end": 14.31
+ },
+ {
+  "word": "credential",
+  "start": 14.31,
+  "end": 14.81
+ },
+ {
+  "word": "Inside",
+  "start": 14.95,
+  "end": 15.6
+ },
+ {
+  "word": "they",
+  "start": 15.6,
+  "end": 15.87
+ },
+ {
+  "word": "obtained",
+  "start": 15.87,
+  "end": 16.19
+ },
+ {
+  "word": "copies",
+  "start": 16.19,
+  "end": 16.6
+ },
+ {
+  "word": "of",
+  "start": 16.6,
+  "end": 16.68
+ },
+ {
+  "word": "code",
+  "start": 16.68,
+  "end": 17.11
+ },
+ {
+  "word": "from",
+  "start": 17.11,
+  "end": 17.44
+ },
+ {
+  "word": "versions",
+  "start": 17.44,
+  "end": 17.87
+ },
+ {
+  "word": "of",
+  "start": 17.87,
+  "end": 17.99
+ },
+ {
+  "word": "Gemini",
+  "start": 18.13,
+  "end": 18.47
+ },
+ {
+  "word": "four",
+  "start": 18.47,
+  "end": 18.83
+ },
+ {
+  "word": "Hydrogen",
+  "start": 18.83,
+  "end": 19.55
+ },
+ {
+  "word": "and",
+  "start": 19.55,
+  "end": 19.9
+ },
+ {
+  "word": "Gemini",
+  "start": 19.9,
+  "end": 20.24
+ },
+ {
+  "word": "four",
+  "start": 20.24,
+  "end": 20.52
+ },
+ {
+  "word": "Carbon",
+  "start": 20.52,
+  "end": 21.05
+ },
+ {
+  "word": "two",
+  "start": 21.18,
+  "end": 21.4
+ },
+ {
+  "word": "widely",
+  "start": 21.4,
+  "end": 22.07
+ },
+ {
+  "word": "available",
+  "start": 22.07,
+  "end": 22.45
+ },
+ {
+  "word": "models",
+  "start": 22.45,
+  "end": 22.88
+ },
+ {
+  "word": "Carbon",
+  "start": 22.88,
+  "end": 23.53
+ },
+ {
+  "word": "had",
+  "start": 23.53,
+  "end": 23.84
+ },
+ {
+  "word": "only",
+  "start": 23.84,
+  "end": 24.09
+ },
+ {
+  "word": "launched",
+  "start": 24.09,
+  "end": 24.49
+ },
+ {
+  "word": "for",
+  "start": 24.49,
+  "end": 24.61
+ },
+ {
+  "word": "cyber",
+  "start": 24.61,
+  "end": 24.96
+ },
+ {
+  "word": "defenders",
+  "start": 24.96,
+  "end": 25.45
+ },
+ {
+  "word": "in",
+  "start": 25.45,
+  "end": 25.57
+ },
+ {
+  "word": "late",
+  "start": 25.57,
+  "end": 25.8
+ },
+ {
+  "word": "October",
+  "start": 25.8,
+  "end": 26.54
+ },
+ {
+  "word": "Google",
+  "start": 26.54,
+  "end": 26.78
+ },
+ {
+  "word": "says",
+  "start": 26.78,
+  "end": 27.11
+ },
+ {
+  "word": "its",
+  "start": 27.11,
+  "end": 27.43
+ },
+ {
+  "word": "security",
+  "start": 27.43,
+  "end": 27.89
+ },
+ {
+  "word": "teams",
+  "start": 27.89,
+  "end": 28.22
+ },
+ {
+  "word": "blocked",
+  "start": 28.22,
+  "end": 28.74
+ },
+ {
+  "word": "the",
+  "start": 28.74,
+  "end": 28.87
+ },
+ {
+  "word": "access",
+  "start": 28.87,
+  "end": 29.42
+ },
+ {
+  "word": "It",
+  "start": 29.56,
+  "end": 29.66
+ },
+ {
+  "word": "found",
+  "start": 29.66,
+  "end": 30.01
+ },
+ {
+  "word": "no",
+  "start": 30.01,
+  "end": 30.41
+ },
+ {
+  "word": "signs",
+  "start": 30.41,
+  "end": 30.86
+ },
+ {
+  "word": "of",
+  "start": 30.86,
+  "end": 31.01
+ },
+ {
+  "word": "model",
+  "start": 31.01,
+  "end": 31.4
+ },
+ {
+  "word": "tampering",
+  "start": 31.4,
+  "end": 32.17
+ },
+ {
+  "word": "insider",
+  "start": 32.17,
+  "end": 32.63
+ },
+ {
+  "word": "involvement",
+  "start": 32.63,
+  "end": 33.23
+ },
+ {
+  "word": "or",
+  "start": 33.23,
+  "end": 33.43
+ },
+ {
+  "word": "unauthorized",
+  "start": 33.57,
+  "end": 34.18
+ },
+ {
+  "word": "access",
+  "start": 34.18,
+  "end": 34.65
+ },
+ {
+  "word": "to",
+  "start": 34.65,
+  "end": 34.74
+ },
+ {
+  "word": "customer",
+  "start": 34.74,
+  "end": 35.48
+ },
+ {
+  "word": "user",
+  "start": 35.48,
+  "end": 36.03
+ },
+ {
+  "word": "or",
+  "start": 36.03,
+  "end": 36.19
+ },
+ {
+  "word": "training",
+  "start": 36.19,
+  "end": 36.67
+ },
+ {
+  "word": "data",
+  "start": 36.67,
+  "end": 36.93
+ },
+ {
+  "word": "It",
+  "start": 37.18,
+  "end": 37.25
+ },
+ {
+  "word": "also",
+  "start": 37.25,
+  "end": 37.47
+ },
+ {
+  "word": "saw",
+  "start": 37.47,
+  "end": 37.72
+ },
+ {
+  "word": "no",
+  "start": 37.72,
+  "end": 38.29
+ },
+ {
+  "word": "indication",
+  "start": 38.29,
+  "end": 38.87
+ },
+ {
+  "word": "that",
+  "start": 38.87,
+  "end": 39.12
+ },
+ {
+  "word": "unreleased",
+  "start": 39.12,
+  "end": 39.67
+ },
+ {
+  "word": "models",
+  "start": 39.67,
+  "end": 40.06
+ },
+ {
+  "word": "were",
+  "start": 40.06,
+  "end": 40.15
+ },
+ {
+  "word": "reached",
+  "start": 40.15,
+  "end": 40.64
+ },
+ {
+  "word": "and",
+  "start": 40.64,
+  "end": 41.02
+ },
+ {
+  "word": "its",
+  "start": 41.02,
+  "end": 41.14
+ },
+ {
+  "word": "products",
+  "start": 41.14,
+  "end": 41.51
+ },
+ {
+  "word": "kept",
+  "start": 41.51,
+  "end": 41.71
+ },
+ {
+  "word": "running",
+  "start": 41.71,
+  "end": 42.07
+ },
+ {
+  "word": "normally",
+  "start": 42.07,
+  "end": 42.51
+ },
+ {
+  "word": "Alphabet",
+  "start": 42.71,
+  "end": 43.27
+ },
+ {
+  "word": "reported",
+  "start": 43.27,
+  "end": 43.8
+ },
+ {
+  "word": "the",
+  "start": 43.8,
+  "end": 43.86
+ },
+ {
+  "word": "break",
+  "start": 43.86,
+  "end": 44.18
+ },
+ {
+  "word": "in",
+  "start": 44.18,
+  "end": 44.42
+ },
+ {
+  "word": "to",
+  "start": 44.42,
+  "end": 44.73
+ },
+ {
+  "word": "United",
+  "start": 44.73,
+  "end": 45.09
+ },
+ {
+  "word": "States",
+  "start": 45.09,
+  "end": 45.35
+ },
+ {
+  "word": "regulators",
+  "start": 45.35,
+  "end": 45.98
+ },
+ {
+  "word": "as",
+  "start": 45.98,
+  "end": 46.1
+ },
+ {
+  "word": "a",
+  "start": 46.1,
+  "end": 46.33
+ },
+ {
+  "word": "material",
+  "start": 46.33,
+  "end": 47.0
+ },
+ {
+  "word": "cybersecurity",
+  "start": 47.0,
+  "end": 47.84
+ },
+ {
+  "word": "incident",
+  "start": 47.84,
+  "end": 48.34
+ },
+ {
+  "word": "and",
+  "start": 48.34,
+  "end": 48.56
+ },
+ {
+  "word": "Google",
+  "start": 48.56,
+  "end": 48.95
+ },
+ {
+  "word": "is",
+  "start": 48.95,
+  "end": 49.04
+ },
+ {
+  "word": "working",
+  "start": 49.04,
+  "end": 49.36
+ },
+ {
+  "word": "with",
+  "start": 49.36,
+  "end": 49.47
+ },
+ {
+  "word": "law",
+  "start": 49.47,
+  "end": 49.71
+ },
+ {
+  "word": "enforcement",
+  "start": 49.71,
+  "end": 50.29
+ },
+ {
+  "word": "to",
+  "start": 50.29,
+  "end": 50.54
+ },
+ {
+  "word": "identify",
+  "start": 50.54,
+  "end": 51.09
+ },
+ {
+  "word": "the",
+  "start": 51.09,
+  "end": 51.22
+ },
+ {
+  "word": "attacker",
+  "start": 51.22,
+  "end": 51.72
+ },
+ {
+  "word": "Experts",
+  "start": 51.89,
+  "end": 52.26
+ },
+ {
+  "word": "told",
+  "start": 52.26,
+  "end": 52.45
+ },
+ {
+  "word": "Reuters",
+  "start": 52.45,
+  "end": 52.95
+ },
+ {
+  "word": "this",
+  "start": 52.95,
+  "end": 53.1
+ },
+ {
+  "word": "is",
+  "start": 53.1,
+  "end": 53.23
+ },
+ {
+  "word": "the",
+  "start": 53.23,
+  "end": 53.32
+ },
+ {
+  "word": "first",
+  "start": 53.32,
+  "end": 53.87
+ },
+ {
+  "word": "disclosed",
+  "start": 53.87,
+  "end": 54.62
+ },
+ {
+  "word": "theft",
+  "start": 54.62,
+  "end": 55.05
+ },
+ {
+  "word": "of",
+  "start": 55.05,
+  "end": 55.21
+ },
+ {
+  "word": "AI",
+  "start": 55.21,
+  "end": 55.55
+ },
+ {
+  "word": "technology",
+  "start": 55.55,
+  "end": 56.16
+ },
+ {
+  "word": "from",
+  "start": 56.16,
+  "end": 56.34
+ },
+ {
+  "word": "a",
+  "start": 56.34,
+  "end": 56.52
+ },
+ {
+  "word": "major",
+  "start": 56.52,
+  "end": 57.16
+ },
+ {
+  "word": "Silicon",
+  "start": 57.16,
+  "end": 57.63
+ },
+ {
+  "word": "Valley",
+  "start": 57.63,
+  "end": 57.87
+ },
+ {
+  "word": "company",
+  "start": 57.87,
+  "end": 58.27
+ },
+ {
+  "word": "But",
+  "start": 58.4,
+  "end": 58.7
+ },
+ {
+  "word": "here",
+  "start": 58.7,
+  "end": 59.01
+ },
+ {
+  "word": "is",
+  "start": 59.01,
+  "end": 59.11
+ },
+ {
+  "word": "the",
+  "start": 59.11,
+  "end": 59.24
+ },
+ {
+  "word": "unanswered",
+  "start": 59.4,
+  "end": 59.9
+ },
+ {
+  "word": "question",
+  "start": 59.9,
+  "end": 60.36
+ },
+ {
+  "word": "that",
+  "start": 60.36,
+  "end": 60.54
+ },
+ {
+  "word": "decides",
+  "start": 60.54,
+  "end": 61.01
+ },
+ {
+  "word": "everything",
+  "start": 61.13,
+  "end": 61.75
+ },
+ {
+  "word": "Google",
+  "start": 61.92,
+  "end": 62.2
+ },
+ {
+  "word": "has",
+  "start": 62.2,
+  "end": 62.37
+ },
+ {
+  "word": "not",
+  "start": 62.37,
+  "end": 62.8
+ },
+ {
+  "word": "said",
+  "start": 62.8,
+  "end": 63.14
+ },
+ {
+  "word": "whether",
+  "start": 63.14,
+  "end": 63.4
+ },
+ {
+  "word": "the",
+  "start": 63.4,
+  "end": 63.53
+ },
+ {
+  "word": "model",
+  "start": 63.53,
+  "end": 64.01
+ },
+ {
+  "word": "weights",
+  "start": 64.01,
+  "end": 64.46
+ },
+ {
+  "word": "were",
+  "start": 64.46,
+  "end": 64.59
+ },
+ {
+  "word": "taken",
+  "start": 64.59,
+  "end": 64.99
+ },
+ {
+  "word": "the",
+  "start": 65.15,
+  "end": 65.27
+ },
+ {
+  "word": "trained",
+  "start": 65.27,
+  "end": 65.73
+ },
+ {
+  "word": "numbers",
+  "start": 65.73,
+  "end": 66.18
+ },
+ {
+  "word": "a",
+  "start": 66.18,
+  "end": 66.22
+ },
+ {
+  "word": "rival",
+  "start": 66.22,
+  "end": 66.65
+ },
+ {
+  "word": "could",
+  "start": 66.65,
+  "end": 66.79
+ },
+ {
+  "word": "use",
+  "start": 66.79,
+  "end": 67.06
+ },
+ {
+  "word": "to",
+  "start": 67.06,
+  "end": 67.22
+ },
+ {
+  "word": "rebuild",
+  "start": 67.22,
+  "end": 67.79
+ },
+ {
+  "word": "Gemini",
+  "start": 67.79,
+  "end": 68.28
+ },
+ {
+  "word": "Code",
+  "start": 68.43,
+  "end": 68.74
+ },
+ {
+  "word": "only",
+  "start": 68.74,
+  "end": 69.27
+ },
+ {
+  "word": "or",
+  "start": 69.27,
+  "end": 69.56
+ },
+ {
+  "word": "the",
+  "start": 69.77,
+  "end": 69.84
+ },
+ {
+  "word": "crown",
+  "start": 69.84,
+  "end": 70.3
+ },
+ {
+  "word": "jewels",
+  "start": 70.3,
+  "end": 70.81
+ },
+ {
+  "word": "too",
+  "start": 70.81,
+  "end": 71.26
  }
 ]
