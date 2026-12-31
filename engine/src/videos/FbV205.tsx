@@ -134,7 +134,7 @@ const K1: Key[] = [{ t: 0, pos: [2.0, 5.0, 14.8], look: [0, 5.4, -6], fov: 60 },
 const S1 = ({ t, f }: Ctx) => { const k = seg(t, 0.2, 2.6, Easing.out(Easing.cubic)); return (<>
   <Cam t={t} keys={K1} impacts={[[0.08, 0.06]]} /><Lights warm="#ffd9a0" /><Backdrop t={t} />
   <Sun p={[5.5, 8.0, -9.5]} s={0.78} t={t} />
-  <Thermometer p={[-1.6, 0.3, -6.6]} s={1.02} k={Math.max(k, 0.08)} />
+  <Thermometer p={[-1.6, 0.3, -6.6]} s={1.02} k={Math.max(k, 0.35)} />
   <House p={[3.6, 0.2, -7.6]} s={0.95} c="#e8d8b8" />
   <House p={[6.4, 0.2, -9.2]} s={0.8} c="#d8c8a8" />
   <Person p={[3.4, 0, -3.8]} h={4.6} look={elder} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.4 }} />
@@ -178,7 +178,7 @@ const S4 = ({ t, f }: Ctx) => { const k = seg(t, 17.6, 19.6, Easing.out(Easing.c
 const K5: Key[] = [{ t: 22.19, pos: [2.0, 5.2, 14.8], look: [0, 5.5, -6], fov: 60 }, { t: 26.48, pos: [-0.8, 4.8, 12.4], look: [0, 5.5, -6], fov: 56 }];
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K5} impacts={[[22.4, 0.06], [24.8, 0.06]]} /><Lights warm="#ffd9a0" /><Backdrop t={t} wall="#38100a" />
-  <PoleTap p={[0.9, 0.2, -7.0]} s={1.28} />
+  <PoleTap p={[1.3, 0.2, -7.6]} s={1.08} />
   <House p={[5.9, 0.2, -9.4]} s={0.85} c="#e8d8b8" />
   <House p={[-5.6, 0.2, -9.0]} s={0.85} c="#dcc9a4" />
   <Person p={[-3.8, 0, -3.9]} h={4.6} look={neighbour} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [1, 0.3], lookX: 0.4 }} />
