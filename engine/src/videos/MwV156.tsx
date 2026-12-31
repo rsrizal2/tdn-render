@@ -114,9 +114,9 @@ const DowBars: React.FC<{ t: number; p?: V3; s?: number; deep?: boolean }> = ({ 
     ))}
     <group position={[0,7.55,0.9]}>
       <Box p={[0,0,0]} s={[11.2,0.22,0.22]} color="#ffd36a" line={1} />
-      <Sign p={[3.9,0.62,0]} s={[3.2,0.8]} text="50,000 LINE" bg="#241a03" fg="#ffd36a" size={56} frame="#c9a227" />
+      <Sign p={[-3.9,0.62,0]} s={[3.2,0.8]} text="50,000 LINE" bg="#241a03" fg="#ffd36a" size={56} frame="#c9a227" />
     </group>
-    <group position={[0.4,9.3+Math.sin(t*2)*0.12,0.7]} rotation={[0,0,-0.38]}>
+    <group position={[0.4,8.35+Math.sin(t*2)*0.12,0.7]} rotation={[0,0,-0.3]}>
       <Box p={[0,0,0]} s={[6.6,0.55,0.55]} color="#e5233a" line={2} />
       <Cyl p={[3.9,0,0]} rt={0.02} rb={0.95} h={1.6} color="#e5233a" line={2} rot={[0,0,-Math.PI/2]} />
     </group>
