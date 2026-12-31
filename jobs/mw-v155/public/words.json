@@ -1,0 +1,507 @@
+[
+ {
+  "word": "Silver",
+  "start": 0.05,
+  "end": 0.38
+ },
+ {
+  "word": "just",
+  "start": 0.38,
+  "end": 0.53
+ },
+ {
+  "word": "had",
+  "start": 0.53,
+  "end": 0.66
+ },
+ {
+  "word": "its",
+  "start": 0.66,
+  "end": 0.78
+ },
+ {
+  "word": "worst",
+  "start": 0.78,
+  "end": 1.14
+ },
+ {
+  "word": "year",
+  "start": 1.14,
+  "end": 1.36
+ },
+ {
+  "word": "since",
+  "start": 1.36,
+  "end": 1.63
+ },
+ {
+  "word": "nineteen",
+  "start": 1.63,
+  "end": 2.03
+ },
+ {
+  "word": "eighty",
+  "start": 2.03,
+  "end": 2.23
+ },
+ {
+  "word": "one",
+  "start": 2.23,
+  "end": 2.65
+ },
+ {
+  "word": "Down",
+  "start": 2.65,
+  "end": 2.89
+ },
+ {
+  "word": "forty",
+  "start": 2.89,
+  "end": 3.3
+ },
+ {
+  "word": "two",
+  "start": 3.3,
+  "end": 3.46
+ },
+ {
+  "word": "percent",
+  "start": 3.46,
+  "end": 3.89
+ },
+ {
+  "word": "in",
+  "start": 3.89,
+  "end": 3.99
+ },
+ {
+  "word": "twenty",
+  "start": 3.99,
+  "end": 4.22
+ },
+ {
+  "word": "twenty",
+  "start": 4.22,
+  "end": 4.43
+ },
+ {
+  "word": "six",
+  "start": 4.43,
+  "end": 4.77
+ },
+ {
+  "word": "while",
+  "start": 4.77,
+  "end": 5.06
+ },
+ {
+  "word": "gold",
+  "start": 5.06,
+  "end": 5.37
+ },
+ {
+  "word": "fell",
+  "start": 5.37,
+  "end": 5.59
+ },
+ {
+  "word": "seventeen",
+  "start": 5.59,
+  "end": 6.2
+ },
+ {
+  "word": "percent",
+  "start": 6.2,
+  "end": 6.66
+ },
+ {
+  "word": "its",
+  "start": 6.66,
+  "end": 6.85
+ },
+ {
+  "word": "worst",
+  "start": 6.85,
+  "end": 7.19
+ },
+ {
+  "word": "year",
+  "start": 7.19,
+  "end": 7.39
+ },
+ {
+  "word": "since",
+  "start": 7.39,
+  "end": 7.62
+ },
+ {
+  "word": "twenty",
+  "start": 7.62,
+  "end": 7.87
+ },
+ {
+  "word": "thirteen",
+  "start": 7.87,
+  "end": 8.34
+ },
+ {
+  "word": "Here",
+  "start": 8.53,
+  "end": 8.74
+ },
+ {
+  "word": "is",
+  "start": 8.74,
+  "end": 8.82
+ },
+ {
+  "word": "the",
+  "start": 8.82,
+  "end": 8.88
+ },
+ {
+  "word": "payoff",
+  "start": 8.88,
+  "end": 9.24
+ },
+ {
+  "word": "silver",
+  "start": 9.37,
+  "end": 9.75
+ },
+ {
+  "word": "spiked",
+  "start": 9.75,
+  "end": 10.26
+ },
+ {
+  "word": "near",
+  "start": 10.26,
+  "end": 10.45
+ },
+ {
+  "word": "one",
+  "start": 10.45,
+  "end": 10.74
+ },
+ {
+  "word": "hundred",
+  "start": 10.74,
+  "end": 11.06
+ },
+ {
+  "word": "twenty",
+  "start": 11.06,
+  "end": 11.4
+ },
+ {
+  "word": "dollars",
+  "start": 11.4,
+  "end": 11.71
+ },
+ {
+  "word": "an",
+  "start": 11.71,
+  "end": 11.79
+ },
+ {
+  "word": "ounce",
+  "start": 11.79,
+  "end": 12.03
+ },
+ {
+  "word": "in",
+  "start": 12.03,
+  "end": 12.09
+ },
+ {
+  "word": "late",
+  "start": 12.09,
+  "end": 12.31
+ },
+ {
+  "word": "January",
+  "start": 12.31,
+  "end": 12.81
+ },
+ {
+  "word": "then",
+  "start": 12.81,
+  "end": 13.11
+ },
+ {
+  "word": "crashed",
+  "start": 13.11,
+  "end": 13.64
+ },
+ {
+  "word": "below",
+  "start": 13.64,
+  "end": 13.86
+ },
+ {
+  "word": "forty",
+  "start": 13.86,
+  "end": 14.27
+ },
+ {
+  "word": "two",
+  "start": 14.27,
+  "end": 14.48
+ },
+ {
+  "word": "dollars",
+  "start": 14.48,
+  "end": 14.81
+ },
+ {
+  "word": "by",
+  "start": 14.81,
+  "end": 14.95
+ },
+ {
+  "word": "December",
+  "start": 14.95,
+  "end": 15.26
+ },
+ {
+  "word": "thirty",
+  "start": 15.26,
+  "end": 15.47
+ },
+ {
+  "word": "first",
+  "start": 15.47,
+  "end": 15.91
+ },
+ {
+  "word": "losing",
+  "start": 15.91,
+  "end": 16.14
+ },
+ {
+  "word": "nearly",
+  "start": 16.14,
+  "end": 16.39
+ },
+ {
+  "word": "two",
+  "start": 16.39,
+  "end": 16.72
+ },
+ {
+  "word": "thirds",
+  "start": 16.72,
+  "end": 17.08
+ },
+ {
+  "word": "of",
+  "start": 17.08,
+  "end": 17.15
+ },
+ {
+  "word": "its",
+  "start": 17.15,
+  "end": 17.26
+ },
+ {
+  "word": "value",
+  "start": 17.26,
+  "end": 17.62
+ },
+ {
+  "word": "Gold",
+  "start": 17.82,
+  "end": 18.14
+ },
+ {
+  "word": "fixed",
+  "start": 18.14,
+  "end": 18.42
+ },
+ {
+  "word": "near",
+  "start": 18.42,
+  "end": 18.63
+ },
+ {
+  "word": "three",
+  "start": 18.63,
+  "end": 18.91
+ },
+ {
+  "word": "thousand",
+  "start": 18.91,
+  "end": 19.26
+ },
+ {
+  "word": "five",
+  "start": 19.26,
+  "end": 19.49
+ },
+ {
+  "word": "hundred",
+  "start": 19.49,
+  "end": 19.68
+ },
+ {
+  "word": "fifty",
+  "start": 19.68,
+  "end": 20.03
+ },
+ {
+  "word": "dollars",
+  "start": 20.03,
+  "end": 20.36
+ },
+ {
+  "word": "in",
+  "start": 20.36,
+  "end": 20.44
+ },
+ {
+  "word": "London",
+  "start": 20.44,
+  "end": 20.79
+ },
+ {
+  "word": "more",
+  "start": 20.92,
+  "end": 21.04
+ },
+ {
+  "word": "than",
+  "start": 21.04,
+  "end": 21.17
+ },
+ {
+  "word": "two",
+  "start": 21.17,
+  "end": 21.5
+ },
+ {
+  "word": "thousand",
+  "start": 21.5,
+  "end": 22.0
+ },
+ {
+  "word": "dollars",
+  "start": 22.0,
+  "end": 22.34
+ },
+ {
+  "word": "below",
+  "start": 22.34,
+  "end": 22.59
+ },
+ {
+  "word": "its",
+  "start": 22.59,
+  "end": 22.71
+ },
+ {
+  "word": "January",
+  "start": 22.71,
+  "end": 23.13
+ },
+ {
+  "word": "record",
+  "start": 23.13,
+  "end": 23.64
+ },
+ {
+  "word": "Both",
+  "start": 23.64,
+  "end": 23.86
+ },
+ {
+  "word": "bounced",
+  "start": 23.86,
+  "end": 24.33
+ },
+ {
+  "word": "on",
+  "start": 24.33,
+  "end": 24.48
+ },
+ {
+  "word": "December",
+  "start": 24.48,
+  "end": 24.77
+ },
+ {
+  "word": "thirty",
+  "start": 24.77,
+  "end": 24.98
+ },
+ {
+  "word": "first",
+  "start": 24.98,
+  "end": 25.3
+ },
+ {
+  "word": "but",
+  "start": 25.3,
+  "end": 25.59
+ },
+ {
+  "word": "the",
+  "start": 25.59,
+  "end": 25.68
+ },
+ {
+  "word": "damage",
+  "start": 25.68,
+  "end": 25.99
+ },
+ {
+  "word": "was",
+  "start": 25.99,
+  "end": 26.1
+ },
+ {
+  "word": "done",
+  "start": 26.1,
+  "end": 26.44
+ },
+ {
+  "word": "Safe",
+  "start": 26.59,
+  "end": 26.82
+ },
+ {
+  "word": "havens",
+  "start": 26.82,
+  "end": 27.25
+ },
+ {
+  "word": "or",
+  "start": 27.25,
+  "end": 27.55
+ },
+ {
+  "word": "falling",
+  "start": 27.71,
+  "end": 28.0
+ },
+ {
+  "word": "knives",
+  "start": 28.0,
+  "end": 28.41
+ },
+ {
+  "word": "Not",
+  "start": 28.6,
+  "end": 28.97
+ },
+ {
+  "word": "financial",
+  "start": 28.97,
+  "end": 29.4
+ },
+ {
+  "word": "advice",
+  "start": 29.4,
+  "end": 29.85
+ }
+]
