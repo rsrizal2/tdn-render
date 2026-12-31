@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Six",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "hundred",
+  "start": 0.28,
+  "end": 0.58
+ },
+ {
+  "word": "eighty-one",
+  "start": 0.58,
+  "end": 0.99
+ },
+ {
+  "word": "million",
+  "start": 0.99,
+  "end": 1.34
+ },
+ {
+  "word": "dollars",
+  "start": 1.34,
+  "end": 1.66
+ },
+ {
+  "word": "in",
+  "start": 1.66,
+  "end": 1.72
+ },
+ {
+  "word": "just",
+  "start": 1.72,
+  "end": 1.88
+ },
+ {
+  "word": "twelve",
+  "start": 1.88,
+  "end": 2.31
+ },
+ {
+  "word": "days",
+  "start": 2.31,
+  "end": 2.67
+ },
+ {
+  "word": "Avengers",
+  "start": 2.79,
+  "end": 3.13
+ },
+ {
+  "word": "Doomsday",
+  "start": 3.13,
+  "end": 3.52
+ },
+ {
+  "word": "just",
+  "start": 3.52,
+  "end": 3.78
+ },
+ {
+  "word": "sank",
+  "start": 3.78,
+  "end": 4.18
+ },
+ {
+  "word": "Titanic",
+  "start": 4.18,
+  "end": 4.69
+ },
+ {
+  "word": "at",
+  "start": 4.69,
+  "end": 4.77
+ },
+ {
+  "word": "the",
+  "start": 4.77,
+  "end": 4.93
+ },
+ {
+  "word": "domestic",
+  "start": 4.93,
+  "end": 5.32
+ },
+ {
+  "word": "box",
+  "start": 5.32,
+  "end": 5.56
+ },
+ {
+  "word": "office",
+  "start": 5.56,
+  "end": 5.86
+ },
+ {
+  "word": "By",
+  "start": 5.99,
+  "end": 6.13
+ },
+ {
+  "word": "December",
+  "start": 6.13,
+  "end": 6.41
+ },
+ {
+  "word": "thirtieth",
+  "start": 6.41,
+  "end": 6.9
+ },
+ {
+  "word": "Doomsday",
+  "start": 6.9,
+  "end": 7.27
+ },
+ {
+  "word": "reached",
+  "start": 7.27,
+  "end": 7.56
+ },
+ {
+  "word": "six",
+  "start": 7.56,
+  "end": 7.81
+ },
+ {
+  "word": "hundred",
+  "start": 7.81,
+  "end": 8.02
+ },
+ {
+  "word": "eighty-one",
+  "start": 8.02,
+  "end": 8.5
+ },
+ {
+  "word": "point",
+  "start": 8.5,
+  "end": 8.71
+ },
+ {
+  "word": "four",
+  "start": 8.71,
+  "end": 8.99
+ },
+ {
+  "word": "million",
+  "start": 8.99,
+  "end": 9.42
+ },
+ {
+  "word": "domestically",
+  "start": 9.42,
+  "end": 10.01
+ },
+ {
+  "word": "passing",
+  "start": 10.01,
+  "end": 10.38
+ },
+ {
+  "word": "Titanic's",
+  "start": 10.38,
+  "end": 10.86
+ },
+ {
+  "word": "six",
+  "start": 10.86,
+  "end": 11.21
+ },
+ {
+  "word": "hundred",
+  "start": 11.21,
+  "end": 11.41
+ },
+ {
+  "word": "seventy-four",
+  "start": 11.41,
+  "end": 12.01
+ },
+ {
+  "word": "point",
+  "start": 12.01,
+  "end": 12.21
+ },
+ {
+  "word": "four",
+  "start": 12.21,
+  "end": 12.38
+ },
+ {
+  "word": "million",
+  "start": 12.38,
+  "end": 12.7
+ },
+ {
+  "word": "That",
+  "start": 12.84,
+  "end": 12.96
+ },
+ {
+  "word": "knocks",
+  "start": 12.96,
+  "end": 13.27
+ },
+ {
+  "word": "Titanic",
+  "start": 13.27,
+  "end": 13.71
+ },
+ {
+  "word": "out",
+  "start": 13.71,
+  "end": 13.81
+ },
+ {
+  "word": "of",
+  "start": 13.81,
+  "end": 13.89
+ },
+ {
+  "word": "the",
+  "start": 13.89,
+  "end": 14.05
+ },
+ {
+  "word": "domestic",
+  "start": 14.05,
+  "end": 14.52
+ },
+ {
+  "word": "top",
+  "start": 14.52,
+  "end": 14.72
+ },
+ {
+  "word": "ten",
+  "start": 14.72,
+  "end": 14.97
+ },
+ {
+  "word": "for",
+  "start": 14.97,
+  "end": 15.07
+ },
+ {
+  "word": "the",
+  "start": 15.07,
+  "end": 15.13
+ },
+ {
+  "word": "first",
+  "start": 15.13,
+  "end": 15.5
+ },
+ {
+  "word": "time",
+  "start": 15.5,
+  "end": 15.73
+ },
+ {
+  "word": "in",
+  "start": 15.73,
+  "end": 15.97
+ },
+ {
+  "word": "nearly",
+  "start": 15.97,
+  "end": 16.21
+ },
+ {
+  "word": "twenty-nine",
+  "start": 16.21,
+  "end": 16.82
+ },
+ {
+  "word": "years",
+  "start": 16.82,
+  "end": 17.14
+ },
+ {
+  "word": "down",
+  "start": 17.14,
+  "end": 17.36
+ },
+ {
+  "word": "to",
+  "start": 17.36,
+  "end": 17.45
+ },
+ {
+  "word": "eleventh",
+  "start": 17.45,
+  "end": 17.95
+ },
+ {
+  "word": "Doomsday",
+  "start": 18.16,
+  "end": 18.46
+ },
+ {
+  "word": "now",
+  "start": 18.46,
+  "end": 18.62
+ },
+ {
+  "word": "sits",
+  "start": 18.62,
+  "end": 18.82
+ },
+ {
+  "word": "ninth",
+  "start": 18.82,
+  "end": 19.39
+ },
+ {
+  "word": "also",
+  "start": 19.39,
+  "end": 19.65
+ },
+ {
+  "word": "passing",
+  "start": 19.65,
+  "end": 20.12
+ },
+ {
+  "word": "Infinity",
+  "start": 20.12,
+  "end": 20.54
+ },
+ {
+  "word": "War",
+  "start": 20.54,
+  "end": 20.9
+ },
+ {
+  "word": "But",
+  "start": 20.9,
+  "end": 21.13
+ },
+ {
+  "word": "worldwide",
+  "start": 21.13,
+  "end": 21.88
+ },
+ {
+  "word": "Titanic",
+  "start": 21.88,
+  "end": 22.28
+ },
+ {
+  "word": "still",
+  "start": 22.28,
+  "end": 22.65
+ },
+ {
+  "word": "rules",
+  "start": 22.65,
+  "end": 22.99
+ },
+ {
+  "word": "with",
+  "start": 22.99,
+  "end": 23.19
+ },
+ {
+  "word": "over",
+  "start": 23.19,
+  "end": 23.42
+ },
+ {
+  "word": "two",
+  "start": 23.42,
+  "end": 23.71
+ },
+ {
+  "word": "point",
+  "start": 23.71,
+  "end": 23.98
+ },
+ {
+  "word": "two",
+  "start": 23.98,
+  "end": 24.22
+ },
+ {
+  "word": "billion",
+  "start": 24.22,
+  "end": 24.78
+ },
+ {
+  "word": "versus",
+  "start": 24.78,
+  "end": 25.19
+ },
+ {
+  "word": "Doomsday's",
+  "start": 25.19,
+  "end": 25.6
+ },
+ {
+  "word": "one",
+  "start": 25.6,
+  "end": 25.83
+ },
+ {
+  "word": "point",
+  "start": 25.83,
+  "end": 26.05
+ },
+ {
+  "word": "six",
+  "start": 26.05,
+  "end": 26.3
+ },
+ {
+  "word": "four",
+  "start": 26.3,
+  "end": 26.51
+ },
+ {
+  "word": "billion",
+  "start": 26.51,
+  "end": 26.94
+ },
+ {
+  "word": "Domestic",
+  "start": 26.94,
+  "end": 27.31
+ },
+ {
+  "word": "crown",
+  "start": 27.31,
+  "end": 27.75
+ },
+ {
+  "word": "Avengers",
+  "start": 27.75,
+  "end": 28.27
+ },
+ {
+  "word": "Global",
+  "start": 28.47,
+  "end": 28.75
+ },
+ {
+  "word": "crown",
+  "start": 28.75,
+  "end": 29.06
+ },
+ {
+  "word": "still",
+  "start": 29.24,
+  "end": 29.64
+ },
+ {
+  "word": "Titanic",
+  "start": 29.64,
+  "end": 30.19
+ }
+]
