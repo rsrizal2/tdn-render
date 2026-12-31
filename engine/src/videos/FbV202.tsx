@@ -111,7 +111,7 @@ const K1: Key[] = [{t:0,pos:[2.0,5.2,15.2],look:[0,5.4,-6],fov:60},{t:5.99,pos:[
 const S1 = ({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K1} impacts={[[0.08,0.07],[3.8,0.07]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} />
  <Ship p={[-1.6,0.2,-7.2]} s={0.92} t={t} sink={Math.max(0,(t-3.6))*0.35} />
- <HeroFig p={[4.3,0.6,-5.2]} s={0.78} t={t} />
+ <HeroFig p={[3.9,0.6,-5.2]} s={0.72} t={t} />
  <Person p={[-4.6,0,-3.2]} h={4.6} look={fan} f={f} pose={{mood:"laugh",arms:"up",lookX:0.4}} />
  <Glow p={[0,4.4,-7]} r={5.4} color="#7ab8ff" o={0.22} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1428" frame="#ffd36a" lines={[{t:"$681 MILLION!",s:128,c:"#ffd36a"},{t:"AVENGERS vs TITANIC",s:92,c:"#f5f7fa"}]} />
@@ -120,11 +120,11 @@ const K2: Key[] = [{t:5.99,pos:[-2.2,5.2,14.8],look:[0,5.4,-6],fov:60},{t:12.84,
 const S2 = ({t,f}:Ctx)=>{ const k=seg(t,6.6,9.4,Easing.out(Easing.cubic)); const bK=seg(t,10.2,10.65,Easing.out(Easing.back(1.6))); return (<>
  <Cam t={t} keys={K2} impacts={[[6.2,0.06],[9.4,0.07],[10.4,0.06]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} wall="#0d1c38" />
  <Bars p={[0,0.4,-6.8]} s={1.0} k={Math.max(k,0.06)} />
- <Sign p={[-2.6,9.6,-6.2]} s={[5.4,1.15]} text="DOOMSDAY $681.4M" bg="#241040" fg="#c9b0ff" size={118} frame="#7a4a9a" />
- <Sign p={[2.6,9.6,-6.2]} s={[5.4,1.15]} text="TITANIC $674.4M" bg="#2e2008" fg="#ffd36a" size={118} frame="#c9a227" />
+ <Sign p={[-2.5,8.75,-6.2]} s={[4.8,1.05]} text="DOOMSDAY $681.4M" bg="#241040" fg="#c9b0ff" size={118} frame="#7a4a9a" />
+ <Sign p={[2.5,8.75,-6.2]} s={[4.8,1.05]} text="TITANIC $674.4M" bg="#2e2008" fg="#ffd36a" size={118} frame="#c9a227" />
  <Glow p={[0,4.6,-7]} r={5.2} color="#c9b0ff" o={0.18} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1428" frame="#7a4a9a" lines={[{t:"12 DAYS vs A LIFETIME",s:88,c:"#f5f7fa"},{t:"DOMESTIC · UNADJUSTED",s:84,c:"#ffd36a"}]} />
- {bK>0.02?<group position={[0,11.15,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[11.6,1.1]} text="TITANIC PASSED!" bg="#0a1428" fg="#ffd36a" size={126} frame="#ffd36a" /></group>:null}
+ {bK>0.02?<group position={[0,10.05,-7.2]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[11.6,1.1]} text="TITANIC PASSED!" bg="#0a1428" fg="#ffd36a" size={126} frame="#ffd36a" /></group>:null}
 </>);};
 const K3: Key[] = [{t:12.84,pos:[2.2,5.2,14.8],look:[0,5.4,-6],fov:60},{t:18.16,pos:[-0.8,4.8,12.4],look:[0,5.4,-6],fov:56}];
 const S3 = ({t,f}:Ctx)=>{ const drop=seg(t,14.8,16.2,Easing.out(Easing.cubic)); return (<>
@@ -134,7 +134,7 @@ const S3 = ({t,f}:Ctx)=>{ const drop=seg(t,14.8,16.2,Easing.out(Easing.cubic)); 
  <Sign p={[0,7.35,-7.7]} s={[9.5,1.2]} text="#10  INFINITY WAR  $679M" bg="#16264d" fg="#a8c8ff" size={112} frame="#3a5a9a" />
  <Box p={[0,6.45,-7.6]} s={[10.6,0.22,0.2]} color="#e84a4a" line={0} />
  <group position={[0,-drop*1.5,0]}><Sign p={[0,5.55,-7.7]} s={[9.5,1.2]} text="#11  TITANIC  $674M" bg="#2e2008" fg="#ffd36a" size={118} frame="#c9a227" /></group>
- <Ship p={[0,-0.6-drop*0.7,-6.4]} s={0.62} t={t} sink={drop*0.8} />
+ <Ship p={[0,-1.3-drop*0.7,-6.4]} s={0.62} t={t} sink={drop*0.8} />
  <Glow p={[0,5,-7]} r={5.2} color="#7ab8ff" o={0.2} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1428" frame="#e84a4a" lines={[{t:"OUT OF THE TOP 10!",s:104,c:"#ffd36a"},{t:"FIRST TIME IN ~29 YEARS",s:86,c:"#f5f7fa"}]} />
 </>);};
@@ -144,39 +144,39 @@ const S4 = ({t,f}:Ctx)=>(<>
  <Box p={[0,1.1,-6.8]} s={[4.6,2.2,3.2]} color="#5a3a9a" line={2} />
  <Box p={[-4.4,0.8,-6.8]} s={[3.8,1.6,3.0]} color="#2a3a6a" line={2} />
  <Box p={[4.4,0.6,-6.8]} s={[3.8,1.2,3.0]} color="#8a6a2a" line={2} />
- <HeroFig p={[0,2.2,-6.6]} s={0.95} t={t} />
+ <HeroFig p={[0,2.2,-6.6]} s={0.82} t={t} />
  <Sign p={[0,2.6,-4.9]} s={[3.6,1.0]} text="#9" bg="#241040" fg="#ffd36a" size={140} frame="#ffd36a" />
- <Sign p={[-4.4,2.2,-5.1]} s={[4.2,0.95]} text="#10 INFINITY WAR" bg="#16264d" fg="#a8c8ff" size={104} frame="#3a5a9a" />
- <Sign p={[4.4,1.8,-5.1]} s={[4.2,0.95]} text="#11 TITANIC" bg="#2e2008" fg="#ffd36a" size={110} frame="#c9a227" />
+ <Sign p={[-3.9,2.2,-5.1]} s={[3.6,0.9]} text="#10 INFINITY WAR" bg="#16264d" fg="#a8c8ff" size={104} frame="#3a5a9a" />
+ <Sign p={[3.9,1.8,-5.1]} s={[3.6,0.9]} text="#11 TITANIC" bg="#2e2008" fg="#ffd36a" size={110} frame="#c9a227" />
  <Glow p={[0,5.2,-7]} r={5.4} color="#c9b0ff" o={0.24} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#140f30" frame="#ffd36a" lines={[{t:"DOOMSDAY IS No.9",s:112,c:"#ffd36a"},{t:"DOMESTIC ALL-TIME",s:92,c:"#f5f7fa"}]} />
 </>);
 const K5: Key[] = [{t:20.9,pos:[2.0,5.2,14.8],look:[0,5.5,-6],fov:60},{t:26.94,pos:[-0.8,4.8,12.4],look:[0,5.5,-6],fov:56}];
 const S5 = ({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K5} impacts={[[21.2,0.07],[24.6,0.06]]} /><Lights warm="#dfe9ff" /><Backdrop t={t} wall="#0a2038" />
- <MoneyTower p={[-2.9,0.3,-6.6]} s={1.18} levels={9} />
- <MoneyTower p={[2.9,0.3,-6.6]} s={1.18} levels={6} />
- <Ship p={[-2.9,8.6,-7.4]} s={0.42} t={t} />
- <HeroFig p={[2.9,6.2,-7.0]} s={0.55} t={t} />
- <Sign p={[-2.9,10.6,-6.2]} s={[5.6,1.15]} text="TITANIC $2.2B+" bg="#2e2008" fg="#ffd36a" size={118} frame="#c9a227" />
- <Sign p={[2.9,9.9,-6.2]} s={[5.6,1.15]} text="DOOMSDAY $1.64B" bg="#241040" fg="#c9b0ff" size={118} frame="#7a4a9a" />
+ <MoneyTower p={[-2.7,0.3,-6.6]} s={1.0} levels={8} />
+ <MoneyTower p={[2.7,0.3,-6.6]} s={1.0} levels={5} />
+ <Ship p={[-2.7,7.9,-7.4]} s={0.34} t={t} />
+ <HeroFig p={[2.7,5.1,-7.0]} s={0.45} t={t} />
+ <Sign p={[-2.7,9.15,-6.2]} s={[4.8,1.0]} text="TITANIC $2.2B+" bg="#2e2008" fg="#ffd36a" size={118} frame="#c9a227" />
+ <Sign p={[2.7,8.55,-6.2]} s={[4.8,1.0]} text="DOOMSDAY $1.64B" bg="#241040" fg="#c9b0ff" size={118} frame="#7a4a9a" />
  <Glow p={[0,4.6,-7]} r={5.2} color="#ffd36a" o={0.2} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a2038" frame="#ffd36a" lines={[{t:"BUT WORLDWIDE?",s:104,c:"#f5f7fa"},{t:"TITANIC STILL RULES",s:96,c:"#ffd36a"}]} />
 </>);
 const K6: Key[] = [{t:26.94,pos:[0,5.2,14.8],look:[0,5.4,-6],fov:60},{t:30.27,pos:[0,4.8,12.4],look:[0,5.4,-6],fov:56}];
 const S6 = ({t,f}:Ctx)=>{ const brandK=seg(t,28.9,29.3,Easing.out(Easing.back(1.6))); return (<>
  <Cam t={t} keys={K6} impacts={[[27.2,0.06],[29.1,0.07]]} /><Lights warm="#ffe9c4" /><Backdrop t={t} />
- <HeroFig p={[-3.6,0.4,-6.2]} s={0.92} t={t} />
- <Ship p={[3.4,0.2,-7.6]} s={0.72} t={t} />
- {[-3.6,3.4].map((x,i)=>(<group key={i}>
-   <Box p={[x,9.3,-6.6]} s={[3.2,0.55,1.2]} color="#f2c94c" line={2} />
-   {[-1.1,0,1.1].map((dx,j)=><Box key={j} p={[x+dx,10.15,-6.6]} s={[0.62,1.25-(j%2)*0.4,0.62]} color="#ffd36a" line={2} rot={[0,0,dx*0.16]} />)}
+ <HeroFig p={[-3.2,0.4,-6.2]} s={0.8} t={t} />
+ <Ship p={[3.0,0.2,-7.6]} s={0.58} t={t} />
+ {[-3.2,3.0].map((x,i)=>(<group key={i}>
+   <Box p={[x,8.55,-6.6]} s={[3.2,0.55,1.2]} color="#f2c94c" line={2} />
+   {[-1.1,0,1.1].map((dx,j)=><Box key={j} p={[x+dx,9.35,-6.6]} s={[0.62,1.25-(j%2)*0.4,0.62]} color="#ffd36a" line={2} rot={[0,0,dx*0.16]} />)}
  </group>))}
- <Sign p={[-3.6,7.9,-5.6]} s={[5.2,1.05]} text="DOMESTIC: AVENGERS" bg="#241040" fg="#c9b0ff" size={104} frame="#7a4a9a" />
- <Sign p={[3.4,7.9,-5.6]} s={[5.2,1.05]} text="GLOBAL: TITANIC" bg="#2e2008" fg="#ffd36a" size={110} frame="#c9a227" />
+ <Sign p={[-3.0,7.35,-5.6]} s={[4.4,0.95]} text="DOMESTIC: AVENGERS" bg="#241040" fg="#c9b0ff" size={104} frame="#7a4a9a" />
+ <Sign p={[3.0,7.35,-5.6]} s={[4.4,0.95]} text="GLOBAL: TITANIC" bg="#2e2008" fg="#ffd36a" size={110} frame="#c9a227" />
  <Glow p={[0,4.2,-6]} r={5.2} color="#ffb84a" o={0.24} />
  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1428" frame="#ffd36a" lines={[{t:"DOMESTIC: AVENGERS",s:96,c:"#ffd36a"},{t:"GLOBAL: TITANIC",s:100,c:"#f5f7fa"}]} />
- {brandK>0.02?<group position={[0,11.0,-6.4]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#0a1428" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
+ {brandK>0.02?<group position={[0,10.15,-6.4]} scale={[brandK,brandK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#0a1428" fg="#ffd36a" size={120} frame="#7a4a8c" /></group>:null}
 </>);};
 const CUTS=[0,5.99,12.84,18.16,20.9,26.94,30.27];
 export const FbV202: React.FC = () => {
