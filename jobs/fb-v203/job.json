@@ -1,0 +1,12 @@
+{
+ "composition": "FbV203",
+ "durationInFrames": 836,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v203",
+ "output": "fb-203-liverpool-comeback-5-2-villa.mp4",
+ "render": {"scale": 2, "gl": "swangle", "concurrency": 2, "crf": 13, "x264Preset": "slow", "jpegQuality": 100, "deliver": {"width": 1080, "height": 1920, "crf": 17, "preset": "medium"}},
+ "stills": {"frames": [10, 70, 200, 350, 500, 650, 800], "scale": 1},
+ "video": "FB #203 - Liverpool 0-2 to 5-2 Comeback at Aston Villa (1 Jan 2027)",
+ "width": 720
+}
