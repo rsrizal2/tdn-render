@@ -1,0 +1,992 @@
+[
+ {
+  "word": "Chinese",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "cars",
+  "start": 0.4,
+  "end": 0.69
+ },
+ {
+  "word": "are",
+  "start": 0.69,
+  "end": 0.77
+ },
+ {
+  "word": "now",
+  "start": 0.77,
+  "end": 0.99
+ },
+ {
+  "word": "banned",
+  "start": 0.99,
+  "end": 1.57
+ },
+ {
+  "word": "in",
+  "start": 1.57,
+  "end": 1.73
+ },
+ {
+  "word": "America",
+  "start": 1.73,
+  "end": 2.15
+ },
+ {
+  "word": "until",
+  "start": 2.15,
+  "end": 2.45
+ },
+ {
+  "word": "at",
+  "start": 2.45,
+  "end": 2.53
+ },
+ {
+  "word": "least",
+  "start": 2.53,
+  "end": 2.92
+ },
+ {
+  "word": "twenty",
+  "start": 2.92,
+  "end": 3.29
+ },
+ {
+  "word": "forty",
+  "start": 3.29,
+  "end": 3.56
+ },
+ {
+  "word": "two",
+  "start": 3.56,
+  "end": 3.88
+ },
+ {
+  "word": "and",
+  "start": 3.88,
+  "end": 4.09
+ },
+ {
+  "word": "Washington",
+  "start": 4.09,
+  "end": 4.61
+ },
+ {
+  "word": "can",
+  "start": 4.61,
+  "end": 4.91
+ },
+ {
+  "word": "extend",
+  "start": 4.91,
+  "end": 5.39
+ },
+ {
+  "word": "that",
+  "start": 5.39,
+  "end": 5.57
+ },
+ {
+  "word": "ban",
+  "start": 5.57,
+  "end": 5.82
+ },
+ {
+  "word": "indefinitely",
+  "start": 5.82,
+  "end": 6.68
+ },
+ {
+  "word": "President",
+  "start": 6.68,
+  "end": 7.06
+ },
+ {
+  "word": "Donald",
+  "start": 7.06,
+  "end": 7.32
+ },
+ {
+  "word": "Trump",
+  "start": 7.32,
+  "end": 7.55
+ },
+ {
+  "word": "signed",
+  "start": 7.55,
+  "end": 7.87
+ },
+ {
+  "word": "the",
+  "start": 7.87,
+  "end": 8.03
+ },
+ {
+  "word": "Connected",
+  "start": 8.03,
+  "end": 8.56
+ },
+ {
+  "word": "Vehicle",
+  "start": 8.56,
+  "end": 8.93
+ },
+ {
+  "word": "Security",
+  "start": 8.93,
+  "end": 9.41
+ },
+ {
+  "word": "Act",
+  "start": 9.41,
+  "end": 9.66
+ },
+ {
+  "word": "on",
+  "start": 9.66,
+  "end": 9.81
+ },
+ {
+  "word": "December",
+  "start": 9.81,
+  "end": 10.22
+ },
+ {
+  "word": "thirtieth",
+  "start": 10.22,
+  "end": 10.75
+ },
+ {
+  "word": "after",
+  "start": 10.75,
+  "end": 11.12
+ },
+ {
+  "word": "a",
+  "start": 11.12,
+  "end": 11.23
+ },
+ {
+  "word": "near",
+  "start": 11.23,
+  "end": 11.62
+ },
+ {
+  "word": "unanimous",
+  "start": 11.62,
+  "end": 12.32
+ },
+ {
+  "word": "vote",
+  "start": 12.32,
+  "end": 12.54
+ },
+ {
+  "word": "in",
+  "start": 12.54,
+  "end": 12.64
+ },
+ {
+  "word": "Congress",
+  "start": 12.64,
+  "end": 13.1
+ },
+ {
+  "word": "The",
+  "start": 13.23,
+  "end": 13.31
+ },
+ {
+  "word": "law",
+  "start": 13.31,
+  "end": 13.51
+ },
+ {
+  "word": "prohibits",
+  "start": 13.51,
+  "end": 13.97
+ },
+ {
+  "word": "importing",
+  "start": 13.97,
+  "end": 14.61
+ },
+ {
+  "word": "manufacturing",
+  "start": 14.61,
+  "end": 15.43
+ },
+ {
+  "word": "and",
+  "start": 15.43,
+  "end": 15.63
+ },
+ {
+  "word": "selling",
+  "start": 15.63,
+  "end": 16.11
+ },
+ {
+  "word": "motor",
+  "start": 16.11,
+  "end": 16.36
+ },
+ {
+  "word": "vehicles",
+  "start": 16.36,
+  "end": 16.83
+ },
+ {
+  "word": "and",
+  "start": 16.83,
+  "end": 17.05
+ },
+ {
+  "word": "related",
+  "start": 17.05,
+  "end": 17.44
+ },
+ {
+  "word": "technologies",
+  "start": 17.44,
+  "end": 18.19
+ },
+ {
+  "word": "associated",
+  "start": 18.19,
+  "end": 18.67
+ },
+ {
+  "word": "with",
+  "start": 18.67,
+  "end": 18.81
+ },
+ {
+  "word": "China",
+  "start": 18.81,
+  "end": 19.36
+ },
+ {
+  "word": "Russia",
+  "start": 19.36,
+  "end": 19.97
+ },
+ {
+  "word": "Iran",
+  "start": 19.97,
+  "end": 20.51
+ },
+ {
+  "word": "or",
+  "start": 20.51,
+  "end": 20.66
+ },
+ {
+  "word": "North",
+  "start": 20.66,
+  "end": 20.9
+ },
+ {
+  "word": "Korea",
+  "start": 20.9,
+  "end": 21.3
+ },
+ {
+  "word": "Supporters",
+  "start": 21.51,
+  "end": 21.95
+ },
+ {
+  "word": "say",
+  "start": 21.95,
+  "end": 22.19
+ },
+ {
+  "word": "modern",
+  "start": 22.19,
+  "end": 22.63
+ },
+ {
+  "word": "cars",
+  "start": 22.63,
+  "end": 22.93
+ },
+ {
+  "word": "are",
+  "start": 22.93,
+  "end": 23.04
+ },
+ {
+  "word": "digital",
+  "start": 23.04,
+  "end": 23.65
+ },
+ {
+  "word": "eyes",
+  "start": 23.65,
+  "end": 24.06
+ },
+ {
+  "word": "and",
+  "start": 24.06,
+  "end": 24.17
+ },
+ {
+  "word": "ears",
+  "start": 24.17,
+  "end": 24.64
+ },
+ {
+  "word": "on",
+  "start": 24.64,
+  "end": 24.77
+ },
+ {
+  "word": "wheels",
+  "start": 24.77,
+  "end": 25.22
+ },
+ {
+  "word": "collecting",
+  "start": 25.22,
+  "end": 25.69
+ },
+ {
+  "word": "camera",
+  "start": 25.69,
+  "end": 26.27
+ },
+ {
+  "word": "microphone",
+  "start": 26.27,
+  "end": 26.96
+ },
+ {
+  "word": "and",
+  "start": 26.96,
+  "end": 27.09
+ },
+ {
+  "word": "sensor",
+  "start": 27.09,
+  "end": 27.48
+ },
+ {
+  "word": "data",
+  "start": 27.48,
+  "end": 27.95
+ },
+ {
+  "word": "while",
+  "start": 27.95,
+  "end": 28.18
+ },
+ {
+  "word": "cheap",
+  "start": 28.18,
+  "end": 28.55
+ },
+ {
+  "word": "imports",
+  "start": 28.55,
+  "end": 29.05
+ },
+ {
+  "word": "threaten",
+  "start": 29.05,
+  "end": 29.48
+ },
+ {
+  "word": "American",
+  "start": 29.48,
+  "end": 29.89
+ },
+ {
+  "word": "auto",
+  "start": 29.89,
+  "end": 30.1
+ },
+ {
+  "word": "jobs",
+  "start": 30.1,
+  "end": 30.48
+ },
+ {
+  "word": "This",
+  "start": 30.62,
+  "end": 30.87
+ },
+ {
+  "word": "is",
+  "start": 30.87,
+  "end": 31.04
+ },
+ {
+  "word": "not",
+  "start": 31.04,
+  "end": 31.42
+ },
+ {
+  "word": "starting",
+  "start": 31.42,
+  "end": 31.74
+ },
+ {
+  "word": "from",
+  "start": 31.74,
+  "end": 31.88
+ },
+ {
+  "word": "zero",
+  "start": 31.88,
+  "end": 32.24
+ },
+ {
+  "word": "a",
+  "start": 32.37,
+  "end": 32.47
+ },
+ {
+  "word": "one",
+  "start": 32.47,
+  "end": 32.81
+ },
+ {
+  "word": "hundred",
+  "start": 32.81,
+  "end": 33.23
+ },
+ {
+  "word": "percent",
+  "start": 33.23,
+  "end": 33.56
+ },
+ {
+  "word": "tariff",
+  "start": 33.56,
+  "end": 33.92
+ },
+ {
+  "word": "on",
+  "start": 33.92,
+  "end": 34.11
+ },
+ {
+  "word": "Chinese",
+  "start": 34.11,
+  "end": 34.48
+ },
+ {
+  "word": "electric",
+  "start": 34.48,
+  "end": 34.85
+ },
+ {
+  "word": "vehicles",
+  "start": 34.85,
+  "end": 35.23
+ },
+ {
+  "word": "arrived",
+  "start": 35.23,
+  "end": 35.55
+ },
+ {
+  "word": "in",
+  "start": 35.55,
+  "end": 35.73
+ },
+ {
+  "word": "twenty",
+  "start": 35.73,
+  "end": 35.98
+ },
+ {
+  "word": "twenty",
+  "start": 35.98,
+  "end": 36.19
+ },
+ {
+  "word": "four",
+  "start": 36.19,
+  "end": 36.59
+ },
+ {
+  "word": "and",
+  "start": 36.59,
+  "end": 36.91
+ },
+ {
+  "word": "connected",
+  "start": 36.91,
+  "end": 37.33
+ },
+ {
+  "word": "hardware",
+  "start": 37.33,
+  "end": 37.83
+ },
+ {
+  "word": "and",
+  "start": 37.83,
+  "end": 37.94
+ },
+ {
+  "word": "software",
+  "start": 37.94,
+  "end": 38.45
+ },
+ {
+  "word": "were",
+  "start": 38.45,
+  "end": 38.65
+ },
+ {
+  "word": "restricted",
+  "start": 38.65,
+  "end": 39.3
+ },
+ {
+  "word": "in",
+  "start": 39.3,
+  "end": 39.49
+ },
+ {
+  "word": "twenty",
+  "start": 39.49,
+  "end": 39.74
+ },
+ {
+  "word": "twenty",
+  "start": 39.74,
+  "end": 39.95
+ },
+ {
+  "word": "five",
+  "start": 39.95,
+  "end": 40.35
+ },
+ {
+  "word": "BYD",
+  "start": 40.52,
+  "end": 41.04
+ },
+ {
+  "word": "cars",
+  "start": 41.04,
+  "end": 41.34
+ },
+ {
+  "word": "are",
+  "start": 41.34,
+  "end": 41.44
+ },
+ {
+  "word": "not",
+  "start": 41.44,
+  "end": 41.86
+ },
+ {
+  "word": "sold",
+  "start": 41.86,
+  "end": 42.16
+ },
+ {
+  "word": "in",
+  "start": 42.16,
+  "end": 42.23
+ },
+ {
+  "word": "America",
+  "start": 42.23,
+  "end": 42.61
+ },
+ {
+  "word": "today",
+  "start": 42.61,
+  "end": 43.03
+ },
+ {
+  "word": "But",
+  "start": 43.03,
+  "end": 43.29
+ },
+ {
+  "word": "BYD",
+  "start": 43.29,
+  "end": 44.2
+ },
+ {
+  "word": "Geely",
+  "start": 44.2,
+  "end": 44.67
+ },
+ {
+  "word": "and",
+  "start": 44.67,
+  "end": 44.93
+ },
+ {
+  "word": "SAIC",
+  "start": 44.93,
+  "end": 45.62
+ },
+ {
+  "word": "typically",
+  "start": 45.62,
+  "end": 46.07
+ },
+ {
+  "word": "sell",
+  "start": 46.07,
+  "end": 46.26
+ },
+ {
+  "word": "cars",
+  "start": 46.26,
+  "end": 46.59
+ },
+ {
+  "word": "for",
+  "start": 46.59,
+  "end": 46.81
+ },
+ {
+  "word": "twenty",
+  "start": 46.81,
+  "end": 47.35
+ },
+ {
+  "word": "to",
+  "start": 47.35,
+  "end": 47.5
+ },
+ {
+  "word": "twenty",
+  "start": 47.5,
+  "end": 47.83
+ },
+ {
+  "word": "five",
+  "start": 47.83,
+  "end": 48.06
+ },
+ {
+  "word": "thousand",
+  "start": 48.06,
+  "end": 48.36
+ },
+ {
+  "word": "dollars",
+  "start": 48.36,
+  "end": 48.83
+ },
+ {
+  "word": "while",
+  "start": 48.83,
+  "end": 48.99
+ },
+ {
+  "word": "the",
+  "start": 48.99,
+  "end": 49.11
+ },
+ {
+  "word": "average",
+  "start": 49.11,
+  "end": 49.54
+ },
+ {
+  "word": "new",
+  "start": 49.54,
+  "end": 49.71
+ },
+ {
+  "word": "American",
+  "start": 49.71,
+  "end": 50.21
+ },
+ {
+  "word": "car",
+  "start": 50.21,
+  "end": 50.46
+ },
+ {
+  "word": "cost",
+  "start": 50.46,
+  "end": 50.9
+ },
+ {
+  "word": "fifty",
+  "start": 50.9,
+  "end": 51.26
+ },
+ {
+  "word": "two",
+  "start": 51.26,
+  "end": 51.47
+ },
+ {
+  "word": "thousand",
+  "start": 51.47,
+  "end": 51.94
+ },
+ {
+  "word": "one",
+  "start": 51.94,
+  "end": 52.17
+ },
+ {
+  "word": "hundred",
+  "start": 52.17,
+  "end": 52.44
+ },
+ {
+  "word": "forty",
+  "start": 52.44,
+  "end": 52.73
+ },
+ {
+  "word": "four",
+  "start": 52.73,
+  "end": 52.93
+ },
+ {
+  "word": "dollars",
+  "start": 52.93,
+  "end": 53.34
+ },
+ {
+  "word": "in",
+  "start": 53.34,
+  "end": 53.42
+ },
+ {
+  "word": "November",
+  "start": 53.42,
+  "end": 53.93
+ },
+ {
+  "word": "Selling",
+  "start": 54.11,
+  "end": 54.47
+ },
+ {
+  "word": "one",
+  "start": 54.47,
+  "end": 54.87
+ },
+ {
+  "word": "illicit",
+  "start": 54.87,
+  "end": 55.34
+ },
+ {
+  "word": "car",
+  "start": 55.34,
+  "end": 55.78
+ },
+ {
+  "word": "risks",
+  "start": 55.78,
+  "end": 56.04
+ },
+ {
+  "word": "a",
+  "start": 56.04,
+  "end": 56.08
+ },
+ {
+  "word": "fine",
+  "start": 56.08,
+  "end": 56.38
+ },
+ {
+  "word": "of",
+  "start": 56.38,
+  "end": 56.51
+ },
+ {
+  "word": "at",
+  "start": 56.51,
+  "end": 56.64
+ },
+ {
+  "word": "least",
+  "start": 56.64,
+  "end": 56.91
+ },
+ {
+  "word": "one",
+  "start": 56.91,
+  "end": 57.28
+ },
+ {
+  "word": "point",
+  "start": 57.28,
+  "end": 57.56
+ },
+ {
+  "word": "five",
+  "start": 57.56,
+  "end": 57.83
+ },
+ {
+  "word": "million",
+  "start": 57.83,
+  "end": 58.43
+ },
+ {
+  "word": "dollars",
+  "start": 58.43,
+  "end": 58.9
+ },
+ {
+  "word": "or",
+  "start": 58.9,
+  "end": 59.12
+ },
+ {
+  "word": "five",
+  "start": 59.2,
+  "end": 59.62
+ },
+ {
+  "word": "times",
+  "start": 59.62,
+  "end": 60.03
+ },
+ {
+  "word": "the",
+  "start": 60.03,
+  "end": 60.1
+ },
+ {
+  "word": "transaction",
+  "start": 60.1,
+  "end": 60.79
+ },
+ {
+  "word": "Beijing",
+  "start": 60.92,
+  "end": 61.35
+ },
+ {
+  "word": "condemned",
+  "start": 61.35,
+  "end": 61.88
+ },
+ {
+  "word": "the",
+  "start": 61.88,
+  "end": 61.95
+ },
+ {
+  "word": "law",
+  "start": 61.95,
+  "end": 62.33
+ },
+ {
+  "word": "accusing",
+  "start": 62.33,
+  "end": 62.69
+ },
+ {
+  "word": "Washington",
+  "start": 62.69,
+  "end": 63.18
+ },
+ {
+  "word": "of",
+  "start": 63.18,
+  "end": 63.34
+ },
+ {
+  "word": "weaponizing",
+  "start": 63.34,
+  "end": 64.03
+ },
+ {
+  "word": "trade",
+  "start": 64.03,
+  "end": 64.62
+ },
+ {
+  "word": "America",
+  "start": 64.62,
+  "end": 64.99
+ },
+ {
+  "word": "locked",
+  "start": 64.99,
+  "end": 65.48
+ },
+ {
+  "word": "out",
+  "start": 65.48,
+  "end": 65.63
+ },
+ {
+  "word": "the",
+  "start": 65.63,
+  "end": 65.72
+ },
+ {
+  "word": "cheapest",
+  "start": 65.72,
+  "end": 66.25
+ },
+ {
+  "word": "cars",
+  "start": 66.25,
+  "end": 66.56
+ },
+ {
+  "word": "for",
+  "start": 66.56,
+  "end": 66.69
+ },
+ {
+  "word": "a",
+  "start": 66.69,
+  "end": 66.72
+ },
+ {
+  "word": "generation",
+  "start": 66.72,
+  "end": 67.68
+ },
+ {
+  "word": "Security",
+  "start": 67.68,
+  "end": 68.09
+ },
+ {
+  "word": "first",
+  "start": 68.09,
+  "end": 68.55
+ },
+ {
+  "word": "or",
+  "start": 68.55,
+  "end": 68.85
+ },
+ {
+  "word": "cheaper",
+  "start": 69.02,
+  "end": 69.39
+ },
+ {
+  "word": "cars",
+  "start": 69.39,
+  "end": 69.83
+ },
+ {
+  "word": "first",
+  "start": 69.83,
+  "end": 70.26
+ }
+]
