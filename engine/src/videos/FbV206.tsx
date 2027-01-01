@@ -222,7 +222,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Phone p={[0,0.2,-7.0]} t={t} label="GREECE, JANUARY 1" slash />
   <Person p={[3.9,0,-3.8]} h={4.7} look={lookA} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#b86ad9" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{,t,:,",U,N,D,E,R, ,1,5,?, ,B,A,N,N,E,D,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"GREECE SOCIAL MEDIA LAW",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{t:"UNDER 15? BANNED",s:118,c:"#ffd36a"},{t:"GREECE SOCIAL MEDIA LAW",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K2: Key[] = [{ t: 3.27, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 6.24, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -232,7 +232,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Phone p={[0,0.2,-7.0]} t={t} label="FIRST IN THE EU" slash />
   
   <Glow p={[0,5.0,-7]} r={5.3} color="#b86ad9" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{,t,:,",F,I,R,S,T, ,I,N, ,T,H,E, ,E,U,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"NATIONWIDE BAN",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{t:"FIRST IN THE EU",s:118,c:"#ffd36a"},{t:"NATIONWIDE BAN",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K3: Key[] = [{ t: 6.24, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 10.35, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -242,7 +242,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Phone p={[0,0.2,-7.0]} t={t} label="VERIFY AGE 15+" />
   <Person p={[3.9,0,-3.8]} h={4.7} look={lookC} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#b86ad9" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{,t,:,",F,A,C,E,B,O,O,K,,, ,I,N,S,T,A,G,R,A,M,,, ,T,I,K,T,O,K,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"MUST VERIFY AGE",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{t:"FACEBOOK, INSTAGRAM, TIKTOK",s:118,c:"#ffd36a"},{t:"MUST VERIFY AGE",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K4: Key[] = [{ t: 10.35, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 14.36, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -252,7 +252,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Phone p={[0,0.2,-7.0]} t={t} label="BORN 2013 OR LATER" slash />
   
   <Glow p={[0,5.0,-7]} r={5.3} color="#b86ad9" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{,t,:,",B,O,R,N, ,2,0,1,3, ,O,R, ,L,A,T,E,R,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"EXISTING ACCOUNTS TOO",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{t:"BORN 2013 OR LATER",s:118,c:"#ffd36a"},{t:"EXISTING ACCOUNTS TOO",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K5: Key[] = [{ t: 14.36, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 18.96, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -262,7 +262,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Bars p={[0,0.2,-7.0]} t={t} items={[["PARENTS $0",1.6,"#2fd46a"],["PLATFORMS 6%",7.0,"#e5233a"]]} label="WHO PAYS THE FINE" />
   <Person p={[3.9,0,-3.8]} h={4.7} look={lookB} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#b86ad9" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{,t,:,",P,A,R,E,N,T,S, ,P,A,Y, ,N,O,T,H,I,N,G,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"PLATFORMS RISK 6%",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{t:"PARENTS PAY NOTHING",s:118,c:"#ffd36a"},{t:"PLATFORMS RISK 6%",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K6: Key[] = [{ t: 18.96, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 26.53, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -272,7 +272,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Phone p={[0,0.2,-7.0]} t={t} label="DEACTIVATION BY FEBRUARY" slash />
   
   <Glow p={[0,5.0,-7]} r={5.3} color="#b86ad9" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{,t,:,",A,C,C,O,U,N,T,S, ,D,E,L,E,T,E,D, ,B,Y, ,F,E,B,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"NO PARENTAL EXCEPTION",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#1a0d26" frame="#b86ad9" lines={[{t:"ACCOUNTS DELETED BY FEB",s:118,c:"#ffd36a"},{t:"NO PARENTAL EXCEPTION",s:92,c:"#f5f7fa"}]} />
   {(() => { const bK = seg(t, 25.38, 25.78, Easing.out(Easing.back(1.4))); return bK > 0.02 ? <group position={[0,9.55,-6.6]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group> : null; })()}
 </>);
 const CUTS = [0.00,3.27,6.24,10.35,14.36,18.96,26.53];
