@@ -1,0 +1,437 @@
+[
+ {
+  "word": "Victor",
+  "start": 0.08,
+  "end": 0.29
+ },
+ {
+  "word": "Wembanyama",
+  "start": 0.29,
+  "end": 0.81
+ },
+ {
+  "word": "just",
+  "start": 0.81,
+  "end": 1.03
+ },
+ {
+  "word": "broke",
+  "start": 1.03,
+  "end": 1.24
+ },
+ {
+  "word": "a",
+  "start": 1.24,
+  "end": 1.36
+ },
+ {
+  "word": "San",
+  "start": 1.36,
+  "end": 1.58
+ },
+ {
+  "word": "Antonio",
+  "start": 1.58,
+  "end": 1.96
+ },
+ {
+  "word": "record",
+  "start": 1.96,
+  "end": 2.26
+ },
+ {
+  "word": "that",
+  "start": 2.26,
+  "end": 2.38
+ },
+ {
+  "word": "stood",
+  "start": 2.38,
+  "end": 2.63
+ },
+ {
+  "word": "since",
+  "start": 2.63,
+  "end": 2.88
+ },
+ {
+  "word": "nineteen",
+  "start": 2.88,
+  "end": 3.35
+ },
+ {
+  "word": "eighty",
+  "start": 3.35,
+  "end": 3.87
+ },
+ {
+  "word": "He",
+  "start": 3.87,
+  "end": 3.94
+ },
+ {
+  "word": "scored",
+  "start": 3.94,
+  "end": 4.15
+ },
+ {
+  "word": "thirty-one",
+  "start": 4.15,
+  "end": 4.66
+ },
+ {
+  "word": "points",
+  "start": 4.66,
+  "end": 5.06
+ },
+ {
+  "word": "as",
+  "start": 5.06,
+  "end": 5.21
+ },
+ {
+  "word": "the",
+  "start": 5.21,
+  "end": 5.34
+ },
+ {
+  "word": "Spurs",
+  "start": 5.34,
+  "end": 5.68
+ },
+ {
+  "word": "beat",
+  "start": 5.68,
+  "end": 5.85
+ },
+ {
+  "word": "Charlotte",
+  "start": 5.85,
+  "end": 6.23
+ },
+ {
+  "word": "one",
+  "start": 6.23,
+  "end": 6.44
+ },
+ {
+  "word": "hundred",
+  "start": 6.44,
+  "end": 6.63
+ },
+ {
+  "word": "fifteen",
+  "start": 6.63,
+  "end": 7.03
+ },
+ {
+  "word": "to",
+  "start": 7.03,
+  "end": 7.11
+ },
+ {
+  "word": "ninety-three",
+  "start": 7.11,
+  "end": 7.92
+ },
+ {
+  "word": "That",
+  "start": 7.92,
+  "end": 8.03
+ },
+ {
+  "word": "made",
+  "start": 8.03,
+  "end": 8.19
+ },
+ {
+  "word": "nineteen",
+  "start": 8.19,
+  "end": 8.84
+ },
+ {
+  "word": "straight",
+  "start": 8.84,
+  "end": 9.25
+ },
+ {
+  "word": "games",
+  "start": 9.25,
+  "end": 9.57
+ },
+ {
+  "word": "with",
+  "start": 9.57,
+  "end": 9.66
+ },
+ {
+  "word": "at",
+  "start": 9.66,
+  "end": 9.72
+ },
+ {
+  "word": "least",
+  "start": 9.72,
+  "end": 9.91
+ },
+ {
+  "word": "twenty-five",
+  "start": 9.91,
+  "end": 10.52
+ },
+ {
+  "word": "points",
+  "start": 10.52,
+  "end": 10.9
+ },
+ {
+  "word": "The",
+  "start": 10.9,
+  "end": 11.07
+ },
+ {
+  "word": "old",
+  "start": 11.07,
+  "end": 11.2
+ },
+ {
+  "word": "mark",
+  "start": 11.2,
+  "end": 11.38
+ },
+ {
+  "word": "was",
+  "start": 11.38,
+  "end": 11.56
+ },
+ {
+  "word": "eighteen",
+  "start": 11.56,
+  "end": 12.08
+ },
+ {
+  "word": "set",
+  "start": 12.08,
+  "end": 12.3
+ },
+ {
+  "word": "by",
+  "start": 12.3,
+  "end": 12.5
+ },
+ {
+  "word": "Hall",
+  "start": 12.62,
+  "end": 12.78
+ },
+ {
+  "word": "of",
+  "start": 12.78,
+  "end": 12.84
+ },
+ {
+  "word": "Famer",
+  "start": 12.84,
+  "end": 13.08
+ },
+ {
+  "word": "George",
+  "start": 13.08,
+  "end": 13.38
+ },
+ {
+  "word": "Gervin",
+  "start": 13.38,
+  "end": 13.86
+ },
+ {
+  "word": "Wembanyama",
+  "start": 13.86,
+  "end": 14.25
+ },
+ {
+  "word": "sealed",
+  "start": 14.25,
+  "end": 14.67
+ },
+ {
+  "word": "it",
+  "start": 14.67,
+  "end": 14.73
+ },
+ {
+  "word": "with",
+  "start": 14.73,
+  "end": 14.88
+ },
+ {
+  "word": "a",
+  "start": 14.88,
+  "end": 14.97
+ },
+ {
+  "word": "dunk",
+  "start": 14.97,
+  "end": 15.41
+ },
+ {
+  "word": "early",
+  "start": 15.41,
+  "end": 15.66
+ },
+ {
+  "word": "in",
+  "start": 15.66,
+  "end": 15.73
+ },
+ {
+  "word": "the",
+  "start": 15.73,
+  "end": 15.79
+ },
+ {
+  "word": "fourth",
+  "start": 15.79,
+  "end": 16.02
+ },
+ {
+  "word": "quarter",
+  "start": 16.02,
+  "end": 16.49
+ },
+ {
+  "word": "San",
+  "start": 16.49,
+  "end": 16.63
+ },
+ {
+  "word": "Antonio",
+  "start": 16.63,
+  "end": 16.96
+ },
+ {
+  "word": "has",
+  "start": 16.96,
+  "end": 17.07
+ },
+ {
+  "word": "won",
+  "start": 17.07,
+  "end": 17.24
+ },
+ {
+  "word": "seven",
+  "start": 17.24,
+  "end": 17.67
+ },
+ {
+  "word": "straight",
+  "start": 17.67,
+  "end": 18.08
+ },
+ {
+  "word": "and",
+  "start": 18.08,
+  "end": 18.38
+ },
+ {
+  "word": "reached",
+  "start": 18.38,
+  "end": 18.69
+ },
+ {
+  "word": "thirty",
+  "start": 18.69,
+  "end": 19.09
+ },
+ {
+  "word": "wins",
+  "start": 19.09,
+  "end": 19.43
+ },
+ {
+  "word": "before",
+  "start": 19.43,
+  "end": 19.66
+ },
+ {
+  "word": "New",
+  "start": 19.66,
+  "end": 19.85
+ },
+ {
+  "word": "Year",
+  "start": 19.85,
+  "end": 20.08
+ },
+ {
+  "word": "No",
+  "start": 20.23,
+  "end": 20.51
+ },
+ {
+  "word": "Spurs",
+  "start": 20.51,
+  "end": 20.83
+ },
+ {
+  "word": "team",
+  "start": 20.83,
+  "end": 21.01
+ },
+ {
+  "word": "had",
+  "start": 21.01,
+  "end": 21.13
+ },
+ {
+  "word": "ever",
+  "start": 21.27,
+  "end": 21.52
+ },
+ {
+  "word": "done",
+  "start": 21.52,
+  "end": 21.69
+ },
+ {
+  "word": "that",
+  "start": 21.69,
+  "end": 21.83
+ },
+ {
+  "word": "before",
+  "start": 21.83,
+  "end": 22.15
+ },
+ {
+  "word": "not",
+  "start": 22.15,
+  "end": 22.43
+ },
+ {
+  "word": "even",
+  "start": 22.43,
+  "end": 22.61
+ },
+ {
+  "word": "in",
+  "start": 22.61,
+  "end": 22.69
+ },
+ {
+  "word": "the",
+  "start": 22.69,
+  "end": 22.75
+ },
+ {
+  "word": "Duncan",
+  "start": 22.75,
+  "end": 23.14
+ },
+ {
+  "word": "era",
+  "start": 23.14,
+  "end": 23.47
+ }
+]
