@@ -264,11 +264,6 @@ const Bull: React.FC<{ p: V3; t: number; pose?: BullPose; flip?: boolean; headTi
 
 
 
-/* Hero: Dow bars breaking the 50,000 line, detailed panels/markings */
-const DowBars: React.FC<{ t: number; p?: V3; s?: number; deep?: boolean }> = ({ t, p=[0,0,-6.8], s=1, deep }) => (
-  <group position={p} scale={[s,s,s]}>
-    <Box p={[0,0.3,0]} s={[11.5,0.6,3.8]} color="#14080c" line={2} />
-    {(deep?[8.6,6.4,4.6]:[8.6,7.0,5.9]).map((h,i)=>(
 
 const K1: Key[] = [{ t: 0.00, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 3.55, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
 const S1 = ({ t, f }: Ctx) => (<>
