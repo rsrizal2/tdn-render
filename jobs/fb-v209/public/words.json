@@ -1,0 +1,407 @@
+[
+ {
+  "word": "Canadian",
+  "start": 0.0,
+  "end": 0.37
+ },
+ {
+  "word": "cars",
+  "start": 0.37,
+  "end": 0.67
+ },
+ {
+  "word": "just",
+  "start": 0.67,
+  "end": 0.89
+ },
+ {
+  "word": "got",
+  "start": 0.89,
+  "end": 1.05
+ },
+ {
+  "word": "hit",
+  "start": 1.05,
+  "end": 1.2
+ },
+ {
+  "word": "with",
+  "start": 1.2,
+  "end": 1.32
+ },
+ {
+  "word": "a",
+  "start": 1.32,
+  "end": 1.47
+ },
+ {
+  "word": "thirty-five",
+  "start": 1.47,
+  "end": 2.06
+ },
+ {
+  "word": "percent",
+  "start": 2.06,
+  "end": 2.37
+ },
+ {
+  "word": "American",
+  "start": 2.37,
+  "end": 2.68
+ },
+ {
+  "word": "tariff",
+  "start": 2.68,
+  "end": 3.01
+ },
+ {
+  "word": "Trump",
+  "start": 3.01,
+  "end": 3.39
+ },
+ {
+  "word": "raised",
+  "start": 3.39,
+  "end": 3.64
+ },
+ {
+  "word": "the",
+  "start": 3.64,
+  "end": 3.7
+ },
+ {
+  "word": "duty",
+  "start": 3.7,
+  "end": 3.93
+ },
+ {
+  "word": "from",
+  "start": 3.93,
+  "end": 4.12
+ },
+ {
+  "word": "twenty-five",
+  "start": 4.12,
+  "end": 4.6
+ },
+ {
+  "word": "percent",
+  "start": 4.6,
+  "end": 4.94
+ },
+ {
+  "word": "on",
+  "start": 4.94,
+  "end": 5.06
+ },
+ {
+  "word": "New",
+  "start": 5.06,
+  "end": 5.17
+ },
+ {
+  "word": "Year's",
+  "start": 5.17,
+  "end": 5.37
+ },
+ {
+  "word": "Eve",
+  "start": 5.37,
+  "end": 5.58
+ },
+ {
+  "word": "Core",
+  "start": 5.58,
+  "end": 5.89
+ },
+ {
+  "word": "parts",
+  "start": 5.89,
+  "end": 6.21
+ },
+ {
+  "word": "like",
+  "start": 6.21,
+  "end": 6.41
+ },
+ {
+  "word": "engines",
+  "start": 6.41,
+  "end": 6.96
+ },
+ {
+  "word": "gearboxes",
+  "start": 6.96,
+  "end": 7.6
+ },
+ {
+  "word": "and",
+  "start": 7.6,
+  "end": 7.69
+ },
+ {
+  "word": "batteries",
+  "start": 7.69,
+  "end": 8.18
+ },
+ {
+  "word": "also",
+  "start": 8.18,
+  "end": 8.47
+ },
+ {
+  "word": "face",
+  "start": 8.47,
+  "end": 8.73
+ },
+ {
+  "word": "thirty-five",
+  "start": 8.73,
+  "end": 9.2
+ },
+ {
+  "word": "percent",
+  "start": 9.2,
+  "end": 9.63
+ },
+ {
+  "word": "But",
+  "start": 9.63,
+  "end": 10.03
+ },
+ {
+  "word": "for",
+  "start": 10.03,
+  "end": 10.15
+ },
+ {
+  "word": "cars",
+  "start": 10.15,
+  "end": 10.42
+ },
+ {
+  "word": "qualifying",
+  "start": 10.42,
+  "end": 10.92
+ },
+ {
+  "word": "under",
+  "start": 10.92,
+  "end": 11.04
+ },
+ {
+  "word": "the",
+  "start": 11.04,
+  "end": 11.1
+ },
+ {
+  "word": "trade",
+  "start": 11.1,
+  "end": 11.35
+ },
+ {
+  "word": "deal",
+  "start": 11.35,
+  "end": 11.57
+ },
+ {
+  "word": "it",
+  "start": 11.71,
+  "end": 11.77
+ },
+ {
+  "word": "only",
+  "start": 11.77,
+  "end": 11.97
+ },
+ {
+  "word": "hits",
+  "start": 11.97,
+  "end": 12.16
+ },
+ {
+  "word": "non-American",
+  "start": 12.16,
+  "end": 13.01
+ },
+ {
+  "word": "content",
+  "start": 13.01,
+  "end": 13.41
+ },
+ {
+  "word": "Trump",
+  "start": 13.41,
+  "end": 13.75
+ },
+ {
+  "word": "had",
+  "start": 13.75,
+  "end": 13.86
+ },
+ {
+  "word": "threatened",
+  "start": 13.86,
+  "end": 14.16
+ },
+ {
+  "word": "fifty",
+  "start": 14.16,
+  "end": 14.58
+ },
+ {
+  "word": "percent",
+  "start": 14.58,
+  "end": 14.99
+ },
+ {
+  "word": "so",
+  "start": 14.99,
+  "end": 15.39
+ },
+ {
+  "word": "Ottawa",
+  "start": 15.39,
+  "end": 15.64
+ },
+ {
+  "word": "dodged",
+  "start": 15.64,
+  "end": 15.97
+ },
+ {
+  "word": "the",
+  "start": 15.97,
+  "end": 16.04
+ },
+ {
+  "word": "worst",
+  "start": 16.04,
+  "end": 16.48
+ },
+ {
+  "word": "Prime",
+  "start": 16.48,
+  "end": 16.7
+ },
+ {
+  "word": "Minister",
+  "start": 16.7,
+  "end": 16.95
+ },
+ {
+  "word": "Carney",
+  "start": 16.95,
+  "end": 17.25
+ },
+ {
+  "word": "fired",
+  "start": 17.25,
+  "end": 17.57
+ },
+ {
+  "word": "back",
+  "start": 17.57,
+  "end": 17.98
+ },
+ {
+  "word": "calling",
+  "start": 17.98,
+  "end": 18.26
+ },
+ {
+  "word": "it",
+  "start": 18.26,
+  "end": 18.46
+ },
+ {
+  "word": "an",
+  "start": 18.46,
+  "end": 18.57
+ },
+ {
+  "word": "attack",
+  "start": 18.57,
+  "end": 18.98
+ },
+ {
+  "word": "on",
+  "start": 18.98,
+  "end": 19.09
+ },
+ {
+  "word": "workers",
+  "start": 19.09,
+  "end": 19.57
+ },
+ {
+  "word": "The",
+  "start": 19.57,
+  "end": 19.78
+ },
+ {
+  "word": "higher",
+  "start": 19.78,
+  "end": 19.98
+ },
+ {
+  "word": "rate",
+  "start": 19.98,
+  "end": 20.17
+ },
+ {
+  "word": "is",
+  "start": 20.17,
+  "end": 20.29
+ },
+ {
+  "word": "not",
+  "start": 20.29,
+  "end": 20.68
+ },
+ {
+  "word": "live",
+  "start": 20.68,
+  "end": 20.97
+ },
+ {
+  "word": "yet",
+  "start": 20.97,
+  "end": 21.17
+ },
+ {
+  "word": "it",
+  "start": 21.17,
+  "end": 21.36
+ },
+ {
+  "word": "needs",
+  "start": 21.36,
+  "end": 21.6
+ },
+ {
+  "word": "a",
+  "start": 21.6,
+  "end": 21.7
+ },
+ {
+  "word": "Federal",
+  "start": 21.7,
+  "end": 22.05
+ },
+ {
+  "word": "Register",
+  "start": 22.05,
+  "end": 22.44
+ },
+ {
+  "word": "notice",
+  "start": 22.44,
+  "end": 22.73
+ },
+ {
+  "word": "first",
+  "start": 22.73,
+  "end": 23.17
+ }
+]
