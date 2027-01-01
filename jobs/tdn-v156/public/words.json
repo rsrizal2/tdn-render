@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Fourteen",
+  "start": 0.0,
+  "end": 0.43
+ },
+ {
+  "word": "hundred",
+  "start": 0.43,
+  "end": 0.71
+ },
+ {
+  "word": "prisoners",
+  "start": 0.71,
+  "end": 1.07
+ },
+ {
+  "word": "of",
+  "start": 1.07,
+  "end": 1.16
+ },
+ {
+  "word": "war",
+  "start": 1.16,
+  "end": 1.4
+ },
+ {
+  "word": "went",
+  "start": 1.4,
+  "end": 1.64
+ },
+ {
+  "word": "home",
+  "start": 1.64,
+  "end": 1.93
+ },
+ {
+  "word": "for",
+  "start": 1.93,
+  "end": 2.11
+ },
+ {
+  "word": "the",
+  "start": 2.11,
+  "end": 2.2
+ },
+ {
+  "word": "New",
+  "start": 2.2,
+  "end": 2.41
+ },
+ {
+  "word": "Year",
+  "start": 2.41,
+  "end": 2.73
+ },
+ {
+  "word": "Russia",
+  "start": 2.88,
+  "end": 3.36
+ },
+ {
+  "word": "and",
+  "start": 3.36,
+  "end": 3.49
+ },
+ {
+  "word": "Ukraine",
+  "start": 3.49,
+  "end": 3.93
+ },
+ {
+  "word": "each",
+  "start": 3.93,
+  "end": 4.26
+ },
+ {
+  "word": "freed",
+  "start": 4.26,
+  "end": 4.57
+ },
+ {
+  "word": "three",
+  "start": 4.57,
+  "end": 4.91
+ },
+ {
+  "word": "hundred",
+  "start": 4.91,
+  "end": 5.14
+ },
+ {
+  "word": "fifty",
+  "start": 5.14,
+  "end": 5.44
+ },
+ {
+  "word": "servicemen",
+  "start": 5.44,
+  "end": 6.04
+ },
+ {
+  "word": "on",
+  "start": 6.04,
+  "end": 6.21
+ },
+ {
+  "word": "Wednesday",
+  "start": 6.21,
+  "end": 6.76
+ },
+ {
+  "word": "then",
+  "start": 6.76,
+  "end": 7.16
+ },
+ {
+  "word": "three",
+  "start": 7.16,
+  "end": 7.37
+ },
+ {
+  "word": "hundred",
+  "start": 7.37,
+  "end": 7.57
+ },
+ {
+  "word": "fifty",
+  "start": 7.57,
+  "end": 7.81
+ },
+ {
+  "word": "more",
+  "start": 7.81,
+  "end": 8.24
+ },
+ {
+  "word": "on",
+  "start": 8.24,
+  "end": 8.39
+ },
+ {
+  "word": "Thursday",
+  "start": 8.39,
+  "end": 8.95
+ },
+ {
+  "word": "It",
+  "start": 9.1,
+  "end": 9.29
+ },
+ {
+  "word": "completed",
+  "start": 9.29,
+  "end": 9.75
+ },
+ {
+  "word": "the",
+  "start": 9.75,
+  "end": 9.81
+ },
+ {
+  "word": "largest",
+  "start": 9.81,
+  "end": 10.43
+ },
+ {
+  "word": "prisoner",
+  "start": 10.43,
+  "end": 10.79
+ },
+ {
+  "word": "exchange",
+  "start": 10.79,
+  "end": 11.23
+ },
+ {
+  "word": "of",
+  "start": 11.23,
+  "end": 11.31
+ },
+ {
+  "word": "the",
+  "start": 11.31,
+  "end": 11.51
+ },
+ {
+  "word": "nearly",
+  "start": 11.51,
+  "end": 11.83
+ },
+ {
+  "word": "five-year",
+  "start": 11.83,
+  "end": 12.43
+ },
+ {
+  "word": "war",
+  "start": 12.43,
+  "end": 12.98
+ },
+ {
+  "word": "The",
+  "start": 12.98,
+  "end": 13.06
+ },
+ {
+  "word": "handover",
+  "start": 13.06,
+  "end": 13.48
+ },
+ {
+  "word": "was",
+  "start": 13.48,
+  "end": 13.7
+ },
+ {
+  "word": "mediated",
+  "start": 13.7,
+  "end": 14.18
+ },
+ {
+  "word": "by",
+  "start": 14.18,
+  "end": 14.37
+ },
+ {
+  "word": "the",
+  "start": 14.37,
+  "end": 14.47
+ },
+ {
+  "word": "United",
+  "start": 14.47,
+  "end": 14.77
+ },
+ {
+  "word": "States",
+  "start": 14.77,
+  "end": 15.29
+ },
+ {
+  "word": "and",
+  "start": 15.29,
+  "end": 15.5
+ },
+ {
+  "word": "the",
+  "start": 15.5,
+  "end": 15.67
+ },
+ {
+  "word": "United",
+  "start": 15.67,
+  "end": 16.05
+ },
+ {
+  "word": "Arab",
+  "start": 16.05,
+  "end": 16.3
+ },
+ {
+  "word": "Emirates",
+  "start": 16.3,
+  "end": 16.77
+ },
+ {
+  "word": "It",
+  "start": 16.92,
+  "end": 17.02
+ },
+ {
+  "word": "happened",
+  "start": 17.02,
+  "end": 17.28
+ },
+ {
+  "word": "during",
+  "start": 17.28,
+  "end": 17.53
+ },
+ {
+  "word": "a",
+  "start": 17.53,
+  "end": 17.64
+ },
+ {
+  "word": "forty-eight-hour",
+  "start": 17.64,
+  "end": 18.43
+ },
+ {
+  "word": "New",
+  "start": 18.43,
+  "end": 18.71
+ },
+ {
+  "word": "Year",
+  "start": 18.71,
+  "end": 18.95
+ },
+ {
+  "word": "ceasefire",
+  "start": 18.95,
+  "end": 19.65
+ },
+ {
+  "word": "But",
+  "start": 19.65,
+  "end": 19.98
+ },
+ {
+  "word": "even",
+  "start": 19.98,
+  "end": 20.21
+ },
+ {
+  "word": "as",
+  "start": 20.21,
+  "end": 20.32
+ },
+ {
+  "word": "buses",
+  "start": 20.32,
+  "end": 20.72
+ },
+ {
+  "word": "rolled",
+  "start": 20.72,
+  "end": 21.14
+ },
+ {
+  "word": "both",
+  "start": 21.14,
+  "end": 21.53
+ },
+ {
+  "word": "sides",
+  "start": 21.53,
+  "end": 21.9
+ },
+ {
+  "word": "accused",
+  "start": 21.9,
+  "end": 22.25
+ },
+ {
+  "word": "each",
+  "start": 22.25,
+  "end": 22.47
+ },
+ {
+  "word": "other",
+  "start": 22.47,
+  "end": 22.81
+ },
+ {
+  "word": "of",
+  "start": 22.81,
+  "end": 22.92
+ },
+ {
+  "word": "breaking",
+  "start": 22.92,
+  "end": 23.42
+ },
+ {
+  "word": "the",
+  "start": 23.42,
+  "end": 23.48
+ },
+ {
+  "word": "truce",
+  "start": 23.48,
+  "end": 23.93
+ },
+ {
+  "word": "Moscow",
+  "start": 24.08,
+  "end": 24.51
+ },
+ {
+  "word": "claimed",
+  "start": 24.51,
+  "end": 24.82
+ },
+ {
+  "word": "hundreds",
+  "start": 24.82,
+  "end": 25.45
+ },
+ {
+  "word": "of",
+  "start": 25.45,
+  "end": 25.53
+ },
+ {
+  "word": "violations",
+  "start": 25.53,
+  "end": 26.2
+ },
+ {
+  "word": "including",
+  "start": 26.2,
+  "end": 26.58
+ },
+ {
+  "word": "drone",
+  "start": 26.71,
+  "end": 27.01
+ },
+ {
+  "word": "strikes",
+  "start": 27.01,
+  "end": 27.5
+ },
+ {
+  "word": "and",
+  "start": 27.5,
+  "end": 27.63
+ },
+ {
+  "word": "artillery",
+  "start": 27.63,
+  "end": 28.08
+ },
+ {
+  "word": "fire",
+  "start": 28.08,
+  "end": 28.44
+ },
+ {
+  "word": "Kyiv",
+  "start": 28.44,
+  "end": 28.93
+ },
+ {
+  "word": "reported",
+  "start": 28.93,
+  "end": 29.35
+ },
+ {
+  "word": "deaths",
+  "start": 29.35,
+  "end": 29.73
+ },
+ {
+  "word": "from",
+  "start": 29.73,
+  "end": 30.01
+ },
+ {
+  "word": "strikes",
+  "start": 30.01,
+  "end": 30.45
+ },
+ {
+  "word": "around",
+  "start": 30.45,
+  "end": 30.86
+ },
+ {
+  "word": "the",
+  "start": 30.86,
+  "end": 30.93
+ },
+ {
+  "word": "pause",
+  "start": 30.93,
+  "end": 31.38
+ },
+ {
+  "word": "Another",
+  "start": 31.54,
+  "end": 31.83
+ },
+ {
+  "word": "exchange",
+  "start": 31.83,
+  "end": 32.22
+ },
+ {
+  "word": "of",
+  "start": 32.22,
+  "end": 32.36
+ },
+ {
+  "word": "five",
+  "start": 32.36,
+  "end": 32.74
+ },
+ {
+  "word": "hundred",
+  "start": 32.74,
+  "end": 33.03
+ },
+ {
+  "word": "prisoners",
+  "start": 33.03,
+  "end": 33.47
+ },
+ {
+  "word": "on",
+  "start": 33.47,
+  "end": 33.57
+ },
+ {
+  "word": "each",
+  "start": 33.66,
+  "end": 33.88
+ },
+ {
+  "word": "side",
+  "start": 33.88,
+  "end": 34.19
+ },
+ {
+  "word": "is",
+  "start": 34.19,
+  "end": 34.38
+ },
+ {
+  "word": "planned",
+  "start": 34.38,
+  "end": 34.71
+ },
+ {
+  "word": "around",
+  "start": 34.71,
+  "end": 35.09
+ },
+ {
+  "word": "January",
+  "start": 35.09,
+  "end": 35.5
+ },
+ {
+  "word": "seventh",
+  "start": 35.5,
+  "end": 36.15
+ },
+ {
+  "word": "A",
+  "start": 36.15,
+  "end": 36.22
+ },
+ {
+  "word": "third",
+  "start": 36.22,
+  "end": 36.65
+ },
+ {
+  "word": "holiday",
+  "start": 36.65,
+  "end": 37.05
+ },
+ {
+  "word": "ceasefire",
+  "start": 37.05,
+  "end": 37.63
+ },
+ {
+  "word": "is",
+  "start": 37.63,
+  "end": 37.76
+ },
+ {
+  "word": "due",
+  "start": 37.76,
+  "end": 37.97
+ },
+ {
+  "word": "for",
+  "start": 37.97,
+  "end": 38.33
+ },
+ {
+  "word": "Orthodox",
+  "start": 38.33,
+  "end": 38.83
+ },
+ {
+  "word": "Christmas",
+  "start": 38.83,
+  "end": 39.33
+ },
+ {
+  "word": "There",
+  "start": 39.49,
+  "end": 39.63
+ },
+ {
+  "word": "is",
+  "start": 39.63,
+  "end": 39.72
+ },
+ {
+  "word": "still",
+  "start": 39.72,
+  "end": 40.11
+ },
+ {
+  "word": "no",
+  "start": 40.11,
+  "end": 40.42
+ },
+ {
+  "word": "breakthrough",
+  "start": 40.42,
+  "end": 40.89
+ },
+ {
+  "word": "on",
+  "start": 40.89,
+  "end": 41.03
+ },
+ {
+  "word": "ending",
+  "start": 41.03,
+  "end": 41.31
+ },
+ {
+  "word": "the",
+  "start": 41.31,
+  "end": 41.38
+ },
+ {
+  "word": "war",
+  "start": 41.38,
+  "end": 41.6
+ },
+ {
+  "word": "itself",
+  "start": 41.6,
+  "end": 42.12
+ },
+ {
+  "word": "But",
+  "start": 42.12,
+  "end": 42.45
+ },
+ {
+  "word": "for",
+  "start": 42.45,
+  "end": 42.57
+ },
+ {
+  "word": "fourteen",
+  "start": 42.57,
+  "end": 43.26
+ },
+ {
+  "word": "hundred",
+  "start": 43.26,
+  "end": 43.65
+ },
+ {
+  "word": "families",
+  "start": 43.65,
+  "end": 44.31
+ },
+ {
+  "word": "the",
+  "start": 44.31,
+  "end": 44.39
+ },
+ {
+  "word": "new",
+  "start": 44.39,
+  "end": 44.58
+ },
+ {
+  "word": "year",
+  "start": 44.58,
+  "end": 44.76
+ },
+ {
+  "word": "began",
+  "start": 44.76,
+  "end": 45.16
+ },
+ {
+  "word": "with",
+  "start": 45.16,
+  "end": 45.34
+ },
+ {
+  "word": "someone",
+  "start": 45.34,
+  "end": 45.86
+ },
+ {
+  "word": "coming",
+  "start": 45.86,
+  "end": 46.15
+ },
+ {
+  "word": "home",
+  "start": 46.15,
+  "end": 46.54
+ }
+]
