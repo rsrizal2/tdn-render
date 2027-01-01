@@ -222,7 +222,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="GUREZ VALLEY, KASHMIR" />
   <Person p={[3.9,0,-3.8]} h={4.7} look={lookA} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",6,5, ,F,E,A,R,E,D, ,D,E,A,D,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"AVALANCHE BURIED A VILLAGE",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"65 FEARED DEAD",s:118,c:"#bfe0ff"},{t:"AVALANCHE BURIED A VILLAGE",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K2: Key[] = [{ t: 4.26, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 13.22, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -232,7 +232,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="SNOW UP TO 14 FEET DEEP" />
   
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",1,4, ,F,E,E,T, ,O,F, ,S,N,O,W,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"8,000 FEET UP",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"14 FEET OF SNOW",s:118,c:"#bfe0ff"},{t:"8,000 FEET UP",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K3: Key[] = [{ t: 13.22, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 21.99, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -242,7 +242,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="CUT OFF FOR A WEEK" />
   <Person p={[3.9,0,-3.8]} h={4.7} look={lookC} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",H,E,A,V,I,E,S,T, ,S,N,O,W, ,I,N, ,D,E,C,A,D,E,S,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"NO SIGNAL, NO ROAD",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"HEAVIEST SNOW IN DECADES",s:118,c:"#bfe0ff"},{t:"NO SIGNAL, NO ROAD",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K4: Key[] = [{ t: 21.99, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 25.91, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -252,7 +252,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="SURVIVORS FOUND A SIGNAL" />
   
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",D,A,Y,S, ,L,A,T,E,R,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"THE CALL FOR HELP CAME",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"DAYS LATER",s:118,c:"#bfe0ff"},{t:"THE CALL FOR HELP CAME",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K5: Key[] = [{ t: 25.91, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 32.90, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -262,7 +262,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="41 BODIES RECOVERED" />
   <Person p={[3.9,0,-3.8]} h={4.7} look={lookB} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",1,3, ,S,T,I,L,L, ,T,R,A,P,P,E,D,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"ONE BOY PULLED OUT ALIVE",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"13 STILL TRAPPED",s:118,c:"#bfe0ff"},{t:"ONE BOY PULLED OUT ALIVE",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K6: Key[] = [{ t: 32.90, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 39.40, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -272,7 +272,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="HELICOPTERS EVACUATE DOZENS" />
   
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",D,E,E,P, ,S,N,O,W,,, ,F,R,E,E,Z,I,N,G, ,C,O,L,D,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"RESCUE SLOWED EVERYWHERE",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"DEEP SNOW, FREEZING COLD",s:118,c:"#bfe0ff"},{t:"RESCUE SLOWED EVERYWHERE",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K7: Key[] = [{ t: 39.40, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 51.24, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -282,7 +282,7 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="A SECOND VILLAGE BURIED" />
   <Person p={[3.9,0,-3.8]} h={4.7} look={lookA} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-1, 0.3], lookX: -0.4 }} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",F,I,N,A,L, ,T,O,L,L, ,N,O,T, ,K,N,O,W,N,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"HEAVIEST SNOW SINCE 1990",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"FINAL TOLL NOT KNOWN",s:118,c:"#bfe0ff"},{t:"HEAVIEST SNOW SINCE 1990",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K8: Key[] = [{ t: 51.24, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 56.70, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -292,7 +292,7 @@ const S8 = ({ t, f }: Ctx) => (<>
   <Mountain p={[0,0.2,-7.2]} t={t} label="MORE SNOW FORECAST" />
   
   <Glow p={[0,5.0,-7]} r={5.3} color="#5a8ab8" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{,t,:,",R,A,C,I,N,G, ,T,H,E, ,W,E,A,T,H,E,R,",,,s,:,1,1,8,,,c,:,",#,b,f,e,0,f,f,",},{t:"AND THE COLD",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0d1c2e" frame="#5a8ab8" lines={[{t:"RACING THE WEATHER",s:118,c:"#bfe0ff"},{t:"AND THE COLD",s:92,c:"#f5f7fa"}]} />
   {(() => { const bK = seg(t, 55.55, 55.95, Easing.out(Easing.back(1.4))); return bK > 0.02 ? <group position={[0,9.55,-6.6]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[8.6,0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={120} frame="#7a4a8c" /></group> : null; })()}
 </>);
 const CUTS = [0.00,4.26,13.22,21.99,25.91,32.90,39.40,51.24,56.70];
