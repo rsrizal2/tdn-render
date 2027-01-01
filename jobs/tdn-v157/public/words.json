@@ -1,0 +1,707 @@
+[
+ {
+  "word": "Fifty-three",
+  "start": 0.0,
+  "end": 0.57
+ },
+ {
+  "word": "seconds",
+  "start": 0.57,
+  "end": 0.94
+ },
+ {
+  "word": "from",
+  "start": 0.94,
+  "end": 1.09
+ },
+ {
+  "word": "a",
+  "start": 1.09,
+  "end": 1.13
+ },
+ {
+  "word": "title",
+  "start": 1.13,
+  "end": 1.57
+ },
+ {
+  "word": "Baltimore",
+  "start": 1.57,
+  "end": 2.12
+ },
+ {
+  "word": "fumbled",
+  "start": 2.12,
+  "end": 2.58
+ },
+ {
+  "word": "the",
+  "start": 2.58,
+  "end": 2.64
+ },
+ {
+  "word": "snap",
+  "start": 2.64,
+  "end": 3.14
+ },
+ {
+  "word": "The",
+  "start": 3.14,
+  "end": 3.21
+ },
+ {
+  "word": "Ravens",
+  "start": 3.21,
+  "end": 3.59
+ },
+ {
+  "word": "were",
+  "start": 3.59,
+  "end": 3.7
+ },
+ {
+  "word": "in",
+  "start": 3.7,
+  "end": 3.76
+ },
+ {
+  "word": "field",
+  "start": 3.76,
+  "end": 4.09
+ },
+ {
+  "word": "goal",
+  "start": 4.09,
+  "end": 4.27
+ },
+ {
+  "word": "range",
+  "start": 4.27,
+  "end": 4.75
+ },
+ {
+  "word": "tied",
+  "start": 4.75,
+  "end": 5.01
+ },
+ {
+  "word": "thirty-all",
+  "start": 5.01,
+  "end": 5.64
+ },
+ {
+  "word": "with",
+  "start": 5.64,
+  "end": 5.77
+ },
+ {
+  "word": "Cincinnati",
+  "start": 5.77,
+  "end": 6.34
+ },
+ {
+  "word": "on",
+  "start": 6.34,
+  "end": 6.43
+ },
+ {
+  "word": "New",
+  "start": 6.43,
+  "end": 6.54
+ },
+ {
+  "word": "Year's",
+  "start": 6.54,
+  "end": 6.8
+ },
+ {
+  "word": "Eve",
+  "start": 6.8,
+  "end": 7.03
+ },
+ {
+  "word": "Quarterback",
+  "start": 7.03,
+  "end": 7.68
+ },
+ {
+  "word": "Jacoby",
+  "start": 7.68,
+  "end": 8.07
+ },
+ {
+  "word": "Brissett",
+  "start": 8.07,
+  "end": 8.53
+ },
+ {
+  "word": "never",
+  "start": 8.53,
+  "end": 8.97
+ },
+ {
+  "word": "secured",
+  "start": 8.97,
+  "end": 9.33
+ },
+ {
+  "word": "the",
+  "start": 9.33,
+  "end": 9.39
+ },
+ {
+  "word": "ball",
+  "start": 9.39,
+  "end": 9.78
+ },
+ {
+  "word": "and",
+  "start": 9.78,
+  "end": 10.15
+ },
+ {
+  "word": "Demetrius",
+  "start": 10.15,
+  "end": 10.6
+ },
+ {
+  "word": "Knight",
+  "start": 10.6,
+  "end": 10.78
+ },
+ {
+  "word": "Junior",
+  "start": 10.78,
+  "end": 11.19
+ },
+ {
+  "word": "recovered",
+  "start": 11.19,
+  "end": 11.6
+ },
+ {
+  "word": "it",
+  "start": 11.6,
+  "end": 11.88
+ },
+ {
+  "word": "Joe",
+  "start": 11.88,
+  "end": 12.09
+ },
+ {
+  "word": "Burrow",
+  "start": 12.09,
+  "end": 12.44
+ },
+ {
+  "word": "had",
+  "start": 12.44,
+  "end": 12.56
+ },
+ {
+  "word": "thrown",
+  "start": 12.56,
+  "end": 12.88
+ },
+ {
+  "word": "for",
+  "start": 12.88,
+  "end": 13.0
+ },
+ {
+  "word": "four",
+  "start": 13.0,
+  "end": 13.41
+ },
+ {
+  "word": "hundred",
+  "start": 13.41,
+  "end": 13.69
+ },
+ {
+  "word": "ten",
+  "start": 13.69,
+  "end": 13.91
+ },
+ {
+  "word": "yards",
+  "start": 13.91,
+  "end": 14.33
+ },
+ {
+  "word": "and",
+  "start": 14.33,
+  "end": 14.43
+ },
+ {
+  "word": "four",
+  "start": 14.43,
+  "end": 14.79
+ },
+ {
+  "word": "touchdowns",
+  "start": 14.79,
+  "end": 15.55
+ },
+ {
+  "word": "Ja'Marr",
+  "start": 15.55,
+  "end": 15.83
+ },
+ {
+  "word": "Chase",
+  "start": 15.83,
+  "end": 16.21
+ },
+ {
+  "word": "caught",
+  "start": 16.21,
+  "end": 16.51
+ },
+ {
+  "word": "twelve",
+  "start": 16.51,
+  "end": 16.94
+ },
+ {
+  "word": "passes",
+  "start": 16.94,
+  "end": 17.45
+ },
+ {
+  "word": "for",
+  "start": 17.45,
+  "end": 17.56
+ },
+ {
+  "word": "one",
+  "start": 17.56,
+  "end": 17.85
+ },
+ {
+  "word": "hundred",
+  "start": 17.85,
+  "end": 18.09
+ },
+ {
+  "word": "eighty-five",
+  "start": 18.09,
+  "end": 18.67
+ },
+ {
+  "word": "yards",
+  "start": 18.67,
+  "end": 19.03
+ },
+ {
+  "word": "and",
+  "start": 19.03,
+  "end": 19.14
+ },
+ {
+  "word": "three",
+  "start": 19.14,
+  "end": 19.46
+ },
+ {
+  "word": "scores",
+  "start": 19.46,
+  "end": 20.09
+ },
+ {
+  "word": "His",
+  "start": 20.09,
+  "end": 20.26
+ },
+ {
+  "word": "third",
+  "start": 20.26,
+  "end": 20.6
+ },
+ {
+  "word": "touchdown",
+  "start": 20.6,
+  "end": 21.06
+ },
+ {
+  "word": "tied",
+  "start": 21.06,
+  "end": 21.42
+ },
+ {
+  "word": "the",
+  "start": 21.42,
+  "end": 21.49
+ },
+ {
+  "word": "game",
+  "start": 21.49,
+  "end": 21.74
+ },
+ {
+  "word": "with",
+  "start": 21.74,
+  "end": 21.96
+ },
+ {
+  "word": "three",
+  "start": 21.96,
+  "end": 22.2
+ },
+ {
+  "word": "minutes",
+  "start": 22.2,
+  "end": 22.48
+ },
+ {
+  "word": "left",
+  "start": 22.48,
+  "end": 22.81
+ },
+ {
+  "word": "Baltimore",
+  "start": 22.81,
+  "end": 23.3
+ },
+ {
+  "word": "drove",
+  "start": 23.3,
+  "end": 23.55
+ },
+ {
+  "word": "back",
+  "start": 23.55,
+  "end": 23.98
+ },
+ {
+  "word": "reached",
+  "start": 24.11,
+  "end": 24.32
+ },
+ {
+  "word": "the",
+  "start": 24.32,
+  "end": 24.38
+ },
+ {
+  "word": "twenty-nine",
+  "start": 24.38,
+  "end": 25.14
+ },
+ {
+  "word": "and",
+  "start": 25.14,
+  "end": 25.39
+ },
+ {
+  "word": "then",
+  "start": 25.39,
+  "end": 25.52
+ },
+ {
+  "word": "disaster",
+  "start": 25.52,
+  "end": 26.26
+ },
+ {
+  "word": "struck",
+  "start": 26.26,
+  "end": 26.82
+ },
+ {
+  "word": "Cincinnati",
+  "start": 26.82,
+  "end": 27.28
+ },
+ {
+  "word": "could",
+  "start": 27.28,
+  "end": 27.64
+ },
+ {
+  "word": "not",
+  "start": 27.64,
+  "end": 27.88
+ },
+ {
+  "word": "spike",
+  "start": 27.88,
+  "end": 28.21
+ },
+ {
+  "word": "the",
+  "start": 28.21,
+  "end": 28.28
+ },
+ {
+  "word": "ball",
+  "start": 28.28,
+  "end": 28.55
+ },
+ {
+  "word": "in",
+  "start": 28.55,
+  "end": 28.63
+ },
+ {
+  "word": "time",
+  "start": 28.63,
+  "end": 28.96
+ },
+ {
+  "word": "so",
+  "start": 28.96,
+  "end": 29.2
+ },
+ {
+  "word": "overtime",
+  "start": 29.3,
+  "end": 29.76
+ },
+ {
+  "word": "decided",
+  "start": 29.76,
+  "end": 30.2
+ },
+ {
+  "word": "everything",
+  "start": 30.2,
+  "end": 30.8
+ },
+ {
+  "word": "On",
+  "start": 30.8,
+  "end": 31.0
+ },
+ {
+  "word": "fourth",
+  "start": 31.0,
+  "end": 31.33
+ },
+ {
+  "word": "and",
+  "start": 31.33,
+  "end": 31.45
+ },
+ {
+  "word": "three",
+  "start": 31.45,
+  "end": 31.82
+ },
+ {
+  "word": "Burrow",
+  "start": 31.95,
+  "end": 32.26
+ },
+ {
+  "word": "found",
+  "start": 32.26,
+  "end": 32.53
+ },
+ {
+  "word": "Chase",
+  "start": 32.53,
+  "end": 32.86
+ },
+ {
+  "word": "for",
+  "start": 32.86,
+  "end": 32.97
+ },
+ {
+  "word": "thirty-one",
+  "start": 32.97,
+  "end": 33.64
+ },
+ {
+  "word": "yards",
+  "start": 33.64,
+  "end": 34.03
+ },
+ {
+  "word": "through",
+  "start": 34.03,
+  "end": 34.17
+ },
+ {
+  "word": "a",
+  "start": 34.17,
+  "end": 34.2
+ },
+ {
+  "word": "defender's",
+  "start": 34.2,
+  "end": 34.78
+ },
+ {
+  "word": "hands",
+  "start": 34.78,
+  "end": 35.2
+ },
+ {
+  "word": "Two",
+  "start": 35.33,
+  "end": 35.52
+ },
+ {
+  "word": "plays",
+  "start": 35.52,
+  "end": 35.76
+ },
+ {
+  "word": "later",
+  "start": 35.76,
+  "end": 36.11
+ },
+ {
+  "word": "Andrei",
+  "start": 36.11,
+  "end": 36.59
+ },
+ {
+  "word": "Iosivas",
+  "start": 36.59,
+  "end": 37.2
+ },
+ {
+  "word": "caught",
+  "start": 37.2,
+  "end": 37.36
+ },
+ {
+  "word": "the",
+  "start": 37.36,
+  "end": 37.43
+ },
+ {
+  "word": "winning",
+  "start": 37.43,
+  "end": 37.85
+ },
+ {
+  "word": "touchdown",
+  "start": 37.85,
+  "end": 38.36
+ },
+ {
+  "word": "Dexter",
+  "start": 38.51,
+  "end": 38.86
+ },
+ {
+  "word": "Lawrence",
+  "start": 38.86,
+  "end": 39.32
+ },
+ {
+  "word": "sacked",
+  "start": 39.32,
+  "end": 39.65
+ },
+ {
+  "word": "Brissett",
+  "start": 39.65,
+  "end": 40.06
+ },
+ {
+  "word": "twice",
+  "start": 40.06,
+  "end": 40.55
+ },
+ {
+  "word": "to",
+  "start": 40.55,
+  "end": 40.63
+ },
+ {
+  "word": "end",
+  "start": 40.63,
+  "end": 40.92
+ },
+ {
+  "word": "it",
+  "start": 40.92,
+  "end": 41.1
+ },
+ {
+  "word": "thirty-seven",
+  "start": 41.1,
+  "end": 41.7
+ },
+ {
+  "word": "to",
+  "start": 41.7,
+  "end": 41.77
+ },
+ {
+  "word": "thirty",
+  "start": 41.77,
+  "end": 42.14
+ },
+ {
+  "word": "Cincinnati",
+  "start": 42.31,
+  "end": 42.86
+ },
+ {
+  "word": "are",
+  "start": 42.86,
+  "end": 43.04
+ },
+ {
+  "word": "AFC",
+  "start": 43.04,
+  "end": 43.41
+ },
+ {
+  "word": "North",
+  "start": 43.41,
+  "end": 43.75
+ },
+ {
+  "word": "champions",
+  "start": 43.75,
+  "end": 44.33
+ },
+ {
+  "word": "and",
+  "start": 44.33,
+  "end": 44.61
+ },
+ {
+  "word": "Baltimore",
+  "start": 44.61,
+  "end": 45.09
+ },
+ {
+  "word": "will",
+  "start": 45.09,
+  "end": 45.24
+ },
+ {
+  "word": "replay",
+  "start": 45.24,
+  "end": 45.69
+ },
+ {
+  "word": "one",
+  "start": 45.69,
+  "end": 46.13
+ },
+ {
+  "word": "snap",
+  "start": 46.13,
+  "end": 46.62
+ },
+ {
+  "word": "all",
+  "start": 46.62,
+  "end": 46.89
+ },
+ {
+  "word": "winter",
+  "start": 46.89,
+  "end": 47.42
+ }
+]
