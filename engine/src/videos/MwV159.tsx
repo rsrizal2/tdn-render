@@ -323,7 +323,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Bull p={[-4.6,0,-3.4]} t={t} pose="shrug" s={0.72} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#e5233a" o={0.22} />
   <Board p={[0,12.9,-10.6]} w={13.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"FEAR INDEX 19",s:118,c:"#ffb84a"},{t:"EXTREME FEAR",s:92,c:"#f5f7fa"}]} />
-  {(() => { const nK = seg(t, 18.22, 18.67, Easing.out(Easing.back(1.4))); return nK > 0.02 ? <group position={[0.6,7.4,-6.0]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={10.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:116,c:"#ff9a8a"},{t:"ADVICE",s:116,c:"#ff9a8a"}]} /></group> : null; })()}
+  {(() => { const nK = seg(t, 18.22, 18.67, Easing.out(Easing.back(1.4))); return nK > 0.02 ? <group position={[0.2,7.2,-4.0]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={10.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:116,c:"#ff9a8a"},{t:"ADVICE",s:116,c:"#ff9a8a"}]} /></group> : null; })()}
 </>);
 const CUTS = [0.00,2.83,6.96,10.70,13.09,17.82,25.00];
 export const MwV159: React.FC = () => {
