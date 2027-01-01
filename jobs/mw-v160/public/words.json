@@ -1,0 +1,427 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "Los",
+  "start": 0.22,
+  "end": 0.45
+ },
+ {
+  "word": "Angeles",
+  "start": 0.45,
+  "end": 0.7
+ },
+ {
+  "word": "Lakers",
+  "start": 0.7,
+  "end": 1.04
+ },
+ {
+  "word": "just",
+  "start": 1.04,
+  "end": 1.23
+ },
+ {
+  "word": "signed",
+  "start": 1.23,
+  "end": 1.45
+ },
+ {
+  "word": "a",
+  "start": 1.45,
+  "end": 1.5
+ },
+ {
+  "word": "twelve",
+  "start": 1.5,
+  "end": 1.91
+ },
+ {
+  "word": "point",
+  "start": 1.91,
+  "end": 2.15
+ },
+ {
+  "word": "five",
+  "start": 2.15,
+  "end": 2.45
+ },
+ {
+  "word": "billion",
+  "start": 2.45,
+  "end": 2.97
+ },
+ {
+  "word": "dollar",
+  "start": 2.97,
+  "end": 3.24
+ },
+ {
+  "word": "sale",
+  "start": 3.24,
+  "end": 3.54
+ },
+ {
+  "word": "Josh",
+  "start": 3.65,
+  "end": 3.87
+ },
+ {
+  "word": "Kushner",
+  "start": 3.87,
+  "end": 4.27
+ },
+ {
+  "word": "and",
+  "start": 4.27,
+  "end": 4.43
+ },
+ {
+  "word": "Bob",
+  "start": 4.43,
+  "end": 4.65
+ },
+ {
+  "word": "Iger",
+  "start": 4.65,
+  "end": 5.09
+ },
+ {
+  "word": "finalized",
+  "start": 5.09,
+  "end": 5.52
+ },
+ {
+  "word": "the",
+  "start": 5.52,
+  "end": 5.65
+ },
+ {
+  "word": "definitive",
+  "start": 5.65,
+  "end": 6.1
+ },
+ {
+  "word": "purchase",
+  "start": 6.1,
+  "end": 6.4
+ },
+ {
+  "word": "agreement",
+  "start": 6.4,
+  "end": 6.72
+ },
+ {
+  "word": "on",
+  "start": 6.72,
+  "end": 6.86
+ },
+ {
+  "word": "December",
+  "start": 6.86,
+  "end": 7.16
+ },
+ {
+  "word": "thirty-first",
+  "start": 7.16,
+  "end": 7.83
+ },
+ {
+  "word": "It",
+  "start": 7.83,
+  "end": 7.95
+ },
+ {
+  "word": "is",
+  "start": 7.95,
+  "end": 8.07
+ },
+ {
+  "word": "the",
+  "start": 8.07,
+  "end": 8.22
+ },
+ {
+  "word": "highest",
+  "start": 8.22,
+  "end": 8.72
+ },
+ {
+  "word": "price",
+  "start": 8.72,
+  "end": 8.99
+ },
+ {
+  "word": "ever",
+  "start": 9.16,
+  "end": 9.46
+ },
+ {
+  "word": "put",
+  "start": 9.46,
+  "end": 9.71
+ },
+ {
+  "word": "on",
+  "start": 9.71,
+  "end": 9.82
+ },
+ {
+  "word": "a",
+  "start": 9.82,
+  "end": 9.85
+ },
+ {
+  "word": "professional",
+  "start": 9.85,
+  "end": 10.24
+ },
+ {
+  "word": "sports",
+  "start": 10.24,
+  "end": 10.52
+ },
+ {
+  "word": "team",
+  "start": 10.52,
+  "end": 10.71
+ },
+ {
+  "word": "Kushner",
+  "start": 10.86,
+  "end": 11.16
+ },
+ {
+  "word": "will",
+  "start": 11.16,
+  "end": 11.28
+ },
+ {
+  "word": "become",
+  "start": 11.28,
+  "end": 11.64
+ },
+ {
+  "word": "team",
+  "start": 11.64,
+  "end": 11.85
+ },
+ {
+  "word": "governor",
+  "start": 11.85,
+  "end": 12.27
+ },
+ {
+  "word": "and",
+  "start": 12.27,
+  "end": 12.53
+ },
+ {
+  "word": "Iger",
+  "start": 12.53,
+  "end": 12.82
+ },
+ {
+  "word": "will",
+  "start": 12.82,
+  "end": 13.06
+ },
+ {
+  "word": "run",
+  "start": 13.06,
+  "end": 13.29
+ },
+ {
+  "word": "day-to-day",
+  "start": 13.29,
+  "end": 13.65
+ },
+ {
+  "word": "operations",
+  "start": 13.65,
+  "end": 14.21
+ },
+ {
+  "word": "They",
+  "start": 14.34,
+  "end": 14.45
+ },
+ {
+  "word": "signed",
+  "start": 14.45,
+  "end": 14.69
+ },
+ {
+  "word": "at",
+  "start": 14.69,
+  "end": 14.78
+ },
+ {
+  "word": "full",
+  "start": 14.78,
+  "end": 15.11
+ },
+ {
+  "word": "price",
+  "start": 15.11,
+  "end": 15.46
+ },
+ {
+  "word": "despite",
+  "start": 15.46,
+  "end": 15.74
+ },
+ {
+  "word": "a",
+  "start": 15.74,
+  "end": 15.84
+ },
+ {
+  "word": "fight",
+  "start": 15.84,
+  "end": 16.19
+ },
+ {
+  "word": "over",
+  "start": 16.19,
+  "end": 16.38
+ },
+ {
+  "word": "two",
+  "start": 16.38,
+  "end": 16.74
+ },
+ {
+  "word": "hundred",
+  "start": 16.74,
+  "end": 17.05
+ },
+ {
+  "word": "million",
+  "start": 17.05,
+  "end": 17.49
+ },
+ {
+  "word": "a",
+  "start": 17.49,
+  "end": 17.52
+ },
+ {
+  "word": "year",
+  "start": 17.52,
+  "end": 17.8
+ },
+ {
+  "word": "in",
+  "start": 17.8,
+  "end": 17.88
+ },
+ {
+  "word": "TV",
+  "start": 17.88,
+  "end": 18.18
+ },
+ {
+  "word": "money",
+  "start": 18.18,
+  "end": 18.42
+ },
+ {
+  "word": "The",
+  "start": 18.58,
+  "end": 18.79
+ },
+ {
+  "word": "NBA",
+  "start": 18.79,
+  "end": 19.06
+ },
+ {
+  "word": "board",
+  "start": 19.06,
+  "end": 19.24
+ },
+ {
+  "word": "of",
+  "start": 19.24,
+  "end": 19.3
+ },
+ {
+  "word": "governors",
+  "start": 19.3,
+  "end": 19.65
+ },
+ {
+  "word": "still",
+  "start": 19.65,
+  "end": 20.03
+ },
+ {
+  "word": "has",
+  "start": 20.03,
+  "end": 20.19
+ },
+ {
+  "word": "to",
+  "start": 20.19,
+  "end": 20.31
+ },
+ {
+  "word": "approve",
+  "start": 20.31,
+  "end": 20.64
+ },
+ {
+  "word": "the",
+  "start": 20.64,
+  "end": 20.71
+ },
+ {
+  "word": "deal",
+  "start": 20.71,
+  "end": 21.1
+ },
+ {
+  "word": "That",
+  "start": 21.1,
+  "end": 21.25
+ },
+ {
+  "word": "vote",
+  "start": 21.25,
+  "end": 21.44
+ },
+ {
+  "word": "is",
+  "start": 21.44,
+  "end": 21.64
+ },
+ {
+  "word": "expected",
+  "start": 21.64,
+  "end": 22.09
+ },
+ {
+  "word": "early",
+  "start": 22.09,
+  "end": 22.4
+ },
+ {
+  "word": "in",
+  "start": 22.4,
+  "end": 22.58
+ },
+ {
+  "word": "twenty",
+  "start": 22.58,
+  "end": 22.82
+ },
+ {
+  "word": "twenty-seven",
+  "start": 22.82,
+  "end": 23.36
+ }
+]
