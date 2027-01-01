@@ -277,7 +277,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Coin p={[0,0.2,-7.0]} t={t} sym="$" label="COINBASE CHRISTMAS DAY" color="#38b6d9" down />
   <Bull p={[4.5,0,-3.7]} t={t} pose="point" s={0.85} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#2fd46a" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{,t,:,",$,8,7,.,5, ,M,I,L,L,I,O,N, ,G,O,N,E,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"COINBASE, CHRISTMAS DAY",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{t:"$87.5 MILLION GONE",s:118,c:"#ffd36a"},{t:"COINBASE, CHRISTMAS DAY",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K2: Key[] = [{ t: 3.55, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 7.86, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -287,7 +287,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Bars p={[0,0.2,-7.0]} t={t} items={[["298 FAKE DEPOSITS",6.8,"#e5233a"],["54 ACCOUNTS",4.6,"#b33a2a"]]} label="34-MINUTE ATTACK WINDOW" />
   <Bull p={[-4.5,0,-3.7]} t={t} pose="down" s={0.85} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#2fd46a" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{,t,:,",2,9,8, ,F,A,K,E, ,D,E,P,O,S,I,T,S,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"54 ACCOUNTS",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{t:"298 FAKE DEPOSITS",s:118,c:"#ffd36a"},{t:"54 ACCOUNTS",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K3: Key[] = [{ t: 7.86, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 11.54, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -297,7 +297,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Doc p={[0,0.2,-7.0]} t={t} label="DEPOSIT CHECK" stamp="MISS" />
   <Bull p={[4.5,0,-3.7]} t={t} pose="shrug" s={0.85} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#2fd46a" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{,t,:,",A,D,D,R,E,S,S, ,C,H,E,C,K,E,D,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"OWNERSHIP MISSED",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{t:"ADDRESS CHECKED",s:118,c:"#ffd36a"},{t:"OWNERSHIP MISSED",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K4: Key[] = [{ t: 11.54, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 15.56, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -307,7 +307,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Bars p={[0,0.2,-7.0]} t={t} items={[["ALERT 8 MIN",3.4,"#ffd36a"],["PAUSED 31 MIN",5.6,"#e07830"]]} label="RESPONSE TIMELINE" />
   <Bull p={[-4.5,0,-3.7]} t={t} pose="point" s={0.85} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#2fd46a" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{,t,:,",A,L,E,R,T, ,I,N, ,8, ,M,I,N,U,T,E,S,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"PAUSED AT 31",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{t:"ALERT IN 8 MINUTES",s:118,c:"#ffd36a"},{t:"PAUSED AT 31",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K5: Key[] = [{ t: 15.56, pos: [2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 19.50, pos: [-0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -317,7 +317,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Bars p={[0,0.2,-7.0]} t={t} items={[["42 BLOCKED",5.2,"#2fd46a"],["$11M REVERSED",3.8,"#38b6d9"]]} label="STOPPED BEFORE ESCAPE" />
   <Bull p={[4.5,0,-3.7]} t={t} pose="down" s={0.85} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#2fd46a" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{,t,:,",4,2, ,D,E,P,O,S,I,T,S, ,B,L,O,C,K,E,D,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"$11M REVERSED",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{t:"42 DEPOSITS BLOCKED",s:118,c:"#ffd36a"},{t:"$11M REVERSED",s:92,c:"#f5f7fa"}]} />
   
 </>);
 const K6: Key[] = [{ t: 19.50, pos: [-2.0, 5.1, 14.8], look: [0, 5.4, -6], fov: 60 }, { t: 28.23, pos: [0.9, 4.7, 12.5], look: [0, 5.4, -6], fov: 56 }];
@@ -327,7 +327,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Coin p={[0,0.2,-7.0]} t={t} sym="$" label="CUSTOMER FUNDS SAFE" color="#38b6d9" />
   <Bull p={[-4.6,0,-3.4]} t={t} pose="shrug" s={0.72} />
   <Glow p={[0,5.0,-7]} r={5.3} color="#2fd46a" o={0.22} />
-  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{,t,:,",C,U,S,T,O,M,E,R,S, ,N,O,T, ,T,O,U,C,H,E,D,",,,s,:,1,1,8,,,c,:,",#,f,f,d,3,6,a,",},{t:"COMPANY MONEY PAID",s:92,c:"#f5f7fa"}]} />
+  <Board p={[0,12.9,-10.6]} w={13.8} bg="#0a1a14" frame="#c9a227" lines={[{t:"CUSTOMERS NOT TOUCHED",s:118,c:"#ffd36a"},{t:"COMPANY MONEY PAID",s:92,c:"#f5f7fa"}]} />
   {(() => { const nK = seg(t, 19.90, 20.35, Easing.out(Easing.back(1.4))); return nK > 0.02 ? <group position={[0.6,7.4,-6.0]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={10.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:116,c:"#ff9a8a"},{t:"ADVICE",s:116,c:"#ff9a8a"}]} /></group> : null; })()}
 </>);
 const CUTS = [0.00,3.55,7.86,11.54,15.56,19.50,28.23];
