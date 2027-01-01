@@ -1,0 +1,34 @@
+{
+ "composition": "FbV208",
+ "durationInFrames": 718,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v208",
+ "output": "fb-208-shah-rukh-khan-king-432-crore.mp4",
+ "render": {
+  "scale": 2,
+  "gl": "swangle",
+  "concurrency": 2,
+  "crf": 13,
+  "x264Preset": "slow",
+  "jpegQuality": 100,
+  "deliver": {
+   "width": 1080,
+   "height": 1920,
+   "crf": 17,
+   "preset": "medium"
+  }
+ },
+ "stills": {
+  "frames": [
+   10,
+   179,
+   359,
+   538,
+   678
+  ],
+  "scale": 1
+ },
+ "video": "FB #208 Shah Rukh Khan King Rs432 crore (2 Jan 2027)",
+ "width": 720
+}
