@@ -1,0 +1,402 @@
+[
+ {
+  "word": "Copper",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "word": "just",
+  "start": 0.36,
+  "end": 0.59
+ },
+ {
+  "word": "jumped",
+  "start": 0.59,
+  "end": 0.93
+ },
+ {
+  "word": "as",
+  "start": 0.93,
+  "end": 1.03
+ },
+ {
+  "word": "much",
+  "start": 1.03,
+  "end": 1.2
+ },
+ {
+  "word": "as",
+  "start": 1.2,
+  "end": 1.3
+ },
+ {
+  "word": "eighteen",
+  "start": 1.43,
+  "end": 1.85
+ },
+ {
+  "word": "point",
+  "start": 1.85,
+  "end": 2.07
+ },
+ {
+  "word": "six",
+  "start": 2.07,
+  "end": 2.34
+ },
+ {
+  "word": "percent",
+  "start": 2.34,
+  "end": 2.78
+ },
+ {
+  "word": "in",
+  "start": 2.78,
+  "end": 2.84
+ },
+ {
+  "word": "New",
+  "start": 2.84,
+  "end": 2.97
+ },
+ {
+  "word": "York",
+  "start": 2.97,
+  "end": 3.41
+ },
+ {
+  "word": "Trump",
+  "start": 3.41,
+  "end": 3.63
+ },
+ {
+  "word": "imposed",
+  "start": 3.63,
+  "end": 3.99
+ },
+ {
+  "word": "a",
+  "start": 3.99,
+  "end": 4.13
+ },
+ {
+  "word": "fifteen",
+  "start": 4.13,
+  "end": 4.63
+ },
+ {
+  "word": "percent",
+  "start": 4.63,
+  "end": 4.93
+ },
+ {
+  "word": "tariff",
+  "start": 4.93,
+  "end": 5.3
+ },
+ {
+  "word": "on",
+  "start": 5.3,
+  "end": 5.45
+ },
+ {
+  "word": "refined",
+  "start": 5.45,
+  "end": 5.82
+ },
+ {
+  "word": "copper",
+  "start": 5.82,
+  "end": 6.13
+ },
+ {
+  "word": "imports",
+  "start": 6.13,
+  "end": 6.46
+ },
+ {
+  "word": "from",
+  "start": 6.46,
+  "end": 6.64
+ },
+ {
+  "word": "January",
+  "start": 6.64,
+  "end": 7.01
+ },
+ {
+  "word": "first",
+  "start": 7.01,
+  "end": 7.49
+ },
+ {
+  "word": "The",
+  "start": 7.49,
+  "end": 7.6
+ },
+ {
+  "word": "rate",
+  "start": 7.6,
+  "end": 7.79
+ },
+ {
+  "word": "doubles",
+  "start": 7.79,
+  "end": 8.2
+ },
+ {
+  "word": "to",
+  "start": 8.2,
+  "end": 8.29
+ },
+ {
+  "word": "thirty",
+  "start": 8.29,
+  "end": 8.65
+ },
+ {
+  "word": "percent",
+  "start": 8.65,
+  "end": 9.04
+ },
+ {
+  "word": "in",
+  "start": 9.04,
+  "end": 9.17
+ },
+ {
+  "word": "twenty",
+  "start": 9.17,
+  "end": 9.39
+ },
+ {
+  "word": "twenty-eight",
+  "start": 9.39,
+  "end": 10.04
+ },
+ {
+  "word": "London",
+  "start": 10.04,
+  "end": 10.37
+ },
+ {
+  "word": "copper",
+  "start": 10.37,
+  "end": 10.65
+ },
+ {
+  "word": "surged",
+  "start": 10.65,
+  "end": 10.97
+ },
+ {
+  "word": "as",
+  "start": 10.97,
+  "end": 11.06
+ },
+ {
+  "word": "much",
+  "start": 11.06,
+  "end": 11.21
+ },
+ {
+  "word": "as",
+  "start": 11.21,
+  "end": 11.29
+ },
+ {
+  "word": "nine",
+  "start": 11.29,
+  "end": 11.69
+ },
+ {
+  "word": "percent",
+  "start": 11.69,
+  "end": 12.19
+ },
+ {
+  "word": "and",
+  "start": 12.19,
+  "end": 12.32
+ },
+ {
+  "word": "Shanghai",
+  "start": 12.32,
+  "end": 12.76
+ },
+ {
+  "word": "hit",
+  "start": 12.76,
+  "end": 12.89
+ },
+ {
+  "word": "its",
+  "start": 12.89,
+  "end": 13.02
+ },
+ {
+  "word": "daily",
+  "start": 13.02,
+  "end": 13.38
+ },
+ {
+  "word": "limit",
+  "start": 13.38,
+  "end": 13.87
+ },
+ {
+  "word": "Mining",
+  "start": 13.87,
+  "end": 14.18
+ },
+ {
+  "word": "stocks",
+  "start": 14.18,
+  "end": 14.48
+ },
+ {
+  "word": "exploded",
+  "start": 14.48,
+  "end": 15.1
+ },
+ {
+  "word": "too",
+  "start": 15.1,
+  "end": 15.33
+ },
+ {
+  "word": "with",
+  "start": 15.33,
+  "end": 15.6
+ },
+ {
+  "word": "Freeport",
+  "start": 15.6,
+  "end": 15.97
+ },
+ {
+  "word": "up",
+  "start": 15.97,
+  "end": 16.07
+ },
+ {
+  "word": "about",
+  "start": 16.07,
+  "end": 16.25
+ },
+ {
+  "word": "twelve",
+  "start": 16.25,
+  "end": 16.63
+ },
+ {
+  "word": "percent",
+  "start": 16.63,
+  "end": 17.19
+ },
+ {
+  "word": "America",
+  "start": 17.19,
+  "end": 17.51
+ },
+ {
+  "word": "already",
+  "start": 17.51,
+  "end": 17.87
+ },
+ {
+  "word": "holds",
+  "start": 17.87,
+  "end": 18.12
+ },
+ {
+  "word": "roughly",
+  "start": 18.12,
+  "end": 18.46
+ },
+ {
+  "word": "a",
+  "start": 18.46,
+  "end": 18.49
+ },
+ {
+  "word": "year",
+  "start": 18.49,
+  "end": 18.9
+ },
+ {
+  "word": "of",
+  "start": 18.9,
+  "end": 18.98
+ },
+ {
+  "word": "copper",
+  "start": 18.98,
+  "end": 19.34
+ },
+ {
+  "word": "in",
+  "start": 19.34,
+  "end": 19.42
+ },
+ {
+  "word": "warehouses",
+  "start": 19.42,
+  "end": 20.09
+ },
+ {
+  "word": "So",
+  "start": 20.09,
+  "end": 20.2
+ },
+ {
+  "word": "the",
+  "start": 20.2,
+  "end": 20.26
+ },
+ {
+  "word": "real",
+  "start": 20.26,
+  "end": 20.61
+ },
+ {
+  "word": "squeeze",
+  "start": 20.61,
+  "end": 21.01
+ },
+ {
+  "word": "may",
+  "start": 21.01,
+  "end": 21.14
+ },
+ {
+  "word": "land",
+  "start": 21.14,
+  "end": 21.5
+ },
+ {
+  "word": "outside",
+  "start": 21.5,
+  "end": 21.97
+ },
+ {
+  "word": "the",
+  "start": 21.97,
+  "end": 22.03
+ },
+ {
+  "word": "United",
+  "start": 22.03,
+  "end": 22.34
+ },
+ {
+  "word": "States",
+  "start": 22.34,
+  "end": 22.64
+ },
+ {
+  "word": "first",
+  "start": 22.64,
+  "end": 23.09
+ }
+]
