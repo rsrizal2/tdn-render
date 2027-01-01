@@ -1,0 +1,28 @@
+{
+ "composition": "TdnV154",
+ "durationInFrames": 1701,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v154",
+ "output": "tdn-154-kashmir-avalanche-65-feared-dead.mp4",
+ "render": {
+  "scale": 1.5,
+  "gl": "swangle",
+  "concurrency": 3,
+  "crf": 16,
+  "x264Preset": "medium",
+  "jpegQuality": 100
+ },
+ "stills": {
+  "frames": [
+   10,
+   425,
+   850,
+   1275,
+   1661
+  ],
+  "scale": 1
+ },
+ "video": "TDN #154 Kashmir avalanche 65 feared dead (2 Jan 2027)",
+ "width": 720
+}
