@@ -1,0 +1,862 @@
+[
+ {
+  "word": "Sixty-five",
+  "start": 0.0,
+  "end": 0.61
+ },
+ {
+  "word": "people",
+  "start": 0.61,
+  "end": 1.01
+ },
+ {
+  "word": "are",
+  "start": 1.01,
+  "end": 1.18
+ },
+ {
+  "word": "feared",
+  "start": 1.18,
+  "end": 1.59
+ },
+ {
+  "word": "dead",
+  "start": 1.59,
+  "end": 1.92
+ },
+ {
+  "word": "after",
+  "start": 1.92,
+  "end": 2.17
+ },
+ {
+  "word": "an",
+  "start": 2.17,
+  "end": 2.25
+ },
+ {
+  "word": "avalanche",
+  "start": 2.25,
+  "end": 2.79
+ },
+ {
+  "word": "buried",
+  "start": 2.79,
+  "end": 3.1
+ },
+ {
+  "word": "a",
+  "start": 3.1,
+  "end": 3.14
+ },
+ {
+  "word": "village",
+  "start": 3.14,
+  "end": 3.52
+ },
+ {
+  "word": "in",
+  "start": 3.52,
+  "end": 3.61
+ },
+ {
+  "word": "Kashmir",
+  "start": 3.61,
+  "end": 4.18
+ },
+ {
+  "word": "Rescuers",
+  "start": 4.34,
+  "end": 4.87
+ },
+ {
+  "word": "are",
+  "start": 4.87,
+  "end": 5.02
+ },
+ {
+  "word": "digging",
+  "start": 5.02,
+  "end": 5.4
+ },
+ {
+  "word": "through",
+  "start": 5.4,
+  "end": 5.55
+ },
+ {
+  "word": "snow",
+  "start": 5.55,
+  "end": 5.94
+ },
+ {
+  "word": "up",
+  "start": 5.94,
+  "end": 6.04
+ },
+ {
+  "word": "to",
+  "start": 6.04,
+  "end": 6.21
+ },
+ {
+  "word": "fourteen",
+  "start": 6.21,
+  "end": 6.79
+ },
+ {
+  "word": "feet",
+  "start": 6.79,
+  "end": 7.04
+ },
+ {
+  "word": "deep",
+  "start": 7.04,
+  "end": 7.4
+ },
+ {
+  "word": "in",
+  "start": 7.4,
+  "end": 7.5
+ },
+ {
+  "word": "the",
+  "start": 7.5,
+  "end": 7.66
+ },
+ {
+  "word": "Gurez",
+  "start": 7.66,
+  "end": 8.12
+ },
+ {
+  "word": "Valley",
+  "start": 8.12,
+  "end": 8.65
+ },
+ {
+  "word": "The",
+  "start": 8.65,
+  "end": 8.73
+ },
+ {
+  "word": "village",
+  "start": 8.73,
+  "end": 9.07
+ },
+ {
+  "word": "of",
+  "start": 9.07,
+  "end": 9.29
+ },
+ {
+  "word": "GG",
+  "start": 9.29,
+  "end": 9.68
+ },
+ {
+  "word": "Sheikh",
+  "start": 9.68,
+  "end": 10.19
+ },
+ {
+  "word": "sits",
+  "start": 10.19,
+  "end": 10.47
+ },
+ {
+  "word": "about",
+  "start": 10.47,
+  "end": 10.86
+ },
+ {
+  "word": "eight",
+  "start": 10.86,
+  "end": 11.04
+ },
+ {
+  "word": "thousand",
+  "start": 11.04,
+  "end": 11.46
+ },
+ {
+  "word": "feet",
+  "start": 11.46,
+  "end": 11.71
+ },
+ {
+  "word": "up",
+  "start": 11.71,
+  "end": 12.06
+ },
+ {
+  "word": "near",
+  "start": 12.06,
+  "end": 12.19
+ },
+ {
+  "word": "the",
+  "start": 12.19,
+  "end": 12.39
+ },
+ {
+  "word": "Line",
+  "start": 12.39,
+  "end": 12.61
+ },
+ {
+  "word": "of",
+  "start": 12.61,
+  "end": 12.67
+ },
+ {
+  "word": "Control",
+  "start": 12.67,
+  "end": 13.11
+ },
+ {
+  "word": "It",
+  "start": 13.3,
+  "end": 13.36
+ },
+ {
+  "word": "had",
+  "start": 13.36,
+  "end": 13.48
+ },
+ {
+  "word": "already",
+  "start": 13.48,
+  "end": 13.72
+ },
+ {
+  "word": "been",
+  "start": 13.72,
+  "end": 13.97
+ },
+ {
+  "word": "cut",
+  "start": 13.97,
+  "end": 14.24
+ },
+ {
+  "word": "off",
+  "start": 14.24,
+  "end": 14.46
+ },
+ {
+  "word": "for",
+  "start": 14.46,
+  "end": 14.61
+ },
+ {
+  "word": "a",
+  "start": 14.61,
+  "end": 14.64
+ },
+ {
+  "word": "week",
+  "start": 14.64,
+  "end": 15.06
+ },
+ {
+  "word": "by",
+  "start": 15.06,
+  "end": 15.2
+ },
+ {
+  "word": "the",
+  "start": 15.2,
+  "end": 15.51
+ },
+ {
+  "word": "heaviest",
+  "start": 15.51,
+  "end": 15.98
+ },
+ {
+  "word": "snowfall",
+  "start": 15.98,
+  "end": 16.42
+ },
+ {
+  "word": "in",
+  "start": 16.42,
+  "end": 16.53
+ },
+ {
+  "word": "decades",
+  "start": 16.53,
+  "end": 17.15
+ },
+ {
+  "word": "The",
+  "start": 17.3,
+  "end": 17.42
+ },
+ {
+  "word": "avalanche",
+  "start": 17.42,
+  "end": 17.81
+ },
+ {
+  "word": "struck",
+  "start": 17.81,
+  "end": 18.09
+ },
+ {
+  "word": "days",
+  "start": 18.09,
+  "end": 18.58
+ },
+ {
+  "word": "before",
+  "start": 18.58,
+  "end": 18.91
+ },
+ {
+  "word": "anyone",
+  "start": 19.01,
+  "end": 19.41
+ },
+ {
+  "word": "outside",
+  "start": 19.41,
+  "end": 19.86
+ },
+ {
+  "word": "knew",
+  "start": 19.86,
+  "end": 20.17
+ },
+ {
+  "word": "because",
+  "start": 20.17,
+  "end": 20.63
+ },
+ {
+  "word": "communications",
+  "start": 20.63,
+  "end": 21.42
+ },
+ {
+  "word": "were",
+  "start": 21.42,
+  "end": 21.51
+ },
+ {
+  "word": "severed",
+  "start": 21.51,
+  "end": 22.07
+ },
+ {
+  "word": "Survivors",
+  "start": 22.07,
+  "end": 22.59
+ },
+ {
+  "word": "finally",
+  "start": 22.59,
+  "end": 23.16
+ },
+ {
+  "word": "reached",
+  "start": 23.16,
+  "end": 23.43
+ },
+ {
+  "word": "a",
+  "start": 23.43,
+  "end": 23.46
+ },
+ {
+  "word": "mobile",
+  "start": 23.46,
+  "end": 23.82
+ },
+ {
+  "word": "signal",
+  "start": 23.82,
+  "end": 24.16
+ },
+ {
+  "word": "on",
+  "start": 24.16,
+  "end": 24.28
+ },
+ {
+  "word": "Thursday",
+  "start": 24.28,
+  "end": 24.88
+ },
+ {
+  "word": "and",
+  "start": 24.88,
+  "end": 25.07
+ },
+ {
+  "word": "called",
+  "start": 25.07,
+  "end": 25.43
+ },
+ {
+  "word": "for",
+  "start": 25.43,
+  "end": 25.54
+ },
+ {
+  "word": "help",
+  "start": 25.54,
+  "end": 25.99
+ },
+ {
+  "word": "By",
+  "start": 25.99,
+  "end": 26.11
+ },
+ {
+  "word": "Friday",
+  "start": 26.11,
+  "end": 26.72
+ },
+ {
+  "word": "forty-one",
+  "start": 26.72,
+  "end": 27.47
+ },
+ {
+  "word": "bodies",
+  "start": 27.47,
+  "end": 27.84
+ },
+ {
+  "word": "had",
+  "start": 27.84,
+  "end": 27.93
+ },
+ {
+  "word": "been",
+  "start": 27.93,
+  "end": 28.05
+ },
+ {
+  "word": "recovered",
+  "start": 28.05,
+  "end": 28.58
+ },
+ {
+  "word": "and",
+  "start": 28.58,
+  "end": 28.78
+ },
+ {
+  "word": "thirteen",
+  "start": 28.78,
+  "end": 29.4
+ },
+ {
+  "word": "people",
+  "start": 29.4,
+  "end": 29.7
+ },
+ {
+  "word": "were",
+  "start": 29.7,
+  "end": 29.91
+ },
+ {
+  "word": "still",
+  "start": 30.01,
+  "end": 30.36
+ },
+ {
+  "word": "believed",
+  "start": 30.36,
+  "end": 30.7
+ },
+ {
+  "word": "trapped",
+  "start": 30.7,
+  "end": 31.24
+ },
+ {
+  "word": "One",
+  "start": 31.24,
+  "end": 31.51
+ },
+ {
+  "word": "boy",
+  "start": 31.51,
+  "end": 31.7
+ },
+ {
+  "word": "was",
+  "start": 31.7,
+  "end": 31.97
+ },
+ {
+  "word": "pulled",
+  "start": 31.97,
+  "end": 32.23
+ },
+ {
+  "word": "out",
+  "start": 32.23,
+  "end": 32.35
+ },
+ {
+  "word": "alive",
+  "start": 32.35,
+  "end": 32.8
+ },
+ {
+  "word": "Helicopters",
+  "start": 32.98,
+  "end": 33.67
+ },
+ {
+  "word": "evacuated",
+  "start": 33.67,
+  "end": 34.31
+ },
+ {
+  "word": "dozens",
+  "start": 34.31,
+  "end": 34.8
+ },
+ {
+  "word": "from",
+  "start": 34.8,
+  "end": 34.98
+ },
+ {
+  "word": "vulnerable",
+  "start": 34.98,
+  "end": 35.41
+ },
+ {
+  "word": "areas",
+  "start": 35.41,
+  "end": 35.82
+ },
+ {
+  "word": "but",
+  "start": 35.82,
+  "end": 36.11
+ },
+ {
+  "word": "deep",
+  "start": 36.11,
+  "end": 36.45
+ },
+ {
+  "word": "snow",
+  "start": 36.45,
+  "end": 36.94
+ },
+ {
+  "word": "and",
+  "start": 36.94,
+  "end": 37.1
+ },
+ {
+  "word": "freezing",
+  "start": 37.1,
+  "end": 37.61
+ },
+ {
+  "word": "temperatures",
+  "start": 37.61,
+  "end": 38.1
+ },
+ {
+  "word": "slowed",
+  "start": 38.1,
+  "end": 38.47
+ },
+ {
+  "word": "every",
+  "start": 38.57,
+  "end": 38.95
+ },
+ {
+  "word": "team",
+  "start": 38.95,
+  "end": 39.3
+ },
+ {
+  "word": "A",
+  "start": 39.48,
+  "end": 39.54
+ },
+ {
+  "word": "second",
+  "start": 39.54,
+  "end": 39.96
+ },
+ {
+  "word": "buried",
+  "start": 39.96,
+  "end": 40.26
+ },
+ {
+  "word": "village",
+  "start": 40.26,
+  "end": 40.57
+ },
+ {
+  "word": "nearby",
+  "start": 40.57,
+  "end": 40.98
+ },
+ {
+  "word": "added",
+  "start": 40.98,
+  "end": 41.43
+ },
+ {
+  "word": "to",
+  "start": 41.43,
+  "end": 41.53
+ },
+ {
+  "word": "the",
+  "start": 41.53,
+  "end": 41.61
+ },
+ {
+  "word": "toll",
+  "start": 41.61,
+  "end": 42.02
+ },
+ {
+  "word": "and",
+  "start": 42.02,
+  "end": 42.19
+ },
+ {
+  "word": "officials",
+  "start": 42.19,
+  "end": 42.54
+ },
+ {
+  "word": "warn",
+  "start": 42.54,
+  "end": 42.83
+ },
+ {
+  "word": "the",
+  "start": 42.83,
+  "end": 43.08
+ },
+ {
+  "word": "final",
+  "start": 43.08,
+  "end": 43.52
+ },
+ {
+  "word": "number",
+  "start": 43.52,
+  "end": 43.81
+ },
+ {
+  "word": "is",
+  "start": 43.81,
+  "end": 43.98
+ },
+ {
+  "word": "not",
+  "start": 43.98,
+  "end": 44.45
+ },
+ {
+  "word": "yet",
+  "start": 44.45,
+  "end": 44.68
+ },
+ {
+  "word": "known",
+  "start": 44.68,
+  "end": 45.01
+ },
+ {
+  "word": "The",
+  "start": 45.19,
+  "end": 45.26
+ },
+ {
+  "word": "chief",
+  "start": 45.26,
+  "end": 45.47
+ },
+ {
+  "word": "minister",
+  "start": 45.47,
+  "end": 45.86
+ },
+ {
+  "word": "said",
+  "start": 45.86,
+  "end": 46.26
+ },
+ {
+  "word": "indications",
+  "start": 46.26,
+  "end": 46.86
+ },
+ {
+  "word": "point",
+  "start": 46.86,
+  "end": 47.14
+ },
+ {
+  "word": "to",
+  "start": 47.14,
+  "end": 47.32
+ },
+ {
+  "word": "a",
+  "start": 47.32,
+  "end": 47.45
+ },
+ {
+  "word": "toll",
+  "start": 47.45,
+  "end": 47.77
+ },
+ {
+  "word": "around",
+  "start": 47.77,
+  "end": 48.03
+ },
+ {
+  "word": "sixty",
+  "start": 48.03,
+  "end": 48.75
+ },
+ {
+  "word": "after",
+  "start": 48.75,
+  "end": 48.95
+ },
+ {
+  "word": "the",
+  "start": 48.95,
+  "end": 49.14
+ },
+ {
+  "word": "heaviest",
+  "start": 49.14,
+  "end": 49.62
+ },
+ {
+  "word": "snow",
+  "start": 49.62,
+  "end": 49.92
+ },
+ {
+  "word": "since",
+  "start": 49.92,
+  "end": 50.15
+ },
+ {
+  "word": "nineteen",
+  "start": 50.15,
+  "end": 50.69
+ },
+ {
+  "word": "ninety",
+  "start": 50.69,
+  "end": 51.18
+ },
+ {
+  "word": "More",
+  "start": 51.32,
+  "end": 51.51
+ },
+ {
+  "word": "snow",
+  "start": 51.51,
+  "end": 51.81
+ },
+ {
+  "word": "is",
+  "start": 51.81,
+  "end": 52.01
+ },
+ {
+  "word": "forecast",
+  "start": 52.01,
+  "end": 52.43
+ },
+ {
+  "word": "next",
+  "start": 52.43,
+  "end": 52.65
+ },
+ {
+  "word": "week",
+  "start": 52.65,
+  "end": 52.99
+ },
+ {
+  "word": "so",
+  "start": 52.99,
+  "end": 53.29
+ },
+ {
+  "word": "rescue",
+  "start": 53.42,
+  "end": 53.73
+ },
+ {
+  "word": "teams",
+  "start": 53.73,
+  "end": 54.0
+ },
+ {
+  "word": "are",
+  "start": 54.0,
+  "end": 54.06
+ },
+ {
+  "word": "racing",
+  "start": 54.06,
+  "end": 54.64
+ },
+ {
+  "word": "the",
+  "start": 54.64,
+  "end": 54.71
+ },
+ {
+  "word": "weather",
+  "start": 54.71,
+  "end": 55.12
+ },
+ {
+  "word": "as",
+  "start": 55.12,
+  "end": 55.36
+ },
+ {
+  "word": "well",
+  "start": 55.36,
+  "end": 55.78
+ },
+ {
+  "word": "as",
+  "start": 55.78,
+  "end": 55.89
+ },
+ {
+  "word": "the",
+  "start": 55.89,
+  "end": 55.96
+ },
+ {
+  "word": "cold",
+  "start": 55.96,
+  "end": 56.42
+ }
+]
